@@ -170,17 +170,17 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** złoty wiek; Kopernik; Kochanowski, Rej, Frycz Modrzewski; architektura renesansowa w Polsce; reformacja w Polsce.
 - **Matura:** przykłady renesansu w Polsce; postulaty Frycza Modrzewskiego.
 
-**28. Polityka Rzeczypospolitej w XVII w.** `h-ron-xvii-polityka` ⬜
+**28. Polityka Rzeczypospolitej w XVII w.** `h-ron-xvii-polityka` ✅
 - **Haczyk:** potop szwedzki i Jasna Góra — oblężenie, które stało się legendą.
 - **Treść:** wojny ze Szwecją, Moskwą, Turcją; powstanie Chmielnickiego; potop; odsiecz wiedeńska (1683); skutki wojen.
 - **Matura:** przyczyny konfliktów; skutki wojen XVII w. dla Rzeczypospolitej; mapy.
 
-**29. Ustrój, społeczeństwo i kultura w XVII w.** `h-ron-xvii-ustroj` ⬜
+**29. Ustrój, społeczeństwo i kultura w XVII w.** `h-ron-xvii-ustroj` ✅
 - **Haczyk:** 1652, Władysław Siciński i pierwsze liberum veto, które zerwało sejm.
 - **Treść:** demokracja szlachecka i jej kryzys; liberum veto; magnateria i oligarchia; sarmatyzm; barok.
 - **Matura:** przyczyny kryzysu ustroju; cechy sarmatyzmu; barok w ilustracji.
 
-**30. Powtórka działu: Nowożytność** `nowozytnosc` ⬜
+**30. Powtórka działu: Nowożytność** `nowozytnosc` ✅
 - **Treść:** od hołdu pruskiego do odsieczy wiedeńskiej — wzlot i początek kryzysu Rzeczypospolitej na tle Europy.
 
 ## Dział 5. Wiek XVIII i epoka napoleońska
