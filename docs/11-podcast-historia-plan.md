@@ -80,12 +80,12 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 
 ## Dział 3. Średniowiecze
 
-**10. Bizancjum i świat islamu** `h-bizancjum` ⬜
+**10. Bizancjum i świat islamu** `h-bizancjum` ✅
 - **Haczyk:** Hagia Sophia — kościół, meczet, muzeum i znów meczet: 1500 lat historii w jednym budynku.
 - **Treść:** Justynian i kodyfikacja prawa; cezaropapizm; schizma 1054; Mahomet i ekspansja arabska; kultura arabska jako pośrednik wiedzy antycznej.
 - **Matura:** cechy ustroju Bizancjum; przyczyny schizmy; wkład Arabów w kulturę Europy.
 
-**11. Europa wczesnego średniowiecza** `h-wczesne-sredniowiecze` ⬜
+**11. Europa wczesnego średniowiecza** `h-wczesne-sredniowiecze` ✅
 - **Haczyk:** Boże Narodzenie 800 r. — koronacja Karola Wielkiego w Rzymie.
 - **Treść:** królestwa germańskie; Frankowie; renesans karoliński; traktat w Verdun; feudalizm i zależności lenne; cesarstwo Ottonów; spór o inwestyturę.
 - **Matura:** drabina feudalna; idea uniwersalizmu; spór cesarstwa z papiestwem.
