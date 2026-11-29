@@ -205,17 +205,17 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** konfederacja targowicka; wojna 1792; II rozbiór; insurekcja kościuszkowska; III rozbiór; przyczyny upadku.
 - **Matura:** przyczyny wewnętrzne i zewnętrzne upadku; mapy rozbiorów.
 
-**35. Kultura oświecenia w Rzeczypospolitej** `h-kultura-oswiecenia` ⬜
+**35. Kultura oświecenia w Rzeczypospolitej** `h-kultura-oswiecenia` ✅
 - **Haczyk:** obiady czwartkowe — król, który przy stole zbierał najlepszych pisarzy i uczonych.
 - **Treść:** KEN; Collegium Nobilium; teatr narodowy; „Monitor”; klasycyzm w architekturze (Łazienki).
 - **Matura:** znaczenie KEN; mecenat Stanisława Augusta.
 
-**36. Epoka napoleońska** `h-napoleon` ⬜
+**36. Epoka napoleońska** `h-napoleon` ✅
 - **Haczyk:** Somosierra 1808 — szarża szwoleżerów, która trwała kilka minut i przeszła do legendy.
 - **Treść:** Napoleon i jego wojny; kodeks Napoleona; Legiony Dąbrowskiego; Księstwo Warszawskie; wyprawa na Moskwę; kongres wiedeński.
 - **Matura:** znaczenie Księstwa Warszawskiego; zasady kongresu wiedeńskiego.
 
-**37. Powtórka działu: XVIII w. i epoka napoleońska** `xviii-wiek` ⬜
+**37. Powtórka działu: XVIII w. i epoka napoleońska** `xviii-wiek` ✅
 - **Treść:** od Konstytucji 3 maja do kongresu wiedeńskiego — wiek idei, rewolucji i upadku państwa.
 
 ## Dział 6. Wiek XIX
