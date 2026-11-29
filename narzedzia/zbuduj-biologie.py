@@ -16,7 +16,7 @@ SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'biologia')
 
 # (id działu, nazwa, opis, [(id poddziału, wymaganie, nazwa)]) — plan: docs/07-biologia-plan.md
 DZIALY = [
- ('umiejetnosci', 'Umiejętności egzaminacyjne', 'Czasowniki operacyjne, metodologia badań, analiza danych i konstruowanie wykresów.', [
+ ('umiejetnosci', 'Jak zdobywać punkty na maturze', 'Czasowniki operacyjne, metodologia badań, analiza danych i konstruowanie wykresów.', [
   ('b-czasowniki', 'og. IV', 'Czasowniki operacyjne i budowa odpowiedzi'),
   ('b-metodologia', 'og. II', 'Metodologia badań biologicznych'),
   ('b-dane', 'og. III', 'Analiza danych: wykresy, tabele, statystyka'),
@@ -254,6 +254,8 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     known = set()
     aktywne = []
+    # poradnik „Jak zdobywać punkty” na końcu kursu — kurs zaczyna się od treści przedmiotu
+    DZIALY[:] = [d for d in DZIALY if d[0] != 'umiejetnosci'] + [d for d in DZIALY if d[0] == 'umiejetnosci']
     for did, dn, opis, tematy in DZIALY:
         if not any(t[0] in T for t in tematy):
             continue  # dział jeszcze bez treści — nie pokazujemy go w aplikacji
@@ -264,6 +266,8 @@ def main():
             if uid not in T:
                 continue
             u = build_unit(uid, nr, nazwa, T.get(uid, {}))
+            if did == 'umiejetnosci':  # poradnik: bez odwrotek „Rozpoznaj/Podaj nazwę” (ich odpowiedź to nasz tytuł karty)
+                u['fiszki'] = [x for x in u['fiszki'] if not re.match(r'(Rozpoznaj|Podaj nazwę pojęcia):', x['przod'])]
             if S.get(uid):
                 u['schematy'] = S[uid]
             units.append(u)

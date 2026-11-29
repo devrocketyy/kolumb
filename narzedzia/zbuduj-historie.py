@@ -17,7 +17,7 @@ SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'historia')
 
 # (id działu, nazwa, opis, [(id tematu, nr wymagania, nazwa)])
 DZIALY = [
- ('umiejetnosci', 'Wprowadzenie i umiejętności egzaminacyjne', 'Historia jako nauka, chronologia, praca ze źródłem i wypowiedź argumentacyjna.', [
+ ('umiejetnosci', 'Jak zdobywać punkty na maturze', 'Historia jako nauka, chronologia, praca ze źródłem i wypowiedź argumentacyjna.', [
   ('h-nauka', 'I', 'Historia jako nauka'),
   ('h-chronologia', 'og. I', 'Chronologia historyczna'),
   ('h-zrodla', 'og. II', 'Analiza i interpretacja źródeł'),
@@ -200,11 +200,16 @@ def main():
     T = load_tresci()
     os.makedirs(OUT, exist_ok=True)
     known = set()
+    # poradnik „Jak zdobywać punkty” na końcu kursu — kurs zaczyna się od treści przedmiotu
+    DZIALY[:] = [d for d in DZIALY if d[0] != 'umiejetnosci'] + [d for d in DZIALY if d[0] == 'umiejetnosci']
     for did, dn, opis, tematy in DZIALY:
         units = []
         for uid, nr, nazwa in tematy:
             known.add(uid)
-            units.append(build_unit(uid, nr, nazwa, T.get(uid, {})))
+            u = build_unit(uid, nr, nazwa, T.get(uid, {}))
+            if did == 'umiejetnosci':  # poradnik: bez odwrotek „Rozpoznaj/Podaj nazwę” (ich odpowiedź to nasz tytuł karty)
+                u['fiszki'] = [x for x in u['fiszki'] if not re.match(r'(Rozpoznaj|Podaj nazwę pojęcia):', x['przod'])]
+            units.append(u)
         with open(os.path.join(OUT, did + '.json'), 'w') as o:
             json.dump({'id': did, 'nazwa': dn, 'opis': opis, 'poddzialy': units}, o, ensure_ascii=False, indent=1)
             o.write('\n')

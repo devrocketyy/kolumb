@@ -1205,7 +1205,22 @@ function pickDistractors(pool, item, n, val) {
   return out;
 }
 
+const ODWROTKA = /^(Rozpoznaj|Podaj nazwę pojęcia):/;
+// Dział „Jak zdobywać punkty” (dawne Umiejętności) to poradnik: karta z wyjaśnieniem, potem sprawdzenie ABCD
+function buildPoradnik(sc) {
+  const karty = shuffle(sc.units.flatMap((u) => u.fiszki.filter((f) => !ODWROTKA.test(f.przod)).map((f) => ({ f, u }))));
+  const qs = shuffle(scopeQuestions(sc));
+  const ex = [];
+  for (let i = 0; ex.length < LESSON_SIZE && (i < karty.length || qs.length); i++) {
+    if (karty[i]) ex.push({ type: 'learn', u: karty[i].u, f: karty[i].f });
+    if (i % 2 === 1 && qs.length) { const { q, u } = qs.shift(); ex.push({ type: 'abcd', u, q, order: shuffle(q.odpowiedzi.map((_, j) => j)) }); }
+    if (i >= karty.length && !qs.length) break;
+  }
+  return ex.slice(0, LESSON_SIZE);
+}
+
 function buildLesson(sc) {
+  if (sc.units.length && sc.units.every((u) => u.dzialId === 'umiejetnosci')) return buildPoradnik(sc);
   const own = sc.units.flatMap((u) => u.fiszki.map((f) => ({ f, u })));
   const wide = (sc.dzial ? sc.dzial.poddzialy : sc.units).flatMap((u) => u.fiszki.map((f) => ({ f, u })));
   const qs = shuffle(scopeQuestions(sc));
@@ -1379,7 +1394,12 @@ function renderExercise() {
     body = `<p class="ex-kind">${e.type === 'abcd' ? 'Wybierz poprawną odpowiedź' : kindOf(e.f) === 'term' ? 'Jak nazywa się to pojęcie?' : kindOf(e.f) === 'def' ? 'Co oznacza to pojęcie?' : 'Wybierz właściwą odpowiedź'}</p>
       <h2 class="ex-prompt">${esc(prompt)}</h2>
       <div class="options" role="group" aria-label="Odpowiedzi">${opts.map((o, i) => `<button type="button" class="option" data-i="${i}"><span class="option-letter">${i + 1}</span><span class="option-text">${esc(o)}</span></button>`).join('')}</div>`;
-  } else if (e.type === 'tf') {
+  } else if (e.type === 'learn') {
+    body = `<p class="ex-kind">Poradnik maturalny</p>
+      <h2 class="ex-prompt">${esc(e.f.przod)}</h2>
+      <div class="tf-claim">${esc(e.f.tyl)}</div>
+      ${e.f.zrodlo ? `<p class="muted small">${esc(e.f.zrodlo)}</p>` : ''}`;
+ else if (e.type === 'tf') {
     body = `<p class="ex-kind">Prawda czy fałsz?</p>
       <h2 class="ex-prompt">${kindOf(e.f) === 'def' ? `Czy to znaczenie pojęcia „${esc(termOf(e.f))}”?` : esc(e.f.przod)}</h2>
       <div class="tf-claim"><span>Odpowiedź:</span> ${esc(e.shown)}</div>
@@ -1398,8 +1418,13 @@ function renderExercise() {
       </div>`;
   }
   app.innerHTML = `${lessonTop()}<section class="exercise" data-type="${e.type}">${body}</section>
-    <div class="lesson-bar" id="bar">${e.type === 'match' ? '<p class="muted center">Dotknij pojęcia, a potem jego znaczenia.</p>' : '<button type="button" class="btn btn-primary btn-lg btn-cta" id="check" disabled>Sprawdź</button>'}</div>`;
+    <div class="lesson-bar" id="bar">${e.type === 'match' ? '<p class="muted center">Dotknij pojęcia, a potem jego znaczenia.</p>' : e.type === 'learn' ? '<button type="button" class="btn btn-primary btn-lg btn-cta" id="learned">Rozumiem, dalej</button>' : '<button type="button" class="btn btn-primary btn-lg btn-cta" id="check" disabled>Sprawdź</button>'}</div>`;
 
+  if (e.type === 'learn') {
+    app.querySelector('#learned').addEventListener('click', nextExercise);
+    keyHandler = (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); nextExercise(); } };
+    return;
+  }
   const check = app.querySelector('#check');
   if (e.type === 'type') {
     const inp = app.querySelector('#typed');

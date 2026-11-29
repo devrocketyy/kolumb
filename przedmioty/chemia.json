@@ -5,10 +5,6 @@
  "opis": "Matura rozszerzona z chemii — wymagania egzaminacyjne 2027, obliczenia krok po kroku, zadania w stylu CKE.",
  "dzialy": [
   {
-   "id": "umiejetnosci",
-   "plik": "chemia/umiejetnosci.json"
-  },
-  {
    "id": "atom",
    "plik": "chemia/atom.json"
   },
@@ -55,6 +51,10 @@
   {
    "id": "chemia-zycia",
    "plik": "chemia/chemia-zycia.json"
+  },
+  {
+   "id": "umiejetnosci",
+   "plik": "chemia/umiejetnosci.json"
   }
  ],
  "egzamin": "2027-05-13",

@@ -16,7 +16,7 @@ SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'geografia')
 
 # (id działu, nazwa, opis, [(id poddziału, wymaganie, nazwa)]) — plan: docs/20-geografia-plan.md
 DZIALY = [
- ('umiejetnosci', 'Umiejętności maturalne', 'Polecenia, obserwacja i wniosek, czytanie wykresów, tabel, klimatogramów i kartodiagramów.', [
+ ('umiejetnosci', 'Jak zdobywać punkty na maturze', 'Polecenia, obserwacja i wniosek, czytanie wykresów, tabel, klimatogramów i kartodiagramów.', [
   ('g-polecenia', 'og. II', 'Czytanie poleceń i formułowanie odpowiedzi'),
   ('g-dane', 'I.1–2', 'Wykresy, tabele, kartodiagramy i kartogramy'),
   ('g-obliczenia', 'og. II.8', 'Obliczenia geograficzne: wskaźniki, gęstość, przyrost, zmiany procentowe')]),
@@ -234,6 +234,8 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     known = set()
     aktywne = []
+    # poradnik „Jak zdobywać punkty” na końcu kursu — kurs zaczyna się od treści przedmiotu
+    DZIALY[:] = [d for d in DZIALY if d[0] != 'umiejetnosci'] + [d for d in DZIALY if d[0] == 'umiejetnosci']
     for did, dn, opis, tematy in DZIALY:
         if not any(t[0] in T for t in tematy):
             continue  # dział jeszcze bez treści — nie pokazujemy go w aplikacji
@@ -244,6 +246,8 @@ def main():
             if uid not in T:
                 continue
             u = build_unit(uid, nr, nazwa, T.get(uid, {}))
+            if did == 'umiejetnosci':  # poradnik: bez odwrotek „Rozpoznaj/Podaj nazwę” (ich odpowiedź to nasz tytuł karty)
+                u['fiszki'] = [x for x in u['fiszki'] if not re.match(r'(Rozpoznaj|Podaj nazwę pojęcia):', x['przod'])]
             if S.get(uid):
                 u['schematy'] = S[uid]
             units.append(u)
