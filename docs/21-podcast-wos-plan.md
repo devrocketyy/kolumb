@@ -40,17 +40,17 @@ Status: ✅ scenariusz gotowy · ✏️ do przerobienia na format 2.0 · ⬜ do 
 
 ## Dział: Państwo, ideologie i rywalizacja o władzę
 
-**15. Państwo i władza** `pol-panstwo` ⬜
+**15. Państwo i władza** `pol-panstwo` ✅
 
-**16. Demokracja i reżimy niedemokratyczne** `pol-demokracja` ⬜
+**16. Demokracja i reżimy niedemokratyczne** `pol-demokracja` ✅
 
-**17. Myśl polityczna i ideologie** `pol-ideologie` ⬜
+**17. Myśl polityczna i ideologie** `pol-ideologie` ✅
 
-**18. Partie i systemy partyjne** `pol-partie` ⬜
+**18. Partie i systemy partyjne** `pol-partie` ✅
 
-**19. Wybory i systemy wyborcze** `pol-wybory` ⬜
+**19. Wybory i systemy wyborcze** `pol-wybory` ✅
 
-**20. Powtórka działu: Państwo, ideologie i rywalizacja o władzę** `polityka` ⬜
+**20. Powtórka działu: Państwo, ideologie i rywalizacja o władzę** `polityka` ✅
 
 ## Dział: Ustrój Rzeczypospolitej Polskiej
 
