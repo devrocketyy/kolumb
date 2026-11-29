@@ -130,12 +130,12 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 
 ## Dział 4. Nowożytność (XVI–XVII w.)
 
-**20. Odkrycia geograficzne i kolonializm** `h-odkrycia` ⬜
+**20. Odkrycia geograficzne i kolonializm** `h-odkrycia` ✅
 - **Haczyk:** 12 października 1492 r. — marynarz na maszcie krzyczy „Ziemia!”, a Kolumb do śmierci jest pewien, że dopłynął do Azji.
 - **Treść:** przyczyny i warunki wypraw; Kolumb, Vasco da Gama, Magellan; podbój Ameryki; skutki gospodarcze (rewolucja cen); handel niewolnikami.
 - **Matura:** przyczyny i skutki odkryć; mapy wypraw; ocena kolonializmu w źródłach.
 
-**21. Czasy renesansu** `h-renesans` ⬜
+**21. Czasy renesansu** `h-renesans` ✅
 - **Haczyk:** Florencja — Michał Anioł przez cztery lata leży na rusztowaniu pod sklepieniem Kaplicy Sykstyńskiej.
 - **Treść:** humanizm; mecenat; wynalazek druku Gutenberga; sztuka renesansu; przewrót kopernikański.
 - **Matura:** cechy humanizmu; znaczenie druku; rozpoznanie dzieła sztuki.
