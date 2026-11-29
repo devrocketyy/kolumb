@@ -1224,7 +1224,8 @@ function buildLesson(sc) {
   if (pick.length === 4) { pick.forEach((x) => used.add(x.f)); ex.push({ type: 'match', u: pick[0].u, items: pick, right: shuffle(pick.map((_, i) => i)) }); }
   // wpisywanie
   for (let i = 0; i < 2; i++) {
-    const it = take((x) => (kindOf(x.f) === 'term' || kindOf(x.f) === 'q') && x.f.tyl.length <= 28 && !/\d{3,}/.test(x.f.tyl));
+    // tylko prawdziwe pojęcia: odwrotki „Rozpoznaj: …” mają w odpowiedzi nasz tytuł fiszki, którego nie da się zgadnąć
+    const it = take((x) => kindOf(x.f) === 'term' && x.f.tyl.length <= 28 && x.f.tyl.split(/\s+/).length <= 3 && !/\d{3,}/.test(x.f.tyl));
     if (it) ex.push({ type: 'type', u: it.u, f: it.f });
   }
   // prawda / fałsz
