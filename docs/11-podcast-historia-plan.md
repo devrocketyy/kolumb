@@ -140,12 +140,12 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** humanizm; mecenat; wynalazek druku Gutenberga; sztuka renesansu; przewrót kopernikański.
 - **Matura:** cechy humanizmu; znaczenie druku; rozpoznanie dzieła sztuki.
 
-**22. Reformacja i jej skutki** `h-reformacja` ⬜
+**22. Reformacja i jej skutki** `h-reformacja` ✅
 - **Haczyk:** Wittenberga 1517 — 95 tez i drukarnie, które w kilka tygodni rozniosły je po Niemczech.
 - **Treść:** przyczyny reformacji; Luter, Kalwin, anglikanizm; wojny religijne; pokój augsburski; sobór trydencki i kontrreformacja; jezuici.
 - **Matura:** przyczyny reformacji; porównanie wyznań; postanowienia soboru trydenckiego.
 
-**23. Europa w XVI i XVII w.** `h-europa-xvi-xvii` ⬜
+**23. Europa w XVI i XVII w.** `h-europa-xvi-xvii` ✅
 - **Haczyk:** defenestracja praska 1618 — trzech urzędników wyrzuconych przez okno i wojna, która trwała 30 lat.
 - **Treść:** monarchia absolutna (Ludwik XIV); wojna trzydziestoletnia i pokój westfalski; rewolucja angielska i monarchia parlamentarna; Habeas Corpus i Bill of Rights.
 - **Matura:** porównanie absolutyzmu i monarchii parlamentarnej; skutki pokoju westfalskiego.
