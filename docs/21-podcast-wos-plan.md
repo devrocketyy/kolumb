@@ -66,17 +66,17 @@ Status: ✅ scenariusz gotowy · ✏️ do przerobienia na format 2.0 · ⬜ do 
 
 **26. Sądy i trybunały** `ustroj-sady` ✅
 
-**27. Organy kontroli państwowej i ochrony prawa** `ustroj-kontrola` ⬜
+**27. Organy kontroli państwowej i ochrony prawa** `ustroj-kontrola` ✅
 
-**28. Samorząd terytorialny w RP** `ustroj-samorzad` ⬜
+**28. Samorząd terytorialny w RP** `ustroj-samorzad` ✅
 
-**29. Finanse publiczne, NBP i stany nadzwyczajne** `ustroj-finanse-stany` ⬜
+**29. Finanse publiczne, NBP i stany nadzwyczajne** `ustroj-finanse-stany` ✅
 
-**30. Polityka publiczna w RP** `ustroj-polityka-publiczna` ⬜
+**30. Polityka publiczna w RP** `ustroj-polityka-publiczna` ✅
 
-**31. Transformacja ustrojowa po 1989 r.** `ustroj-transformacja` ⬜
+**31. Transformacja ustrojowa po 1989 r.** `ustroj-transformacja` ✅
 
-**32. Powtórka działu: Ustrój Rzeczypospolitej Polskiej** `ustroj-rp` ⬜
+**32. Powtórka działu: Ustrój Rzeczypospolitej Polskiej** `ustroj-rp` ✅
 
 ## Dział: Systemy polityczne państw
 
