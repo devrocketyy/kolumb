@@ -220,17 +220,17 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 
 ## Dział 6. Wiek XIX
 
-**38. Europa po kongresie wiedeńskim** `h-po-kongresie` ⬜
+**38. Europa po kongresie wiedeńskim** `h-po-kongresie` ✅
 - **Haczyk:** Wiosna Ludów 1848 — rewolucje wybuchające w kilku stolicach w ciągu kilku tygodni.
 - **Treść:** Święte Przymierze; ruchy narodowe i liberalne; Wiosna Ludów; zjednoczenie Włoch i Niemiec; wojna secesyjna w USA.
 - **Matura:** przyczyny Wiosny Ludów; drogi zjednoczenia Włoch i Niemiec.
 
-**39. Ziemie polskie 1815–1848** `h-ziemie-1815-1848` ⬜
+**39. Ziemie polskie 1815–1848** `h-ziemie-1815-1848` ✅
 - **Haczyk:** noc 29 listopada 1830 — podchorążowie atakują Belweder.
 - **Treść:** Królestwo Polskie i jego konstytucja; powstanie listopadowe; Wielka Emigracja; rabacja galicyjska; Wiosna Ludów na ziemiach polskich.
 - **Matura:** przyczyny i skutki powstania listopadowego; nurty emigracji.
 
-**40. Powstanie styczniowe** `h-powstanie-styczniowe` ⬜
+**40. Powstanie styczniowe** `h-powstanie-styczniowe` ✅
 - **Haczyk:** Romuald Traugutt — ostatni dyktator powstania, stracony na stokach Cytadeli w 1864 r.
 - **Treść:** manifestacje patriotyczne; „biali” i „czerwoni”; branka; przebieg i charakter walk; uwłaszczenie; represje i rusyfikacja.
 - **Matura:** przyczyny i skutki powstania; znaczenie dekretów uwłaszczeniowych.
