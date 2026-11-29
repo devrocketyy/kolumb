@@ -28,15 +28,15 @@ Status: ✅ scenariusz gotowy · ✏️ do przerobienia na format 2.0 · ⬜ do 
 
 ## Dział: Społeczeństwo obywatelskie i partycypacja
 
-**10. Społeczeństwo obywatelskie i formy partycypacji** `obyw-spoleczenstwo` ⬜
+**10. Społeczeństwo obywatelskie i formy partycypacji** `obyw-spoleczenstwo` ✅
 
-**11. Organizacje pozarządowe, związki i trzeci sektor** `obyw-organizacje` ⬜
+**11. Organizacje pozarządowe, związki i trzeci sektor** `obyw-organizacje` ✅
 
-**12. Media i opinia publiczna** `obyw-media` ⬜
+**12. Media i opinia publiczna** `obyw-media` ✅
 
-**13. Kultura polityczna i społeczność lokalna** `obyw-kultura-polityczna` ⬜
+**13. Kultura polityczna i społeczność lokalna** `obyw-kultura-polityczna` ✅
 
-**14. Powtórka działu: Społeczeństwo obywatelskie i partycypacja** `obywatel` ⬜
+**14. Powtórka działu: Społeczeństwo obywatelskie i partycypacja** `obywatel` ✅
 
 ## Dział: Państwo, ideologie i rywalizacja o władzę
 
