@@ -100,12 +100,12 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** stany społeczne; gospodarka rolna; trójpolówka; rozwój miast i lokacje; cechy i gildie; Hanza; skutki epidemii dżumy.
 - **Matura:** społeczeństwo stanowe; prawo niemieckie; skutki epidemii dla gospodarki.
 
-**14. Polska wczesnopiastowska** `h-piastowie` ⬜
+**14. Polska wczesnopiastowska** `h-piastowie` ✅
 - **Haczyk:** rok 1000, Gniezno — cesarz Otton III idzie boso do grobu św. Wojciecha.
 - **Treść:** Mieszko I i chrzest; Dagome iudex; Bolesław Chrobry, zjazd gnieźnieński i koronacja; kryzys monarchii; Kazimierz Odnowiciel; Bolesław Śmiały i Szczodry.
 - **Matura:** znaczenie chrztu; polityczne znaczenie zjazdu gnieźnieńskiego; analiza źródeł (Thietmar, Gall Anonim).
 
-**15. Polska w okresie rozbicia dzielnicowego** `h-rozbicie` ⬜
+**15. Polska w okresie rozbicia dzielnicowego** `h-rozbicie` ✅
 - **Haczyk:** testament Krzywoustego — ojciec, który chciał zapobiec kłótni synów i wywołał podział państwa na 200 lat.
 - **Treść:** zasada senioratu; walki książąt; kolonizacja niemiecka i lokacje; Krzyżacy w Prusach; najazdy mongolskie (Legnica 1241); próby zjednoczenia.
 - **Matura:** skutki rozbicia; przyczyny sprowadzenia Krzyżaków; czynniki sprzyjające zjednoczeniu.
