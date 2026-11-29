@@ -120,12 +120,12 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** Łokietek i Kazimierz Wielki; unia w Krewie i Jagiełło; wielka wojna z zakonem; wojna trzynastoletnia i pokój toruński (1466); przywileje szlacheckie.
 - **Matura:** reformy Kazimierza Wielkiego; unie polsko-litewskie; przywileje szlacheckie w kolejności.
 
-**18. Kultura średniowiecza** `h-kultura-sredniowiecza` ⬜
+**18. Kultura średniowiecza** `h-kultura-sredniowiecza` ✅
 - **Haczyk:** katedra w Chartres — „Biblia z kamienia i szkła” dla tych, którzy nie umieli czytać.
 - **Treść:** romanizm i gotyk; uniwersalizm i rola Kościoła; uniwersytety (Akademia Krakowska 1364); scholastyka; kultura rycerska; polskie zabytki.
 - **Matura:** rozpoznanie stylu na ilustracji; rola Kościoła w kulturze.
 
-**19. Powtórka działu: Średniowiecze** `sredniowiecze` ⬜
+**19. Powtórka działu: Średniowiecze** `sredniowiecze` ✅
 - **Treść:** życie jednego rodu przez 500 lat — od wojów Chrobrego przez rycerzy spod Grunwaldu do mieszczan krakowskich.
 
 ## Dział 4. Nowożytność (XVI–XVII w.)
