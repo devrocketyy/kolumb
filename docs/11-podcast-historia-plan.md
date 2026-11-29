@@ -90,12 +90,12 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** królestwa germańskie; Frankowie; renesans karoliński; traktat w Verdun; feudalizm i zależności lenne; cesarstwo Ottonów; spór o inwestyturę.
 - **Matura:** drabina feudalna; idea uniwersalizmu; spór cesarstwa z papiestwem.
 
-**12. Europa w okresie krucjat** `h-krucjaty` ⬜
+**12. Europa w okresie krucjat** `h-krucjaty` ✅
 - **Haczyk:** Clermont 1095 — „Bóg tak chce!” i tłum, który ruszył na wschód.
 - **Treść:** przyczyny wypraw krzyżowych; zdobycie Jerozolimy; zakony rycerskie; IV krucjata i złupienie Konstantynopola; skutki dla Europy.
 - **Matura:** przyczyny i skutki krucjat w różnych płaszczyznach; ocena krucjat w źródłach.
 
-**13. Gospodarcze i społeczne realia średniowiecza** `h-realia-sredniowiecza` ⬜
+**13. Gospodarcze i społeczne realia średniowiecza** `h-realia-sredniowiecza` ✅
 - **Haczyk:** czarna śmierć 1347–1351 — co trzeci Europejczyk umarł w kilka lat.
 - **Treść:** stany społeczne; gospodarka rolna; trójpolówka; rozwój miast i lokacje; cechy i gildie; Hanza; skutki epidemii dżumy.
 - **Matura:** społeczeństwo stanowe; prawo niemieckie; skutki epidemii dla gospodarki.
