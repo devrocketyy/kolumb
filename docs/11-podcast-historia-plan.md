@@ -235,27 +235,27 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** manifestacje patriotyczne; „biali” i „czerwoni”; branka; przebieg i charakter walk; uwłaszczenie; represje i rusyfikacja.
 - **Matura:** przyczyny i skutki powstania; znaczenie dekretów uwłaszczeniowych.
 
-**41. Europa i świat w II poł. XIX i na pocz. XX w.** `h-swiat-xix-xx` ⬜
+**41. Europa i świat w II poł. XIX i na pocz. XX w.** `h-swiat-xix-xx` ✅
 - **Haczyk:** wyścig o Afrykę — kontynent podzielony przy stole w Berlinie przez ludzi, którzy w większości nigdy go nie widzieli.
 - **Treść:** imperializm i kolonializm; trójprzymierze i trójporozumienie; wojny bałkańskie; rewolucja 1905 r. w Rosji.
 - **Matura:** przyczyny imperializmu; system sojuszy przed I wojną.
 
-**42. Przemiany gospodarcze i ideowe** `h-przemiany-xix` ⬜
+**42. Przemiany gospodarcze i ideowe** `h-przemiany-xix` ✅
 - **Haczyk:** żarówka Edisona i elektryczność, która zmieniła noc w dzień.
 - **Treść:** druga rewolucja przemysłowa; urbanizacja; kwestia robotnicza; liberalizm, socjalizm, nacjonalizm, chadecja; emancypacja kobiet.
 - **Matura:** porównanie ideologii; skutki industrializacji.
 
-**43. Ziemie polskie pod zaborami (II poł. XIX w.)** `h-zabory-xix-xx` ⬜
+**43. Ziemie polskie pod zaborami (II poł. XIX w.)** `h-zabory-xix-xx` ✅
 - **Haczyk:** strajk dzieci we Wrześni 1901 r. — uczniowie, którzy nie chcieli modlić się po niemiecku.
 - **Treść:** praca organiczna; germanizacja i Kulturkampf; rusyfikacja; autonomia galicyjska; partie polityczne (PPS, endecja, ludowcy); rewolucja 1905 r.
 - **Matura:** porównanie polityki zaborców; programy partii.
 
-**44. Kultura i nauka polska (II poł. XIX w.)** `h-kultura-xix` ⬜
+**44. Kultura i nauka polska (II poł. XIX w.)** `h-kultura-xix` ✅
 - **Haczyk:** Maria Skłodowska-Curie — kobieta, której nie pozwolono studiować w ojczyźnie, i dwie Nagrody Nobla.
 - **Treść:** pozytywizm i Młoda Polska; Matejko i malarstwo historyczne; Sienkiewicz „ku pokrzepieniu serc”; tajne nauczanie; nauka polska.
 - **Matura:** rola kultury w zachowaniu tożsamości; analiza obrazu Matejki.
 
-**45. Powtórka działu: Wiek XIX** `xix-wiek` ⬜
+**45. Powtórka działu: Wiek XIX** `xix-wiek` ✅
 - **Treść:** trzy pokolenia jednej rodziny pod trzema zaborami — od powstania listopadowego do rewolucji 1905 r.
 
 ## Dział 7. I wojna światowa i dwudziestolecie
