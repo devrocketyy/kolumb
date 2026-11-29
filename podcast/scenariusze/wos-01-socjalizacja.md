@@ -2,6 +2,8 @@
 Temat: Człowiek jako istota społeczna i socjalizacja
 Dział: Człowiek i społeczeństwo
 Długość: ok. 14–15 minut (ok. 1 870 słów), jeden narrator, spokojnie.
+Uwaga dla lektora: nagłówki „##” nie są czytane.
+Pytania: podcast/pytania/wos-01-socjalizacja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
 ---
 
@@ -147,21 +149,43 @@ Wróćmy na chwilę do lasów Aveyronu. Victor przeżył resztę życia w Paryż
 
 Jeśli miałbyś zapamiętać z tego odcinka jedno zdanie, niech to będzie to: **socjalizacja trwa całe życie, pierwotna buduje fundamenty w rodzinie, wtórna dobudowuje role, a na maturze każde rozstrzygnięcie potrzebuje uzasadnienia**.
 
-Zostawiam cię z trzema pytaniami. Nie musisz odpowiadać na głos. Po prostu pomyśl o nich chwilę.
+Na koniec trzy pytania.
+
+[pytanie: antycypacyjna]
 
 Pierwsze: student, który przed studiami zaczyna zachowywać się jak lekarz. Jaki to rodzaj socjalizacji?
 
-[pauza 3 sekundy]
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Socjalizacja antycypacyjna, czyli przygotowanie do roli, którą dopiero się obejmie.
+
+[koniec odpowiedzi]
+
+[pytanie: goffman]
 
 Drugie: kto jest autorem pojęcia instytucji totalnej?
 
-[pauza 3 sekundy]
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Erving Goffman.
+
+[koniec odpowiedzi]
+
+[pytanie: szkola]
 
 I trzecie: czy szkoła jest agendą socjalizacji pierwotnej?
 
-[pauza 3 sekundy]
+[pauza, dłuższa]
 
-Socjalizacja antycypacyjna. Erving Goffman. I nie: szkoła należy do socjalizacji wtórnej.
+[odpowiedź]
+
+Nie. Szkoła należy do socjalizacji wtórnej. Socjalizacja pierwotna dokonuje się głównie w rodzinie.
+
+[koniec odpowiedzi]
 
 Fiszki do tego tematu znajdziesz w aplikacji IndexLab, w dziale „Człowiek i społeczeństwo”. Najlepiej zrób je jeszcze dziś, kiedy ta historia jest świeża.
 
