@@ -365,32 +365,32 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 
 ## Dział 10. Polska po 1945 r.
 
-**67. Przejmowanie władzy przez komunistów** `h-przejecie-wladzy` ⬜
+**67. Przejmowanie władzy przez komunistów** `h-przejecie-wladzy` ✅
 - **Haczyk:** referendum 1946 — „3 razy tak” i wyniki sfałszowane jeszcze przed liczeniem głosów.
 - **Treść:** PKWN i manifest lipcowy; zmiany granic i przesiedlenia; podziemie niepodległościowe; referendum i wybory 1947; likwidacja opozycji (Mikołajczyk).
 - **Matura:** metody przejmowania władzy; zmiany granic Polski na mapie.
 
-**68. Stalinizm i jego erozja** `h-stalinizm` ⬜
+**68. Stalinizm i jego erozja** `h-stalinizm` ✅
 - **Haczyk:** Poznań, czerwiec 1956 — robotnicy z hasłem „Chcemy chleba!”.
 - **Treść:** stalinizm w Polsce (terror, kult jednostki, socrealizm, sześciolatka); Konstytucja PRL 1952; Poznański Czerwiec; Październik 1956 i Gomułka.
 - **Matura:** cechy stalinizmu; przyczyny i skutki 1956 r.
 
-**69. Polska 1957–1981** `h-prl-1957-1981` ⬜
+**69. Polska 1957–1981** `h-prl-1957-1981` ✅
 - **Haczyk:** sierpień 1980, Stocznia Gdańska — 21 postulatów spisanych na dwóch deskach.
 - **Treść:** mała stabilizacja; Marzec 1968; Grudzień 1970; dekada Gierka; Czerwiec 1976 i KOR; wybór Jana Pawła II; Sierpień 1980; „Solidarność”.
 - **Matura:** kryzysy w PRL w kolejności; przyczyny powstania „Solidarności”.
 
-**70. Dekada 1981–1989** `h-dekada-80` ⬜
+**70. Dekada 1981–1989** `h-dekada-80` ✅
 - **Haczyk:** 13 grudnia 1981, niedziela rano — w telewizji zamiast „Teleranka” generał w mundurze.
 - **Treść:** stan wojenny; podziemna „Solidarność”; kryzys gospodarczy; Okrągły Stół; wybory 4 czerwca 1989.
 - **Matura:** przyczyny wprowadzenia stanu wojennego; postanowienia Okrągłego Stołu.
 
-**71. Narodziny III RP** `h-iii-rp` ⬜
+**71. Narodziny III RP** `h-iii-rp` ✅
 - **Haczyk:** 12 marca 1999 i 1 maja 2004 — dwie daty, które zmieniły miejsce Polski w świecie.
 - **Treść:** rząd Mazowieckiego; reformy Balcerowicza; Konstytucja 1997; wejście do NATO i UE.
 - **Matura:** reformy ustrojowe i gospodarcze; etapy integracji z Zachodem.
 
-**72. Powtórka działu: Polska po 1945 r.** `polska-po-1945` ⬜
+**72. Powtórka działu: Polska po 1945 r.** `polska-po-1945` ✅
 - **Treść:** jedna rodzina od 1945 do 2004 — przesiedlenie, PRL, „Solidarność”, wolna Polska. Zakończenie kursu.
 
 ---
