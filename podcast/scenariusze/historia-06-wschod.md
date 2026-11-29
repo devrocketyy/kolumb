@@ -3,6 +3,7 @@ Temat: Pradzieje i historia starożytnego Wschodu
 Dział: Starożytność
 Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane. „Göbekli Tepe” czytamy: gebekli TEPE. „Hammurabi” — ham-mu-RA-bi.
+Pytania: podcast/pytania/historia-06-wschod.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
 ---
 
@@ -46,11 +47,17 @@ Potem Mezopotamią rządzili kolejno różni władcy. Najbardziej znany to Hammu
 
 [pauza]
 
+[pytanie: rzeki]
+
 Zatrzymaj się. Dlaczego pierwsze cywilizacje powstały w dolinach rzek?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Bo rzeki dawały wodę i żyzną glebę, a budowa kanałów i systemów nawadniających wymagała współpracy wielu ludzi i organizacji, z czego rodziła się władza i państwo.
+
+[koniec odpowiedzi]
 
 ## Egipt
 
@@ -78,23 +85,41 @@ Podsumujmy. Rewolucja neolityczna to przejście do rolnictwa, hodowli i osiadłe
 
 Trzy pytania. Po każdym pauza.
 
+[pytanie: pismo]
+
 Pierwsze: dlaczego wynalezienie pisma uznaje się za początek starożytności?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Bo od tego momentu mamy źródła pisane, a historia oparta na źródłach pisanych zaczyna się tam, gdzie pojawia się pismo.
+
+[koniec odpowiedzi]
+
+[pytanie: hammurabi]
 
 Drugie: jaka zasada obowiązywała w kodeksie Hammurabiego?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Zasada odwetu, czyli „oko za oko, ząb za ząb”, z karami zależnymi od pozycji społecznej sprawcy i poszkodowanego.
+
+[koniec odpowiedzi]
+
+[pytanie: monoteizm]
 
 Trzecie: czym różni się monoteizm od politeizmu?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Monoteizm to wiara w jednego Boga, jak u Izraelitów. Politeizm to wiara w wielu bogów, jak u Egipcjan czy Sumerów.
+
+[koniec odpowiedzi]
 
 [pauza]
 

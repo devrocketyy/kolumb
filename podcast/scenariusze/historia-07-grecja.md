@@ -3,6 +3,7 @@ Temat: Świat starożytnych Greków
 Dział: Starożytność
 Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane. „Klejstenes” czytamy: KLEJ-ste-nes. „Polis” — PO-lis.
+Pytania: podcast/pytania/historia-07-grecja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
 ---
 
@@ -48,11 +49,17 @@ Sparta była zupełnie inna. Rządziło nią dwóch królów, rada starszych i u
 
 [pauza]
 
+[pytanie: obywatele]
+
 Zatrzymaj się. Kto w Atenach miał prawa polityczne?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Tylko dorośli mężczyźni, którzy byli obywatelami, urodzonymi z ateńskich rodziców. Kobiety, niewolnicy i metojkowie ich nie mieli.
+
+[koniec odpowiedzi]
 
 ## Wojny
 
@@ -86,23 +93,41 @@ Podsumujmy. Grecy żyli w niezależnych miastach-państwach, polis. W Atenach re
 
 Trzy pytania. Po każdym pauza.
 
+[pytanie: ostracyzm]
+
 Pierwsze: na czym polegał ostracyzm?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Na głosowaniu obywateli, którzy wypisywali na skorupach imię polityka uznanego za groźnego dla państwa. Ten, kto otrzymał wymaganą liczbę głosów, musiał opuścić Ateny na dziesięć lat.
+
+[koniec odpowiedzi]
+
+[pytanie: demokracja]
 
 Drugie: czym różni się demokracja bezpośrednia od przedstawicielskiej?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 W bezpośredniej obywatele sami podejmują decyzje, jak na zgromadzeniu w Atenach. W przedstawicielskiej wybierają przedstawicieli, którzy decydują w ich imieniu.
+
+[koniec odpowiedzi]
+
+[pytanie: heloci]
 
 Trzecie: kim byli heloci?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Ludnością podbitą przez Spartę, zależną od państwa, która uprawiała ziemię Spartan.
+
+[koniec odpowiedzi]
 
 [pauza]
 

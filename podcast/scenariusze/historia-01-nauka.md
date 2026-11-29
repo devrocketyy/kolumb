@@ -3,6 +3,7 @@ Temat: Historia jako nauka
 Dział: Wprowadzenie i umiejętności egzaminacyjne
 Długość: ok. 7 minut (ok. 870 słów), jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane. „Lorenzo Valla” czytamy: lo-REN-co WAL-la.
+Pytania: podcast/pytania/historia-01-nauka.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
 ---
 
@@ -58,11 +59,17 @@ Przykład. Kronikarz pisze, że w bitwie wojsko jego króla liczyło tysiąc lud
 
 [pauza]
 
+[pytanie: krytyka]
+
 Zatrzymaj się. Czym różni się krytyka zewnętrzna od wewnętrznej?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Zewnętrzna sprawdza, czy źródło jest autentyczne: kto, kiedy i gdzie je wytworzył. Wewnętrzna sprawdza, czy to, co źródło mówi, jest prawdziwe i wiarygodne.
+
+[koniec odpowiedzi]
 
 ## Nauki pomocnicze
 
@@ -88,23 +95,41 @@ Podsumujmy. Historia to wiedza o przeszłości, zbudowana na źródłach. Źród
 
 Trzy pytania. Po każdym pauza.
 
+[pytanie: moneta]
+
 Pierwsze: moneta z wizerunkiem Bolesława Chrobrego znaleziona w ziemi. Jakie to źródło i która nauka pomocnicza się nią zajmuje?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Źródło materialne. Zajmuje się nią numizmatyka.
+
+[koniec odpowiedzi]
+
+[pytanie: opracowanie]
 
 Drugie: czy dzisiejsza książka historyczna o bitwie pod Grunwaldem jest źródłem do historii tej bitwy?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Nie. To opracowanie. Źródłami są przekazy z epoki, na przykład kronika Jana Długosza czy dokumenty pokoju toruńskiego.
+
+[koniec odpowiedzi]
+
+[pytanie: valla]
 
 Trzecie: który rodzaj krytyki źródła zastosował Lorenzo Valla?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Krytykę zewnętrzną. Badał, czy język dokumentu pasuje do epoki, z której rzekomo pochodził, i udowodnił, że dokument nie jest autentyczny.
+
+[koniec odpowiedzi]
 
 [pauza]
 

@@ -2,6 +2,7 @@
 Dział: Wprowadzenie i umiejętności egzaminacyjne (odcinki 1–4)
 Długość: ok. 7 minut (ok. 890 słów), jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane. „Koszyce” czytamy: ko-SZY-ce.
+Pytania: podcast/pytania/historia-05-powtorka-umiejetnosci.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
 ---
 
@@ -33,17 +34,29 @@ Jakie to źródło: pisane czy materialne? Narracyjne czy dokumentowe?
 
 Pisane i dokumentowe. To akt prawny, który powstał po to, żeby coś ustalić i zagwarantować, a nie żeby opowiadać o wydarzeniach.
 
+[pytanie: zewnetrzna]
+
 Pytanie: jaki rodzaj krytyki źródła sprawdza, czy dokument jest autentyczny?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Krytyka zewnętrzna. Bada, kto, kiedy i gdzie dokument wytworzył, czy pismo, język i pieczęcie pasują do epoki.
+
+[koniec odpowiedzi]
+
+[pytanie: sfragistyka]
 
 Pytanie: która nauka pomocnicza zajmuje się pieczęciami, którymi uwierzytelniano takie dokumenty?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Sfragistyka.
+
+[koniec odpowiedzi]
 
 ## Pytanie drugie: chronologia
 
@@ -53,19 +66,31 @@ Pytanie: w którym wieku wydano przywilej koszycki, i w której jego części?
 
 W czternastym wieku, w drugiej połowie, a dokładniej w ostatniej ćwierci.
 
+[pytanie: kolejnosc]
+
 Pytanie: ułóż w kolejności: śmierć Kazimierza Wielkiego, przywilej koszycki, koronacja Jadwigi, unia w Krewie.
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Śmierć Kazimierza Wielkiego w 1370 roku. Przywilej koszycki w 1374. Koronacja Jadwigi w 1384. Unia w Krewie w 1385. Zauważ, że kolejność wynika też z logiki: najpierw musiał umrzeć Kazimierz, żeby Ludwik mógł zostać królem, a koronacja Jadwigi wynikała z ustaleń koszyckich.
 
+[koniec odpowiedzi]
+
 ## Pytanie trzecie: intencje i kontekst
+
+[pytanie: ludwik]
 
 Pytanie: dlaczego Ludwik wydał ten przywilej? Odpowiedz, odwołując się do kontekstu.
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Bo nie miał synów i chciał zapewnić tron w Polsce jednej ze swoich córek. Potrzebował do tego zgody szlachty, a przywilej był ceną tej zgody.
+
+[koniec odpowiedzi]
 
 Pytanie: co zyskała szlachta?
 
@@ -75,17 +100,29 @@ Zwolnienie z większości podatków, zostawiając tylko dwa grosze z łanu. Gwar
 
 ## Pytanie czwarte: ocena i skutki
 
+[pytanie: generalny]
+
 Pytanie: jakie znaczenie miał przywilej koszycki dla pozycji szlachty w państwie?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Był pierwszym przywilejem generalnym, nadanym całej szlachcie, a nie pojedynczym rodom czy dzielnicom. Szlachta po raz pierwszy wystąpiła jako jeden stan, który negocjuje z królem i stawia warunki. To początek drogi do demokracji szlacheckiej.
+
+[koniec odpowiedzi]
+
+[pytanie: podatki]
 
 Pytanie: dlaczego w dłuższej perspektywie zwolnienie z podatków mogło osłabić państwo?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Bo skarb państwa miał mniej dochodów, a każdy nowy podatek wymagał zgody szlachty. W kolejnych stuleciach to utrudniało finansowanie armii i wzmacniało pozycję szlachty kosztem władzy królewskiej.
+
+[koniec odpowiedzi]
 
 ## Pytanie piąte: wypowiedź argumentacyjna
 

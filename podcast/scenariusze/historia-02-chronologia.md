@@ -3,6 +3,7 @@ Temat: Chronologia historyczna
 Dział: Wprowadzenie i umiejętności egzaminacyjne
 Długość: ok. 7 minut (ok. 900 słów), jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane. Liczby wieków czytamy słownie: „piętnasty wiek”.
+Pytania: podcast/pytania/historia-02-chronologia.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
 ---
 
@@ -46,11 +47,17 @@ Ale uwaga na lata z dwoma zerami na końcu. Rok 1500 to ostatni rok piętnastego
 
 [pauza]
 
+[pytanie: wiek1600]
+
 Zatrzymaj się. W którym wieku był rok 1600? A rok 1601?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Rok 1600 to ostatni rok szesnastego wieku. Rok 1601 to pierwszy rok siedemnastego wieku.
+
+[koniec odpowiedzi]
 
 Podobnie z wiekami przed naszą erą. Piąty wiek przed naszą erą to lata od pięćsetnego do czterysta pierwszego przed naszą erą, liczone wstecz.
 
@@ -86,23 +93,41 @@ Podsumujmy. W erze chrześcijańskiej nie ma roku zerowego, a lata przed naszą 
 
 Trzy pytania. Po każdym pauza.
 
+[pytanie: grunwald]
+
 Pierwsze: w którym wieku była bitwa pod Grunwaldem?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 W piętnastym wieku, bo w 1410 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: pne]
 
 Drugie: co było wcześniej: rok 300 przed naszą erą czy rok 200 przed naszą erą?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Rok 300 przed naszą erą, bo lata przed naszą erą liczymy wstecz.
+
+[koniec odpowiedzi]
+
+[pytanie: kalendarz]
 
 Trzecie: dlaczego Rosjanie świętowali rocznicę rewolucji październikowej w listopadzie?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Bo w 1917 roku Rosja używała kalendarza juliańskiego, opóźnionego o trzynaście dni. Dwudziesty piąty października według starego kalendarza to siódmy listopada według gregoriańskiego, na który Rosja przeszła zaraz po rewolucji.
+
+[koniec odpowiedzi]
 
 [pauza]
 

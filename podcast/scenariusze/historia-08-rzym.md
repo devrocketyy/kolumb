@@ -3,6 +3,7 @@ Temat: Społeczeństwo, życie polityczne i kultura starożytnego Rzymu
 Dział: Starożytność
 Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane. „Pryncypat” czytamy: pryn-CY-pat.
+Pytania: podcast/pytania/historia-08-rzym.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
 ---
 
@@ -54,11 +55,17 @@ Zaczęły się dwa stulecia względnego spokoju, nazywane pokojem rzymskim, Pax 
 
 [pauza]
 
+[pytanie: oktawian]
+
 Zatrzymaj się. Dlaczego Oktawiana nazywamy pierwszym cesarzem, choć republika formalnie nadal istniała?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Bo choć zachował instytucje republikańskie, jak senat i konsulów, w praktyce skupił w swoich rękach całą władzę: dowództwo nad armią, kontrolę nad prowincjami i decyzje polityczne.
+
+[koniec odpowiedzi]
 
 ## Prawo rzymskie
 
@@ -92,23 +99,41 @@ Podsumujmy. Republika rzymska opierała się na równowadze konsulów, senatu i 
 
 Trzy pytania. Po każdym pauza.
 
+[pytanie: konsulowie]
+
 Pierwsze: dlaczego w republice było dwóch konsulów wybieranych na rok?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Żeby żaden urzędnik nie skupił w swoich rękach zbyt wiele władzy. Konsulowie kontrolowali się nawzajem, a krótka kadencja ograniczała ich wpływy.
+
+[koniec odpowiedzi]
+
+[pytanie: trybuni]
 
 Drugie: jaką władzę mieli trybuni ludowi?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Mogli zgłaszać weto wobec decyzji urzędników i senatu, które szkodziły plebejuszom.
+
+[koniec odpowiedzi]
+
+[pytanie: mediolan]
 
 Trzecie: co postanawiał edykt mediolański?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Dawał chrześcijanom wolność wyznania i kończył ich prześladowania.
+
+[koniec odpowiedzi]
 
 [pauza]
 

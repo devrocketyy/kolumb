@@ -3,6 +3,7 @@ Temat: Wypowiedź argumentacyjna
 Dział: Wprowadzenie i umiejętności egzaminacyjne
 Długość: ok. 7 minut (ok. 860 słów), jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
+Pytania: podcast/pytania/historia-04-wypracowanie.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
 ---
 
@@ -46,11 +47,17 @@ Wniosek to powrót do tezy, wzbogacony o to, co udowodniłeś. Nie powtarzaj wst
 
 [pauza]
 
+[pytanie: argument]
+
 Zatrzymaj się. Jakie trzy części powinien mieć dobry argument?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Stwierdzenie, fakt, który je potwierdza, i wyjaśnienie, jak ten fakt dowodzi tezy.
+
+[koniec odpowiedzi]
 
 ## Płaszczyzny
 
@@ -90,23 +97,41 @@ Podsumujmy. Wypowiedź argumentacyjna odpowiada na pytanie i uzasadnia odpowied�
 
 Trzy pytania. Po każdym pauza.
 
+[pytanie: przyczyny]
+
 Pierwsze: temat brzmi „Wyjaśnij przyczyny upadku Rzeczypospolitej w XVIII wieku”. Na jakie dwie grupy można podzielić argumenty?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Na przyczyny wewnętrzne, jak słabość władzy i liberum veto, i zewnętrzne, jak polityka sąsiednich mocarstw.
+
+[koniec odpowiedzi]
+
+[pytanie: poczatek]
 
 Drugie: czy wypracowanie powinno zaczynać się od daty urodzenia omawianej postaci?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Nie. Powinno zaczynać się od tezy, czyli odpowiedzi na pytanie z tematu.
+
+[koniec odpowiedzi]
+
+[pytanie: kontrargument]
 
 Trzecie: po co w wypracowaniu kontrargument?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Żeby pokazać, że rozważyłeś inne stanowiska albo ograniczenia swojej tezy. To świadczy o dojrzałości argumentacji.
+
+[koniec odpowiedzi]
 
 [pauza]
 
