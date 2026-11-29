@@ -18,13 +18,13 @@ Status: ✅ scenariusz gotowy · ✏️ do przerobienia na format 2.0 · ⬜ do 
 
 **5. Kultura i różnorodność kulturowa** `spol-kultura` ✅
 
-**6. Struktura społeczna i problemy społeczne** `spol-struktura` ⬜
+**6. Struktura społeczna i problemy społeczne** `spol-struktura` ✅
 
-**7. Naród, mniejszości i migracje** `spol-narod` ⬜
+**7. Naród, mniejszości i migracje** `spol-narod` ✅
 
-**8. Badania społeczne i analiza danych** `spol-badania` ⬜
+**8. Badania społeczne i analiza danych** `spol-badania` ✅
 
-**9. Powtórka działu: Człowiek i społeczeństwo** `spoleczenstwo` ⬜
+**9. Powtórka działu: Człowiek i społeczeństwo** `spoleczenstwo` ✅
 
 ## Dział: Społeczeństwo obywatelskie i partycypacja
 
