@@ -36,7 +36,7 @@ T['h-zrodla'] = dict(F=[
 ], Q=[
  ('Zwrot „wróg klasowy” najpewniej wskazuje na źródło z czasów:', ['zaborów', 'II RP', '*PRL', 'I RP'], 'Język propagandy komunistycznej.'),
  ('Największą wadą wspomnień jako źródła jest:', ['brak daty', '*subiektywność autora', 'język obcy', 'brak autora'], 'Pamięć i ocena autora zniekształcają przekaz.'),
- ('Okres, którego dotyczy mapa, najpewniej ustalisz po:', ['kolorach rzek', '*przebiegu granic i dacie w tytule', 'skali', 'róży wiatrów'], 'Granice zmieniają się w czasie.'),
+ ('Okres, którego dotyczy mapa, najpewniej ustalisz po:', ['kolorach rzek i jezior', '*przebiegu granic i dacie w tytule', 'skali podanej w rogu mapy', 'kierunku róży wiatrów'], 'Granice zmieniają się w czasie.'),
 ])
 
 T['h-narracja'] = dict(F=[
@@ -50,6 +50,6 @@ T['h-narracja'] = dict(F=[
  ('Typowy błąd: opowiadanie zamiast oceny', 'Gdy temat brzmi „oceń”, trzeba wyraźnie wartościować (pozytywnie / negatywnie) i uzasadnić ocenę.'),
 ], Q=[
  ('Fakt spoza ram chronologicznych tematu:', ['*nie jest liczony jako argument', 'zawsze podnosi ocenę', 'jest wymagany we wstępie', 'zastępuje tezę'], 'Wypowiedź musi trzymać się tematu.'),
- ('Zakończenie wypowiedzi powinno przede wszystkim:', ['wprowadzić nowe fakty', '*podsumować argumenty i potwierdzić tezę', 'powtórzyć temat słowo w słowo', 'zawierać kontrargument'], 'Wniosek wynikający z rozwinięcia.'),
+ ('Zakończenie wypowiedzi powinno przede wszystkim:', ['wprowadzić nowe, nieomówione fakty', '*podsumować argumenty i potwierdzić tezę', 'powtórzyć temat słowo w słowo', 'zawierać najmocniejszy kontrargument'], 'Wniosek wynikający z rozwinięcia.'),
  ('W temacie z poleceniem „oceń” kluczowe jest:', ['wyliczenie dat', '*wyraźne wartościowanie z uzasadnieniem', 'opis przebiegu wydarzeń', 'cytat ze źródła'], 'Ocena wymaga stanowiska.'),
 ])
