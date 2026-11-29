@@ -691,6 +691,66 @@
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
     },
     {
+     "id": "fd16f5c9c",
+     "przod": "Przykład: nić matrycowa 3′-TACGGA-5′",
+     "tyl": "mRNA: 5′-AUGCCU-3′ — komplementarne do matrycy, U zamiast T, antyrównoległe.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "fd2c174c1",
+     "przod": "Nić kodująca a mRNA",
+     "tyl": "Sekwencja mRNA jest taka jak nici kodującej (sensownej), tylko z U w miejscu T.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "fa18036e0",
+     "przod": "Kierunek syntezy RNA",
+     "tyl": "Od końca 5′ do 3′ — polimeraza dołącza nukleotydy do końca 3′ rosnącego łańcucha.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "f1f665057",
+     "przod": "Czy polimeraza RNA potrzebuje startera?",
+     "tyl": "Nie — w przeciwieństwie do polimerazy DNA rozpoczyna syntezę bez startera.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "f956944f5",
+     "przod": "Promotor",
+     "tyl": "Sekwencja DNA przed genem, do której przyłącza się polimeraza RNA (u eukariontów z czynnikami transkrypcyjnymi) — miejsce startu transkrypcji.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "f398fafb2",
+     "przod": "Czynniki transkrypcyjne",
+     "tyl": "Białka wiążące się z promotorem lub sekwencjami regulatorowymi; umożliwiają i regulują przyłączenie polimerazy RNA.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "ffde3b448",
+     "przod": "Introny i eksony",
+     "tyl": "Introny — niekodujące odcinki wycinane z pre-mRNA; eksony — odcinki łączone w dojrzałe mRNA.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "f5fb48895",
+     "przod": "Operon laktozowy — zasada",
+     "tyl": "U bakterii: bez laktozy represor blokuje operator i transkrypcję; laktoza (allolaktoza) odłącza represor i geny się włączają.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "f6f01d945",
+     "przod": "Policistronowy mRNA",
+     "tyl": "U bakterii jeden mRNA może kodować kilka białek (geny operonu); u eukariontów mRNA jest zwykle monocistronowy.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "fe9d8bfcb",
+     "przod": "Typowy błąd: T w mRNA",
+     "tyl": "W RNA nie ma tyminy — każda odpowiedź z literą T w sekwencji mRNA jest błędna.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
      "id": "f845b87fc",
      "przod": "Podaj nazwę pojęcia: Synteza RNA na matrycy jednej nici DNA przez polimerazę RNA, zgodnie z zasadą komplementarności (A–U, T–A, G–C, C–G).",
      "tyl": "transkrypcja",
@@ -742,6 +802,18 @@
      "id": "f0d5bd8dc",
      "przod": "Rozpoznaj: Odcinek DNA na końcu genu sygnalizujący zakończenie transkrypcji i odłączenie polimerazy RNA.",
      "tyl": "Sekwencja terminatora",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "f84438cbe",
+     "przod": "Rozpoznaj: Od końca 5′ do 3′ — polimeraza dołącza nukleotydy do końca 3′ rosnącego łańcucha.",
+     "tyl": "Kierunek syntezy RNA",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
+    },
+    {
+     "id": "f684fa2c6",
+     "przod": "Rozpoznaj: Sekwencja DNA przed genem, do której przyłącza się polimeraza RNA (u eukariontów z czynnikami transkrypcyjnymi) — miejsce startu transkrypcji.",
+     "tyl": "Promotor",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), dz. XIII.2–3"
     }
    ],
@@ -926,6 +998,32 @@
      ],
      "poprawna": "B",
      "wyjasnienie": "Kompleks snRNA i białek.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p76992596",
+     "pytanie": "Nić matrycowa DNA ma fragment 3′-ACG-5′. Odpowiadający fragment mRNA to:",
+     "odpowiedzi": [
+      "5′-TGC-3′",
+      "5′-UGC-3′",
+      "5′-UCG-3′",
+      "5′-ACG-3′"
+     ],
+     "poprawna": "B",
+     "wyjasnienie": "Komplementarność z U zamiast T.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "pe50814f5",
+     "pytanie": "Polimeraza RNA, w przeciwieństwie do polimerazy DNA:",
+     "odpowiedzi": [
+      "korzysta z deoksyrybonukleotydów",
+      "kopiuje obie nici genu",
+      "syntetyzuje w kierunku 3′→5′",
+      "nie wymaga startera"
+     ],
+     "poprawna": "D",
+     "wyjasnienie": "Rozpoczyna syntezę de novo na promotorze.",
      "zrodlo": "Zadanie autorskie IndexLab"
     }
    ],
