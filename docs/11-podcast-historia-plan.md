@@ -340,27 +340,27 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 
 ## Dział 9. Świat po 1945 r.
 
-**62. Początek zimnej wojny** `h-zimna-wojna` ⬜
+**62. Początek zimnej wojny** `h-zimna-wojna` ✅
 - **Haczyk:** most powietrzny do Berlina 1948–1949 — samoloty lądujące co kilka minut, żeby wyżywić miasto.
 - **Treść:** podział Niemiec; plan Marshalla; NATO i Układ Warszawski; wojna w Korei; kryzys kubański; mur berliński.
 - **Matura:** przyczyny zimnej wojny; kryzysy zimnowojenne.
 
-**63. Dekolonizacja, integracja i nowe konflikty** `h-dekolonizacja` ⬜
+**63. Dekolonizacja, integracja i nowe konflikty** `h-dekolonizacja` ✅
 - **Haczyk:** marsz solny Gandhiego — ruch bez przemocy przeciw imperium.
 - **Treść:** dekolonizacja Azji i Afryki; konflikt bliskowschodni; początki integracji europejskiej (EWWiS, EWG); wojna w Wietnamie.
 - **Matura:** przyczyny dekolonizacji; etapy integracji europejskiej.
 
-**64. Przemiany cywilizacyjne** `h-przemiany-cywilizacyjne` ⬜
+**64. Przemiany cywilizacyjne** `h-przemiany-cywilizacyjne` ✅
 - **Haczyk:** 20 lipca 1969 — pierwszy krok na Księżycu oglądany przez setki milionów ludzi.
 - **Treść:** wyścig kosmiczny; rewolucja obyczajowa 1968; ruch praw obywatelskich w USA; Sobór Watykański II; postęp techniczny.
 - **Matura:** przemiany społeczne lat 60.; Martin Luther King w źródłach.
 
-**65. Świat na przełomie tysiącleci** `h-przelom-tysiacleci` ⬜
+**65. Świat na przełomie tysiącleci** `h-przelom-tysiacleci` ✅
 - **Haczyk:** 9 listopada 1989 — mur berliński pada przez pomyłkę na konferencji prasowej.
 - **Treść:** pierestrojka; Jesień Ludów; rozpad ZSRR; zjednoczenie Niemiec; Unia Europejska; wojny w byłej Jugosławii; 11 września 2001.
 - **Matura:** przyczyny rozpadu bloku wschodniego; poszerzenie UE.
 
-**66. Powtórka działu: Świat po 1945 r.** `swiat-po-1945` ⬜
+**66. Powtórka działu: Świat po 1945 r.** `swiat-po-1945` ✅
 - **Treść:** historia muru berlińskiego od budowy do upadku jako oś zimnej wojny.
 
 ## Dział 10. Polska po 1945 r.
