@@ -80,19 +80,19 @@ Status: ✅ scenariusz gotowy · ✏️ do przerobienia na format 2.0 · ⬜ do 
 
 ## Dział: Systemy polityczne państw
 
-**33. Typy systemów rządów** `sys-typologia` ⬜
+**33. Typy systemów rządów** `sys-typologia` ✅
 
-**34. Wielka Brytania** `sys-wielka-brytania` ⬜
+**34. Wielka Brytania** `sys-wielka-brytania` ✅
 
-**35. Stany Zjednoczone** `sys-usa` ⬜
+**35. Stany Zjednoczone** `sys-usa` ✅
 
-**36. Francja** `sys-francja` ⬜
+**36. Francja** `sys-francja` ✅
 
-**37. Niemcy** `sys-niemcy` ⬜
+**37. Niemcy** `sys-niemcy` ✅
 
-**38. Szwajcaria i inne państwa** `sys-szwajcaria-inne` ⬜
+**38. Szwajcaria i inne państwa** `sys-szwajcaria-inne` ✅
 
-**39. Powtórka działu: Systemy polityczne państw** `systemy-panstw` ⬜
+**39. Powtórka działu: Systemy polityczne państw** `systemy-panstw` ✅
 
 ## Dział: Prawo w Rzeczypospolitej Polskiej
 
