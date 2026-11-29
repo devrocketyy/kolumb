@@ -185,22 +185,22 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 
 ## Dział 5. Wiek XVIII i epoka napoleońska
 
-**31. Europa w dobie oświecenia** `h-oswiecenie` ⬜
+**31. Europa w dobie oświecenia** `h-oswiecenie` ✅
 - **Haczyk:** trzęsienie ziemi w Lizbonie 1755 — katastrofa, która wywołała spór filozofów o Boga i rozum.
 - **Treść:** idee oświecenia (Locke, Monteskiusz, Wolter, Rousseau); trójpodział władzy; absolutyzm oświecony (Prusy, Rosja, Austria).
 - **Matura:** idee i ich autorzy; reformy monarchów oświeconych.
 
-**32. Rewolucje XVIII w.** `h-rewolucje-xviii` ⬜
+**32. Rewolucje XVIII w.** `h-rewolucje-xviii` ✅
 - **Haczyk:** 14 lipca 1789 — Bastylia, w której było tylko siedmiu więźniów.
 - **Treść:** rewolucja przemysłowa w Anglii; niepodległość USA i konstytucja; rewolucja francuska — etapy, Deklaracja praw człowieka i obywatela, jakobini, terror.
 - **Matura:** przyczyny i etapy rewolucji francuskiej; zasady konstytucji USA.
 
-**33. Rzeczpospolita w XVIII w.** `h-rp-xviii` ⬜
+**33. Rzeczpospolita w XVIII w.** `h-rp-xviii` ✅
 - **Haczyk:** 3 maja 1791 — konstytucja uchwalona szybciej, niż spodziewali się przeciwnicy reform.
 - **Treść:** czasy saskie; Stanisław August; I rozbiór; reformy (Komisja Edukacji Narodowej); Sejm Wielki i Konstytucja 3 maja.
 - **Matura:** postanowienia Konstytucji 3 maja; reformy stanisławowskie.
 
-**34. Upadek Rzeczypospolitej** `h-upadek-rp` ⬜
+**34. Upadek Rzeczypospolitej** `h-upadek-rp` ✅
 - **Haczyk:** Racławice 1794 — kosynierzy i armaty zdobyte kosami.
 - **Treść:** konfederacja targowicka; wojna 1792; II rozbiór; insurekcja kościuszkowska; III rozbiór; przyczyny upadku.
 - **Matura:** przyczyny wewnętrzne i zewnętrzne upadku; mapy rozbiorów.
