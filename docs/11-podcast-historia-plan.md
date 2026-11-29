@@ -305,37 +305,37 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 
 ## Dział 8. II wojna światowa
 
-**55. Świat na drodze do II wojny** `h-droga-do-wojny` ⬜
+**55. Świat na drodze do II wojny** `h-droga-do-wojny` ✅
 - **Haczyk:** Monachium 1938 — Chamberlain macha kartką i ogłasza „pokój dla naszych czasów”.
 - **Treść:** ekspansja III Rzeszy; polityka ustępstw; Anschluss; układ monachijski; pakt Ribbentrop–Mołotow i tajny protokół.
 - **Matura:** przyczyny wybuchu wojny; znaczenie paktu Ribbentrop–Mołotow.
 
-**56. Wojna obronna Polski 1939** `h-wrzesien-1939` ⬜
+**56. Wojna obronna Polski 1939** `h-wrzesien-1939` ✅
 - **Haczyk:** Westerplatte — siedem dni obrony zamiast przewidywanych kilkunastu godzin.
 - **Treść:** plan obrony; przebieg kampanii; agresja ZSRR 17 września; obrona Warszawy; przyczyny klęski.
 - **Matura:** przebieg kampanii na mapie; skutki agresji sowieckiej.
 
-**57. II wojna światowa i jej etapy** `h-ii-wojna` ⬜
+**57. II wojna światowa i jej etapy** `h-ii-wojna` ✅
 - **Haczyk:** Stalingrad — miasto, w którym walczono o pojedyncze piętra kamienic.
 - **Treść:** wojna błyskawiczna; bitwa o Anglię; atak na ZSRR; Pearl Harbor; przełom (Stalingrad, Midway, El Alamein); konferencje Wielkiej Trójki; lądowanie w Normandii; koniec wojny.
 - **Matura:** etapy wojny; decyzje konferencji w Teheranie, Jałcie i Poczdamie.
 
-**58. Polska pod okupacją** `h-okupacja` ⬜
+**58. Polska pod okupacją** `h-okupacja` ✅
 - **Haczyk:** Katyń 1940 — zbrodnia, o której prawdę przez dziesięciolecia zakazywano mówić.
 - **Treść:** podział ziem polskich; polityka okupantów; zbrodnia katyńska; deportacje; życie codzienne; kolaboracja i opór.
 - **Matura:** porównanie polityki niemieckiej i sowieckiej.
 
-**59. Niemiecka polityka eksterminacji** `h-eksterminacja` ⬜
+**59. Niemiecka polityka eksterminacji** `h-eksterminacja` ✅
 - **Haczyk:** Witold Pilecki — człowiek, który dobrowolnie dał się zamknąć w Auschwitz, żeby zebrać dowody.
 - **Treść:** Holokaust; getta; obozy koncentracyjne i zagłady; powstanie w getcie warszawskim; Polacy ratujący Żydów (Żegota, Sprawiedliwi wśród Narodów Świata).
 - **Matura:** etapy polityki wobec Żydów; analiza źródeł o Zagładzie.
 
-**60. Państwo podziemne i władze na uchodźstwie** `h-panstwo-podziemne` ⬜
+**60. Państwo podziemne i władze na uchodźstwie** `h-panstwo-podziemne` ✅
 - **Haczyk:** 1 sierpnia 1944, godzina 17:00 — godzina „W”.
 - **Treść:** rząd na uchodźstwie (Sikorski, Mikołajczyk); Polskie Państwo Podziemne; Armia Krajowa; akcja „Burza”; powstanie warszawskie; Polacy na frontach.
 - **Matura:** struktura państwa podziemnego; ocena powstania warszawskiego (stanowiska historyków).
 
-**61. Powtórka działu: II wojna światowa** `ii-wojna` ⬜
+**61. Powtórka działu: II wojna światowa** `ii-wojna` ✅
 - **Treść:** jeden rok w życiu warszawskiego licealisty — konspiracja, tajne komplety, powstanie.
 
 ## Dział 9. Świat po 1945 r.
