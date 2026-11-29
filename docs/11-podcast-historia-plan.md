@@ -290,17 +290,17 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** konstytucja marcowa; rządy parlamentarne; przewrót majowy; sanacja; konstytucja kwietniowa; polityka zagraniczna (równowaga, pakty).
 - **Matura:** porównanie konstytucji marcowej i kwietniowej; przyczyny przewrotu majowego.
 
-**52. Społeczeństwo i gospodarka II RP** `h-ii-rp-spoleczenstwo` ⬜
+**52. Społeczeństwo i gospodarka II RP** `h-ii-rp-spoleczenstwo` ✅
 - **Haczyk:** Gdynia — z rybackiej wioski w kilkanaście lat jeden z największych portów Bałtyku.
 - **Treść:** problemy gospodarcze; reformy Grabskiego; Gdynia i COP; mniejszości narodowe; struktura społeczna.
 - **Matura:** osiągnięcia gospodarcze; sytuacja mniejszości.
 
-**53. Kultura i nauka II RP** `h-ii-rp-kultura` ⬜
+**53. Kultura i nauka II RP** `h-ii-rp-kultura` ✅
 - **Haczyk:** trzech matematyków z Poznania łamie szyfr Enigmy.
 - **Treść:** szkolnictwo i walka z analfabetyzmem; lwowska szkoła matematyczna; literatura i film; kryptolodzy.
 - **Matura:** osiągnięcia nauki polskiej; rozwój oświaty.
 
-**54. Powtórka działu: 1914–1939** `lata-1914-1939` ⬜
+**54. Powtórka działu: 1914–1939** `lata-1914-1939` ✅
 - **Treść:** dwadzieścia lat niepodległości — od Sarajewa do sierpnia 1939.
 
 ## Dział 8. II wojna światowa
