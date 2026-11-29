@@ -150,22 +150,22 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** monarchia absolutna (Ludwik XIV); wojna trzydziestoletnia i pokój westfalski; rewolucja angielska i monarchia parlamentarna; Habeas Corpus i Bill of Rights.
 - **Matura:** porównanie absolutyzmu i monarchii parlamentarnej; skutki pokoju westfalskiego.
 
-**24. Ostatni Jagiellonowie** `h-ostatni-jagiellonowie` ⬜
+**24. Ostatni Jagiellonowie** `h-ostatni-jagiellonowie` ✅
 - **Haczyk:** hołd pruski 1525 — wielki mistrz krzyżacki klęka przed Zygmuntem Starym na krakowskim rynku.
 - **Treść:** Zygmunt Stary i Zygmunt August; hołd pruski; ruch egzekucyjny; gospodarka folwarczno-pańszczyźniana; wojny z Moskwą.
 - **Matura:** ocena hołdu pruskiego; postulaty ruchu egzekucyjnego; rozwój folwarku.
 
-**25. Unia lubelska** `h-unia-lubelska` ⬜
+**25. Unia lubelska** `h-unia-lubelska` ✅
 - **Haczyk:** Lublin 1569 — sejm, który się rozpadł, posłowie litewscy, którzy wyjechali, i król, który przyłączył ziemie, zanim wrócili.
 - **Treść:** przyczyny unii realnej; postanowienia; Rzeczpospolita Obojga Narodów; wielonarodowość i wielowyznaniowość.
 - **Matura:** porównanie unii personalnej i realnej; skutki unii lubelskiej.
 
-**26. Pierwsze wolne elekcje** `h-wolne-elekcje` ⬜
+**26. Pierwsze wolne elekcje** `h-wolne-elekcje` ✅
 - **Haczyk:** Henryk Walezy — król, który po kilku miesiącach nocą uciekł z Wawelu do Francji.
 - **Treść:** bezkrólewie; artykuły henrykowskie i pacta conventa; Stefan Batory; konfederacja warszawska i tolerancja religijna.
 - **Matura:** treść artykułów henrykowskich; znaczenie tolerancji religijnej.
 
-**27. Renesans w Polsce** `h-renesans-polska` ⬜
+**27. Renesans w Polsce** `h-renesans-polska` ✅
 - **Haczyk:** dziedziniec wawelski — włoscy architekci budują w Krakowie kawałek Florencji.
 - **Treść:** złoty wiek; Kopernik; Kochanowski, Rej, Frycz Modrzewski; architektura renesansowa w Polsce; reformacja w Polsce.
 - **Matura:** przykłady renesansu w Polsce; postulaty Frycza Modrzewskiego.
