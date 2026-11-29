@@ -54,17 +54,17 @@ Status: ✅ scenariusz gotowy · ✏️ do przerobienia na format 2.0 · ⬜ do 
 
 ## Dział: Ustrój Rzeczypospolitej Polskiej
 
-**21. Konstytucja i zasady ustroju** `ustroj-zasady` ⬜
+**21. Konstytucja i zasady ustroju** `ustroj-zasady` ✅
 
-**22. Sejm i Senat — skład, wybory, mandat, organizacja** `ustroj-parlament` ⬜
+**22. Sejm i Senat — skład, wybory, mandat, organizacja** `ustroj-parlament` ✅
 
-**23. Proces ustawodawczy i referendum ogólnokrajowe** `ustroj-ustawodawstwo` ⬜
+**23. Proces ustawodawczy i referendum ogólnokrajowe** `ustroj-ustawodawstwo` ✅
 
-**24. Prezydent RP** `ustroj-prezydent` ⬜
+**24. Prezydent RP** `ustroj-prezydent` ✅
 
-**25. Rada Ministrów i administracja rządowa** `ustroj-rada-ministrow` ⬜
+**25. Rada Ministrów i administracja rządowa** `ustroj-rada-ministrow` ✅
 
-**26. Sądy i trybunały** `ustroj-sady` ⬜
+**26. Sądy i trybunały** `ustroj-sady` ✅
 
 **27. Organy kontroli państwowej i ochrony prawa** `ustroj-kontrola` ⬜
 
