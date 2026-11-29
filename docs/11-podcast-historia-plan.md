@@ -260,32 +260,32 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 
 ## Dział 7. I wojna światowa i dwudziestolecie
 
-**46. I wojna światowa** `h-i-wojna` ⬜
+**46. I wojna światowa** `h-i-wojna` ✅
 - **Haczyk:** Sarajewo, 28 czerwca 1914 — kierowca, który skręcił w złą uliczkę.
 - **Treść:** przyczyny; wojna pozycyjna; nowe rodzaje broni; rewolucje w Rosji (1917); przystąpienie USA; zakończenie wojny.
 - **Matura:** przyczyny długofalowe i bezpośrednie; charakter wojny pozycyjnej.
 
-**47. Sprawa polska w I wojnie** `h-sprawa-polska-iws` ⬜
+**47. Sprawa polska w I wojnie** `h-sprawa-polska-iws` ✅
 - **Haczyk:** 6 sierpnia 1914 — Pierwsza Kompania Kadrowa przekracza granicę zaboru rosyjskiego.
 - **Treść:** orientacje proaustriacka i prorosyjska (Piłsudski, Dmowski); Legiony; akt 5 listopada; 13. punkt Wilsona; Komitet Narodowy Polski.
 - **Matura:** stanowiska mocarstw wobec sprawy polskiej; porównanie koncepcji Piłsudskiego i Dmowskiego.
 
-**48. Europa i świat po I wojnie** `h-europa-po-iws` ⬜
+**48. Europa i świat po I wojnie** `h-europa-po-iws` ✅
 - **Haczyk:** Wersal, sala lustrzana — miejsce, w którym w 1871 r. ogłoszono Cesarstwo Niemieckie, a w 1919 r. podpisano upokarzający Niemcy traktat.
 - **Treść:** konferencja paryska; ład wersalski; Liga Narodów; wielki kryzys 1929; New Deal.
 - **Matura:** postanowienia traktatu wersalskiego; skutki wielkiego kryzysu.
 
-**49. Totalitaryzmy** `h-totalitaryzmy` ⬜
+**49. Totalitaryzmy** `h-totalitaryzmy` ✅
 - **Haczyk:** noc kryształowa 1938 — szkło z rozbitych szyb na ulicach niemieckich miast.
 - **Treść:** cechy państwa totalitarnego; ZSRR (Stalin, kolektywizacja, Wielki Głód, Wielki Terror); faszyzm we Włoszech; III Rzesza.
 - **Matura:** porównanie systemów totalitarnych; propaganda w źródłach ikonograficznych.
 
-**50. Odrodzenie państwa polskiego** `h-odrodzenie` ⬜
+**50. Odrodzenie państwa polskiego** `h-odrodzenie` ✅
 - **Haczyk:** sierpień 1920 — bitwa warszawska, nazwana „cudem nad Wisłą”, i nasłuch radiowy, który odczytał rozkazy Armii Czerwonej.
 - **Treść:** 11 listopada 1918; walki o granice; powstanie wielkopolskie i śląskie; plebiscyty; wojna polsko-bolszewicka; traktat ryski.
 - **Matura:** kształtowanie granic; koncepcja inkorporacyjna i federacyjna.
 
-**51. Dzieje polityczne II RP** `h-ii-rp-polityka` ⬜
+**51. Dzieje polityczne II RP** `h-ii-rp-polityka` ✅
 - **Haczyk:** grudzień 1922 — prezydent Narutowicz zastrzelony w galerii Zachęta pięć dni po zaprzysiężeniu.
 - **Treść:** konstytucja marcowa; rządy parlamentarne; przewrót majowy; sanacja; konstytucja kwietniowa; polityka zagraniczna (równowaga, pakty).
 - **Matura:** porównanie konstytucji marcowej i kwietniowej; przyczyny przewrotu majowego.
