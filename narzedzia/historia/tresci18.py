@@ -51,5 +51,5 @@ T['h-narracja'] = dict(F=[
 ], Q=[
  ('Fakt spoza ram chronologicznych tematu:', ['*nie jest liczony jako argument', 'zawsze podnosi ocenę', 'jest wymagany we wstępie', 'zastępuje tezę'], 'Wypowiedź musi trzymać się tematu.'),
  ('Zakończenie wypowiedzi powinno przede wszystkim:', ['wprowadzić nowe, nieomówione fakty', '*podsumować argumenty i potwierdzić tezę', 'powtórzyć temat słowo w słowo', 'zawierać najmocniejszy kontrargument'], 'Wniosek wynikający z rozwinięcia.'),
- ('W temacie z poleceniem „oceń” kluczowe jest:', ['wyliczenie dat', '*wyraźne wartościowanie z uzasadnieniem', 'opis przebiegu wydarzeń', 'cytat ze źródła'], 'Ocena wymaga stanowiska.'),
+ ('W temacie z poleceniem „oceń” kluczowe jest:', ['wyliczenie jak największej liczby dat', '*wyraźne wartościowanie z uzasadnieniem', 'dokładny opis przebiegu wydarzeń', 'cytat ze źródła historycznego'], 'Ocena wymaga stanowiska.'),
 ])
