@@ -110,12 +110,12 @@ Pliki: `podcast/scenariusze/historia-NN-<temat>.md`.
 - **Treść:** zasada senioratu; walki książąt; kolonizacja niemiecka i lokacje; Krzyżacy w Prusach; najazdy mongolskie (Legnica 1241); próby zjednoczenia.
 - **Matura:** skutki rozbicia; przyczyny sprowadzenia Krzyżaków; czynniki sprzyjające zjednoczeniu.
 
-**16. Europa późnego średniowiecza** `h-pozne-sredniowiecze` ⬜
+**16. Europa późnego średniowiecza** `h-pozne-sredniowiecze` ✅
 - **Haczyk:** Joanna d’Arc — chłopska dziewczyna, która odmieniła losy wojny stuletniej.
 - **Treść:** wojna stuletnia; niewola awiniońska i wielka schizma zachodnia; ruch husycki; upadek Konstantynopola (1453); rozwój monarchii stanowych.
 - **Matura:** kryzys papiestwa; skutki upadku Konstantynopola; cechy monarchii stanowej.
 
-**17. Polska w XIV i XV w.** `h-polska-xiv-xv` ⬜
+**17. Polska w XIV i XV w.** `h-polska-xiv-xv` ✅
 - **Haczyk:** 15 lipca 1410 r., pola pod Grunwaldem — upał, dwa miecze i jedna z największych bitew średniowiecza.
 - **Treść:** Łokietek i Kazimierz Wielki; unia w Krewie i Jagiełło; wielka wojna z zakonem; wojna trzynastoletnia i pokój toruński (1466); przywileje szlacheckie.
 - **Matura:** reformy Kazimierza Wielkiego; unie polsko-litewskie; przywileje szlacheckie w kolejności.
