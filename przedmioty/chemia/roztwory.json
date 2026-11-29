@@ -1348,6 +1348,42 @@
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.5–6"
     },
     {
+     "id": "fb3f66f5c",
+     "przod": "Przykład: rozpuszczalność 36 g/100 g wody. Cp roztworu nasyconego?",
+     "tyl": "36 / 136 · 100% ≈ 26,5%.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.5–6"
+    },
+    {
+     "id": "f11eeb7d9",
+     "przod": "Przykład: ile soli rozpuści się w 250 g wody (R = 40 g/100 g)?",
+     "tyl": "40 · 2,5 = 100 g.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.5–6"
+    },
+    {
+     "id": "fa942c890",
+     "przod": "Przykład: 220 g nasyconego roztworu KNO₃ (R = 120 g w 60°C) ochłodzono do 20°C (R = 32 g)",
+     "tyl": "W 220 g jest 120 g soli i 100 g wody; w 20°C zostaje 32 g → wykrystalizuje 88 g.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.5–6"
+    },
+    {
+     "id": "f4c231c51",
+     "przod": "Przykład: Ks(AgCl) = 1,8·10⁻¹⁰. Rozpuszczalność molowa?",
+     "tyl": "s = √Ks ≈ 1,34·10⁻⁵ mol/dm³.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.5–6"
+    },
+    {
+     "id": "f8e219c03",
+     "przod": "Ks dla soli typu AB₂",
+     "tyl": "Ks = s · (2s)² = 4s³ → s = ∛(Ks/4).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.5–6"
+    },
+    {
+     "id": "f2f9f12a9",
+     "przod": "Porównywanie rozpuszczalności po Ks",
+     "tyl": "Bezpośrednio po wartości Ks można porównywać tylko sole tego samego typu (np. AB z AB).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.5–6"
+    },
+    {
      "id": "f69e0fc0b",
      "przod": "Rozpoznaj: W danej temperaturze nie rozpuści już więcej substancji; jest w równowadze z osadem.",
      "tyl": "Roztwór nasycony",
@@ -1441,6 +1477,12 @@
      "id": "f87f0b584",
      "przod": "Rozpoznaj: Cząsteczki wody wbudowane w kryształ soli.",
      "tyl": "Woda krystalizacyjna",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.5–6"
+    },
+    {
+     "id": "f38af29b5",
+     "przod": "Rozpoznaj: Ks = s · (2s)² = 4s³ → s = ∛(Ks/4).",
+     "tyl": "Ks dla soli typu AB₂",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.5–6"
     }
    ],
@@ -1808,6 +1850,45 @@
      "poprawna": "C",
      "wyjasnienie": "Rozpuszczalność maleje.",
      "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p539e21cc",
+     "pytanie": "Rozpuszczalność soli wynosi 25 g/100 g wody. Stężenie roztworu nasyconego to:",
+     "odpowiedzi": [
+      "33%",
+      "25%",
+      "20%",
+      "12,5%"
+     ],
+     "poprawna": "C",
+     "wyjasnienie": "25 / 125 · 100%.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p5ff5d28e",
+     "pytanie": "Rozpuszczalność tlenu w wodzie rośnie, gdy:",
+     "odpowiedzi": [
+      "temperatura i ciśnienie rosną",
+      "temperatura i ciśnienie maleją",
+      "temperatura maleje, a ciśnienie rośnie",
+      "temperatura rośnie, a ciśnienie maleje"
+     ],
+     "poprawna": "C",
+     "wyjasnienie": "Gazy lepiej rozpuszczają się w zimnej wodzie pod ciśnieniem.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p0987d5b9",
+     "pytanie": "Dodanie NaCl do nasyconego roztworu AgCl:",
+     "odpowiedzi": [
+      "zmienia wartość Ks",
+      "zwiększa rozpuszczalność AgCl",
+      "nie wpływa na rozpuszczalność AgCl",
+      "zmniejsza rozpuszczalność AgCl"
+     ],
+     "poprawna": "D",
+     "wyjasnienie": "Efekt wspólnego jonu Cl⁻.",
+     "zrodlo": "Zadanie autorskie IndexLab"
     }
    ],
    "schematy": [
@@ -2154,6 +2235,42 @@
      "id": "fbd35200d",
      "przod": "Reguła krzyżowa",
      "tyl": "Sposób obliczania stosunku mas mieszanych roztworów.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.7–8"
+    },
+    {
+     "id": "fcd482c40",
+     "przod": "Przykład: 200 g 10% + 300 g 20% roztworu",
+     "tyl": "(20 + 60) / 500 · 100% = 16%.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.7–8"
+    },
+    {
+     "id": "f2c0d4e8e",
+     "przod": "Przykład: ile wody dodać do 100 g 30% roztworu, by otrzymać 10%?",
+     "tyl": "Masa substancji 30 g → roztwór 300 g → dodać 200 g wody.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.7–8"
+    },
+    {
+     "id": "f209cd0f5",
+     "przod": "Przykład: ile wody odparować z 200 g 5% roztworu, by otrzymać 20%?",
+     "tyl": "10 g substancji → roztwór 50 g → odparować 150 g wody.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.7–8"
+    },
+    {
+     "id": "f0469fdba",
+     "przod": "Przykład: 100 cm³ 0,5 M roztworu rozcieńczono do 250 cm³",
+     "tyl": "n = 0,05 mol → c = 0,05 / 0,25 = 0,2 mol/dm³.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.7–8"
+    },
+    {
+     "id": "f7fff3d55",
+     "przod": "Przykład reguły krzyża: 40% i 10% → 20%",
+     "tyl": "Części: 40% → 20−10 = 10; 10% → 40−20 = 20 → stosunek mas 1 : 2.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.7–8"
+    },
+    {
+     "id": "f724744d1",
+     "przod": "Przeliczenie cₚ na c — wzór",
+     "tyl": "c = cₚ · d · 10 / M (d w g/cm³); np. 36,5% HCl, d = 1,18 → c ≈ 11,8 mol/dm³.",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. V.7–8"
     },
     {
@@ -2645,6 +2762,45 @@
      ],
      "poprawna": "B",
      "wyjasnienie": "(40 − 20) : (20 − 10).",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "pa8080cdf",
+     "pytanie": "Zmieszano 100 g 10% i 100 g 30% roztworu. Stężenie wynosi:",
+     "odpowiedzi": [
+      "25%",
+      "40%",
+      "15%",
+      "20%"
+     ],
+     "poprawna": "D",
+     "wyjasnienie": "40 g / 200 g.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p0ebd6e9e",
+     "pytanie": "Aby z 50 g 20% roztworu otrzymać 10%, trzeba dodać wody:",
+     "odpowiedzi": [
+      "25 g",
+      "10 g",
+      "100 g",
+      "50 g"
+     ],
+     "poprawna": "D",
+     "wyjasnienie": "Roztwór musi mieć 100 g.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p8d0c1a38",
+     "pytanie": "200 cm³ roztworu 1 M rozcieńczono do 1 dm³. Stężenie wynosi:",
+     "odpowiedzi": [
+      "0,5 mol/dm³",
+      "2 mol/dm³",
+      "0,1 mol/dm³",
+      "0,2 mol/dm³"
+     ],
+     "poprawna": "D",
+     "wyjasnienie": "n = 0,2 mol w 1 dm³.",
      "zrodlo": "Zadanie autorskie IndexLab"
     }
    ],
