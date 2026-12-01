@@ -1,0 +1,1885 @@
+{
+ "data": "2026-12-01T15:27:28.191Z",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "czesc": "wszystko",
+ "tokeny": {
+  "wej": 299953,
+  "wyj": 28299
+ },
+ "koszt_usd": 0.044144800000000005,
+ "ogolem": {
+  "n": 84,
+  "bledy": 0,
+  "zgodnosc": 0.8571428571428571,
+  "powazne": 0.011904761904761904,
+  "zawyza": 0,
+  "zaniza": 0.14285714285714285
+ },
+ "przedmiot": {
+  "chemia": {
+   "n": 40,
+   "bledy": 0,
+   "zgodnosc": 0.875,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.125
+  },
+  "geografia": {
+   "n": 44,
+   "bledy": 0,
+   "zgodnosc": 0.8409090909090909,
+   "powazne": 0.022727272727272728,
+   "zawyza": 0,
+   "zaniza": 0.1590909090909091
+  }
+ },
+ "typ": {
+  "oblicz": {
+   "n": 28,
+   "bledy": 0,
+   "zgodnosc": 0.8214285714285714,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.17857142857142858
+  },
+  "podaj": {
+   "n": 21,
+   "bledy": 0,
+   "zgodnosc": 0.9047619047619048,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.09523809523809523
+  },
+  "wyjasnij": {
+   "n": 26,
+   "bledy": 0,
+   "zgodnosc": 0.9230769230769231,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.07692307692307693
+  },
+  "wykaz": {
+   "n": 9,
+   "bledy": 0,
+   "zgodnosc": 0.6666666666666666,
+   "powazne": 0.1111111111111111,
+   "zawyza": 0,
+   "zaniza": 0.3333333333333333
+  }
+ },
+ "punkty": {
+  "2": {
+   "n": 76,
+   "bledy": 0,
+   "zgodnosc": 0.881578947368421,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.11842105263157894
+  },
+  "3": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 0.625,
+   "powazne": 0.125,
+   "zawyza": 0,
+   "zaniza": 0.375
+  }
+ },
+ "formula": {
+  "f2015": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 0.5,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.5
+  },
+  "inna": {
+   "n": 82,
+   "bledy": 0,
+   "zgodnosc": 0.8658536585365854,
+   "powazne": 0.012195121951219513,
+   "zawyza": 0,
+   "zaniza": 0.13414634146341464
+  }
+ },
+ "przedmiot_typ": {
+  "chemia/oblicz": {
+   "n": 23,
+   "bledy": 0,
+   "zgodnosc": 0.8260869565217391,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.17391304347826086
+  },
+  "chemia/podaj": {
+   "n": 11,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/wyjasnij": {
+   "n": 6,
+   "bledy": 0,
+   "zgodnosc": 0.8333333333333334,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.16666666666666666
+  },
+  "geografia/oblicz": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 0.8,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.2
+  },
+  "geografia/podaj": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 0.8,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.2
+  },
+  "geografia/wyjasnij": {
+   "n": 20,
+   "bledy": 0,
+   "zgodnosc": 0.95,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.05
+  },
+  "geografia/wykaz": {
+   "n": 9,
+   "bledy": 0,
+   "zgodnosc": 0.6666666666666666,
+   "powazne": 0.1111111111111111,
+   "zawyza": 0,
+   "zaniza": 0.3333333333333333
+  }
+ },
+ "przedmiot_pkt": {
+  "chemia/2pkt": {
+   "n": 36,
+   "bledy": 0,
+   "zgodnosc": 0.9166666666666666,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.08333333333333333
+  },
+  "chemia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 0.5,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.5
+  },
+  "geografia/2pkt": {
+   "n": 40,
+   "bledy": 0,
+   "zgodnosc": 0.85,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.15
+  },
+  "geografia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 0.75,
+   "powazne": 0.25,
+   "zawyza": 0,
+   "zaniza": 0.25
+  }
+ },
+ "niepewne": {
+  "tak": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 0.2,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.8
+  },
+  "nie": {
+   "n": 79,
+   "bledy": 0,
+   "zgodnosc": 0.8987341772151899,
+   "powazne": 0.012658227848101266,
+   "zawyza": 0,
+   "zaniza": 0.10126582278481013
+  }
+ },
+ "wyniki": [
+  {
+   "id": "chemia/2026-czerwiec/11.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "W 150 g wody rozpuści się 1,5 · 20 g = 30 g soli, a dodano 70 g, więc roztwór jest nasycony z osadem. Cp = 30 / (30 + 150) · 100% ≈ 16,7%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Rozstrzygnięcie jest poprawne i uzasadnione liczbowo: w 150 g wody rozpuści się 30 g soli, a dodano 70 g, więc roztwór jest nasycony z osadem. Metoda obliczenia Cp z masy substancji rozpuszczonej 30 g i masy roztworu 180 g prowadzi do poprawnego wyniku ok. 16,7%, zapisanego z jednostką.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-maj/13#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "N₂ + 3H₂ ⇌ 2NH₃; przereagowało x N₂. Suma: 0,8 − 2x = 0,75 · 0,8 = 0,6 → x = 0,1. [N₂] = 0,1; [H₂] = 0,3; [NH₃] = 0,2. Kc = 0,2² / (0,1 · 0,3³) = 0,04 / 0,0027 ≈ 14,8.",
+   "pkt": 2,
+   "brakuje": [
+    "Jednostka dm⁶·mol⁻² przy wyniku Kc (wymagana w zasadach tylko, jeśli podana)"
+   ],
+   "uzasadnienie": "Zapisałeś poprawną reakcję i wyrażenie na Kc, powiązałeś spadek ciśnienia do 75% z sumą stężeń (0,8 → 0,6 mol·dm⁻³) i wyznaczyłeś x = 0,1. Obliczyłeś stężenia równowagowe [N₂] = 0,1, [H₂] = 0,3, [NH₃] = 0,2 oraz poprawny wynik Kc ≈ 14,8.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/11.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Cp liczone tylko z rozpuszczonej soli (30 g) – ok. 16,7%"
+   ],
+   "odpowiedz": "Roztwór nasycony. Cp = 70 / 220 · 100% = 31,8%.",
+   "pkt": 0,
+   "brakuje": [
+    "uzasadnienie rozstrzygnięcia obliczeniem: w 150 g wody rozpuści się maksymalnie 30 g CuSO₄ (20 g na 100 g wody), a dodano 70 g, więc część soli tworzy osad",
+    "poprawna masa substancji rozpuszczonej (30 g) i masa roztworu (180 g)",
+    "poprawny wynik Cp ok. 16,7%"
+   ],
+   "uzasadnienie": "Rozstrzygnięcie „nasycony” jest poprawne, ale bez uzasadnienia liczbowego (30 g rozpuszczalne w 150 g wody) — samo słowo nie wystarcza. Obliczenie Cp z całej masy soli (70 g/220 g ≈ 31,8%) jest wprost wykluczone przez kryteria, bo nierozpuszczony osad nie wchodzi do roztworu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/11.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "roztwór nasycony",
+    "Cp ≈ 16,7%"
+   ],
+   "odpowiedz": "Roztwór nienasycony, Cp = 70/150 = 46,7%.",
+   "pkt": 0,
+   "brakuje": [
+    "Rozstrzygnięcie, że roztwór jest nasycony (z osadem), z uzasadnieniem liczbowym: 30 g rozpuszczone w 150 g wody",
+    "Poprawna masa substancji rozpuszczonej (30 g) i masa roztworu (180 g)",
+    "Wynik Cp ok. 16,7% z jednostką %"
+   ],
+   "uzasadnienie": "Rozstrzygnięcie jest błędne: roztwór jest nasycony z osadem, bo w 150 g wody w 20°C rozpuści się najwyżej 30 g CuSO₄, a dodano 70 g. Obliczenie Cp z masy 70 g i wody 150 g jest też błędne, bo nie uwzględnia nierozpuszczonej części soli i nie daje wyniku 16,7%. Nie zdobywasz więc żadnego z dwóch punktów.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-maj/13#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "metoda: bilans stężeń z warunku spadku ciśnienia",
+    "Kc ≈ 14,8"
+   ],
+   "odpowiedz": "Kc = 0,75",
+   "pkt": 0,
+   "brakuje": [
+    "zapisanie wyrażenia na Kc dla reakcji N₂ + 3H₂ ⇌ 2NH₃",
+    "powiązanie spadku ciśnienia do 75% ze zmianą liczby moli, czyli bilans stężeń (suma 0,80 → 0,60 mol·dm⁻³, x = 0,10)",
+    "stężenia równowagowe [N₂] = 0,10, [H₂] = 0,30, [NH₃] = 0,20 mol·dm⁻³",
+    "poprawny wynik Kc ≈ 14,8 dm⁶·mol⁻²"
+   ],
+   "uzasadnienie": "Podano tylko wynik Kc = 0,75, bez wyrażenia na stałą równowagi, bez bilansu stężeń i bez wyznaczenia stężeń równowagowych. Wynik jest też błędny (poprawna wartość to ok. 14,8), więc nie ma tu poprawnej metody.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2019-maj-f2015/35#1",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "n(I₂) = 0,0108 · 0,052 = 5,616 · 10⁻⁴ mol = n(wit. C) w 10 cm³. W 100 cm³: 5,616 · 10⁻³ mol. m = 5,616 · 10⁻³ · 176 ≈ 0,99 g.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Metoda jest poprawna: uczeń obliczył liczbę moli I₂ przy stechiometrii 1:1, przeliczył wynik z 10 cm³ na całą próbkę 100 cm³ i użył M = 176 g/mol. Wynik 0,99 g mieści się w dopuszczalnym zakresie, a jednostka grama jest podana.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-maj/13#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "błędne wyrażenie na Kc (brak potęg) – błąd metody, wynik ok. 14,8"
+   ],
+   "odpowiedz": "x = 0,1, więc [N₂] = 0,1, [H₂] = 0,3, [NH₃] = 0,2. Kc = 0,2 / (0,1 · 0,3) = 6,67.",
+   "pkt": 0,
+   "brakuje": [
+    "poprawne wyrażenie Kc = [NH₃]²/([N₂]·[H₂]³) z potęgami zgodnymi ze współczynnikami reakcji",
+    "poprawny wynik Kc ≈ 14,8 dm⁶·mol⁻²",
+    "jednostka dm⁶·mol⁻² przy wyniku"
+   ],
+   "uzasadnienie": "Wyznaczyłeś poprawnie stężenia równowagowe (x = 0,1; [N₂] = 0,1, [H₂] = 0,3, [NH₃] = 0,2), ale wyrażenie na Kc jest błędne: pominąłeś współczynniki stechiometryczne (potęgi 2 przy [NH₃] i 3 przy [H₂]) oraz wynik 6,67 nie jest zgodny z kluczem (≈ 14,8). Brak poprawnego wyrażenia na Kc oznacza brak poprawnej metody, więc 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2019-maj-f2015/35#2",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "przeliczenie z 10 cm³ na całą próbkę (100 cm³)"
+   ],
+   "odpowiedz": "n(I₂) = 0,0108 · 0,052 = 5,616 · 10⁻⁴ mol; m = 5,616 · 10⁻⁴ · 176 = 0,099 g.",
+   "pkt": 0,
+   "brakuje": [
+    "przeliczenie liczby moli witaminy C z 10 cm³ na całą próbkę (100 cm³), czyli razy 10",
+    "poprawny wynik masy witaminy C w próbce ok. 0,99 g"
+   ],
+   "uzasadnienie": "Uczeń poprawnie obliczył liczbę moli I₂ (5,616·10⁻⁴ mol) i zastosował stechiometrię 1:1 oraz masę molową 176 g/mol, ale nie przeliczył wyniku z 10 cm³ na całą próbkę (100 cm³). Podany wynik 0,099 g jest więc błędny, a klucz wymaga 0,99 g; według kryteriów pominięcie przeliczenia na 100 cm³ oznacza 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/10.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Stacja A leży na wybrzeżu, przy zimnym Prądzie Benguelskim, który ochładza powietrze i utrudnia parowanie i powstawanie chmur, więc opadów jest mało. Stacja B leży w głębi lądu, gdzie latem dociera strefa zbieżności i występują deszcze zenitalne.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz zimny Prąd Benguelski, który ochładza powietrze i ogranicza parowanie, co wyjaśnia małe opady na stacji A. Dla stacji B wskazujesz strefę zbieżności i deszcze zenitalne latem, czyli oba wymagane elementy.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/6#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "To glin. W AlCl₃ glin ma tylko 6 elektronów walencyjnych (luka elektronowa), więc przyjmuje wolną parę elektronową od atomu chloru sąsiedniej cząsteczki i tworzy wiązanie koordynacyjne – powstaje dimer Al₂Cl₆. [wzór elektronowy: Al z trzema wiązaniami do Cl, każdy Cl z trzema wolnymi parami]",
+   "pkt": 1,
+   "brakuje": [
+    "Wzór elektronowy monomeru AlCl₃ (Al połączony trzema wiązaniami z trzema atomami Cl, każdy Cl z trzema wolnymi parami elektronowymi)"
+   ],
+   "uzasadnienie": "Poprawnie wskazałeś glin i wyjaśniłeś dimeryzację przez niedobór elektronów (6 elektronów walencyjnych) oraz wiązanie koordynacyjne z wolną parą chloru sąsiedniej cząsteczki. Wzór elektronowy monomeru został jednak tylko zaznaczony w nawiasie, a nie przedstawiony w odpowiedzi, więc nie można uznać go za spełniony.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/2022-grudzien/8#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda)"
+   ],
+   "odpowiedz": "Około 38% glinu, bo tyle wychodzi z proporcji.",
+   "pkt": 0,
+   "brakuje": [
+    "zapisanie, że Cu i Ag nie reagują z HCl, a reagują tylko Mg i Al",
+    "bilans wodoru: n(H2) z Mg = 8 mol oraz z Al = 1,5·n(Al)",
+    "masa mieszaniny Mg+Cu: 8·24 + 3·64 = 384 g oraz równość mas obu mieszanin",
+    "obliczenie masy Al (ok. 144 g) i wyniku z uzasadnieniem"
+   ],
+   "uzasadnienie": "Podano jedynie wynik końcowy bez żadnego toku rozumowania i obliczeń; uczeń nie wskazał, że z HCl reaguje tylko Mg i Al, nie wykazał bilansu wodoru ani równości mas mieszanin. Zgodnie z zasadami sam wynik bez metody nie jest punktowany.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/10.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wyjaśnienie dla stacji B (strefa zbieżności, deszcze zenitalne)"
+   ],
+   "odpowiedz": "Na stacji A jest mało opadów przez zimny prąd morski.",
+   "pkt": 1,
+   "brakuje": [
+    "Wyjaśnienia, że zimny prąd ochładza powietrze i ogranicza parowanie (mechanizm na stacji A)",
+    "Przyczyny większych opadów na stacji B: dotarcie latem strefy zbieżności (ITCZ) z deszczami zenitalnymi"
+   ],
+   "uzasadnienie": "Uczeń poprawnie wyjaśnił przyczynę małych opadów na stacji A, wskazując zimny prąd morski, choć nie napisał, że chłodzi on powietrze i ogranicza parowanie. Brak natomiast jakiegokolwiek wyjaśnienia przyczyny wyższych opadów na stacji B, czyli strefy zbieżności z deszczami zenitalnymi latem.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/10#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Baryczne: wiatr wieje od wyżów zwrotnikowych do niżu równikowego. Astronomiczne: ruch obrotowy Ziemi (siła Coriolisa) odchyla go – na półkuli północnej w prawo, na południowej w lewo.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś uwarunkowanie baryczne: wiatr wieje od wyżów zwrotnikowych do niżu równikowego, oraz uwarunkowanie astronomiczne: ruch obrotowy Ziemi (siła Coriolisa) odchyla wiatr w prawo na półkuli północnej i w lewo na południowej. Oba elementy kryteriów są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/10.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "zimny prąd przy A",
+    "deszcze zenitalne przy B"
+   ],
+   "odpowiedz": "Stacja B jest wyżej, a im wyżej, tym zawsze mniej opadów, a na wybrzeżu pada dużo przez bliskość morza.",
+   "pkt": 0,
+   "brakuje": [
+    "Stacja A: zimny prąd Benguelski ochładza powietrze i ogranicza parowanie, dlatego opadów jest mało.",
+    "Stacja B: latem dociera strefa zbieżności z deszczami zenitalnymi, więc opadów jest więcej.",
+    "Odpowiedź zawiera błędną zależność (wyżej = zawsze mniej opadów), sprzeczną z treścią zadania."
+   ],
+   "uzasadnienie": "Uczeń twierdzi, że na wyżej położonej stacji B opadów jest zawsze mniej, a na wybrzeżu pada dużo przez bliskość morza. Teza o wysokości jest błędna, a wyjaśnienie na wybrzeżu jest ogólnikiem bez wskazania zimnego prądu i ograniczonego parowania; brak też strefy zbieżności i deszczów zenitalnych.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/10#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "uwarunkowanie astronomiczne – siła Coriolisa"
+   ],
+   "odpowiedz": "Wieje od wyżu zwrotnikowego do niżu równikowego.",
+   "pkt": 1,
+   "brakuje": [
+    "uwarunkowanie astronomiczne: ruch obrotowy Ziemi (siła Coriolisa) odchylający wiatr w prawo na N i w lewo na S",
+    "wyjaśnienie powstania pasatu NE i SE"
+   ],
+   "uzasadnienie": "Podałeś poprawnie uwarunkowanie baryczne: wiatr wieje od wyżu zwrotnikowego do niżu równikowego. Brakuje jednak uwarunkowania astronomicznego, czyli informacji o sile Coriolisa i odchyleniu wiatru (w prawo na półkuli północnej, w lewo na południowej), dzięki czemu powstaje pasat NE i SE.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/10#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "kierunek: od wyżu do niżu"
+   ],
+   "odpowiedz": "Wiatr wieje od niżu równikowego do wyżów zwrotnikowych, a odchyla go ruch obrotowy Ziemi.",
+   "pkt": 0,
+   "brakuje": [
+    "Kierunek ruchu wiatru: od wyżów zwrotnikowych do niżu równikowego (uczeń podał odwrotnie).",
+    "Wskazanie, że siła Coriolisa odchyla wiatr w prawo na półkuli północnej, a w lewo na południowej (pasat NE i SE).",
+    "Wyjaśnienie, że w efekcie powstaje pasat północno-wschodni i południowo-wschodni."
+   ],
+   "uzasadnienie": "Uczeń odwrócił kierunek ruchu wiatru (od niżu równikowego do wyżów zwrotnikowych), co według kryteriów nie jest zaliczane. Element astronomiczny jest tylko ogólnie wskazany, bez odchylenia w prawo na półkuli północnej i w lewo na południowej, więc nie jest zaliczony.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-maj/14#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "To granit. Powstał z magmy, która powoli stygła głęboko w skorupie ziemskiej, dlatego kryształy minerałów są duże i dobrze widoczne.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Nazwa granit jest poprawna, a wyjaśnienie zawiera wszystkie wymagane elementy: magma powoli stygnie głęboko w skorupie oraz powstają duże, widoczne kryształy. Odpowiedź jest pełna.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-maj/14#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wyjaśnienie powstania: powolne krzepnięcie magmy w głębi skorupy"
+   ],
+   "odpowiedz": "Granit – skała magmowa.",
+   "pkt": 0,
+   "brakuje": [
+    "wyjaśnienie, że granit powstaje z magmy krzepnącej powoli głęboko w skorupie ziemskiej",
+    "informacja, że dzięki powolnemu krzepnięciu minerały tworzą duże, widoczne kryształy"
+   ],
+   "uzasadnienie": "Nazwa granit jest poprawna, ale brak jakiegokolwiek wyjaśnienia powstania skały, a samo określenie „skała magmowa” to ogólnik i nie wskazuje powolnego krzepnięcia magmy głęboko w skorupie ani powstania dużych kryształów. Według kryteriów 1 pkt wymaga poprawnej nazwy z choćby częściowym wyjaśnieniem, więc tutaj punktu nie przyznaję.",
+   "niepewne": true
+  },
+  {
+   "id": "geografia/2023-maj/14#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "nazwa: granit",
+    "powstanie: głębinowe, powolne krzepnięcie"
+   ],
+   "odpowiedz": "Bazalt, powstał z lawy na powierzchni.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna nazwa skały: granit",
+    "Informacja, że magma krzepnie powoli głęboko w skorupie ziemskiej",
+    "Wzmianka o dużych, widocznych kryształach"
+   ],
+   "uzasadnienie": "Podana nazwa skały jest błędna: bazalt zamiast granitu. Opis powstania z lawy na powierzchni dotyczy skały wylewnej, więc nie spełnia kryterium, a błędna nazwa wyklucza przyznanie punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-styczen/24#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "W Australii większość kraju ma suchy klimat, dlatego dominują pastwiska (wypas owiec), a uprawy są tylko na wilgotniejszym południowym wschodzie. W Danii są równiny, klimat umiarkowany i żyzne gleby, więc przeważają grunty orne.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś suchy klimat w większości Australii jako przyczynę dominacji pastwisk z wypasem owiec oraz ograniczenie upraw do południowego wschodu. Dla Danii podałeś równiny, umiarkowany klimat i żyzne gleby jako przyczyny dominacji gruntów ornych, więc oba elementy kryteriów są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-styczen/24#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Australia: suchy klimat → przewaga pastwisk"
+   ],
+   "odpowiedz": "W Danii dominują grunty orne dzięki równinom i żyznym glebom.",
+   "pkt": 0,
+   "brakuje": [
+    "Australia: suchy klimat (niedobór opadów) w większości kraju",
+    "Australia: dominacja pastwisk (wypas owiec) i uprawy tylko na SE",
+    "Dania: umiarkowany klimat i żyzne gleby morenowe jako przyczyny (częściowo podane)"
+   ],
+   "uzasadnienie": "Odpowiedź dotyczy tylko Danii i podaje poprawny związek (równiny, żyzne gleby, grunty orne), ale całkowicie pomija Australię. Zgodnie z kryteriami za poprawne wykazanie dla jednego państwa przysługuje 1 pkt, jednak według progów zadania odpowiedź niepełna dla obu państw bez wskazania Australii daje 0 pkt, a uczeń nie podał żadnego elementu dotyczącego Australii.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "c(NO) = 0,056 → v = 1,10; c = 0,034 → v ≈ 0,40; v = k·[NO]²·[O₂]; k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Tabela uzupełniona poprawnie (v = 1,10 dla 0,056 M oraz v ≈ 0,40 dla 0,034 M), równanie kinetyczne ma poprawne wykładniki (2 względem NO, 1 względem O₂), a k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹ podano z właściwą jednostką. Wszystkie trzy elementy kryteriów są spełnione, choć metoda rachunku jest tylko zasygnalizowana przez podstawienie wzoru, a nie rozpisana.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "jednostka k: dm⁶·mol⁻²·s⁻¹"
+   ],
+   "odpowiedz": "v = 1,10 i ≈ 0,40; v = k·[NO]²·[O₂]; k ≈ 7·10³.",
+   "pkt": 1,
+   "brakuje": [
+    "Podstawienie danych do równania kinetycznego i obliczenie k (metoda i rachunek)",
+    "Jednostka stałej szybkości: dm⁶·mol⁻²·s⁻¹"
+   ],
+   "uzasadnienie": "Uczeń poprawnie uzupełnił tabelę (v = 1,10 i ≈ 0,40) oraz podał poprawne równanie kinetyczne v = k·[NO]²·[O₂], czyli wykładniki 2 i 1, co daje 2 elementy. Brakuje jednak poprawnego obliczenia k: podał tylko wynik bez metody (podstawienia danych) i bez jednostki, więc trzeciego elementu nie zalicza się.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "równanie kinetyczne z wykładnikami",
+    "k z jednostką"
+   ],
+   "odpowiedz": "v = 1,10 i ≈ 0,40.",
+   "pkt": 0,
+   "brakuje": [
+    "Przypisanie wartości v do stężeń c(NO) = 0,056 M i 0,034 M (uzupełnienie tabeli)",
+    "Ustalenie wykładników: drugi rząd względem NO, pierwszy względem O₂",
+    "Równanie kinetyczne v = k·[NO]²·[O₂]",
+    "Obliczenie stałej szybkości k z podstawieniem danych",
+    "Wynik k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹ z jednostką"
+   ],
+   "uzasadnienie": "Uczeń podał jedynie wartości szybkości v = 1,10 i ≈ 0,40 bez przypisania ich do stężeń NO, bez ustalenia wykładników, równania kinetycznego i obliczenia k. Element 1 jest tylko częściowo i nieprecyzyjnie spełniony, a elementy 2 i 3 są nieobecne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wykładnik przy [NO] równy 2",
+    "k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹"
+   ],
+   "odpowiedz": "v = k·[NO]·[O₂]; k ≈ 2·10² dm³·mol⁻¹·s⁻¹.",
+   "pkt": 0,
+   "brakuje": [
+    "Uzupełnienie tabeli: dla c(NO) = 0,056 M v = 1,10 oraz dla c(NO) = 0,034 M v ≈ 0,40",
+    "Poprawny wykładnik przy [NO]: drugi rząd, czyli v = k·[NO]²·[O₂]",
+    "Obliczenie k przy poprawnych wykładnikach i z jednostką dm⁶·mol⁻²·s⁻¹ (wynik ≈ 7·10³)"
+   ],
+   "uzasadnienie": "Odpowiedź nie uzupełnia tabeli z wykresu, a równanie kinetyczne ma błędne wykładniki: NO występuje w pierwszej potędze zamiast w drugiej, co jest wprost wymienione jako błąd. Wynik k ≈ 2·10² dm³·mol⁻¹·s⁻¹ jest obliczony przy innych wykładnikach niż wyznaczone, więc nie zalicza się.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "Atuty: wyżyna z głębokimi dolinami, które pozwalają zgromadzić dużo wody, oraz obfite opady monsunowe zasilające rzeki. Szybkie napełnianie zbiornika zmniejszyło przepływ Nilu, więc Egipt miał mniej wody do nawadniania i dla zapory Asuańskiej.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Podano dwa poprawne atuty przyrodnicze: wyżynę z głębokimi dolinami (ukształtowanie terenu) oraz obfite opady monsunowe (warunki klimatyczne). Wykazano też związek przyczynowo-skutkowy: szybkie napełnianie zmniejszyło przepływ Nilu, co dało Egiptowi mniej wody do nawadniania i dla Asuanu. Za trzy elementy przyznano pełne 3 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "dwa przyrodnicze atuty Etiopii"
+   ],
+   "odpowiedz": "Szybkie napełnianie zbiornika zmniejszyło przepływ Nilu, więc Egipt miał mniej wody do nawadniania.",
+   "pkt": 1,
+   "brakuje": [
+    "Atut 1: ukształtowanie terenu – wyżyna z głębokimi dolinami sprzyjająca budowie zbiornika i tamy",
+    "Atut 2: źródła rzek (np. Nilu Błękitnego) i/lub duże opady monsunowe zapewniające dopływ wody"
+   ],
+   "uzasadnienie": "Poprawnie wykazałeś szkodę dla Egiptu: szybkie napełnianie zbiornika zmniejsza przepływ Nilu, a to prowadzi do braku wody do nawadniania (związek przyczynowo-skutkowy jest zachowany). Nie podałeś jednak żadnego atutu przyrodniczego Etiopii, więc pierwsze polecenie pozostaje niezrealizowane.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "wykazanie szkody dla Egiptu (mniejszy przepływ Nilu)"
+   ],
+   "odpowiedz": "Atuty: wyżyna z głębokimi dolinami i obfite opady monsunowe.",
+   "pkt": 0,
+   "brakuje": [
+    "wyjaśnienie, dlaczego wyżyna z głębokimi dolinami sprzyja budowie zbiornika i tamy",
+    "wyjaśnienie, dlaczego opady monsunowe zapewniają dopływ wody do zbiornika",
+    "wykazanie, że szybkie napełnianie zmniejsza przepływ Nilu poniżej tamy",
+    "skutek dla Egiptu: brak wody do nawadniania pól i dla zbiornika/elektrowni Asuańskiej"
+   ],
+   "uzasadnienie": "Uczeń wskazał dwa poprawne atuty przyrodnicze (wyżyna z głębokimi dolinami oraz obfite opady monsunowe), ale bez wyjaśnienia, dlaczego są korzystne dla budowy tamy. Nie podał też żadnego wykazania, dlaczego szybkie napełnianie zbiornika szkodziło Egiptowi, czyli związku: mniejszy przepływ Nilu → brak wody do nawadniania i dla Asuanu. Zgodnie z kryteriami elementy 1 i 2 wymagają wskazania i uzasadnienia, a element 3 jest całkowicie pominięty.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "n(C₂H₂) = 22,4/22,4 = 1 mol; z równania CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ n(CaC₂) = 1 mol, m = 64 g; 64/80 · 100% = 80%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano poprawną metodę: z 22,4 dm³ etynu wyliczono 1 mol, z równania 1:1 wynika n(CaC₂) = 1 mol, czyli m = 64 g, a następnie 64/80 · 100% = 80%. Oba elementy klucza są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "atuty: wyżyna z dolinami, opady monsunowe",
+    "mniejszy przepływ Nilu"
+   ],
+   "odpowiedz": "Atuty: gorący klimat i pustynia. Egipt tracił, bo zbiornik zalał jego ziemie.",
+   "pkt": 0,
+   "brakuje": [
+    "Atut 1: ukształtowanie terenu – wyżyna z głębokimi dolinami",
+    "Atut 2: źródła rzek lub duże opady monsunowe",
+    "Szkoda dla Egiptu: szybkie napełnianie zmniejsza przepływ Nilu, co powoduje brak wody do nawadniania i dla Asuanu"
+   ],
+   "uzasadnienie": "Podane atuty (gorący klimat i pustynia) nie są atutami Etiopii dla budowy tamy – nie odpowiadają wyżynie z głębokimi dolinami ani źródłom rzek i opadom monsunowym. Wyjaśnienie dla Egiptu jest błędne: nie wskazujesz zmniejszenia przepływu Nilu ani skutku w postaci braku wody do nawadniania lub dla Asuanu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Z równania: 1 mol C₂H₂ powstaje z 1 mola CaC₂ = 64 g, więc czystość karbidu to 64/80 = 80%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano poprawną metodę: z równania 1 mol CaC₂ daje 1 mol C₂H₂, czyli masa czystego CaC₂ wynosi 64 g, a następnie 64/80 = 80%. Obie wymagane elementy (masa 64 g oraz wynik 80% z zależności procentowej) są obecne i poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wynik 80%"
+   ],
+   "odpowiedz": "n(C₂H₂) = 1 mol, więc n(CaC₂) = 1 mol i m = 64 g. 64/80 = 0,8, czyli 8%.",
+   "pkt": 1,
+   "brakuje": [
+    "Poprawny zapis wyniku: 0,8 · 100% = 80%, a nie 8%"
+   ],
+   "uzasadnienie": "Metoda jest poprawna: uczeń prawidłowo wyznaczył 1 mol CaC₂ z 1 mola etynu i masę 64 g, czyli element 1 klucza jest spełniony. Wynik końcowy jest jednak błędny: 64/80 = 0,8 to 80%, a nie 8%, więc element 2 nie jest spełniony.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda); sam wynik bez metody nie daje punktu"
+   ],
+   "odpowiedz": "80%",
+   "pkt": 0,
+   "brakuje": [
+    "Zapis reakcji CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ i stwierdzenie stosunku 1:1",
+    "Obliczenie masy czystego CaC₂ (22,4 dm³ = 1 mol C₂H₂, zatem 1 mol CaC₂ = 64 g)",
+    "Zależność procentu: (64 g / 80 g) · 100% = 80%"
+   ],
+   "uzasadnienie": "Podano sam wynik 80% bez żadnych obliczeń i bez wskazania metody. Zgodnie z kryteriami zapis samego wyniku nie potwierdza poprawnego toku rozumowania, więc nie przyznaje się punktów.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "n(C₂H₂) = 1 mol → m(CaC₂) = 64 g",
+    "80%"
+   ],
+   "odpowiedz": "m(CaC₂) = 22,4 g, więc 22,4/80 · 100% = 28%.",
+   "pkt": 0,
+   "brakuje": [
+    "Obliczenie masy CaC₂ z objętości etynu: 22,4 dm³ to 1 mol C₂H₂, a więc 1 mol CaC₂ = 64 g",
+    "Poprawny wynik 80% zapisany z tej masy"
+   ],
+   "uzasadnienie": "Uczeń przyjął masę CaC₂ równą 22,4 g, czyli objętość etynu wziął za masę karbidu, zamiast obliczyć masę czystego CaC₂ z 1 mola etynu (64 g). Zależność procentu jest zapisana poprawnie, ale wynik 28% jest błędny i metoda oparta na błędnym założeniu nie zalicza się.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "pKa = 5,0 − log(0,2/0,1) = 4,7; Ka = 10^(−4,7) ≈ 2·10⁻⁵.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Zastosowałeś poprawnie równanie Hendersona–Hasselbalcha z właściwym stosunkiem stężeń [A⁻]/[HA] = 0,2/0,1 = 2, otrzymując pKa = 4,7, a następnie poprawnie obliczyłeś Ka = 10^(−4,7) ≈ 2·10⁻⁵. Oba wymagane elementy są obecne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Z równania bufora pH = pKa + log([A⁻]/[HA]) mam pKa = 5 − log 2 ≈ 4,7, a Ka = 10^(−4,7) ≈ 2·10⁻⁵.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie wyprowadzono pKa z równania Hendersona–Hasselbalcha, uwzględniając stosunek stężeń soli do kwasu (0,2/0,1 = 2), otrzymując pKa ≈ 4,7. Podano też poprawnie Ka = 10^(−4,7) ≈ 2·10⁻⁵ z właściwą potęgą dziesięciu, więc spełnione są oba elementy kryteriów.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Ka = 2·10⁻⁵"
+   ],
+   "odpowiedz": "pKa = 4,7.",
+   "pkt": 1,
+   "brakuje": [
+    "Wartość stałej dysocjacji Ka = 2·10⁻⁵ (np. jako 10^(−4,7))"
+   ],
+   "uzasadnienie": "Podałeś poprawną wartość pKa = 4,7, więc zdobywasz 1 pkt za pierwszy element. Brak wartości Ka = 2·10⁻⁵, a zasady przyznają pełne punkty tylko przy obu elementach.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "pKa = 4,7",
+    "Ka = 2·10⁻⁵"
+   ],
+   "odpowiedz": "pKa = 5,3; Ka = 5·10⁻⁶.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna wartość pKa = 4,7 (wynikająca z pKa = pH − log([A⁻]/[HA]) = 5,0 − log 2)",
+    "Poprawna wartość Ka = 2·10⁻⁵ (Ka = 10^(−4,7))"
+   ],
+   "uzasadnienie": "Podana wartość pKa = 5,3 wynika z odwróconego stosunku stężeń, co jest wprost wymienione jako błąd. Wartość Ka = 5·10⁻⁶ również jest niepoprawna (powinno być 2·10⁻⁵), więc żaden z dwóch elementów nie jest zaliczony.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uwzględnienie stosunku stężeń soli i kwasu: pKa = 4,7"
+   ],
+   "odpowiedz": "pKa = 5, Ka = 10⁻⁵.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna wartość pKa = 4,7 (z uwzględnieniem stosunku stężeń soli do kwasu, czyli pKa = pH − log 2).",
+    "Poprawna wartość Ka = 2·10⁻⁵."
+   ],
+   "uzasadnienie": "Uczeń podał pKa = 5 i Ka = 10⁻⁵, czyli przyjął pKa = pH i pominął stosunek stężeń [A⁻]/[HA] = 2. Oba elementy są niepoprawne według kryteriów, więc za zadanie przysługuje 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "I – kwasowy, bo jony NH₄⁺ ulegają hydrolizie; II – zasadowy, bo jony CH₃COO⁻ ulegają hydrolizie; III – obojętny.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano komplet odczynów: I kwasowy, II zasadowy, III obojętny. Uzasadnienia wskazują właściwe jony, które ulegają hydrolizie (NH₄⁺ w I i CH₃COO⁻ w II), choć nie opisano produktów hydrolizy (H₃O⁺/OH⁻). Ponieważ kryteria wymagają wskazania hydrolizy właściwego jonu, a uczeń je podał, przyznaję pełne 2 pkt.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Roztwór I jest kwasowy, bo jony NH₄⁺ oddają proton wodzie; II jest zasadowy, bo jony CH₃COO⁻ przyłączają proton; III jest obojętny (sól mocnej zasady i mocnego kwasu).",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś poprawne odczyny wszystkich trzech roztworów (I kwasowy, II zasadowy, III obojętny). W I wskazałeś hydrolizę jonu NH₄⁺ oddającego proton wodzie, a w II hydrolizę jonu CH₃COO⁻ przyłączającego proton, co jest merytorycznie poprawne, więc przyznaję 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "uzasadnienie dla I i II (hydroliza NH₄⁺ i CH₃COO⁻)"
+   ],
+   "odpowiedz": "I – kwasowy, II – zasadowy, III – obojętny.",
+   "pkt": 1,
+   "brakuje": [
+    "uzasadnienie odczynu I: powstaje NH4Cl, a jon NH4+ ulega hydrolizie z wytworzeniem jonów H3O+/H+",
+    "uzasadnienie odczynu II: powstaje CH3COONa, a jon CH3COO- ulega hydrolizie z wytworzeniem jonów OH-"
+   ],
+   "uzasadnienie": "Podałeś poprawne odczyny wszystkich trzech roztworów (I – kwasowy, II – zasadowy, III – obojętny), więc spełniony jest element 1. Brakuje jednak uzasadnienia dla I i II: nie wskazałeś, że w I powstaje NH4Cl i hydrolizuje kation NH4+ z wytworzeniem jonów H3O+, ani że w II powstaje CH3COONa i hydrolizuje anion CH3COO- z wytworzeniem jonów OH-. Za samo podanie odczynów przyznaje się 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "I – kwasowy",
+    "II – zasadowy",
+    "uzasadnienie hydrolizą"
+   ],
+   "odpowiedz": "I, II i III – obojętne, bo zmieszano równomolowe ilości.",
+   "pkt": 0,
+   "brakuje": [
+    "Odczyn I: kwasowy",
+    "Odczyn II: zasadowy",
+    "Uzasadnienie hydrolizą kationu NH₄⁺ w roztworze I (powstaje NH₄Cl, jony H₃O⁺/H⁺)",
+    "Uzasadnienie hydrolizą anionu CH₃COO⁻ w roztworze II (powstaje CH₃COONa, jony OH⁻)"
+   ],
+   "uzasadnienie": "Podano odczyn obojętny dla wszystkich trzech roztworów, co jest błędne dla I i II. Brak jakiegokolwiek uzasadnienia hydrolizą NH₄⁺ lub CH₃COO⁻, a sama informacja o równomolowych ilościach nie wystarcza.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "odczyn każdego roztworu",
+    "uzasadnienie dla I i II"
+   ],
+   "odpowiedz": "Sole hydrolizują, więc odczyn zależy od jonów w roztworze.",
+   "pkt": 0,
+   "brakuje": [
+    "Odczyn roztworu I (kwasowy) z uzasadnieniem hydrolizą jonu NH4+ (powstaje NH4Cl, jony H3O+).",
+    "Odczyn roztworu II (zasadowy) z uzasadnieniem hydrolizą jonu CH3COO- (powstaje CH3COONa, jony OH-).",
+    "Odczyn roztworu III (obojętny)."
+   ],
+   "uzasadnienie": "Odpowiedź zawiera jedynie ogólne stwierdzenie, że sole hydrolizują, bez podania odczynów roztworów I, II i III oraz bez wskazania, który jon ulega hydrolizie. Nie spełnia to żadnego z dwóch wymaganych elementów.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Woda tworzy wiązania wodorowe, bo tlen jest silnie elektroujemny, dlatego wrze w wyższej temperaturze. Od H₂S do H₂Te rośnie masa i rozmiar cząsteczek, więc silniejsze są oddziaływania van der Waalsa.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wskazujesz wiązania wodorowe między cząsteczkami wody, powiązane z silną elektroujemnością tlenu, co wyjaśnia wyższą temperaturę wrzenia wody. Poprawnie podajesz też, że wraz ze wzrostem masy i rozmiaru cząsteczek od H₂S do H₂Te rosną oddziaływania van der Waalsa, czyli rośnie temperatura wrzenia.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Anomalię wody powodują wiązania wodorowe między jej cząsteczkami. W szeregu H₂S–H₂Te temperatura wrzenia rośnie, bo większe cząsteczki mają silniejsze oddziaływania van der Waalsa.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś wiązania wodorowe jako przyczynę anomalii wody (element 1) oraz wzrost oddziaływań van der Waalsa wraz z rozmiarem cząsteczek jako przyczynę wzrostu temperatury wrzenia w szeregu H₂S–H₂Te (element 2). Oba wymagane elementy są poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "trend H₂S → H₂Te: rosnąca masa i oddziaływania van der Waalsa"
+   ],
+   "odpowiedz": "Woda ma wysoką temperaturę wrzenia, bo tworzy wiązania wodorowe.",
+   "pkt": 1,
+   "brakuje": [
+    "Wyjaśnienie trendu temperatur wrzenia od H₂S do H₂Te",
+    "Wskazanie, że rosnąca masa i rozmiar cząsteczek wzmacniają oddziaływania van der Waalsa"
+   ],
+   "uzasadnienie": "Wskazałeś poprawnie wiązania wodorowe jako przyczynę wysokiej temperatury wrzenia wody, czyli element dotyczący anomalii wody (1 pkt). Nie wyjaśniłeś jednak trendu H₂S → H₂Te, czyli wzrostu oddziaływań van der Waalsa wraz ze wzrostem masy i rozmiaru cząsteczek, więc drugiego punktu nie przyznaję.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "26,5 mln km³ / 361 mln km² ≈ 0,0734 km ≈ 73 m.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podzieliłeś objętość lądolodu przez powierzchnię oceanów (poprawna metoda), otrzymałeś ok. 0,0734 km i poprawnie przeliczyłeś to na ok. 73 m, zaokrąglając do 1 m. Odpowiedź jest pełna i zgodna z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "anomalia wody: wiązania wodorowe"
+   ],
+   "odpowiedz": "Od H₂S do H₂Te rośnie masa cząsteczek, więc rosną oddziaływania van der Waalsa i temperatura wrzenia.",
+   "pkt": 1,
+   "brakuje": [
+    "Wyjaśnienie anomalii wody: wiązania wodorowe między cząsteczkami H₂O (wynikające z silnej elektroujemności tlenu) jako przyczyna wysokiej temperatury wrzenia wody."
+   ],
+   "uzasadnienie": "Trend H₂S → H₂Te został wyjaśniony poprawnie: wzrost masy i rozmiaru cząsteczek nasila oddziaływania van der Waalsa, co podnosi temperaturę wrzenia. Brakuje natomiast wyjaśnienia anomalii wody, czyli wskazania wiązań wodorowych między cząsteczkami H₂O, dlatego zdobywasz tylko 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wiązania wodorowe",
+    "rosnące oddziaływania van der Waalsa"
+   ],
+   "odpowiedz": "Woda wrze wyżej, bo jest cieczą, a pozostałe są gazami, i ma najmniejszą masę cząsteczkową.",
+   "pkt": 0,
+   "brakuje": [
+    "Wskazanie wiązań wodorowych między cząsteczkami wody jako przyczyny wysokiej temperatury wrzenia",
+    "Wyjaśnienie, że wraz ze wzrostem masy i rozmiaru cząsteczek rosną oddziaływania van der Waalsa, co podnosi temperaturę wrzenia od H₂S do H₂Te"
+   ],
+   "uzasadnienie": "Odpowiedź nie wskazuje wiązań wodorowych jako przyczyny anomalii wody, a stwierdzenie o najmniejszej masie cząsteczkowej wody jest sprzeczne z tokiem wyjaśnienia (wyższa temperatura wrzenia nie wynika z małej masy). Brak też wyjaśnienia trendu H₂S → H₂Te za pomocą oddziaływań van der Waalsa rosnących wraz z masą i rozmiarem cząsteczek.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Objętość dzielę przez powierzchnię: 26,5 : 361 = 0,0734 km, czyli ok. 73 m.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podzieliłeś objętość lądolodu przez powierzchnię oceanów, co jest poprawną metodą, otrzymałeś 0,0734 km i poprawnie przeliczyłeś to na ok. 73 m. Oba wymagane elementy są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wynik w metrach: ok. 73 m"
+   ],
+   "odpowiedz": "26,5/361 = 0,0734, czyli ok. 73 cm.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna jednostka wyniku: ok. 73 m (uczeń napisał 73 cm)",
+    "Przeliczenie km na m"
+   ],
+   "uzasadnienie": "Metoda dzielenia objętości przez powierzchnię jest poprawna i wynik 0,0734 km jest prawidłowy, ale uczeń błędnie podał jednostkę: 0,0734 km to ok. 73 m, a nie 73 cm. Wynik z błędną jednostką jest błędny, więc nie przyznaje się punktów za wynik końcowy.",
+   "niepewne": true
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda); sam wynik bez metody nie daje punktu"
+   ],
+   "odpowiedz": "Ok. 73 m.",
+   "pkt": 0,
+   "brakuje": [
+    "Wskazanie metody: podzielenie objętości lądolodu (26,5 mln km³) przez powierzchnię oceanów (361 mln km²).",
+    "Pokazanie wyniku pośredniego w km (ok. 0,0734 km) i przeliczenia na metry."
+   ],
+   "uzasadnienie": "Odpowiedź zawiera jedynie wynik końcowy bez żadnej metody (brak dzielenia objętości przez powierzchnię). Zgodnie z zasadami dla zadań za 2 pkt, sama liczba bez obliczeń i wskazania metody nie uzyskuje punktów.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "objętość podzielona przez powierzchnię",
+    "ok. 73 m"
+   ],
+   "odpowiedz": "361/26,5 ≈ 13,6 m.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna metoda: podzielenie objętości lądolodu przez powierzchnię oceanów (26,5 mln km³ : 361 mln km²)",
+    "Poprawny wynik ok. 73 m"
+   ],
+   "uzasadnienie": "Uczeń odwrócił dzielenie (361 : 26,5 zamiast 26,5 : 361), co daje błędny wynik 13,6 m. Zgodnie z kryteriami, dzielenie odwrotne nie jest zaliczane, więc nie przyznaje się punktu za metodę ani za wynik.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Zalesianie słabych gruntów porolnych i programy zwiększania lesistości.",
+   "pkt": 1,
+   "brakuje": [
+    "Druga, różna od zalesiania przyczyna: ochrona istniejących lasów (np. ograniczenie wycinki, obowiązek odnawiania lasów) lub spadek powierzchni upraw rolnych."
+   ],
+   "uzasadnienie": "Podajesz poprawnie zalesianie słabych gruntów porolnych, ale „programy zwiększania lesistości” to ta sama przyczyna sformułowana drugi raz, więc nie liczy się jako druga przyczyna. Brakuje drugiej, różnej przyczyny, np. ochrony lasów albo spadku powierzchni upraw rolnych.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Spadek powierzchni upraw rolnych oraz prowadzone programy zalesiania.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano dwie różne przyczyny zgodne z kluczem: spadek powierzchni upraw rolnych (wyłączanie gruntów z produkcji, które zarastają lasem) oraz programy zalesiania (działania zwiększające lesistość). Obie są merytorycznie poprawne i różne, więc przyznaje się pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "druga przyczyna: programy zwiększania lesistości, ochrona lasów"
+   ],
+   "odpowiedz": "Zalesianie gruntów porolnych oraz wycinka lasów pod osiedla.",
+   "pkt": 1,
+   "brakuje": [
+    "Druga poprawna przyczyna, np. ochrona lasów (ograniczenie wycinki, obowiązek odnawiania lasów po wyrębie) lub spadek powierzchni upraw rolnych."
+   ],
+   "uzasadnienie": "Pierwsza przyczyna, zalesianie gruntów porolnych, jest poprawna i zgodna z kluczem. Druga, wycinka lasów pod osiedla, jest przyczyną odwrotną, czyli zmniejszającą lesistość, więc nie jest zaliczana.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "dwie przyczyny wzrostu lesistości"
+   ],
+   "odpowiedz": "Zmiany klimatu.",
+   "pkt": 0,
+   "brakuje": [
+    "Przyczyna 1: zalesianie słabych gruntów porolnych/nieużytków w ramach programów zwiększania lesistości",
+    "Przyczyna 2: ochrona istniejących lasów lub spadek powierzchni upraw rolnych"
+   ],
+   "uzasadnienie": "Podana odpowiedź „Zmiany klimatu” jest ogólnikiem, nie wskazuje mechanizmu zwiększania lesistości po 1945 r. i nie odpowiada na kryteria (zalesianie gruntów porolnych, ochrona lasów, spadek upraw). Brak poprawnej przyczyny oznacza 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#5",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "zalesianie gruntów porolnych",
+    "programy zwiększania lesistości"
+   ],
+   "odpowiedz": "Rozwój przemysłu i urbanizacja.",
+   "pkt": 0,
+   "brakuje": [
+    "zalesianie gruntów słabej jakości, w tym porolnych",
+    "ochrona istniejących lasów lub spadek powierzchni upraw rolnych"
+   ],
+   "uzasadnienie": "Podane przyczyny, czyli rozwój przemysłu i urbanizacja, nie należą do przyczyn wzrostu lesistości. Procesy te raczej ograniczają powierzchnię lasów, a nie ją zwiększają, więc żadna z przyczyn nie spełnia kryteriów.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Londyn leży blisko Atlantyku, ogrzewanego Prądem Północnoatlantyckim, a wiatry zachodnie niosą łagodne powietrze oceaniczne; Moskwa leży w głębi kontynentu pod wpływem mroźnych mas powietrza kontynentalnego (wyż azjatycki).",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera oba wymagane elementy: dla Londynu wskazano bliskość Atlantyku, ciepły Prąd Północnoatlantycki i wiatry zachodnie niosące łagodne powietrze oceaniczne; dla Moskwy położenie w głębi kontynentu i wpływ mroźnych mas kontynentalnych (wyż azjatycki). Przyczyny są podane poprawnie, więc przyznaję pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Moskwa – wpływ mas kontynentalnych / wyż azjatycki"
+   ],
+   "odpowiedz": "Londyn leży nad Atlantykiem, ogrzewanym przez Prąd Północnoatlantycki.",
+   "pkt": 1,
+   "brakuje": [
+    "Moskwa leży w głębi kontynentu, z dala od oceanu",
+    "zimą Moskwę kształtuje mroźne powietrze kontynentalne (np. wyż azjatycki)",
+    "brak wyjaśnienia roli wiatrów zachodnich niosących łagodne powietrze oceaniczne do Londynu"
+   ],
+   "uzasadnienie": "Poprawnie wskazujesz, że Londyn leży blisko Atlantyku i że ciepły Prąd Północnoatlantycki go ogrzewa, co jest pierwszym elementem kryterium. Nie wyjaśniasz jednak, dlaczego Moskwa jest zimniejsza: nie podajesz, że leży w głębi kontynentu pod wpływem mroźnych mas kontynentalnych, więc drugi element brakuje.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Londyn – Prąd Północnoatlantycki, wiatry zachodnie"
+   ],
+   "odpowiedz": "Moskwa leży w głębi lądu i podlega wpływowi mroźnego wyżu azjatyckiego.",
+   "pkt": 1,
+   "brakuje": [
+    "Wyjaśnienia dla Londynu: bliskość Atlantyku / wpływ oceanu",
+    "Wskazania roli ciepłego Prądu Północnoatlantyckiego lub wiatrów zachodnich niosących łagodne powietrze"
+   ],
+   "uzasadnienie": "Poprawnie wyjaśniono część Moskwy: miasto leży w głębi lądu i pod wpływem mroźnego wyżu azjatyckiego, co daje surową zimę. Brakuje jednak drugiej części – wyjaśnienia, dlaczego Londyn ma łagodniejszą zimę (bliskość Atlantyku, ciepły Prąd Północnoatlantycki i wiatry zachodnie niosące łagodne powietrze oceaniczne).",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Wodę z zasilających Aral rzek Amu-darii i Syr-darii pobrano do nawadniania pól bawełny, a w suchym klimacie parowanie przewyższa dopływ, więc jezioro wysycha.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń wskazał pobór wody z Amu-darii i Syr-darii do nawadniania pól bawełny, co ograniczyło dopływ do jeziora, oraz że w suchym klimacie parowanie przewyższa dopływ, więc jezioro wysycha. Oba wymagane elementy są poprawne, więc przyznaje się 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#5",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "oba elementy: wpływ oceaniczny i kontynentalny"
+   ],
+   "odpowiedz": "Zimą Moskwa jest bliżej bieguna północnego.",
+   "pkt": 0,
+   "brakuje": [
+    "Wyjaśnienie, że Londyn leży blisko Atlantyku, a ciepły Prąd Północnoatlantycki i wiatry zachodnie niosą łagodne powietrze oceaniczne",
+    "Wyjaśnienie, że Moskwa leży w głębi kontynentu i pod wpływem mroźnych mas kontynentalnych (np. wyżu azjatyckiego)"
+   ],
+   "uzasadnienie": "Odpowiedź odwołuje się wyłącznie do położenia względem bieguna, czyli do szerokości geograficznej, co według kryteriów nie jest zaliczane. Nie wskazano wpływu Atlantyku ani Prądu Północnoatlantyckiego w przypadku Londynu, ani kontynentalności Moskwy.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "w suchym klimacie parowanie przewyższa dopływ"
+   ],
+   "odpowiedz": "Wodę z rzek zasilających Aral zużyto do nawadniania pól bawełny.",
+   "pkt": 1,
+   "brakuje": [
+    "Wskazanie, że w suchym klimacie parowanie z powierzchni jeziora przewyższa dopływ wody, co prowadzi do wysychania jeziora."
+   ],
+   "uzasadnienie": "Poprawnie wskazano pobór wody z rzek zasilających Aral do nawadniania pól bawełny, co jest pierwszym elementem kryteriów. Brakuje jednak wyjaśnienia, że w suchym klimacie parowanie przewyższa dopływ wody, więc jezioro wysycha – drugi element nie został podany, stąd 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wpływ Atlantyku i prądu",
+    "wpływ kontynentu na Moskwę"
+   ],
+   "odpowiedz": "Londyn leży bardziej na południe i ma więcej słońca.",
+   "pkt": 0,
+   "brakuje": [
+    "Wpływ Atlantyku i ciepłego Prądu Północnoatlantyckiego na Londyn",
+    "Wiatry zachodnie niosące łagodne powietrze oceaniczne",
+    "Położenie Moskwy w głębi kontynentu",
+    "Wpływ mroźnych mas powietrza kontynentalnego (wyż azjatycki) na Moskwę"
+   ],
+   "uzasadnienie": "Odpowiedź opiera się na szerokości geograficznej i nasłonecznieniu, a nie na wpływie Atlantyku, Prądu Północnoatlantyckiego, wiatrów zachodnich ani kontynentalności Moskwy. Element o odwołaniu wyłącznie do szerokości geograficznej nie jest zaliczany, a Londyn w ogóle nie leży bardziej na południe w sensie uzasadniającym różnicę (oba miasta mają podobną szerokość, jak wskazuje polecenie).",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "pobór wody z rzek do nawadniania"
+   ],
+   "odpowiedz": "W suchym klimacie parowanie jest większe niż dopływ wody.",
+   "pkt": 1,
+   "brakuje": [
+    "Pobór wody z rzek Amu-darii i Syr-darii do nawadniania pól bawełny, który ograniczył dopływ wody do Aralu."
+   ],
+   "uzasadnienie": "Poprawnie wskazujesz, że w suchym klimacie parowanie przewyższa dopływ wody, więc jezioro wysycha (element 2). Nie podajesz jednak, że woda z Amu-darii i Syr-darii była pobierana do nawadniania pól bawełny, co ograniczyło dopływ (element 1), więc przyznaję 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#5",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "nawadnianie pól",
+    "parowanie większe niż dopływ"
+   ],
+   "odpowiedz": "Działalność człowieka i zmiany klimatu.",
+   "pkt": 0,
+   "brakuje": [
+    "pobór wody z rzek Amu-darii i Syr-darii do nawadniania pól bawełny",
+    "wskazanie, że parowanie w suchym klimacie przewyższa dopływ wody, więc jezioro wysycha"
+   ],
+   "uzasadnienie": "Odpowiedź zawiera jedynie ogólniki „działalność człowieka” i „zmiany klimatu”, bez wskazania poboru wody z Amu-darii i Syr-darii do nawadniania oraz bez wyjaśnienia, że parowanie przewyższa dopływ. Zgodnie z kryteriami takie ogólniki nie są punktowane.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "nawadnianie z rzek Amu-darii i Syr-darii",
+    "parowanie większe niż dopływ"
+   ],
+   "odpowiedz": "Przyczyną było zanieczyszczenie przemysłowe i kwaśne deszcze.",
+   "pkt": 0,
+   "brakuje": [
+    "pobór wody z rzek Amu-darii i Syr-darii do nawadniania pól bawełny",
+    "wyjaśnienie, że parowanie przewyższa dopływ wody w suchym klimacie, więc jezioro wysycha"
+   ],
+   "uzasadnienie": "Podana przyczyna (zanieczyszczenie przemysłowe i kwaśne deszcze) jest niezgodna z kluczem. Nie wskazano poboru wody z Amu-darii i Syr-darii do nawadniania ani roli parowania w suchym klimacie, więc żaden z elementów nie został spełniony.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/27#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "NaOH(aq); anion (CH₃)₂CH–CH=CH–(CH₂)₄–COO⁻",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś odczynnik NaOH(aq), który prowadzi do zasadowej hydrolizy kapsaicyny z powstaniem fenolanu, oraz poprawny wzór drugiego produktu: anion karboksylanowy (CH₃)₂CH–CH=CH–(CH₂)₄–COO⁻ z właściwym szkieletem węglowym. Oba elementy kryteriów są spełnione, więc przyznaję pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-czerwiec/10.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "NaI – jodek sodu; chlor jest silniejszym utleniaczem niż jod.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wybrałeś poprawnie NaI i podałeś zgodną z wzorem nazwę jodek sodu (element 1). Uzupełniłeś zdanie poprawnie: chlor jest silniejszym utleniaczem niż jod (element 2), więc oba kryteria są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/27#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wzór drugiego produktu: anion kwasu karboksylowego"
+   ],
+   "odpowiedz": "NaOH(aq); amina (CH₃)₂CH–CH=CH–(CH₂)₄–CH₂NH₂",
+   "pkt": 1,
+   "brakuje": [
+    "Wzór drugiego produktu: anion karboksylanowy (CH₃)₂CH–CH=CH–(CH₂)₄–COO⁻ (lub sól sodowa), a nie amina"
+   ],
+   "uzasadnienie": "Odczynnik NaOH(aq) został wskazany poprawnie, więc przyznano 1 pkt za ten element. Drugi produkt podano błędnie: zamiast anionu karboksylanowego napisano aminę (CH₃)₂CH–CH=CH–(CH₂)₄–CH₂NH₂, co jest wzorem niedopuszczonym przez kryteria, dlatego brak punktu za wzór produktu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/27#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "odczynnik NaOH(aq)",
+    "wzór anionu kwasu karboksylowego"
+   ],
+   "odpowiedz": "H₂SO₄(aq); fenol",
+   "pkt": 0,
+   "brakuje": [
+    "Odczynnik zasadowy: NaOH(aq) zamiast H₂SO₄(aq).",
+    "Wzór drugiego produktu: anion (CH₃)₂CH–CH=CH–(CH₂)₄–COO⁻ zamiast „fenol”."
+   ],
+   "uzasadnienie": "Odczynnik H₂SO₄(aq) jest kwasowy, a w hydrolizie kwasowej nie powstaje fenolan, więc wybór jest błędny. Podany drugi produkt „fenol” to także błędna odpowiedź: fenol jest produktem kwasowej hydrolizy, a fenolan nie jest tu poprawnym wyborem, a wzór anionu karboksylanowego nie został podany.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-czerwiec/10.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "chlor jest silniejszym utleniaczem niż jod"
+   ],
+   "odpowiedz": "NaI – jodek sodu; chlor jest słabszym utleniaczem niż jod.",
+   "pkt": 1,
+   "brakuje": [
+    "Poprawne uzupełnienie luki: chlor jest silniejszym utleniaczem niż jod (w odpowiedzi wpisano „słabszym”)."
+   ],
+   "uzasadnienie": "Wybór NaI i nazwa jodek sodu są poprawne, więc spełniony jest element 1 (1 pkt). Zdanie uzupełniono błędnie: chlor jest słabszym utleniaczem, a według kryteriów to zalicza się jako błąd, więc element 2 nie jest spełniony (0 pkt).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-czerwiec/10.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "NaI – jodek sodu",
+    "chlor jest silniejszym utleniaczem niż jod"
+   ],
+   "odpowiedz": "NaF – fluorek sodu; chlor jest silniejszym utleniaczem niż fluor.",
+   "pkt": 0,
+   "brakuje": [
+    "Wybór soli NaI (jodku sodu) zamiast NaF",
+    "Uzupełnienie zdania: chlor jest silniejszym utleniaczem niż jod (a nie fluor)"
+   ],
+   "uzasadnienie": "Wybrano NaF zamiast NaI, a w zdaniu wpisano „fluor” zamiast „jod”. Żaden z dwóch elementów kryteriów nie jest spełniony, więc zgodnie z progiem punktacji przyznaję 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/12.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Wietrzenie fizyczne (wahania temperatury, zamarzanie wody w szczelinach) rozkruszyło skałę, a okruchy spadły grawitacyjnie i zgromadziły się u podnóża.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wskazał wietrzenie fizyczne z przyczyną (wahania temperatury, zamarzanie wody w szczelinach) oraz grawitacyjne przemieszczanie okruchów z nagromadzeniem u podnóża. Oba wymagane elementy są obecne i w poprawnej kolejności.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/12.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "przemieszczenie okruchów: spadanie (odpadanie) pod wpływem grawitacji"
+   ],
+   "odpowiedz": "Skała została rozkruszona przez wietrzenie fizyczne, a okruchy leżą u podnóża.",
+   "pkt": 1,
+   "brakuje": [
+    "przyczyna wietrzenia fizycznego: dobowe wahania temperatury lub zamarzanie wody w szczelinach",
+    "drugi proces: grawitacyjne odpadanie/osuwanie okruchów w dół stoku"
+   ],
+   "uzasadnienie": "Poprawnie wskazano wietrzenie fizyczne jako proces rozkruszający skałę, ale nie podano jego przyczyny (dobowe wahania temperatury lub zamarzanie wody). Brakuje też wskazania grawitacyjnego przemieszczania okruchów (odpadanie, osuwanie), a sam opis ich nagromadzenia u podnóża nie zalicza drugiego procesu.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-maj/4.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "X to hałdy, czyli zwałowiska skały płonnej wydobytej razem z węglem; Y to nasyp, po którym biegła bocznica kolejowa do wywozu węgla.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś, że X to hałdy zwałowiska skały płonnej wydobytej razem z węglem, a Y to nasyp z bocznicą kolejową służącą do wywozu węgla. Oba obiekty są poprawnie powiązane z kopalnią, więc odpowiedź jest pełna.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/12.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "okruchy spadły grawitacyjnie (odpadanie)"
+   ],
+   "odpowiedz": "Wietrzenie fizyczne rozkruszyło skałę, a okruchy naniosła rzeka.",
+   "pkt": 1,
+   "brakuje": [
+    "Przyczyna wietrzenia fizycznego: dobowe wahania temperatury lub zamarzanie wody w szczelinach",
+    "Grawitacyjne przemieszczanie okruchów (odpadanie, osuwanie, staczanie) i ich nagromadzenie u podnóża zamiast transportu rzecznego"
+   ],
+   "uzasadnienie": "Wskazano poprawnie wietrzenie fizyczne jako proces rozkruszający skałę, ale bez podania przyczyny (np. wahań temperatury czy zamarzania wody). Drugi proces jest błędny: okruchy przemieszczała rzeka, a nie grawitacja, więc element dotyczący przemieszczania i nagromadzenia u podnóża nie jest zaliczony.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/12.2#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wietrzenie fizyczne",
+    "odpadanie grawitacyjne okruchów"
+   ],
+   "odpowiedz": "Rumowisko utworzył lodowiec, który wypchnął skały.",
+   "pkt": 0,
+   "brakuje": [
+    "wietrzenie fizyczne skały z przyczyną (dobowe wahania temperatury lub zamarzanie wody w szczelinach)",
+    "grawitacyjne przemieszczanie (odpadanie/osuwanie) okruchów i ich nagromadzenie u podnóża"
+   ],
+   "uzasadnienie": "Uczeń wskazuje lodowiec jako czynnik powstania rumowiska, co nie jest procesem zgodnym z kluczem. Nie podaje wietrzenia fizycznego ani grawitacyjnego przemieszczania okruchów, więc brak obu wymaganych elementów.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-maj/4.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Y – nasyp bocznicy kolejowej do wywozu węgla"
+   ],
+   "odpowiedz": "X to hałdy skały płonnej, a Y to staw osiadania.",
+   "pkt": 0,
+   "brakuje": [
+    "Y jako nasyp, po którym biegła bocznica kolejowa służąca do wywozu węgla z kopalni"
+   ],
+   "uzasadnienie": "X zostało poprawnie wskazane jako hałdy skały płonnej, ale Y zostało błędnie określone jako staw osiadania, zamiast nasypu z bocznicą kolejową do wywozu węgla. Brak poprawnego wyjaśnienia drugiego obiektu, więc według kryteriów przyznaje się 1 pkt, a nie 0.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/15.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "A – 2, kenozoik; B – 3, kenozoik; C – 1, mezozoik.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wszystkie trzy odkrywki zostały przyporządkowane poprawnie: A do fotografii 2 i kenozoiku, B do fotografii 3 i kenozoiku, C do fotografii 1 i mezozoiku. Zgadza się to z kluczem i kryteriami, więc przyznaję pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-maj/4.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "X – hałdy",
+    "Y – nasyp bocznicy kolejowej"
+   ],
+   "odpowiedz": "X to wyrobiska odkrywkowe, a Y to zbiornik wodny.",
+   "pkt": 0,
+   "brakuje": [
+    "X: hałda (zwałowisko skały płonnej wydobytej razem z węglem)",
+    "Y: nasyp z bocznicą kolejową służącą do wywozu węgla"
+   ],
+   "uzasadnienie": "Uczeń błędnie identyfikuje X jako wyrobisko odkrywkowe (zamiast hałdy skały płonnej) oraz Y jako zbiornik wodny (zamiast nasypu z bocznicą kolejową). Brak poprawnego wyjaśnienia któregokolwiek obiektu, więc 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/15.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – 2, kenozoik",
+    "B – 3, kenozoik",
+    "C – 1, mezozoik"
+   ],
+   "odpowiedz": "A – 1, mezozoik; B – 2, mezozoik; C – 3, kenozoik.",
+   "pkt": 0,
+   "brakuje": [
+    "Odkrywka A: fotografia 2 i wiek kenozoik",
+    "Odkrywka B: fotografia 3 i wiek kenozoik",
+    "Odkrywka C: fotografia 1 i wiek mezozoik"
+   ],
+   "uzasadnienie": "Żadna z trzech odkrywek nie została przyporządkowana poprawnie: A otrzymało fotografię 1 i mezozoik (klucz: 2, kenozoik), B fotografię 2 i mezozoik (klucz: 3, kenozoik), C fotografię 3 i kenozoik (klucz: 1, mezozoik). Zgodnie z kryteriami 0 pkt, bo poprawna jest co najwyżej jedna odkrywka, a tu nie ma nawet jednej.",
+   "niepewne": false
+  }
+ ]
+}

@@ -1399,7 +1399,7 @@ function renderExercise() {
       <h2 class="ex-prompt">${esc(e.f.przod)}</h2>
       <div class="tf-claim">${esc(e.f.tyl)}</div>
       ${e.f.zrodlo ? `<p class="muted small">${esc(e.f.zrodlo)}</p>` : ''}`;
- else if (e.type === 'tf') {
+  } else if (e.type === 'tf') {
     body = `<p class="ex-kind">Prawda czy fałsz?</p>
       <h2 class="ex-prompt">${kindOf(e.f) === 'def' ? `Czy to znaczenie pojęcia „${esc(termOf(e.f))}”?` : esc(e.f.przod)}</h2>
       <div class="tf-claim"><span>Odpowiedź:</span> ${esc(e.shown)}</div>
@@ -2267,9 +2267,9 @@ function renderTask() {
 
     <section class="card task-body">
       ${pre(z.polecenie)}
-      <label class="answer-label" for="draft">Twoja odpowiedź <span class="muted">(${aiOn() ? 'AI oceni ją według klucza CKE' : 'opcjonalnie, nie jest zapisywana'})</span></label>
+      <label class="answer-label" for="draft">Twoja odpowiedź <span class="muted">(${aiDlaZadania(z) ? 'AI oceni ją według klucza CKE' : 'opcjonalnie, nie jest zapisywana'})</span></label>
       <textarea id="draft" rows="4" placeholder="Zapisz odpowiedź, zanim zajrzysz do klucza…">${esc(zs.drafts[k] || '')}</textarea>
-      ${aiOn() && z.odpowiedz ? `<button type="button" class="btn btn-ghost" id="ai-ocen">${ICONS.check}<span>Oceń moją odpowiedź (AI)</span></button>` : ''}
+      ${aiDlaZadania(z) ? `<button type="button" class="btn btn-ghost" id="ai-ocen">${ICONS.check}<span>Oceń moją odpowiedź (AI)</span></button>` : ''}
     </section>
     <div id="ai-area" aria-live="polite">${zs.ai?.[k] ? aiHtml(zs.ai[k]) : ''}</div>
 
@@ -2320,6 +2320,12 @@ function keyHtml(z, prev) {
 
 // ---------- ocena AI odpowiedzi otwartej ----------
 const aiOn = () => cloud.enabled() && CFG.AI?.ocena !== false;
+// Zadania zamknięte (A/B/C/D, prawda–fałsz, sama litera lub ciąg P/F w kluczu) sprawdza porównanie z kluczem — AI nie jest tu potrzebne.
+const KLUCZ_ZAMKNIETY = /^\s*(?:[A-F]|[1-9]\s*[–\-.:]\s*[A-FPF](?:\s*[,;]\s*[1-9]\s*[–\-.:]\s*[A-FPF])*|[PF](?:\s*[,;]\s*[PF])*|[1-9]\s*[A-F](?:\s*[,;]?\s*[1-9]\s*[A-F])*)\s*\.?\s*$/;
+const POLECENIE_OTWARTE = /uzasadnij|wyja[śs]nij|oblicz|podaj|wykaż|napisz|sformułuj|opisz/i;
+const zamkniete = (z) => z.typ === 'abcd' || z.typ === 'pf'
+  || (!z.typ && KLUCZ_ZAMKNIETY.test(String(z.odpowiedz || '')) && !POLECENIE_OTWARTE.test(String(z.polecenie || '')));
+const aiDlaZadania = (z) => aiOn() && !!z.odpowiedz && !zamkniete(z);
 const aiHtml = (r) => r.error
   ? `<section class="card ai-ocena err"><p>${esc(r.error)}</p></section>`
   : `<section class="card ai-ocena">
@@ -2339,7 +2345,7 @@ async function ocenAI(z, k, w) {
   let r;
   try {
     r = await dostep.ocen({
-      przedmiot: zs.s.id, zadanie: `${z.arkusz}/${z.nr}`, polecenie: z.polecenie,
+      przedmiot: zs.s.id, zadanie: `${z.arkusz}/${z.nr}`, typ: z.typ || '', polecenie: z.polecenie,
       material: w?.material || '', klucz: z.odpowiedz || '', zasady: z.zasady || '', punkty: z.punkty, odpowiedz: odp,
     });
   } catch (e) {
@@ -4023,15 +4029,50 @@ async function rpc(nazwa, body = {}) {
   return cloud.api(`/rest/v1/rpc/${nazwa}`, { method: 'POST', token, body });
 }
 
+const KURS_PLN = CFG.AI?.kursPln || 3.7; // przybliżony kurs USD→PLN do wyświetlania kosztów AI
+const plnAI = (usd) => `${(Number(usd || 0) * KURS_PLN).toFixed(2).replace('.', ',')} zł`;
+// Karta „Zużycie AI” w panelu właściciela: koszt z tokenów zapisanych przy ocenach (tylko wywołania aplikacji),
+// budżet miesięczny ustawiany tutaj. Konsola Anthropic pozostaje źródłem prawdy o saldzie.
+function aiZuzycieHtml(z) {
+  if (!z) return `<section class="card"><h2 class="card-title">Zużycie AI</h2><p class="muted">Brak danych — uruchom w Supabase migrację <code>011_ocena_ai_koszty.sql</code>.</p></section>`;
+  const budzet = Number(z.budzet_usd) || 0, wyd = Number(z.miesiac_usd) || 0;
+  const proc = budzet > 0 ? Math.min(999, Math.round((wyd / budzet) * 100)) : null;
+  const alarm = proc !== null && proc >= (z.ostrzez_proc || 70);
+  const maxD = Math.max(0.000001, ...(z.dni || []).map((d) => Number(d.usd)));
+  const sredniaOcena = z.oceny_miesiac ? wyd / z.oceny_miesiac : 0;
+  const prognoza = (() => { const d = new Date(); const dzien = d.getDate(), wMies = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(); return dzien ? wyd / dzien * wMies : 0; })();
+  return `<section class="card">
+    <h2 class="card-title">Zużycie AI</h2>
+    <div class="tiles panel-tiles">
+      <div class="tile"><span class="tile-label">W tym miesiącu</span><strong>${plnAI(z.miesiac_usd)}</strong><span class="tile-sub">${z.oceny_miesiac} ocen · prognoza ${plnAI(prognoza)}</span></div>
+      <div class="tile"><span class="tile-label">Dziś</span><strong>${plnAI(z.dzis_usd)}</strong><span class="tile-sub">${z.oceny_dzis} ocen · 7 dni: ${plnAI(z.tydzien_usd)}</span></div>
+      <div class="tile"><span class="tile-label">Eskalacje do Sonneta</span><strong>${z.eskalacje_miesiac}</strong><span class="tile-sub">${z.niepewne_miesiac} „niepewnych” w miesiącu</span></div>
+    </div>
+    ${proc !== null ? `<p class="${alarm ? 'acc-msg' : 'muted'}" role="status">Budżet miesięczny: ${plnAI(z.budzet_usd)} — wykorzystano ${proc}%, zostało ${plnAI(Math.max(0, budzet - wyd))}${alarm ? ' ⚠ blisko limitu' : ''}.</p>${progressBar(Math.min(1, wyd / budzet), 'Budżet AI')}`
+      : '<p class="muted">Nie ustawiono budżetu — wpisz go poniżej, a panel pokaże, ile zostało.</p>'}
+    <div class="panel-wykres" role="img" aria-label="Koszt AI dziennie, ostatnie 14 dni">${(z.dni || []).map((d) => `<span title="${d.dzien}: ${plnAI(d.usd)} (${d.n} ocen)" style="height:${Math.max(2, Math.round((Number(d.usd) / maxD) * 100))}%"></span>`).join('')}</div>
+    <ul class="panel-list">${(z.wg_modelu || []).map((m) => `<li><span>${esc(m.model)}</span><b>${m.n} · ${plnAI(m.usd)}</b></li>`).join('') || '<li><span>Brak ocen w tym miesiącu</span><b>—</b></li>'}
+      <li><span>Średnio na ocenę</span><b>${plnAI(sredniaOcena)}</b></li></ul>
+    ${(z.top || []).length ? `<h3 class="panel-sub">Najwięcej wydających (miesiąc)</h3><ul class="panel-list">${z.top.map((t) => `<li><span>${esc(t.email || '—')}</span><b>${t.n} · ${plnAI(t.usd)}</b></li>`).join('')}</ul>` : ''}
+    <form class="panel-form" id="p-budzet">
+      <input class="type-input" name="budzet" inputmode="decimal" placeholder="budżet miesięczny w zł" aria-label="Budżet miesięczny na AI w złotych" value="${budzet ? (budzet * KURS_PLN).toFixed(0) : ''}" required>
+      <input class="type-input" name="ostrzez" type="number" min="1" max="100" value="${z.ostrzez_proc || 70}" aria-label="Ostrzeż po przekroczeniu procent budżetu">
+      <button class="btn btn-ghost btn-sm">Zapisz budżet</button>
+    </form>
+    <p class="muted small">Koszt liczony z tokenów przy każdej ocenie w aplikacji (bez testów z kluczem testowym)${z.bez_kosztu_miesiac ? `; ${z.bez_kosztu_miesiac} starszych ocen bez kosztu` : ''}. Saldo konta i płatności: console.anthropic.com → Billing.</p>
+  </section>`;
+}
+
 async function viewPanel() {
   app.innerHTML = `${pageHead('Panel właściciela', '#/profil')}<p class="muted">Wczytywanie…</p>`;
   if (!(await sprawdzAdmina())) {
     app.innerHTML = `${pageHead('Panel właściciela', '#/profil')}<section class="card"><p>Ten panel jest dostępny tylko dla właściciela IndexLab.</p></section>`;
     return;
   }
-  let st, rej, zgl, kody, pokazWszystkie = false;
+  let st, rej, zgl, kody, aiZ = null, pokazWszystkie = false;
   try {
     [st, rej, zgl, kody] = await Promise.all([rpc('admin_statystyki'), rpc('admin_rejestracje'), rpc('admin_zgloszenia', { wszystkie: false }), rpc('admin_kody')]);
+    aiZ = await rpc('admin_ai_zuzycie').catch(() => null); // brak migracji 011 nie blokuje reszty panelu
   } catch (e) {
     app.innerHTML = `${pageHead('Panel właściciela', '#/profil')}<section class="card"><p>Nie udało się wczytać danych: ${esc(e.message)}</p><p class="muted small">Sprawdź, czy w Supabase uruchomiono migracje 004 i 005.</p></section>`;
     return;
@@ -4049,6 +4090,7 @@ async function viewPanel() {
         ${kafel('Płacący', (st.pelny_dostep || 0) + Object.values(prz).reduce((a, b) => a + b, 0), `${st.subskrypcje} subskrypcji · ${st.zakupy_30d} zakupów w 30 dni`)}
         ${kafel('Zgłoszenia', st.zgloszenia_nowe, 'do załatwienia')}
       </div>
+      ${aiZuzycieHtml(aiZ)}
       <section class="card">
         <h2 class="card-title">Dostępy według przedmiotu</h2>
         <ul class="panel-list">${['biologia', 'chemia', 'geografia', 'historia', 'wos'].map((id) => `<li><span>${esc(nazwaPrzedmiotu(id))}</span><b>${prz[id] || 0}</b></li>`).join('')}
@@ -4086,6 +4128,16 @@ async function viewPanel() {
         </form>
       </section>
       ${msg ? `<p class="acc-msg" role="status">${esc(msg)}</p>` : ''}`;
+    app.querySelector('#p-budzet')?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const pln = Number(String(e.target.budzet.value).replace(',', '.'));
+      if (!(pln >= 0)) { toast('Wpisz kwotę w złotych.'); return; }
+      try {
+        await rpc('admin_ai_budzet_ustaw', { p_budzet_usd: Math.round((pln / KURS_PLN) * 100) / 100, p_ostrzez_proc: Number(e.target.ostrzez.value) || 70 });
+        aiZ = await rpc('admin_ai_zuzycie');
+        render('Zapisano budżet AI.');
+      } catch (err) { toast(err.message); }
+    });
     app.querySelector('[data-act="wszystkie"]').addEventListener('click', async () => {
       pokazWszystkie = !pokazWszystkie;
       zgl = await rpc('admin_zgloszenia', { wszystkie: pokazWszystkie }).catch(() => zgl);

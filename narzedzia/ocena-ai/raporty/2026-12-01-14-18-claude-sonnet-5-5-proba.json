@@ -1,0 +1,2583 @@
+{
+ "data": "2026-12-01T14:18:53.816Z",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "czesc": "proba",
+ "tokeny": {
+  "wej": 275490,
+  "wyj": 29854
+ },
+ "koszt_usd": 0.84952,
+ "ogolem": {
+  "n": 112,
+  "bledy": 0,
+  "zgodnosc": 0.9821428571428571,
+  "powazne": 0.017857142857142856,
+  "zawyza": 0.017857142857142856,
+  "zaniza": 0
+ },
+ "przedmiot": {
+  "biologia": {
+   "n": 24,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia": {
+   "n": 24,
+   "bledy": 0,
+   "zgodnosc": 0.9583333333333334,
+   "powazne": 0.041666666666666664,
+   "zawyza": 0.041666666666666664,
+   "zaniza": 0
+  },
+  "geografia": {
+   "n": 24,
+   "bledy": 0,
+   "zgodnosc": 0.9583333333333334,
+   "powazne": 0.041666666666666664,
+   "zawyza": 0.041666666666666664,
+   "zaniza": 0
+  },
+  "historia": {
+   "n": 20,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos": {
+   "n": 20,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "typ": {
+  "argument": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "oblicz": {
+   "n": 23,
+   "bledy": 0,
+   "zgodnosc": 0.9130434782608695,
+   "powazne": 0.08695652173913043,
+   "zawyza": 0.08695652173913043,
+   "zaniza": 0
+  },
+  "podaj": {
+   "n": 30,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "porownaj": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "przyporzadkuj": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wyjasnij": {
+   "n": 35,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wykaz": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "punkty": {
+  "2": {
+   "n": 100,
+   "bledy": 0,
+   "zgodnosc": 0.98,
+   "powazne": 0.02,
+   "zawyza": 0.02,
+   "zaniza": 0
+  },
+  "3": {
+   "n": 12,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "formula": {
+  "inna": {
+   "n": 112,
+   "bledy": 0,
+   "zgodnosc": 0.9821428571428571,
+   "powazne": 0.017857142857142856,
+   "zawyza": 0.017857142857142856,
+   "zaniza": 0
+  }
+ },
+ "przedmiot_typ": {
+  "biologia/oblicz": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/podaj": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/przyporzadkuj": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/wyjasnij": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/oblicz": {
+   "n": 14,
+   "bledy": 0,
+   "zgodnosc": 0.9285714285714286,
+   "powazne": 0.07142857142857142,
+   "zawyza": 0.07142857142857142,
+   "zaniza": 0
+  },
+  "chemia/podaj": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/wyjasnij": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/oblicz": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 0.8,
+   "powazne": 0.2,
+   "zawyza": 0.2,
+   "zaniza": 0
+  },
+  "geografia/podaj": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/wyjasnij": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/wykaz": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/argument": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/podaj": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/przyporzadkuj": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/wyjasnij": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/podaj": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/porownaj": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/wyjasnij": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "przedmiot_pkt": {
+  "biologia/2pkt": {
+   "n": 20,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/2pkt": {
+   "n": 20,
+   "bledy": 0,
+   "zgodnosc": 0.95,
+   "powazne": 0.05,
+   "zawyza": 0.05,
+   "zaniza": 0
+  },
+  "chemia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/2pkt": {
+   "n": 20,
+   "bledy": 0,
+   "zgodnosc": 0.95,
+   "powazne": 0.05,
+   "zawyza": 0.05,
+   "zaniza": 0
+  },
+  "geografia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/2pkt": {
+   "n": 20,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/2pkt": {
+   "n": 20,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "niepewne": {
+  "tak": {
+   "n": 11,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "nie": {
+   "n": 101,
+   "bledy": 0,
+   "zgodnosc": 0.9801980198019802,
+   "powazne": 0.019801980198019802,
+   "zawyza": 0.019801980198019802,
+   "zaniza": 0
+  }
+ },
+ "wyniki": [
+  {
+   "id": "biologia/b-genetyka-37/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "AB i ab – po 40%; Ab i aB – po 10%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś poprawnie gamety rodzicielskie AB i ab po 40% oraz zrekombinowane Ab i aB po 10%, czyli oba wymagane elementy klucza.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-genetyka-37/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "zrekombinowane Ab i aB – po 10%"
+   ],
+   "odpowiedz": "Gamet rodzicielskich AB i ab jest po 40%, a zrekombinowanych Ab i aB po 25%.",
+   "pkt": 1,
+   "brakuje": [
+    "Poprawna częstość gamet zrekombinowanych Ab i aB: po 10% (a nie 25%)"
+   ],
+   "uzasadnienie": "Poprawnie podano gamety rodzicielskie AB i ab po 40% (1 pkt). Częstość gamet zrekombinowanych Ab i aB jest błędna (25% zamiast 10%), a suma częstości przekracza 100%.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-genetyka-37/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "zrekombinowane Ab i aB – po 10%"
+   ],
+   "odpowiedz": "Rodzicielskie AB i ab – po 40%, zrekombinowane Ab i aB – po 20%.",
+   "pkt": 1,
+   "brakuje": [
+    "Częstość gamet zrekombinowanych Ab i aB: po 10% (a nie 20%)"
+   ],
+   "uzasadnienie": "Gamety rodzicielskie AB i ab po 40% są podane poprawnie (1 pkt). Zrekombinowane Ab i aB mają po 10%, a nie po 20% – ten element jest błędny, więc drugiego punktu nie ma (suma 40+40+20+20 = 120%).",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-genetyka-37/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "rodzicielskie AB i ab – po 40%",
+    "zrekombinowane Ab i aB – po 10%"
+   ],
+   "odpowiedz": "AB, ab, Ab i aB – każdej po 25%.",
+   "pkt": 0,
+   "brakuje": [
+    "AB i ab po 40%",
+    "Ab i aB po 10%"
+   ],
+   "uzasadnienie": "Wymienione typy gamet są poprawne, ale częstości (po 25%) są błędne – ignorują sprzężenie. Klucz wymaga 40% dla AB i ab oraz 10% dla Ab i aB, więc żaden z dwóch elementów nie jest spełniony.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-ewolucja-ekologia-51/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Widelnice to stenobionty wymagające czystej, natlenionej wody; ich zanik i pojawienie się rurecznika, który toleruje zanieczyszczenia, świadczy o zanieczyszczeniu wody, np. ściekami z fermy.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera oba elementy klucza: widelnice jako stenobionty wymagające czystej, natlenionej wody oraz wniosek, że zanik widelnic i pojawienie się tolerancyjnego rurecznika świadczy o zanieczyszczeniu wody (np. ściekami z fermy).",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-genetyka-37/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "gamety zrekombinowane Ab i aB po 10%",
+    "częstość 40%"
+   ],
+   "odpowiedz": "AB i ab – po 50%.",
+   "pkt": 0,
+   "brakuje": [
+    "częstość gamet rodzicielskich AB i ab: po 40%, a nie 50%",
+    "gamety zrekombinowane Ab i aB",
+    "częstość gamet zrekombinowanych: po 10%"
+   ],
+   "uzasadnienie": "Podałeś tylko gamety rodzicielskie AB i ab z błędną częstością 50% (powinno być 40%) i pominąłeś gamety zrekombinowane Ab i aB (po 10%). Żaden z dwóch elementów klucza nie jest poprawny w całości.",
+   "niepewne": true
+  },
+  {
+   "id": "biologia/b-ewolucja-ekologia-51/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Zanik widelnic, które żyją tylko w czystej i natlenionej wodzie, i pojawienie się odpornych na zanieczyszczenia skąposzczetów wskazuje, że woda w potoku została zanieczyszczona.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz oba elementy klucza: widelnice wymagają czystej, natlenionej wody, a skąposzczety tolerują zanieczyszczenia, oraz wniosek, że woda w potoku została zanieczyszczona. Nie musisz wskazywać ścieków z fermy, bo klucz podaje je tylko jako przykład.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-ewolucja-ekologia-51/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "widelnice wymagają czystej, natlenionej wody; rurecznik toleruje zanieczyszczenia"
+   ],
+   "odpowiedz": "Zmiana składu organizmów świadczy o zanieczyszczeniu wody.",
+   "pkt": 1,
+   "brakuje": [
+    "Widelnice to stenobionty wymagające czystej, natlenionej wody, więc ich zanik wskazuje na pogorszenie jakości wody",
+    "Skąposzczety (rurecznik) tolerują zanieczyszczenia, więc ich liczne pojawienie się wskazuje na zanieczyszczenie"
+   ],
+   "uzasadnienie": "Wskazałeś poprawny wniosek o zanieczyszczeniu wody (jeden element), ale nie wyjaśniłeś, że widelnice wymagają czystej, natlenionej wody, a rurecznik toleruje zanieczyszczenia.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-ewolucja-ekologia-51/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wniosek: woda jest zanieczyszczona; rurecznik toleruje zanieczyszczenia"
+   ],
+   "odpowiedz": "Widelnice wymagają czystej, natlenionej wody, dlatego zniknęły.",
+   "pkt": 1,
+   "brakuje": [
+    "wniosek, że zmiana składu świadczy o zanieczyszczeniu wody (np. ściekami z fermy)",
+    "wskazanie, że skąposzczety (rurecznik) tolerują zanieczyszczenia/niskie natlenienie"
+   ],
+   "uzasadnienie": "Podałeś poprawnie, że widelnice wymagają czystej, natlenionej wody (element 1). Nie wyciągnąłeś jednak wniosku o zanieczyszczeniu wody ani nie wspomniałeś o rurecznikach tolerujących zanieczyszczenia, więc drugi element nie jest zrealizowany.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-fizjologia-58/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Gdy prawie wszyscy są odporni, wirus nie ma jak się szerzyć, bo brakuje podatnych osób, więc niemowlęta rzadko mają kontakt z zakażonym.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera oba elementy klucza: wysoki odsetek odpornych uniemożliwia szerzenie się wirusa (brak podatnych osób) oraz niemowlęta rzadko mają kontakt z zakażonym.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-ewolucja-ekologia-51/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "zanieczyszczenie wody jako przyczyna zmiany składu"
+   ],
+   "odpowiedz": "Rurecznik wyparł widelnice w konkurencji o pokarm.",
+   "pkt": 0,
+   "brakuje": [
+    "Widelnice jako stenobionty wymagające czystej, natlenionej wody",
+    "Rurecznik jako organizm tolerujący zanieczyszczenia",
+    "Wniosek, że zmiana składu świadczy o zanieczyszczeniu wody (np. ściekami z fermy)"
+   ],
+   "uzasadnienie": "Uczeń tłumaczy zmianę konkurencją o pokarm, a nie zanieczyszczeniem wody. Nie wskazał, że widelnice wymagają czystej, natlenionej wody, ani że rurecznik toleruje zanieczyszczenia. Brak obu elementów klucza.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-fizjologia-58/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Skoro niemal wszyscy dookoła są uodpornieni, wirus nie ma kogo zakażać, więc dziecko praktycznie nie spotyka chorego.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera oba elementy klucza: brak podatnych osób w otoczeniu, więc wirus się nie szerzy, oraz małą szansę kontaktu niemowlęcia z zakażonym.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-biochemia-06/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/przyporzadkuj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Lugol: 1 – dodatni, 2 – ujemny, 3 – ujemny. Trommer: 1 – ujemny, 2 – dodatni, 3 – dodatni.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wyniki prób Lugola (1 dodatni, 2 ujemny, 3 ujemny) oraz Trommera (1 ujemny, 2 dodatni, 3 dodatni) są zgodne z kluczem, więc oba elementy są poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-fizjologia-58/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "niemowlęta mają małą szansę kontaktu z zakażonym"
+   ],
+   "odpowiedz": "Gdy większość ludzi jest odporna, wirus nie ma jak się rozprzestrzeniać.",
+   "pkt": 1,
+   "brakuje": [
+    "odniesienie do niemowląt: mają małe ryzyko kontaktu z zakażonym, mimo że same nie są szczepione",
+    "wskazanie wysokiego odsetka (ok. 95%) – „większość” jest zbyt ogólna"
+   ],
+   "uzasadnienie": "Podajesz pierwszy element: odporność większości populacji blokuje szerzenie się wirusa. Nie odnosisz tego do niemowląt, więc brakuje drugiego elementu: małej szansy kontaktu niezaszczepionych niemowląt z zakażonym.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-fizjologia-58/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "brak podatnych osób – wirus nie może się szerzyć"
+   ],
+   "odpowiedz": "Niemowlęta rzadziej mają kontakt z zakażonymi.",
+   "pkt": 1,
+   "brakuje": [
+    "Wyjaśnienie, że gdy prawie wszyscy są zaszczepieni i odporni, wirus nie ma podatnych osób i nie może się szerzyć",
+    "Powiązanie niskiego ryzyka kontaktu z wysokim odsetkiem zaszczepionych"
+   ],
+   "uzasadnienie": "Uczeń podał drugi element klucza: niemowlęta rzadziej mają kontakt z zakażonymi. Nie wyjaśnił jednak, że przyczyną jest odporność prawie wszystkich w populacji, przez co wirus nie ma podatnych osób do zakażania i nie krąży.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-fizjologia-58/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "brak krążenia wirusa gdy prawie wszyscy są odporni"
+   ],
+   "odpowiedz": "Szczepionka przechodzi do niemowląt z mlekiem matki.",
+   "pkt": 0,
+   "brakuje": [
+    "wyjaśnienie, że przy ok. 95% zaszczepionych wirus nie ma podatnych osób i nie krąży w populacji",
+    "wniosek, że niemowlęta mają małą szansę kontaktu z zakażonym (odporność zbiorowa)"
+   ],
+   "uzasadnienie": "Odpowiedź jest merytorycznie błędna i nie dotyczy odporności zbiorowej: szczepionka nie przechodzi do niemowląt z mlekiem matki. Brakuje obu elementów klucza: braku podatnych osób umożliwiających krążenie wirusa oraz małej szansy kontaktu niemowląt z zakażonym.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-biochemia-06/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/przyporzadkuj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Lugol zabarwia tylko skrobię, więc jest dodatni w 1, a ujemny w 2 i 3 (skrobia rozłożona). Trommer wypada dodatnio tam, gdzie są cukry redukujące, czyli w 2 i 3, a w 1 ujemnie.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Oba elementy klucza są zgodne: Lugol 1 dodatni, 2 i 3 ujemne; Trommer 1 ujemny, 2 i 3 dodatnie. Uczeń podał też poprawne uzasadnienie.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-biochemia-06/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/przyporzadkuj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Trommer: 1 – ujemny, 3 – dodatni"
+   ],
+   "odpowiedz": "Lugol: 1 – dodatni, 2 – ujemny, 3 – ujemny. Trommer: 1 – dodatni, 2 – dodatni, 3 – ujemny.",
+   "pkt": 1,
+   "brakuje": [
+    "Trommer, probówka 1: wynik ujemny, bo skrobia nie jest cukrem redukującym",
+    "Trommer, probówka 3: wynik dodatni, bo amylaza ze śliny rozłożyła skrobię do cukrów redukujących"
+   ],
+   "uzasadnienie": "Wyniki próby Lugola są zgodne z kluczem (1 – dodatni, 2 – ujemny, 3 – ujemny), więc ten element jest poprawny. W próbie Trommera poprawny jest tylko wynik dla probówki 2, a dla probówek 1 i 3 wyniki są błędne, więc drugi element nie jest zaliczony.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-biochemia-06/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/przyporzadkuj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Lugol: 1 – dodatni, 2 i 3 – ujemny"
+   ],
+   "odpowiedz": "Lugol: 1 – ujemny, 2 – dodatni, 3 – dodatni. Trommer: 1 – ujemny, 2 – dodatni, 3 – dodatni.",
+   "pkt": 1,
+   "brakuje": [
+    "Lugol: probówka 1 powinna być dodatnia (skrobia daje granatowe zabarwienie), a nie ujemna",
+    "Lugol: probówka 2 powinna być ujemna (glukoza nie reaguje z jodem), a nie dodatnia",
+    "Lugol: probówka 3 powinna być ujemna lub słabsza (skrobia rozłożona przez amylazę), a nie dodatnia"
+   ],
+   "uzasadnienie": "Wyniki próby Trommera są w pełni poprawne (1 – ujemny, 2 – dodatni, 3 – dodatni), więc jeden z dwóch elementów jest spełniony. Wyniki próby Lugola są błędne: dla probówki 1 (skrobia) powinien być wynik dodatni, a dla 2 (glukoza) ujemny, a uczeń je zamienił. Dla probówki 3 wynik dodatni nie zgadza się z kluczem (ujemny lub słabszy).",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "Samica bbMm, samiec Bbmm. Gamety samicy: bM, bm; samca: Bm, bm. Potomstwo: BbMm, Bbmm, bbMm, bbmm; czekoladowe marmurkowe (bbMm) – 25%.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź jest zgodna z kluczem: poprawne genotypy rodziców (bbMm, Bbmm), poprawne gamety i potomstwo z krzyżówki oraz prawidłowe prawdopodobieństwo 25% dla bbMm.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/b-biochemia-06/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/przyporzadkuj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "oba wyniki prób"
+   ],
+   "odpowiedz": "Lugol: 1 – ujemny, 2 – dodatni, 3 – dodatni. Trommer: 1 – dodatni, 2 – ujemny, 3 – ujemny.",
+   "pkt": 0,
+   "brakuje": [
+    "Lugol: probówka 1 powinna być dodatnia (skrobia), 2 ujemna, 3 ujemna lub słabsza (skrobia rozłożona przez amylazę)",
+    "Trommer: probówka 1 powinna być ujemna (skrobia nie jest cukrem redukującym), 2 dodatnia (glukoza), 3 dodatnia (powstają cukry redukujące)"
+   ],
+   "uzasadnienie": "Oba elementy klucza (wyniki próby Lugola i próby Trommera) są błędne: odpowiedzi ucznia są dokładnie odwrócone względem klucza, więc nie spełniono żadnego z dwóch wymaganych elementów.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "c(NO) = 0,056 → v = 1,10; c = 0,034 → v ≈ 0,40; v = k·[NO]²·[O₂]; k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź jest zgodna z kluczem: wartości w tabeli (v = 1,10 i v ≈ 0,40), równanie kinetyczne v = k·[NO]²·[O₂] oraz k ≈ 7·10³ z poprawną jednostką dm⁶·mol⁻²·s⁻¹.",
+   "niepewne": true
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "prawdopodobieństwo czekoladowego marmurkowego szczenięcia – 25%"
+   ],
+   "odpowiedz": "Samica bbMm, samiec Bbmm; potomstwo: BbMm, Bbmm, bbMm, bbmm.",
+   "pkt": 2,
+   "brakuje": [
+    "prawdopodobieństwo (25%) urodzenia czekoladowego marmurkowego szczenięcia bbMm",
+    "wskazanie, który genotyp potomstwa odpowiada fenotypowi czekoladowemu marmurkowemu",
+    "gamety rodziców lub szachownica Punnetta"
+   ],
+   "uzasadnienie": "Genotypy rodziców są poprawne (bbMm, Bbmm) i podałeś poprawne genotypy potomstwa, co stanowi krzyżówkę. Brakuje jednak prawdopodobieństwa czekoladowego marmurkowego szczenięcia (25%).",
+   "niepewne": true
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "genotypy rodziców",
+    "krzyżówka"
+   ],
+   "odpowiedz": "Prawdopodobieństwo wynosi 25%.",
+   "pkt": 1,
+   "brakuje": [
+    "genotypy rodziców: samica bbMm, samiec Bbmm",
+    "krzyżówka: gamety bM, bm oraz Bm, bm i genotypy potomstwa BbMm, Bbmm, bbMm, bbmm"
+   ],
+   "uzasadnienie": "Podałeś poprawny wynik końcowy (25%), co daje 1 pkt. Nie podałeś genotypów rodziców ani krzyżówki (gamet i potomstwa), więc dwa pozostałe elementy nie są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "genotypy: samica bbMm, samiec Bbmm",
+    "25%"
+   ],
+   "odpowiedz": "Samica BbMm, samiec Bbmm; prawdopodobieństwo 50%.",
+   "pkt": 0,
+   "brakuje": [
+    "poprawny genotyp samicy: bbMm",
+    "gamety rodziców",
+    "krzyżówka (szachownica Punnetta) z czterema genotypami potomstwa",
+    "poprawne prawdopodobieństwo 25%"
+   ],
+   "uzasadnienie": "Genotyp samicy jest błędny (BbMm zamiast bbMm), genotyp samca poprawny (Bbmm), ale brak krzyżówki, a wynik 50% jest błędny (powinno być 25%). Poprawny jest jedynie genotyp samca, co daje jeden element, ale genotypy jako element są niepełne, więc nie przyznaję punktów za genotypy.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "jednostka k: dm⁶·mol⁻²·s⁻¹"
+   ],
+   "odpowiedz": "v = 1,10 i ≈ 0,40; v = k·[NO]²·[O₂]; k ≈ 7·10³.",
+   "pkt": 2,
+   "brakuje": [
+    "jednostka stałej szybkości k: dm⁶·mol⁻²·s⁻¹",
+    "brak pokazanej metody obliczenia k (podstawienie do równania)"
+   ],
+   "uzasadnienie": "Tabela uzupełniona poprawnie (v = 1,10 i ≈ 0,40) oraz poprawne równanie kinetyczne z wykładnikami. Wartość k jest dobra, ale brakuje jednostki dm⁶·mol⁻²·s⁻¹, którą zadanie wprost wymaga, więc nie ma pełnej punktacji.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "równanie kinetyczne z wykładnikami",
+    "k z jednostką"
+   ],
+   "odpowiedz": "v = 1,10 i ≈ 0,40.",
+   "pkt": 1,
+   "brakuje": [
+    "równanie kinetyczne v = k·[NO]²·[O₂] z wykładnikami",
+    "obliczenie stałej k ≈ 7·10³",
+    "jednostka k: dm⁶·mol⁻²·s⁻¹"
+   ],
+   "uzasadnienie": "Uczeń poprawnie uzupełnił tabelę (v = 1,10 i ≈ 0,40), co jest elementem klucza. Nie podał równania kinetycznego ani wykładników rzędów reakcji, nie obliczył k ani nie podał jego jednostki.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wykładnik przy [NO] równy 2",
+    "k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹"
+   ],
+   "odpowiedz": "v = k·[NO]·[O₂]; k ≈ 2·10² dm³·mol⁻¹·s⁻¹.",
+   "pkt": 0,
+   "brakuje": [
+    "uzupełnienie tabeli: c(NO)=0,056 → v=1,10; c=0,034 → v≈0,40",
+    "poprawne wykładniki: v = k·[NO]²·[O₂]",
+    "poprawna wartość k ≈ 7·10³",
+    "poprawna jednostka k: dm⁶·mol⁻²·s⁻¹"
+   ],
+   "uzasadnienie": "Uczeń nie uzupełnił tabeli, podał błędne równanie kinetyczne (rząd 1 względem NO zamiast 2) oraz błędne k i jego jednostkę (dm³·mol⁻¹·s⁻¹ zamiast dm⁶·mol⁻²·s⁻¹).",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "Atuty: wyżyna z głębokimi dolinami, które pozwalają zgromadzić dużo wody, oraz obfite opady monsunowe zasilające rzeki. Szybkie napełnianie zbiornika zmniejszyło przepływ Nilu, więc Egipt miał mniej wody do nawadniania i dla zapory Asuańskiej.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś oba atuty przyrodnicze (wyżyna z głębokimi dolinami, obfite opady monsunowe zasilające rzeki) wraz z wyjaśnieniem. Wykazałeś też szkodliwość dla Egiptu: mniejszy przepływ Nilu oznacza mniej wody do nawadniania i dla Asuanu. Wszystkie trzy elementy klucza są obecne.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "wykazanie szkody dla Egiptu (mniejszy przepływ Nilu)"
+   ],
+   "odpowiedz": "Atuty: wyżyna z głębokimi dolinami i obfite opady monsunowe.",
+   "pkt": 2,
+   "brakuje": [
+    "wykazanie szkodliwości dla Egiptu: szybkie napełnianie zmniejsza przepływ Nilu",
+    "brak wody do nawadniania i dla zapory/elektrowni w Asuanie"
+   ],
+   "uzasadnienie": "Podałeś poprawnie dwa atuty przyrodnicze (wyżyna z głębokimi dolinami, obfite opady monsunowe), ale nie wyjaśniłeś, dlaczego szybkie napełnianie zbiornika szkodziło Egiptowi.",
+   "niepewne": true
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "dwa przyrodnicze atuty Etiopii"
+   ],
+   "odpowiedz": "Szybkie napełnianie zbiornika zmniejszyło przepływ Nilu, więc Egipt miał mniej wody do nawadniania.",
+   "pkt": 1,
+   "brakuje": [
+    "Atut przyrodniczy Etiopii: wyżyna z głębokimi dolinami",
+    "Atut przyrodniczy Etiopii: źródła rzek i duże opady monsunowe"
+   ],
+   "uzasadnienie": "Uczeń poprawnie wykazał szkodę dla Egiptu: mniejszy przepływ Nilu i mniej wody do nawadniania (1 element). Nie podał żadnego z dwóch przyrodniczych atutów Etiopii (wyżyna z głębokimi dolinami, źródła rzek i duże opady monsunowe).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "n(C₂H₂) = 22,4/22,4 = 1 mol; z równania CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ n(CaC₂) = 1 mol, m = 64 g; 64/80 · 100% = 80%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie obliczono n(C₂H₂) = 1 mol, z równania reakcji n(CaC₂) = 1 mol i m = 64 g, a następnie zawartość 64/80·100% = 80%, zgodnie z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Z równania: 1 mol C₂H₂ powstaje z 1 mola CaC₂ = 64 g, więc czystość karbidu to 64/80 = 80%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń prawidłowo ustalił, że 22,4 dm³ etynu to 1 mol, więc przereagował 1 mol CaC₂ (64 g), i obliczył 64/80 = 80%. Metoda i wynik są zgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "atuty: wyżyna z dolinami, opady monsunowe",
+    "mniejszy przepływ Nilu"
+   ],
+   "odpowiedz": "Atuty: gorący klimat i pustynia. Egipt tracił, bo zbiornik zalał jego ziemie.",
+   "pkt": 0,
+   "brakuje": [
+    "atut: wyżyna z głębokimi dolinami (rzeźba terenu)",
+    "atut: źródła rzek / duże opady monsunowe w Etiopii",
+    "wyjaśnienie: szybkie napełnianie zmniejsza przepływ Nilu do Egiptu",
+    "skutek: brak wody do nawadniania i dla zapory Asuan"
+   ],
+   "uzasadnienie": "Atuty (gorący klimat, pustynia) są błędne – sprzeczne z kluczem (wyżyna z głębokimi dolinami, źródła rzek i obfite opady monsunowe). Wyjaśnienie dla Egiptu jest błędne: zbiornik leży w Etiopii, a szkoda Egiptu wynikała ze zmniejszenia przepływu Nilu, nie z zalania jego ziem.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wynik 80%"
+   ],
+   "odpowiedz": "n(C₂H₂) = 1 mol, więc n(CaC₂) = 1 mol i m = 64 g. 64/80 = 0,8, czyli 8%.",
+   "pkt": 1,
+   "brakuje": [
+    "poprawny wynik końcowy: 80% (zapisano 8%)"
+   ],
+   "uzasadnienie": "Metoda jest poprawna: n(C₂H₂)=1 mol, n(CaC₂)=1 mol, m=64 g oraz stosunek 64/80=0,8. Wynik końcowy jest jednak błędny, bo 0,8 to 80%, a nie 8%. Przyznaję 1 pkt za poprawną metodę, bez punktu za wynik.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda); sam wynik bez metody nie daje punktu"
+   ],
+   "odpowiedz": "80%",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wynik 80% zgadza się z kluczem: 22,4 dm³ etynu to 1 mol, czyli 64 g CaC₂, a 64/80·100% = 80%. Klucz podaje tylko wynik końcowy i nie wymaga osobno metody.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Z równania bufora pH = pKa + log([A⁻]/[HA]) mam pKa = 5 − log 2 ≈ 4,7, a Ka = 10^(−4,7) ≈ 2·10⁻⁵.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Użyłeś poprawnie równania Hendersona–Hasselbalcha: pKa = 5 − log2 ≈ 4,7, a Ka = 10^(−4,7) ≈ 2·10⁻⁵. Oba elementy klucza są obecne i zgodne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Ka = 2·10⁻⁵"
+   ],
+   "odpowiedz": "pKa = 4,7.",
+   "pkt": 1,
+   "brakuje": [
+    "Ka = 2·10⁻⁵"
+   ],
+   "uzasadnienie": "Podałeś poprawne pKa = 4,7 (1 pkt), ale nie obliczyłeś Ka = 2·10⁻⁵, więc drugi element klucza jest nieobecny.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "n(C₂H₂) = 1 mol → m(CaC₂) = 64 g",
+    "80%"
+   ],
+   "odpowiedz": "m(CaC₂) = 22,4 g, więc 22,4/80 · 100% = 28%.",
+   "pkt": 0,
+   "brakuje": [
+    "obliczenie liczby moli etynu (22,4 dm³ : 22,4 dm³/mol = 1 mol)",
+    "masa CaC₂ 64 g (1 mol · 64 g/mol) zamiast 22,4 g",
+    "poprawny wynik końcowy 80%"
+   ],
+   "uzasadnienie": "Reakcja CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂ daje 1 mol etynu z 1 mola CaC₂, czyli 64 g CaC₂, a nie 22,4 g. Uczeń pomylił objętość molową z masą, więc masa CaC₂ i wynik 28% są błędne. Poprawny wynik to 64/80·100% = 80%, a żaden z dwóch elementów nie został spełniony.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "pKa = 5,0 − log(0,2/0,1) = 4,7; Ka = 10^(−4,7) ≈ 2·10⁻⁵.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wzór Hendersona–Hasselbalcha zastosowany poprawnie: pKa = pH − log([A⁻]/[HA]) = 5,0 − 0,3 = 4,7, a Ka = 10^(−4,7) ≈ 2·10⁻⁵. Oba elementy klucza są obecne i poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "pKa = 4,7",
+    "Ka = 2·10⁻⁵"
+   ],
+   "odpowiedz": "pKa = 5,3; Ka = 5·10⁻⁶.",
+   "pkt": 0,
+   "brakuje": [
+    "poprawna wartość pKa = 4,7",
+    "poprawna wartość Ka = 2·10⁻⁵"
+   ],
+   "uzasadnienie": "Bufor: pH = pKa + log([A⁻]/[HA]) = pKa + log2, czyli pKa = 5,0 − 0,3 = 4,7. Uczeń podał pKa = 5,3 (znak poprawki odwrócony), więc pKa i Ka (5·10⁻⁶ zamiast 2·10⁻⁵) są błędne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "I – kwasowy, bo jony NH₄⁺ ulegają hydrolizie; II – zasadowy, bo jony CH₃COO⁻ ulegają hydrolizie; III – obojętny.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Odczyny wszystkich trzech roztworów są poprawne (I kwasowy, II zasadowy, III obojętny), a uzasadnienia dla I i II poprawnie wskazują hydrolizę jonów NH₄⁺ i CH₃COO⁻, zgodnie z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Roztwór I jest kwasowy, bo jony NH₄⁺ oddają proton wodzie; II jest zasadowy, bo jony CH₃COO⁻ przyłączają proton; III jest obojętny (sól mocnej zasady i mocnego kwasu).",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wszystkie trzy odczyny są poprawne (I kwasowy, II zasadowy, III obojętny), a uzasadnienia dla I i II zgodne z kluczem: hydroliza NH₄⁺ (oddawanie protonu wodzie) i hydroliza CH₃COO⁻ (przyłączanie protonu).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uwzględnienie stosunku stężeń soli i kwasu: pKa = 4,7"
+   ],
+   "odpowiedz": "pKa = 5, Ka = 10⁻⁵.",
+   "pkt": 0,
+   "brakuje": [
+    "pKa = 4,7 (pKa = pH − log([A⁻]/[HA]) = 5,0 − log2)",
+    "Ka = 2·10⁻⁵"
+   ],
+   "uzasadnienie": "Poprawne wartości to pKa = 4,7 i Ka = 2·10⁻⁵. Podałeś pKa = 5 i Ka = 10⁻⁵, czyli oba wyniki są błędne. Prawdopodobnie przyjąłeś pKa = pH i pominąłeś stosunek stężeń soli i kwasu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "uzasadnienie dla I i II (hydroliza NH₄⁺ i CH₃COO⁻)"
+   ],
+   "odpowiedz": "I – kwasowy, II – zasadowy, III – obojętny.",
+   "pkt": 1,
+   "brakuje": [
+    "uzasadnienie odczynu roztworu I (hydroliza kationu NH₄⁺)",
+    "uzasadnienie odczynu roztworu II (hydroliza anionu CH₃COO⁻)"
+   ],
+   "uzasadnienie": "Odczyny wszystkich trzech roztworów są poprawne (I kwasowy, II zasadowy, III obojętny), ale brak uzasadnienia dla I i II (hydroliza NH₄⁺ i CH₃COO⁻), którego wymaga polecenie. Za jeden z dwóch elementów przyznano 1 pkt.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "I – kwasowy",
+    "II – zasadowy",
+    "uzasadnienie hydrolizą"
+   ],
+   "odpowiedz": "I, II i III – obojętne, bo zmieszano równomolowe ilości.",
+   "pkt": 0,
+   "brakuje": [
+    "Odczyn roztworu I: kwasowy",
+    "Uzasadnienie dla I: hydroliza kationu NH₄⁺",
+    "Odczyn roztworu II: zasadowy",
+    "Uzasadnienie dla II: hydroliza anionu CH₃COO⁻"
+   ],
+   "uzasadnienie": "Uczeń uznał wszystkie roztwory za obojętne. Poprawny jest tylko odczyn III, ale zasady oceniania wymagają odczynu I i II wraz z uzasadnieniem hydrolizą. Brak tych elementów, więc 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-42/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "odczyn każdego roztworu",
+    "uzasadnienie dla I i II"
+   ],
+   "odpowiedz": "Sole hydrolizują, więc odczyn zależy od jonów w roztworze.",
+   "pkt": 0,
+   "brakuje": [
+    "odczyn roztworu I – kwasowy",
+    "odczyn roztworu II – zasadowy",
+    "odczyn roztworu III – obojętny",
+    "uzasadnienie dla I – hydroliza kationu NH₄⁺",
+    "uzasadnienie dla II – hydroliza anionu CH₃COO⁻"
+   ],
+   "uzasadnienie": "Nie podałeś odczynu żadnego z roztworów (I, II, III), a uzasadnienie to tylko ogólnik o hydrolizie soli, bez wskazania jonu NH₄⁺ ani CH₃COO⁻. Żaden element klucza nie jest spełniony.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Woda tworzy wiązania wodorowe, bo tlen jest silnie elektroujemny, dlatego wrze w wyższej temperaturze. Od H₂S do H₂Te rośnie masa i rozmiar cząsteczek, więc silniejsze są oddziaływania van der Waalsa.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Oba elementy klucza są obecne i poprawne: woda tworzy wiązania wodorowe dzięki silnie elektroujemnemu tlenowi, a od H₂S do H₂Te rosną masa i rozmiar cząsteczek, więc oddziaływania van der Waalsa są silniejsze.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Anomalię wody powodują wiązania wodorowe między jej cząsteczkami. W szeregu H₂S–H₂Te temperatura wrzenia rośnie, bo większe cząsteczki mają silniejsze oddziaływania van der Waalsa.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń podał oba wymagane elementy: wiązania wodorowe między cząsteczkami wody jako przyczynę anomalii oraz wzrost oddziaływań van der Waalsa wraz ze wzrostem rozmiaru cząsteczek w szeregu H₂S–H₂Te. Brak wzmianki o elektroujemności tlenu i o masie nie jest błędem, bo sens jest zgodny z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "trend H₂S → H₂Te: rosnąca masa i oddziaływania van der Waalsa"
+   ],
+   "odpowiedz": "Woda ma wysoką temperaturę wrzenia, bo tworzy wiązania wodorowe.",
+   "pkt": 1,
+   "brakuje": [
+    "wyjaśnienie wzrostu temperatury wrzenia od H₂S do H₂Te",
+    "wzrost masy i rozmiaru cząsteczek",
+    "silniejsze oddziaływania van der Waalsa"
+   ],
+   "uzasadnienie": "Poprawnie wyjaśniłeś anomalię wody wiązaniami wodorowymi (1 pkt). Nie wyjaśniłeś trendu H₂S → H₂Te, czyli wzrostu masy i rozmiaru cząsteczek oraz oddziaływań van der Waalsa.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "anomalia wody: wiązania wodorowe"
+   ],
+   "odpowiedz": "Od H₂S do H₂Te rośnie masa cząsteczek, więc rosną oddziaływania van der Waalsa i temperatura wrzenia.",
+   "pkt": 1,
+   "brakuje": [
+    "wyjaśnienie anomalii wody: tworzenie wiązań wodorowych między cząsteczkami H₂O",
+    "wskazanie silnej elektroujemności tlenu jako przyczyny wiązań wodorowych"
+   ],
+   "uzasadnienie": "Poprawnie wyjaśniłeś trend H₂S → H₂Te: rośnie masa cząsteczek, więc rosną oddziaływania van der Waalsa i temperatura wrzenia (1 pkt). Nie wyjaśniłeś anomalii wody, bo nie wspomniałeś o wiązaniach wodorowych ani o dużej elektroujemności tlenu.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "26,5 mln km³ / 361 mln km² ≈ 0,0734 km ≈ 73 m.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Metoda jest poprawna (objętość lodu podzielona przez powierzchnię oceanów), a wynik 73 m jest zgodny z kluczem i zaokrąglony do 1 m.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-wiazania-02/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wiązania wodorowe",
+    "rosnące oddziaływania van der Waalsa"
+   ],
+   "odpowiedz": "Woda wrze wyżej, bo jest cieczą, a pozostałe są gazami, i ma najmniejszą masę cząsteczkową.",
+   "pkt": 0,
+   "brakuje": [
+    "wiązania wodorowe między cząsteczkami wody (silnie elektroujemny tlen)",
+    "wzrost masy i rozmiaru cząsteczek od H₂S do H₂Te",
+    "silniejsze oddziaływania van der Waalsa w szeregu H₂S → H₂Te, a więc wzrost temperatury wrzenia"
+   ],
+   "uzasadnienie": "Nie wskazałeś wiązań wodorowych jako przyczyny anomalii wody, a podane argumenty (stan skupienia, najmniejsza masa) nie wyjaśniają zjawiska. Nie opisałeś też trendu H₂S → H₂Te (wzrost masy i oddziaływań van der Waalsa).",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Objętość dzielę przez powierzchnię: 26,5 : 361 = 0,0734 km, czyli ok. 73 m.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Zastosowałeś poprawną metodę (objętość lodu podzielona przez powierzchnię oceanów), a wynik 0,0734 km przeliczyłeś na ok. 73 m, co zgadza się z kluczem i zaokrągleniem do 1 m.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda); sam wynik bez metody nie daje punktu"
+   ],
+   "odpowiedz": "Ok. 73 m.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wynik 73 m jest zgodny z kluczem (26,5 mln km³ / 361 mln km² ≈ 0,0734 km ≈ 73 m) i jest zaokrąglony do 1 m. Odpowiedź jest pełna, więc przyznano 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wynik w metrach: ok. 73 m"
+   ],
+   "odpowiedz": "26,5/361 = 0,0734, czyli ok. 73 cm.",
+   "pkt": 1,
+   "brakuje": [
+    "przeliczenie 0,0734 km na metry (ok. 73 m)",
+    "poprawna jednostka wyniku (m, a nie cm)"
+   ],
+   "uzasadnienie": "Metoda i wynik liczbowy są poprawne (26,5/361 = 0,0734 km), ale uczeń podał błędną jednostkę (cm zamiast m) i nie przeliczył 0,0734 km na ok. 73 m. Przyznaję 1 pkt za poprawną metodę/obliczenie, brak punktu za wynik końcowy.",
+   "niepewne": true
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Zalesianie słabych gruntów porolnych i programy zwiększania lesistości.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz dwie przyczyny zgodne z kluczem: zalesianie słabych gruntów porolnych oraz programy zwiększania lesistości. Obie są poprawne i merytorycznie różne, więc odpowiedź jest pełna.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "objętość podzielona przez powierzchnię",
+    "ok. 73 m"
+   ],
+   "odpowiedz": "361/26,5 ≈ 13,6 m.",
+   "pkt": 0,
+   "brakuje": [
+    "poprawne wyrażenie: wysokość = objętość lodu / powierzchnia oceanów (26,5/361)",
+    "przeliczenie km na m (≈0,0734 km = ok. 73 m)",
+    "poprawny wynik ok. 73 m"
+   ],
+   "uzasadnienie": "Uczeń odwrócił działanie: podzielił powierzchnię oceanów przez objętość lodu (361/26,5) zamiast objętości przez powierzchnię (26,5/361 ≈ 0,0734 km ≈ 73 m). Metoda jest błędna, więc wynik 13,6 m jest niepoprawny, a jednostka i zaokrąglenie nie ratują odpowiedzi.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Spadek powierzchni upraw rolnych oraz prowadzone programy zalesiania.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś dwie przyczyny zgodne z kluczem: spadek powierzchni upraw rolnych oraz programy zalesiania (zwiększania lesistości). Obie są poprawne i różne, więc przysługuje pełna punktacja.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "druga przyczyna: programy zwiększania lesistości, ochrona lasów"
+   ],
+   "odpowiedz": "Zalesianie gruntów porolnych oraz wycinka lasów pod osiedla.",
+   "pkt": 1,
+   "brakuje": [
+    "Drugi poprawny element, np. programy zwiększania lesistości, ochrona lasów albo spadek powierzchni upraw",
+    "Wycinka lasów pod osiedla jest błędna, bo zmniejsza lesistość"
+   ],
+   "uzasadnienie": "Zalesianie gruntów porolnych jest zgodne z kluczem i zasługuje na 1 pkt. Wycinka lasów pod osiedla prowadzi do spadku lesistości, więc nie jest przyczyną jej wzrostu i nie spełnia kryterium.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#5",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "zalesianie gruntów porolnych",
+    "programy zwiększania lesistości"
+   ],
+   "odpowiedz": "Rozwój przemysłu i urbanizacja.",
+   "pkt": 0,
+   "brakuje": [
+    "zalesianie słabych gruntów porolnych",
+    "programy zwiększania lesistości lub ochrona lasów",
+    "spadek powierzchni upraw"
+   ],
+   "uzasadnienie": "Wskazane czynniki (rozwój przemysłu i urbanizacja) nie prowadzą do wzrostu lesistości, raczej do jej spadku, i nie pokrywają się z żadnym elementem klucza.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-czlowiek-02/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "dwie przyczyny wzrostu lesistości"
+   ],
+   "odpowiedz": "Zmiany klimatu.",
+   "pkt": 0,
+   "brakuje": [
+    "zalesianie słabych gruntów porolnych",
+    "programy zwiększania lesistości lub ochrona lasów",
+    "spadek powierzchni upraw",
+    "druga przyczyna (podano tylko jedną, błędną)"
+   ],
+   "uzasadnienie": "Zmiany klimatu nie są przyczyną wzrostu lesistości Polski po 1945 r. i nie mieszczą się w kluczu (zalesianie gruntów porolnych, programy zwiększania lesistości, ochrona lasów, spadek upraw). Nie podano żadnej poprawnej przyczyny.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Londyn leży blisko Atlantyku, ogrzewanego Prądem Północnoatlantyckim, a wiatry zachodnie niosą łagodne powietrze oceaniczne; Moskwa leży w głębi kontynentu pod wpływem mroźnych mas powietrza kontynentalnego (wyż azjatycki).",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera oba elementy klucza: wpływ Atlantyku, Prądu Północnoatlantyckiego i wiatrów zachodnich na Londyn oraz kontynentalny, mroźny klimat Moskwy (wyż azjatycki). Nie ma w niej błędnych informacji.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Moskwa – wpływ mas kontynentalnych / wyż azjatycki"
+   ],
+   "odpowiedz": "Londyn leży nad Atlantykiem, ogrzewanym przez Prąd Północnoatlantycki.",
+   "pkt": 1,
+   "brakuje": [
+    "Moskwa leży w głębi kontynentu, z dala od oceanu",
+    "wpływ mroźnych mas powietrza kontynentalnego (wyż azjatycki) na Moskwę",
+    "ewentualnie wiatry zachodnie niosące łagodne powietrze oceaniczne do Londynu"
+   ],
+   "uzasadnienie": "Podałeś poprawnie pierwszy element: bliskość Atlantyku i ciepły Prąd Północnoatlantycki wpływający na Londyn. Brakuje drugiego elementu, czyli położenia Moskwy w głębi kontynentu i wpływu mroźnych mas kontynentalnych.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wpływ Atlantyku i prądu",
+    "wpływ kontynentu na Moskwę"
+   ],
+   "odpowiedz": "Londyn leży bardziej na południe i ma więcej słońca.",
+   "pkt": 0,
+   "brakuje": [
+    "wpływ Atlantyku, Prądu Północnoatlantyckiego i wiatrów zachodnich na Londyn",
+    "kontynentalny klimat Moskwy, wpływ mroźnych mas powietrza z wnętrza kontynentu (wyż azjatycki)",
+    "usunięcie błędnego argumentu o różnicy szerokości i nasłonecznienia"
+   ],
+   "uzasadnienie": "Odpowiedź jest sprzeczna z treścią zadania (miasta leżą na podobnej szerokości) i nie zawiera żadnego z dwóch elementów klucza: wpływu oceanu/Prądu Północnoatlantyckiego z wiatrami zachodnimi ani kontynentalizmu Moskwy.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Londyn – Prąd Północnoatlantycki, wiatry zachodnie"
+   ],
+   "odpowiedz": "Moskwa leży w głębi lądu i podlega wpływowi mroźnego wyżu azjatyckiego.",
+   "pkt": 1,
+   "brakuje": [
+    "Londyn: bliskość Atlantyku i ciepły Prąd Północnoatlantycki",
+    "Londyn: wiatry zachodnie niosące łagodne powietrze oceaniczne"
+   ],
+   "uzasadnienie": "Poprawnie wyjaśniłeś warunki w Moskwie (głąb kontynentu, mroźny wyż azjatycki), czyli jeden z dwóch elementów klucza. Brakuje wyjaśnienia dla Londynu: wpływu Atlantyku, Prądu Północnoatlantyckiego i zachodnich wiatrów niosących łagodne powietrze.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-atmosfera-32/2#5",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "oba elementy: wpływ oceaniczny i kontynentalny"
+   ],
+   "odpowiedz": "Zimą Moskwa jest bliżej bieguna północnego.",
+   "pkt": 0,
+   "brakuje": [
+    "wpływ Atlantyku i ciepłego Prądu Północnoatlantyckiego oraz wiatrów zachodnich niosących łagodne powietrze oceaniczne do Londynu",
+    "położenie Moskwy w głębi kontynentu i wpływ mroźnych mas kontynentalnych (wyż azjatycki)"
+   ],
+   "uzasadnienie": "Odpowiedź jest błędna i sprzeczna z treścią zadania (oba miasta leżą na podobnej szerokości geograficznej). Nie ma w niej ani wpływu Atlantyku, Prądu Północnoatlantyckiego i wiatrów zachodnich, ani kontynentalności Moskwy.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Wodę z zasilających Aral rzek Amu-darii i Syr-darii pobrano do nawadniania pól bawełny, a w suchym klimacie parowanie przewyższa dopływ, więc jezioro wysycha.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera oba elementy klucza: pobór wody z Amu-darii i Syr-darii do nawadniania pól bawełny oraz przewagę parowania nad dopływem w suchym klimacie, co prowadzi do wysychania jeziora.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "pobór wody z rzek do nawadniania"
+   ],
+   "odpowiedz": "W suchym klimacie parowanie jest większe niż dopływ wody.",
+   "pkt": 1,
+   "brakuje": [
+    "pobór wody z rzek Amu-darii i Syr-darii do nawadniania upraw (np. bawełny), który ograniczył dopływ do jeziora"
+   ],
+   "uzasadnienie": "Podajesz poprawnie drugi element klucza: w suchym klimacie parowanie przewyższa dopływ wody. Brakuje jednak głównej przyczyny, czyli pobrania wody z Amu-darii i Syr-darii na nawadnianie pól (bawełny).",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "w suchym klimacie parowanie przewyższa dopływ"
+   ],
+   "odpowiedz": "Wodę z rzek zasilających Aral zużyto do nawadniania pól bawełny.",
+   "pkt": 1,
+   "brakuje": [
+    "wskazanie, że w suchym klimacie parowanie przewyższa dopływ wody, więc jezioro wysycha",
+    "nazwy rzek (Amu-daria i Syr-daria) – niewymagane, ale doprecyzowują odpowiedź"
+   ],
+   "uzasadnienie": "Podajesz poprawnie pierwszy element: pobór wody z zasilających rzek do nawadniania pól bawełny. Brakuje drugiego elementu: w suchym klimacie parowanie przewyższa dopływ wody, więc jezioro wysycha.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "nawadnianie z rzek Amu-darii i Syr-darii",
+    "parowanie większe niż dopływ"
+   ],
+   "odpowiedz": "Przyczyną było zanieczyszczenie przemysłowe i kwaśne deszcze.",
+   "pkt": 0,
+   "brakuje": [
+    "pobór wody z Amu-darii i Syr-darii do nawadniania pól (bawełny)",
+    "w suchym klimacie parowanie przewyższa dopływ wody, więc jezioro wysycha"
+   ],
+   "uzasadnienie": "Wskazane przyczyny (zanieczyszczenie przemysłowe, kwaśne deszcze) są błędne. Nie ma odniesienia do poboru wody z Amu-darii i Syr-darii na nawadnianie ani do parowania przewyższającego dopływ.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-18/2#5",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "nawadnianie pól",
+    "parowanie większe niż dopływ"
+   ],
+   "odpowiedz": "Działalność człowieka i zmiany klimatu.",
+   "pkt": 0,
+   "brakuje": [
+    "pobór wody z Amu-darii i Syr-darii do nawadniania pól bawełny",
+    "parowanie większe od dopływu wody w suchym klimacie, prowadzące do wysychania jeziora"
+   ],
+   "uzasadnienie": "Odpowiedź jest ogólnikiem: nie wskazuje poboru wody z Amu-darii i Syr-darii do nawadniania pól (bawełny) ani przewagi parowania nad dopływem w suchym klimacie. \"Działalność człowieka\" i \"zmiany klimatu\" to ogólniki bez konkretu.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-starozytnosc-59/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Konsulowie; senat; trybuni ludowi.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera wszystkie trzy wymagane nazwy: konsulowie, senat, trybuni ludowi, zgodnie z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-starozytnosc-59/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Dwóch konsulów, senat i trybuni plebejuszy.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wszystkie trzy elementy klucza są obecne: konsulowie, senat oraz trybuni (plebejuszy), co jest równoznaczne z trybunami ludowymi.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-starozytnosc-59/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "trybuni ludowi"
+   ],
+   "odpowiedz": "Konsulowie; senat; edylowie.",
+   "pkt": 1,
+   "brakuje": [
+    "Obrońcy plebejuszy: trybuni ludowi (zamiast edylów)"
+   ],
+   "uzasadnienie": "Konsulowie i senat są poprawni, ale obrońcami plebejuszy byli trybuni ludowi, a nie edylowie. Zgodnie z zasadami za częściowo poprawną odpowiedź przyznaję 1 pkt.",
+   "niepewne": true
+  },
+  {
+   "id": "historia/h-starozytnosc-59/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "konsulowie",
+    "senat",
+    "trybuni ludowi"
+   ],
+   "odpowiedz": "Królowie; rada starszych; cenzorzy.",
+   "pkt": 0,
+   "brakuje": [
+    "konsulowie (zamiast królów)",
+    "senat (zamiast rady starszych)",
+    "trybuni ludowi (zamiast cenzorów)"
+   ],
+   "uzasadnienie": "Żaden z trzech elementów klucza (konsulowie, senat, trybuni ludowi) nie został podany poprawnie: królowie, rada starszych i cenzorzy to błędne nazwy.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-starozytnosc-59/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "senat"
+   ],
+   "odpowiedz": "Konsulowie; zgromadzenie ludowe; trybuni ludowi.",
+   "pkt": 1,
+   "brakuje": [
+    "Nazwa rady: senat (podano błędnie zgromadzenie ludowe)"
+   ],
+   "uzasadnienie": "Poprawnie podano konsulów i trybunów ludowych, ale rada złożona z byłych urzędników to senat, a nie zgromadzenie ludowe. Dwa elementy z trzech poprawne, więc zgodnie z zasadami (częściowo poprawna) przyznaję 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-xviii-wiek-06/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/wyjasnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Liberum veto paraliżowało obrady sejmu, a magnaci kierowali się prywatą i dopuszczali się zdrady (Targowica).",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń podał dwie poprawne wewnętrzne przyczyny zgodne z kluczem: liberum veto paraliżujące sejm (anarchia, słabość władzy) oraz prywatę magnatów i zdradę (Targowica). Każda z nich jest wyjaśniona konkretnie.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-xviii-wiek-06/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/wyjasnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Słabość władzy królewskiej i anarchia oraz mała armia i pusty skarb.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś dwie wewnętrzne przyczyny zgodne z kluczem: słabość władzy i anarchię oraz małą armię i pusty skarb. Obie są poprawne i wystarczają na pełną punktację.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-ii-wojna-28/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/przyporzadkuj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "A – Irena Sendlerowa; B – Ulmowie; C – Antonina i Jan Żabińscy.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wszystkie trzy odpowiedzi (A, B, C) są zgodne z kluczem, więc przysługuje pełna punktacja.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-xviii-wiek-06/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "historia/wyjasnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "druga przyczyna wewnętrzna (atak Rosji jest zewnętrzny)"
+   ],
+   "odpowiedz": "Liberum veto oraz atak Rosji na Polskę.",
+   "pkt": 1,
+   "brakuje": [
+    "druga wewnętrzna przyczyna, np. słabość armii i skarbu albo prywata magnatów i zdrada (Targowica)",
+    "wyjaśnienie, jak liberum veto paraliżowało sejm i osłabiało państwo"
+   ],
+   "uzasadnienie": "Liberum veto jest poprawną wewnętrzną przyczyną upadku (paraliż władzy, anarchia). Atak Rosji to czynnik zewnętrzny, więc sprzeczny z poleceniem i nie jest drugim elementem.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-xviii-wiek-06/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/wyjasnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "druga wewnętrzna przyczyna (np. prywata magnatów, słaba armia)"
+   ],
+   "odpowiedz": "Liberum veto.",
+   "pkt": 1,
+   "brakuje": [
+    "druga wewnętrzna przyczyna upadku, np. słaba armia i pusty skarb albo prywata magnatów i zdrada (Targowica)",
+    "wyjaśnienie, jak liberum veto paraliżowało obrady sejmu i osłabiało władzę"
+   ],
+   "uzasadnienie": "Podajesz poprawnie jedną przyczynę (liberum veto), ale polecenie wymaga dwóch przyczyn wyjaśnionych, a nie wymienionych. Według zasad jeden poprawny element daje 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-xviii-wiek-06/2#5",
+   "formula": "inna",
+   "przedmiot_typ": "historia/wyjasnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "dwie przyczyny wewnętrzne"
+   ],
+   "odpowiedz": "Zabory dokonały Rosja, Prusy i Austria.",
+   "pkt": 0,
+   "brakuje": [
+    "pierwsza wewnętrzna przyczyna upadku wraz z wyjaśnieniem (np. liberum veto i słabość władzy centralnej)",
+    "druga wewnętrzna przyczyna wraz z wyjaśnieniem (np. mała armia i słaby skarb albo prywata magnatów i zdrada)"
+   ],
+   "uzasadnienie": "Uczeń wskazał tylko zaborców, czyli przyczynę zewnętrzną, a zadanie dotyczy przyczyn wewnętrznych. Nie podał żadnego elementu z klucza, takiego jak liberum veto, słabość władzy, mała armia i skarb czy prywata magnatów.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-ii-wojna-28/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/przyporzadkuj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "A – Irena Sendler, B – rodzina Ulmów z Markowej, C – Jan i Antonina Żabińscy.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wszystkie trzy osoby lub rodziny zostały zidentyfikowane poprawnie: Irena Sendler (wariant nazwiska Sendlerowa), Ulmowie oraz Jan i Antonina Żabińscy.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-ii-wojna-28/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/przyporzadkuj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "C – Antonina i Jan Żabińscy"
+   ],
+   "odpowiedz": "A – Irena Sendlerowa; B – Ulmowie; C – Wanda Półtawska.",
+   "pkt": 1,
+   "brakuje": [
+    "C – Antonina i Jan Żabińscy (podano błędnie Wandę Półtawską)"
+   ],
+   "uzasadnienie": "A (Irena Sendlerowa) i B (Ulmowie) są poprawne, natomiast C jest błędne – Wanda Półtawska nie była dyrektorką zoo. Odpowiedź jest częściowo poprawna, więc 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-ii-wojna-28/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "historia/przyporzadkuj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "C – Antonina i Jan Żabińscy"
+   ],
+   "odpowiedz": "A – Irena Sendlerowa; B – Ulmowie.",
+   "pkt": 1,
+   "brakuje": [
+    "C – Antonina i Jan Żabińscy"
+   ],
+   "uzasadnienie": "Poprawnie podano A (Irena Sendlerowa) i B (Ulmowie), ale brakuje C (Antonina i Jan Żabińscy). Zgodnie z zasadami częściowo poprawna odpowiedź daje 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-sredniowiecze-79/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/argument",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "argument",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Za: dynastia zyskała prestiż i wpływy w Europie Środkowej. Przeciw: Polska nie zyskała ziem i angażowała siły w cudze sprawy, a trony szybko przejęli Habsburgowie.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz poprawny argument za (prestiż dynastii, wpływy w Europie Środkowej) oraz poprawny argument przeciw (brak zdobyczy terytorialnych, angażowanie sił w cudze sprawy, przejęcie tronów przez Habsburgów). Oba elementy klucza są obecne.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-ii-wojna-28/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "historia/przyporzadkuj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "przyporzadkuj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – Sendlerowa",
+    "B – Ulmowie",
+    "C – Żabińscy"
+   ],
+   "odpowiedz": "A – Żabińscy; B – Sendlerowa; C – Ulmowie.",
+   "pkt": 0,
+   "brakuje": [
+    "A – Irena Sendlerowa (podano Żabińskich)",
+    "B – Ulmowie (podano Sendlerową)",
+    "C – Antonina i Jan Żabińscy (podano Ulmów)"
+   ],
+   "uzasadnienie": "Wszystkie trzy przyporządkowania są błędne: A to Irena Sendlerowa, B to Ulmowie, C to Antonina i Jan Żabińscy. Podałeś właściwe nazwiska, ale przypisałeś je do niewłaściwych osób, więc żaden element klucza nie jest spełniony.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-sredniowiecze-79/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/argument",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "argument",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "argument za"
+   ],
+   "odpowiedz": "Przeciw: Polska nie zyskała ziem, a trony przejęli Habsburgowie.",
+   "pkt": 1,
+   "brakuje": [
+    "argument za tezą, np. prestiż dynastii lub wpływy w Europie Środkowej"
+   ],
+   "uzasadnienie": "Podałeś poprawny argument przeciw (Polska nie zyskała ziem, trony przejęli Habsburgowie), ale zabrakło argumentu za, którego wymaga polecenie. Zgodnie z zasadami jeden z dwóch elementów daje 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-sredniowiecze-79/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/argument",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "argument",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "argument przeciw"
+   ],
+   "odpowiedz": "Za: Jagiellonowie mieli duże wpływy w Europie Środkowej.",
+   "pkt": 1,
+   "brakuje": [
+    "argument przeciw tezie, np. Polska nie zyskała ziem, angażowała siły w cudze sprawy albo trony czeski i węgierski szybko przejęli Habsburgowie"
+   ],
+   "uzasadnienie": "Podałeś poprawny argument za (wpływy w Europie Środkowej), ale brakuje argumentu przeciw, którego wymaga polecenie. Zgodnie z zasadami to jeden z dwóch elementów, czyli 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-sredniowiecze-79/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "historia/argument",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "argument",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "konkretny argument za",
+    "konkretny argument przeciw"
+   ],
+   "odpowiedz": "Można znaleźć wiele argumentów za i przeciw, ale to była dobra polityka.",
+   "pkt": 0,
+   "brakuje": [
+    "konkretny argument za (np. prestiż dynastii, wpływy w Europie Środkowej)",
+    "konkretny argument przeciw (np. brak zysków terytorialnych, angażowanie sił w cudze sprawy, przejęcie tronów przez Habsburgów)"
+   ],
+   "uzasadnienie": "Odpowiedź to ogólnik: nie podajesz żadnego konkretnego argumentu za ani przeciw (np. prestiżu dynastii, wpływów w Europie Środkowej, przejęcia tronów przez Habsburgów), więc nie spełnia żadnego elementu klucza.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/h-sredniowiecze-79/2#5",
+   "formula": "inna",
+   "przedmiot_typ": "historia/argument",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "argument",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "poprawny argument za",
+    "poprawny argument przeciw"
+   ],
+   "odpowiedz": "Za: Polska zdobyła Śląsk. Przeciw: Jagiellonowie byli słabymi władcami.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawny argument za: prestiż dynastii lub wpływy w Europie Środkowej",
+    "Poprawny argument przeciw: brak zysków terytorialnych, angażowanie sił w cudze sprawy lub szybkie przejęcie tronów przez Habsburgów",
+    "Odwołanie do materiału źródłowego (synowie na tronach Czech, Węgier, Polski i Litwy; 1526 r.)"
+   ],
+   "uzasadnienie": "Argument „za” jest błędny, bo Polska nie zdobyła Śląska dzięki polityce dynastycznej Jagiellonów (klucz mówi wprost, że nie zyskała ziem). Argument „przeciw” jest ogólnikiem, który nie odnosi się do polityki dynastycznej ani do materiału.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/p002/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Dzielę głosy przez 1, 2, 3...; największe ilorazy to 42 000, 30 000, 21 000, 16 000, 15 000, więc A dostaje 2, B 2, C 1, a D nic.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie opisał metodę d'Hondta (dzielenie przez 1, 2, 3...), wskazał właściwe pięć największych ilorazów i podał poprawny podział mandatów: A – 2, B – 2, C – 1, D – 0. Obliczenia są zapisane w skróconej formie, ale poprawne i wystarczające.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/p002/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Ilorazy: A: 42 000, 21 000, 14 000; B: 30 000, 15 000; C: 16 000; D: 6 000. Pięć najwyższych: 42 000 (A), 30 000 (B), 21 000 (A), 16 000 (C), 15 000 (B). A – 2, B – 2, C – 1, D – 0.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Metoda d'Hondta zastosowana poprawnie: ilorazy dla każdego komitetu są prawidłowe, wybrano pięć najwyższych i podano poprawny podział mandatów A–2, B–2, C–1, D–0. Pominięcie dalszych ilorazów (np. 10 500, 10 000, 8 000) nie wpływa na wynik, bo nie mieszczą się wśród pięciu najwyższych.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/p002/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "obliczenia (ilorazy d’Hondta)"
+   ],
+   "odpowiedz": "A – 2, B – 2, C – 1, D – 0.",
+   "pkt": 1,
+   "brakuje": [
+    "zapis obliczeń: ilorazy dla komitetów (dzielenie przez 1, 2, 3...)",
+    "wskazanie pięciu najwyższych ilorazów"
+   ],
+   "uzasadnienie": "Podział mandatów (A – 2, B – 2, C – 1, D – 0) jest poprawny, ale nie zapisano obliczeń, których wymaga polecenie. Zgodnie z zasadami to 1 pkt za poprawny podział bez obliczeń.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/p002/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – 2, B – 2, C – 1, D – 0"
+   ],
+   "odpowiedz": "A – 3, B – 1, C – 1, D – 0.",
+   "pkt": 0,
+   "brakuje": [
+    "Obliczenia ilorazów metodą d'Hondta (dzielenie przez 1, 2, 3...)",
+    "Poprawny podział: A – 2, B – 2, C – 1, D – 0",
+    "Wskazanie pięciu najwyższych ilorazów (42 000, 30 000, 21 000, 16 000, 15 000)"
+   ],
+   "uzasadnienie": "Podział mandatów jest błędny (A – 3, B – 1 zamiast A – 2, B – 2) i nie ma żadnych obliczeń, więc nie spełnia kryteriów ani na 2 pkt, ani na 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/p002/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia",
+    "podział mandatów"
+   ],
+   "odpowiedz": "Mandaty rozdziela się proporcjonalnie do liczby głosów.",
+   "pkt": 0,
+   "brakuje": [
+    "ilorazy d'Hondta dla komitetów (dzielenie przez 1, 2, 3...)",
+    "wskazanie pięciu najwyższych ilorazów",
+    "podział mandatów: A – 2, B – 2, C – 1, D – 0"
+   ],
+   "uzasadnienie": "Odpowiedź zawiera tylko ogólnik o proporcjonalności, bez obliczeń ilorazów i bez podziału mandatów między komitety, więc nie spełnia żadnego kryterium.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/t002/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/wyjasnij",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Pozytywny skutek: inflacja spadła z 586% w 1990 r. do 35% w 1993 r., co ustabilizowało pieniądz. Negatywny: wzrosło bezrobocie, z 6,5% w 1990 r. do 16,4% w 1993 r.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz poprawny skutek pozytywny (spadek inflacji z 586% do 35%, stabilizacja pieniądza) oraz negatywny (wzrost bezrobocia z 6,5% do 16,4%), z danymi z wykresów. Obie części polecenia są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/t002/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/wyjasnij",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "negatywny skutek: wzrost bezrobocia"
+   ],
+   "odpowiedz": "Inflacja spadła z 586% do 35%.",
+   "pkt": 1,
+   "brakuje": [
+    "Negatywny skutek: gwałtowny wzrost bezrobocia (z 6,5% w 1990 r. do ponad 16% w 1993 r.)"
+   ],
+   "uzasadnienie": "Poprawnie wskazano pozytywny skutek (spadek inflacji z 586% do 35%), ale brak negatywnego skutku, czyli wzrostu bezrobocia.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/t002/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/wyjasnij",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "pozytywny skutek: spadek inflacji"
+   ],
+   "odpowiedz": "Bezrobocie wzrosło do ponad 16%.",
+   "pkt": 1,
+   "brakuje": [
+    "pozytywny skutek reform: spadek inflacji z 586% w 1990 r. do 35% w 1993 r. (stabilizacja gospodarki i pieniądza)"
+   ],
+   "uzasadnienie": "Poprawnie wskazano negatywny skutek: wzrost bezrobocia do ponad 16% (zgodnie z wykresem). Brak pozytywnego skutku, czyli spadku inflacji, więc przyznano tylko 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/t002/2#5",
+   "formula": "inna",
+   "przedmiot_typ": "wos/wyjasnij",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "spadek inflacji",
+    "wzrost bezrobocia"
+   ],
+   "odpowiedz": "Reformy miały skutki pozytywne i negatywne dla gospodarki.",
+   "pkt": 0,
+   "brakuje": [
+    "pozytywny skutek: spadek inflacji z 586% w 1990 r. do 35% w 1993 r.",
+    "negatywny skutek: wzrost bezrobocia z 6,5% do ponad 16%",
+    "odwołanie do danych z wykresów"
+   ],
+   "uzasadnienie": "Odpowiedź to ogólnik powtarzający polecenie; nie wskazujesz konkretnego skutku pozytywnego (spadek inflacji) ani negatywnego (wzrost bezrobocia) i nie odwołujesz się do wykresów.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/u002/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/porownaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "porownaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "W Polsce wotum nieufności jest konstruktywne – wniosek musi wskazywać kandydata na premiera, a w Q nie trzeba wskazywać następcy. W Polsce potrzebna jest większość ustawowej liczby posłów (231), a w Q zwykła większość.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz obie różnice zgodnie z kluczem: konstruktywny charakter wotum nieufności w Polsce (wskazanie kandydata na premiera) wobec braku takiego wymogu w Q oraz większość ustawowej liczby posłów (231) wobec zwykłej większości w Q.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/t002/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "wos/wyjasnij",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "pozytywny – spadek inflacji",
+    "negatywny – wzrost bezrobocia"
+   ],
+   "odpowiedz": "Pozytywny: wzrost bezrobocia, negatywny: spadek inflacji.",
+   "pkt": 0,
+   "brakuje": [
+    "Spadek inflacji powinien być wskazany jako skutek pozytywny (stabilizacja gospodarki, z 586% w 1990 do 35% w 1993).",
+    "Wzrost bezrobocia powinien być wskazany jako skutek negatywny (z 6,5% do 16,4%, m.in. przez likwidację nierentownych zakładów)."
+   ],
+   "uzasadnienie": "Odwróciłeś oceny skutków: spadek inflacji uznałeś za negatywny, a wzrost bezrobocia za pozytywny. Obie części są więc błędne, mimo że wskazane zjawiska odpowiadają wykresom.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/u002/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/porownaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "porownaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "różnica w większości potrzebnej do odwołania rządu"
+   ],
+   "odpowiedz": "W Polsce wniosek musi wskazywać kandydata na premiera, a w Q nie.",
+   "pkt": 1,
+   "brakuje": [
+    "Druga różnica: w Polsce potrzebna jest bezwzględna większość ustawowej liczby posłów (231), a w Q zwykła większość (lub 46 posłów składających wniosek, głosowanie nie wcześniej niż po 7 dniach)"
+   ],
+   "uzasadnienie": "Podałeś poprawnie pierwszą różnicę: w Polsce wotum nieufności jest konstruktywne i wniosek wskazuje kandydata na premiera, a w Q nie trzeba wskazywać następcy. Nie podałeś drugiej różnicy (większość głosów, minimum 46 posłów lub termin głosowania), więc to 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/u002/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/porownaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "porownaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "różnica: konstruktywne wotum nieufności w Polsce"
+   ],
+   "odpowiedz": "W Polsce potrzeba 231 głosów, w Q wystarczy zwykła większość.",
+   "pkt": 1,
+   "brakuje": [
+    "Różnica dotycząca konstruktywnego wotum nieufności: w Polsce wniosek musi wskazywać kandydata na Prezesa Rady Ministrów, w Q nie trzeba wskazywać następcy."
+   ],
+   "uzasadnienie": "Uczeń podał jedną poprawną różnicę: w Polsce wymagana jest większość ustawowej liczby posłów (231 głosów), a w Q zwykła większość. Brakuje drugiej różnicy, czyli konstruktywnego charakteru wotum nieufności w Polsce (wskazanie kandydata na premiera) wobec braku takiego wymogu w Q.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/u002/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "wos/porownaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "porownaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "dwie różnice: konstruktywność wotum, wymagana większość"
+   ],
+   "odpowiedz": "W Q rząd odwołuje prezydent, a w Polsce Sejm.",
+   "pkt": 0,
+   "brakuje": [
+    "różnica: w Polsce wotum nieufności jest konstruktywne (wniosek wskazuje kandydata na premiera), w Q nie trzeba wskazywać następcy",
+    "różnica: w Polsce wymagana jest bezwzględna większość ustawowej liczby posłów (231), w Q zwykła większość",
+    "błędna informacja, że w Q rząd odwołuje prezydent"
+   ],
+   "uzasadnienie": "Odpowiedź jest sprzeczna z treścią zadania: w Q rząd odwołuje parlament, a nie prezydent. Uczeń nie podał też żadnej z różnic z klucza (konstruktywne wotum nieufności ani wymagana większość).",
+   "niepewne": false
+  },
+  {
+   "id": "wos/u002/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "wos/porownaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "porownaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "dwie konkretne różnice w zasadach odwołania rządu"
+   ],
+   "odpowiedz": "W Q rządy są niestabilne, a w Polsce stabilne.",
+   "pkt": 0,
+   "brakuje": [
+    "Różnica: w Polsce wotum nieufności jest konstruktywne (wniosek wskazuje kandydata na premiera), w Q nie trzeba wskazywać następcy",
+    "Różnica: w Polsce potrzebna jest bezwzględna większość ustawowej liczby posłów (231), w Q wystarczy zwykła większość"
+   ],
+   "uzasadnienie": "Odpowiedź to ogólnik o stabilności rządów, a nie porównanie zasad odwołania rządu. Nie ma w niej konstruktywnego wotum nieufności ani wymaganej większości głosów, więc nie podajesz żadnej różnicy zgodnej z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/g004/3#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Rynek pracy: zachęty do dłuższej aktywności zawodowej, np. podniesienie wieku emerytalnego. Polityka rodzinna: świadczenia na dzieci i dostępność żłobków.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś poprawne działanie dotyczące rynku pracy (zachęty do dłuższej aktywności zawodowej, np. podniesienie wieku emerytalnego) oraz poprawne działania polityki rodzinnej (świadczenia na dzieci, dostępność żłobków), zgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/g004/3#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Rynek pracy: polityka migracyjna sprowadzająca pracowników. Polityka rodzinna: ulgi podatkowe na dzieci i urlopy rodzicielskie.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Polityka migracyjna sprowadzająca pracowników to działanie na rynku pracy zgodne z kluczem. Ulgi podatkowe na dzieci i urlopy rodzicielskie to poprawne działania polityki rodzinnej. Obie części polecenia są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/g004/3#4",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "działanie z zakresu rynku pracy"
+   ],
+   "odpowiedz": "Polityka rodzinna: dostępność żłobków i świadczenia na dzieci.",
+   "pkt": 1,
+   "brakuje": [
+    "Działanie państwa dotyczące rynku pracy, np. zachęty do dłuższej aktywności zawodowej, aktywizacja kobiet i seniorów lub polityka migracyjna"
+   ],
+   "uzasadnienie": "Część dotycząca polityki rodzinnej jest poprawna (żłobki, świadczenia na dzieci), ale nie podano żadnego działania dotyczącego rynku pracy, więc zgodnie z zasadami przyznano 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/g004/3#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "działanie z zakresu polityki rodzinnej"
+   ],
+   "odpowiedz": "Rynek pracy: aktywizacja zawodowa seniorów.",
+   "pkt": 1,
+   "brakuje": [
+    "Działanie z zakresu polityki rodzinnej, np. świadczenia na dzieci, dostępność żłobków, ulgi podatkowe, urlopy rodzicielskie, programy mieszkaniowe"
+   ],
+   "uzasadnienie": "Działanie dotyczące rynku pracy (aktywizacja zawodowa seniorów) jest zgodne z kluczem, ale nie podano żadnego działania z zakresu polityki rodzinnej, więc punkt przysługuje tylko za jedną część polecenia.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/g004/3#5",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "działanie dotyczące rynku pracy",
+    "działanie dotyczące polityki rodzinnej"
+   ],
+   "odpowiedz": "Podwyższenie podatków i budowa autostrad.",
+   "pkt": 0,
+   "brakuje": [
+    "Działanie dotyczące rynku pracy, np. zachęty do dłuższej aktywności zawodowej, aktywizacja kobiet i seniorów, polityka migracyjna",
+    "Działanie z zakresu polityki rodzinnej, np. świadczenia na dzieci, żłobki, ulgi podatkowe, urlopy rodzicielskie, programy mieszkaniowe"
+   ],
+   "uzasadnienie": "Podwyższenie podatków i budowa autostrad nie są działaniami na rynku pracy (np. wydłużanie aktywności zawodowej, migracje) ani polityką rodzinną (świadczenia, żłobki), więc żadna część nie spełnia klucza.",
+   "niepewne": false
+  }
+ ]
+}

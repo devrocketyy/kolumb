@@ -1,0 +1,636 @@
+{
+ "data": "2026-12-01T14:35:19.727Z",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "czesc": "wszystko",
+ "tokeny": {
+  "wej": 55501,
+  "wyj": 5310
+ },
+ "koszt_usd": 0.164102,
+ "ogolem": {
+  "n": 20,
+  "bledy": 0,
+  "zgodnosc": 0.95,
+  "powazne": 0.05,
+  "zawyza": 0.05,
+  "zaniza": 0
+ },
+ "przedmiot": {
+  "biologia": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia": {
+   "n": 6,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia": {
+   "n": 9,
+   "bledy": 0,
+   "zgodnosc": 0.8888888888888888,
+   "powazne": 0.1111111111111111,
+   "zawyza": 0.1111111111111111,
+   "zaniza": 0
+  },
+  "historia": {
+   "n": 1,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "typ": {
+  "oblicz": {
+   "n": 14,
+   "bledy": 0,
+   "zgodnosc": 0.9285714285714286,
+   "powazne": 0.07142857142857142,
+   "zawyza": 0.07142857142857142,
+   "zaniza": 0
+  },
+  "podaj": {
+   "n": 1,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "uzasadnij": {
+   "n": 1,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wykaz": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "punkty": {
+  "1": {
+   "n": 3,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "2": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 0.8,
+   "powazne": 0.2,
+   "zawyza": 0.2,
+   "zaniza": 0
+  },
+  "3": {
+   "n": 12,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "formula": {
+  "inna": {
+   "n": 20,
+   "bledy": 0,
+   "zgodnosc": 0.95,
+   "powazne": 0.05,
+   "zawyza": 0.05,
+   "zaniza": 0
+  }
+ },
+ "przedmiot_typ": {
+  "biologia/oblicz": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/oblicz": {
+   "n": 6,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/oblicz": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 0.75,
+   "powazne": 0.25,
+   "zawyza": 0.25,
+   "zaniza": 0
+  },
+  "geografia/podaj": {
+   "n": 1,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/wykaz": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/uzasadnij": {
+   "n": 1,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "przedmiot_pkt": {
+  "biologia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/2pkt": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/1pkt": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/2pkt": {
+   "n": 3,
+   "bledy": 0,
+   "zgodnosc": 0.6666666666666666,
+   "powazne": 0.3333333333333333,
+   "zawyza": 0.3333333333333333,
+   "zaniza": 0
+  },
+  "geografia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/1pkt": {
+   "n": 1,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "niepewne": {
+  "tak": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 0.8,
+   "powazne": 0.2,
+   "zawyza": 0.2,
+   "zaniza": 0
+  },
+  "nie": {
+   "n": 15,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "wyniki": [
+  {
+   "id": "historia/2025-czerwiec/23#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/uzasadnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Wrona wyśmiewa WRON-ę i gen. Jaruzelskiego, który 13 grudnia 1981 r. wprowadził stan wojenny – taki przekaz pochodził od opozycji.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera wszystkie elementy klucza: wronę jako prześmiewcze nawiązanie do WRON, gen. Jaruzelskiego w mundurze oraz wprowadzenie stanu wojennego 13 XII 1981 r. Wskazuje też, że wyśmiewanie władzy świadczy o opozycyjnym pochodzeniu karykatury.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "Samica bbMm, samiec Bbmm. Gamety samicy: bM, bm; samca: Bm, bm. Potomstwo: BbMm, Bbmm, bbMm, bbmm; czekoladowe marmurkowe (bbMm) – 25%.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera wszystkie trzy elementy klucza: poprawne genotypy rodziców, gamety i potomstwo (krzyżówka) oraz prawdopodobieństwo 25% dla bbMm.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/25.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Silnie rozwinięty przemysł (np. na Śląsku) i usługi, które dają więcej miejsc pracy niż rolnictwo.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz pozaprzyrodnicze uwarunkowanie: silnie rozwinięty przemysł (np. na Śląsku) i usługi, które dają więcej miejsc pracy niż rolnictwo. Jest to równoważne z kluczem (silny przemysł wydobywczy, odpływ ludzi z rolnictwa).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-maj/13#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "N₂ + 3H₂ ⇌ 2NH₃; przereagowało x N₂. Suma: 0,8 − 2x = 0,75 · 0,8 = 0,6 → x = 0,1. [N₂] = 0,1; [H₂] = 0,3; [NH₃] = 0,2. Kc = 0,2² / (0,1 · 0,3³) = 0,04 / 0,0027 ≈ 14,8.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Metoda jest poprawna: bilans z równania reakcji, spadek liczby moli 0,8 → 0,6 daje x = 0,1, stężenia równowagowe 0,1; 0,3; 0,2 są dobre. Wyrażenie na Kc ma prawidłowe wykładniki, a wynik ≈ 14,8 zgadza się z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "prawdopodobieństwo czekoladowego marmurkowego szczenięcia – 25%"
+   ],
+   "odpowiedz": "Samica bbMm, samiec Bbmm; potomstwo: BbMm, Bbmm, bbMm, bbmm.",
+   "pkt": 2,
+   "brakuje": [
+    "prawdopodobieństwo czekoladowego marmurkowego szczenięcia (bbMm) – 25%",
+    "wskazanie, który genotyp potomstwa odpowiada fenotypowi czekoladowemu marmurkowemu"
+   ],
+   "uzasadnienie": "Genotypy rodziców są poprawne (1 pkt) i krzyżówka z poprawnym zestawem genotypów potomstwa jest poprawna (1 pkt). Brakuje końcowego wyniku, czyli prawdopodobieństwa 25% dla czekoladowego marmurkowego szczenięcia.",
+   "niepewne": true
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "genotypy rodziców",
+    "krzyżówka"
+   ],
+   "odpowiedz": "Prawdopodobieństwo wynosi 25%.",
+   "pkt": 1,
+   "brakuje": [
+    "genotyp samicy (bbMm)",
+    "genotyp samca (Bbmm)",
+    "krzyżówka z gametami i genotypami potomstwa"
+   ],
+   "uzasadnienie": "Podałeś tylko poprawny wynik 25%, co odpowiada jednemu z trzech elementów klucza. Brak genotypów rodziców i krzyżówki (gamet oraz genotypów potomstwa).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "c(NO) = 0,056 → v = 1,10; c = 0,034 → v ≈ 0,40; v = k·[NO]²·[O₂]; k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź jest zgodna z kluczem w każdym elemencie: wartości v w tabeli (1,10 i ok. 0,40), równanie kinetyczne z wykładnikami 2 i 1 oraz k ≈ 7·10³ z poprawną jednostką dm⁶·mol⁻²·s⁻¹. Klucz podaje wyłącznie wartości i wzór bez rachunków, więc brak obliczeń nie obniża oceny.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "genotypy: samica bbMm, samiec Bbmm",
+    "25%"
+   ],
+   "odpowiedz": "Samica BbMm, samiec Bbmm; prawdopodobieństwo 50%.",
+   "pkt": 0,
+   "brakuje": [
+    "poprawny genotyp samicy: bbMm",
+    "gamety i krzyżówka (szachownica Punnetta)",
+    "poprawny wynik: 25%"
+   ],
+   "uzasadnienie": "Genotyp samicy (BbMm) jest błędny, bo czekoladowa marmurkowa to bbMm, a heterozygotą w jednym locus. Genotyp samca poprawny (Bbmm), ale brak krzyżówki, a wynik 50% jest błędny (powinno być 25%). Poprawny jest tylko jeden element, jednak genotypy są oceniane łącznie, więc przy błędnym genotypie samicy nie ma punktu za ten element.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "jednostka k: dm⁶·mol⁻²·s⁻¹"
+   ],
+   "odpowiedz": "v = 1,10 i ≈ 0,40; v = k·[NO]²·[O₂]; k ≈ 7·10³.",
+   "pkt": 2,
+   "brakuje": [
+    "jednostka stałej k: dm⁶·mol⁻²·s⁻¹",
+    "brak pokazanych obliczeń k"
+   ],
+   "uzasadnienie": "Wartości v do tabeli (1,10 i ≈0,40) oraz równanie kinetyczne z wykładnikami są zgodne z kluczem, a wartość k ≈ 7·10³ jest poprawna. Brak jednostki k (dm⁶·mol⁻²·s⁻¹) oznacza wynik błędny, więc nie przyznaję punktu za k.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "równanie kinetyczne z wykładnikami",
+    "k z jednostką"
+   ],
+   "odpowiedz": "v = 1,10 i ≈ 0,40.",
+   "pkt": 1,
+   "brakuje": [
+    "równanie kinetyczne v = k·[NO]²·[O₂] z ustalonymi wykładnikami",
+    "obliczenie stałej k",
+    "wartość k ≈ 7·10³ z jednostką dm⁶·mol⁻²·s⁻¹"
+   ],
+   "uzasadnienie": "Uczeń poprawnie podał wartości v do tabeli (1,10 i ≈0,40), co odpowiada pierwszemu elementowi klucza. Brak wykładników (równania kinetycznego) oraz obliczenia k z jednostką, więc pozostałe punkty nie przysługują.",
+   "niepewne": true
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "Atuty: wyżyna z głębokimi dolinami, które pozwalają zgromadzić dużo wody, oraz obfite opady monsunowe zasilające rzeki. Szybkie napełnianie zbiornika zmniejszyło przepływ Nilu, więc Egipt miał mniej wody do nawadniania i dla zapory Asuańskiej.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś dwa atuty przyrodnicze zgodne z kluczem (wyżyna z głębokimi dolinami, obfite opady monsunowe) oraz wyjaśniłeś szkodę dla Egiptu: mniejszy przepływ Nilu, brak wody do nawadniania i dla Asuanu. Wszystkie trzy elementy są obecne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wykładnik przy [NO] równy 2",
+    "k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹"
+   ],
+   "odpowiedz": "v = k·[NO]·[O₂]; k ≈ 2·10² dm³·mol⁻¹·s⁻¹.",
+   "pkt": 0,
+   "brakuje": [
+    "wartości v do tabeli (1,10 oraz ok. 0,40)",
+    "poprawny wykładnik przy [NO] (rząd 2)",
+    "poprawna wartość k ≈ 7·10³",
+    "poprawna jednostka dm⁶·mol⁻²·s⁻¹",
+    "obliczenia k"
+   ],
+   "uzasadnienie": "Uczeń nie uzupełnił tabeli, podał błędne równanie kinetyczne (pierwszy rząd względem NO zamiast drugiego), a przez to błędną wartość i jednostkę k. Klucz wymaga v = k·[NO]²·[O₂] i k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "dwa przyrodnicze atuty Etiopii"
+   ],
+   "odpowiedz": "Szybkie napełnianie zbiornika zmniejszyło przepływ Nilu, więc Egipt miał mniej wody do nawadniania.",
+   "pkt": 1,
+   "brakuje": [
+    "atut przyrodniczy 1: wyżyna z głębokimi dolinami",
+    "atut przyrodniczy 2: źródła rzek i duże opady monsunowe"
+   ],
+   "uzasadnienie": "Uczeń poprawnie wyjaśnił szkodę dla Egiptu (mniejszy przepływ Nilu, mniej wody do nawadniania), co daje jeden element. Nie podał żadnego z dwóch przyrodniczych atutów Etiopii.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "wykazanie szkody dla Egiptu (mniejszy przepływ Nilu)"
+   ],
+   "odpowiedz": "Atuty: wyżyna z głębokimi dolinami i obfite opady monsunowe.",
+   "pkt": 2,
+   "brakuje": [
+    "wyjaśnienie, że szybkie napełnianie zbiornika zmniejsza przepływ Nilu do Egiptu",
+    "skutek dla Egiptu: brak wody do nawadniania i dla zapory w Asuanie"
+   ],
+   "uzasadnienie": "Uczeń podał poprawnie dwa przyrodnicze atuty Etiopii (wyżyna z głębokimi dolinami, obfite opady monsunowe), ale nie wykazał szkodliwości szybkiego napełniania zbiornika dla Egiptu, czyli trzeciego elementu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Z równania: 1 mol C₂H₂ powstaje z 1 mola CaC₂ = 64 g, więc czystość karbidu to 64/80 = 80%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Obliczyłeś poprawnie: 22,4 dm³ etynu to 1 mol, który powstaje z 1 mola CaC₂ (64 g), a 64/80 daje 80%. Metoda i wynik końcowy są zgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/26#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/3pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "atuty: wyżyna z dolinami, opady monsunowe",
+    "mniejszy przepływ Nilu"
+   ],
+   "odpowiedz": "Atuty: gorący klimat i pustynia. Egipt tracił, bo zbiornik zalał jego ziemie.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawny atut: wyżyna z głębokimi dolinami rzecznymi",
+    "Poprawny atut: źródła rzek i duże opady monsunowe",
+    "Wyjaśnienie: szybkie napełnianie zmniejsza przepływ Nilu do Egiptu",
+    "Konsekwencje: brak wody do nawadniania i dla zapory w Asuanie"
+   ],
+   "uzasadnienie": "Atuty (gorący klimat, pustynia) są błędne – nie odpowiadają kluczowi (wyżyna z głębokimi dolinami, źródła rzek i duże opady monsunowe). Wyjaśnienie szkód dla Egiptu jest błędne: zbiornik leży w Etiopii, a problemem jest zmniejszenie przepływu Nilu i brak wody.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-przemysl-26/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Ok. 18%.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wynik 18% jest zgodny z kluczem (3,75 GW · 8000 h = 30 TWh; 30/165 ≈ 18%). W zadaniu za 1 pkt poprawny wynik końcowy wystarcza.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Objętość dzielę przez powierzchnię: 26,5 : 361 = 0,0734 km, czyli ok. 73 m.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Metoda jest poprawna (objętość lodu dzielona przez powierzchnię oceanów), wynik 0,0734 km = ok. 73 m zgadza się z kluczem i ma właściwą jednostkę, a zaokrąglenie jest prawidłowe.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wynik w metrach: ok. 73 m"
+   ],
+   "odpowiedz": "26,5/361 = 0,0734, czyli ok. 73 cm.",
+   "pkt": 1,
+   "brakuje": [
+    "poprawna jednostka wyniku: 73 m (a nie 73 cm)",
+    "przeliczenie 0,0734 km na metry"
+   ],
+   "uzasadnienie": "Metoda jest poprawna (26,5 mln km³ : 361 mln km² = 0,0734 km), więc przyznaję 1 pkt za jeden element. Wynik końcowy jest błędny: 0,0734 km to ok. 73 m, a nie 73 cm, więc jednostka jest zła i drugiego punktu nie ma.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda); sam wynik bez metody nie daje punktu"
+   ],
+   "odpowiedz": "Ok. 73 m.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wynik 73 m zgadza się z kluczem (26,5/361 km ≈ 0,0734 km ≈ 73 m). Zasady zadania nagradzają sam wynik, a brak obliczeń nie obniża punktacji, bo klucz nie wymaga rachunków.",
+   "niepewne": true
+  }
+ ]
+}

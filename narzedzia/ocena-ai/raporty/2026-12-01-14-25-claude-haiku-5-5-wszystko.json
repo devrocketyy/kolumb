@@ -1,0 +1,1105 @@
+{
+ "data": "2026-12-01T14:25:06.432Z",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "czesc": "wszystko",
+ "tokeny": {
+  "wej": 138017,
+  "wyj": 18076
+ },
+ "koszt_usd": 0.0228397,
+ "ogolem": {
+  "n": 47,
+  "bledy": 0,
+  "zgodnosc": 0.9574468085106383,
+  "powazne": 0,
+  "zawyza": 0.02127659574468085,
+  "zaniza": 0.02127659574468085
+ },
+ "przedmiot": {
+  "biologia": {
+   "n": 7,
+   "bledy": 0,
+   "zgodnosc": 0.8571428571428571,
+   "powazne": 0,
+   "zawyza": 0.14285714285714285,
+   "zaniza": 0
+  },
+  "chemia": {
+   "n": 27,
+   "bledy": 0,
+   "zgodnosc": 0.9629629629629629,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.037037037037037035
+  },
+  "geografia": {
+   "n": 13,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "typ": {
+  "oblicz": {
+   "n": 47,
+   "bledy": 0,
+   "zgodnosc": 0.9574468085106383,
+   "powazne": 0,
+   "zawyza": 0.02127659574468085,
+   "zaniza": 0.02127659574468085
+  }
+ },
+ "punkty": {
+  "1": {
+   "n": 15,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "2": {
+   "n": 24,
+   "bledy": 0,
+   "zgodnosc": 0.9583333333333334,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.041666666666666664
+  },
+  "3": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 0.875,
+   "powazne": 0,
+   "zawyza": 0.125,
+   "zaniza": 0
+  }
+ },
+ "formula": {
+  "f2015": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "inna": {
+   "n": 45,
+   "bledy": 0,
+   "zgodnosc": 0.9555555555555556,
+   "powazne": 0,
+   "zawyza": 0.022222222222222223,
+   "zaniza": 0.022222222222222223
+  }
+ },
+ "przedmiot_typ": {
+  "biologia/oblicz": {
+   "n": 7,
+   "bledy": 0,
+   "zgodnosc": 0.8571428571428571,
+   "powazne": 0,
+   "zawyza": 0.14285714285714285,
+   "zaniza": 0
+  },
+  "chemia/oblicz": {
+   "n": 27,
+   "bledy": 0,
+   "zgodnosc": 0.9629629629629629,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.037037037037037035
+  },
+  "geografia/oblicz": {
+   "n": 13,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "przedmiot_pkt": {
+  "biologia/1pkt": {
+   "n": 3,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 0.75,
+   "powazne": 0,
+   "zawyza": 0.25,
+   "zaniza": 0
+  },
+  "chemia/1pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/2pkt": {
+   "n": 19,
+   "bledy": 0,
+   "zgodnosc": 0.9473684210526315,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.05263157894736842
+  },
+  "chemia/3pkt": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/1pkt": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/2pkt": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "niepewne": {
+  "tak": {
+   "n": 1,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "nie": {
+   "n": 46,
+   "bledy": 0,
+   "zgodnosc": 0.9565217391304348,
+   "powazne": 0,
+   "zawyza": 0.021739130434782608,
+   "zaniza": 0.021739130434782608
+  }
+ },
+ "wyniki": [
+  {
+   "id": "biologia/2024-czerwiec/19.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Heterozygoty to 0,42.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś poprawny wynik częstości heterozygot (0,42), zgodny z kluczem 2pq = 2·0,7·0,3. Zadanie za 1 pkt, a w tym przypadku poprawny wynik końcowy wystarcza.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/11.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "W 150 g wody rozpuści się 1,5 · 20 g = 30 g soli, a dodano 70 g, więc roztwór jest nasycony z osadem. Cp = 30 / (30 + 150) · 100% ≈ 16,7%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie rozstrzygnięto, że roztwór jest nasycony z osadem, i obliczono masę faktycznie rozpuszczonej soli (30 g) oraz masę roztworu (180 g), co daje Cp ≈ 16,7%. Metoda i wynik z jednostką są poprawne, więc przyznano pełną punktację.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-czerwiec/19.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "p = 1 − 0,3 = 0,7; 2pq = 2 · 0,7 · 0,3 = 0,42.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie obliczyłeś p = 1 − 0,3 = 0,7 oraz częstość heterozygot 2pq = 2 · 0,7 · 0,3 = 0,42, co jest zgodne z kluczem. Zadanie jest za 1 pkt, więc poprawny wynik z metodą w pełni wystarcza.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-czerwiec/19.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "p = 0,7; 2pq = 0,42"
+   ],
+   "odpowiedz": "2pq = 2 · 0,3 · 0,3 = 0,18.",
+   "pkt": 0,
+   "brakuje": [
+    "Wyznaczenie częstości allelu a: p = 1 − 0,3 = 0,7",
+    "Poprawny wynik częstości heterozygot: 2pq = 2 · 0,7 · 0,3 = 0,42"
+   ],
+   "uzasadnienie": "Uczeń użył częstości allelu b (0,3) zamiast częstości allelu a (p = 0,7), więc wzór Hardy'ego-Weinberga został zastosowany z błędnymi wartościami. Wynik 0,18 jest niepoprawny, a poprawny wynik to 0,42.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-maj/13#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "N₂ + 3H₂ ⇌ 2NH₃; przereagowało x N₂. Suma: 0,8 − 2x = 0,75 · 0,8 = 0,6 → x = 0,1. [N₂] = 0,1; [H₂] = 0,3; [NH₃] = 0,2. Kc = 0,2² / (0,1 · 0,3³) = 0,04 / 0,0027 ≈ 14,8.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie zapisano równanie reakcji i bilans z wykorzystaniem spadku ciśnienia (liczba moli proporcjonalna do ciśnienia przy stałej objętości, suma stężeń 0,8 → 0,6). Stężenia równowagowe ([N₂]=0,1, [H₂]=0,3, [NH₃]=0,2) są prawidłowe, a wyrażenie Kc z wykładnikami i wynik ≈14,8 są poprawne, więc otrzymujesz pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/11.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "roztwór nasycony",
+    "Cp ≈ 16,7%"
+   ],
+   "odpowiedz": "Roztwór nienasycony, Cp = 70/150 = 46,7%.",
+   "pkt": 0,
+   "brakuje": [
+    "Rozstrzygnięcie: roztwór nasycony z osadem (rozpuszczalność 20 g/100 g wody, dla 150 g wody maks. 30 g soli).",
+    "Masa rozpuszczonego CuSO₄ = 30 g, a nie 70 g.",
+    "Poprawny wynik Cp = 30/(30+150)·100% ≈ 16,7%."
+   ],
+   "uzasadnienie": "Rozstrzygnięcie jest błędne: przy 20 g rozpuszczalności na 100 g wody w 150 g wody rozpuszcza się co najwyżej 30 g CuSO₄, więc roztwór jest nasycony z osadem, a nie nienasycony. Obliczenie Cp zrobiono z całej masy soli zamiast z masy rozpuszczonej, a wynik 46,7% jest błędny (poprawnie ok. 16,7%).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/11.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Cp liczone tylko z rozpuszczonej soli (30 g) – ok. 16,7%"
+   ],
+   "odpowiedz": "Roztwór nasycony. Cp = 70 / 220 · 100% = 31,8%.",
+   "pkt": 1,
+   "brakuje": [
+    "Obliczenie Cp z masy faktycznie rozpuszczonej soli (30 g), a nie z całej masy 70 g",
+    "Masa roztworu równa 180 g (150 g wody + 30 g rozpuszczonego CuSO₄)"
+   ],
+   "uzasadnienie": "Poprawnie rozstrzygnąłeś, że roztwór jest nasycony (z osadem), i to przyznaje 1 pkt. Obliczenie Cp jest błędne, bo do masy roztworu wliczyłeś cały CuSO₄ (70 g), a nierozpuszczony osad nie wchodzi do roztworu. Rozpuszczono tylko 30 g soli (20 g na 100 g wody z 150 g wody), więc Cp = 30/(150+30)·100% ≈ 16,7%.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2019-maj-f2015/35#1",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "n(I₂) = 0,0108 · 0,052 = 5,616 · 10⁻⁴ mol = n(wit. C) w 10 cm³. W 100 cm³: 5,616 · 10⁻³ mol. m = 5,616 · 10⁻³ · 176 ≈ 0,99 g.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wyznaczył liczbę moli I₂ z objętości i stężenia, przeliczył na witaminę C w stosunku 1:1 oraz uwzględnił rozcieńczenie do 100 cm³, a następnie obliczył masę 0,99 g, zgodną z kluczem. Metoda i wynik z jednostką są poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-maj/13#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "błędne wyrażenie na Kc (brak potęg) – błąd metody, wynik ok. 14,8"
+   ],
+   "odpowiedz": "x = 0,1, więc [N₂] = 0,1, [H₂] = 0,3, [NH₃] = 0,2. Kc = 0,2 / (0,1 · 0,3) = 6,67.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawne wyrażenie na stałą równowagi: Kc = [NH₃]²/([N₂]·[H₂]³)",
+    "Poprawny wynik Kc ≈ 14,8 (bez jednostki, bo dla tej reakcji jednostka wynika z wykładników)"
+   ],
+   "uzasadnienie": "Stężenia równowagowe wyznaczyłeś poprawnie (x = 0,1, [N₂] = 0,1, [H₂] = 0,3, [NH₃] = 0,2), ale wyrażenie na Kc jest błędne: pominąłeś wykładniki stechiometryczne. Dla reakcji N₂ + 3H₂ ⇌ 2NH₃ powinno być Kc = [NH₃]²/([N₂]·[H₂]³), a klucz przyznaje punkty tylko za wynik Kc ≈ 14,8. Przy błędnym wyrażeniu wynik 6,67 jest niepoprawny, więc 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-maj/13#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "metoda: bilans stężeń z warunku spadku ciśnienia",
+    "Kc ≈ 14,8"
+   ],
+   "odpowiedz": "Kc = 0,75",
+   "pkt": 0,
+   "brakuje": [
+    "Bilans reakcji N2 + 3H2 ⇌ 2NH3 i stężenia równowagowe (np. z zależności ciśnienia od liczby moli)",
+    "Wyrażenie na Kc z odpowiednimi wykładnikami",
+    "Obliczenie wartości Kc (ok. 14,8) z uwzględnieniem jednostek dm⁶·mol⁻² lub wyniku bezwymiarowego zgodnie z kluczem"
+   ],
+   "uzasadnienie": "Podano wyłącznie gołą wartość Kc = 0,75 bez żadnych obliczeń i bez metody, a wynik jest niezgodny z kluczem (ok. 14,8). Zasady wymagają poprawnej metody, więc nie przyznaję punktów.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2022-grudzien/8#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda)"
+   ],
+   "odpowiedz": "Około 38% glinu, bo tyle wychodzi z proporcji.",
+   "pkt": 0,
+   "brakuje": [
+    "Wyznaczenie liczby moli Mg i Cu oraz objętości/moli wodoru wydzielonego przez mieszaninę Mg i Cu",
+    "Zapis reakcji Al z HCl i wykazanie, że Ag nie reaguje z HCl",
+    "Bilans masy i obliczenie udziału procentowego Al w mieszaninie Al + Ag"
+   ],
+   "uzasadnienie": "Podano jedynie wynik końcowy (około 38%) bez żadnych obliczeń ani wskazania metody. Zadanie za 2 pkt wymaga poprawnej metody, więc wynik sam w sobie nie wystarcza.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "Samica bbMm, samiec Bbmm. Gamety samicy: bM, bm; samca: Bm, bm. Potomstwo: BbMm, Bbmm, bbMm, bbmm; czekoladowe marmurkowe (bbMm) – 25%.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Podano poprawne genotypy obojga rodziców (samica bbMm, samiec Bbmm), poprawną krzyżówkę z gametami obojga rodziców oraz poprawny wynik: genotyp bbMm dla czekoladowego marmurkowego szczenięcia i prawdopodobieństwo 25%. Wszystkie trzy elementy zasad oceniania są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2019-maj-f2015/35#2",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "przeliczenie z 10 cm³ na całą próbkę (100 cm³)"
+   ],
+   "odpowiedz": "n(I₂) = 0,0108 · 0,052 = 5,616 · 10⁻⁴ mol; m = 5,616 · 10⁻⁴ · 176 = 0,099 g.",
+   "pkt": 1,
+   "brakuje": [
+    "przeliczenie na całą próbkę: n dla 100 cm³ = 10 · n dla 10 cm³ (czyli m ≈ 0,99 g)",
+    "zapisane jawnie stechiometryczne 1:1 między witaminą C a I₂"
+   ],
+   "uzasadnienie": "Poprawnie obliczyłeś liczbę moli I₂ (5,616·10⁻⁴ mol) i przeliczyłeś ją na masę witaminy C, co daje 1 pkt za metodę. Nie uwzględniłeś jednak, że do titracji pobrano tylko 10 cm³ z 100 cm³ roztworu, więc wynik dla całej próbki jest 10 razy za mały; końcowy wynik 0,099 g jest błędny.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "prawdopodobieństwo czekoladowego marmurkowego szczenięcia – 25%"
+   ],
+   "odpowiedz": "Samica bbMm, samiec Bbmm; potomstwo: BbMm, Bbmm, bbMm, bbmm.",
+   "pkt": 2,
+   "brakuje": [
+    "prawdopodobieństwo (25%) czekoladowego marmurkowego szczenięcia",
+    "wyraźne wskazanie gamet lub schemat krzyżówki (bM, bm × Bm, bm)"
+   ],
+   "uzasadnienie": "Poprawnie podano genotypy obojga rodziców oraz wszystkie cztery genotypy potomstwa, czyli dwa z trzech elementów punktowanych (genotypy i krzyżówka). Brakuje jednak wyniku końcowego: uczeń nie podał, że czekoladowe marmurkowe szczenięta (bbMm) stanowią 25%, ani żadnego zapisu krzyżówki z gametami.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "genotypy rodziców",
+    "krzyżówka"
+   ],
+   "odpowiedz": "Prawdopodobieństwo wynosi 25%.",
+   "pkt": 1,
+   "brakuje": [
+    "genotypy rodziców (bbMm i Bbmm)",
+    "schemat krzyżówki z gametami (bM, bm; Bm, bm) i genotypami potomstwa"
+   ],
+   "uzasadnienie": "Podałeś poprawny wynik końcowy (25%), co jest jednym z trzech wymaganych elementów. Brakuje genotypów rodziców, krzyżówki (gamet i potomstwa), więc nie zdobywasz pełnej punktacji; zgodnie z zasadami przyznaję 1 pkt za wynik.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 3,
+   "wzor_brakuje": [],
+   "odpowiedz": "c(NO) = 0,056 → v = 1,10; c = 0,034 → v ≈ 0,40; v = k·[NO]²·[O₂]; k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹.",
+   "pkt": 3,
+   "brakuje": [],
+   "uzasadnienie": "Odczytane wartości z wykresu (v = 1,10 dla 0,056 M oraz v ≈ 0,40 dla 0,034 M) są zgodne z kluczem, a wykładniki (NO do potęgi 2, O₂ do potęgi 1) wynikają poprawnie z zapisu prawa szybkości. Wartość k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹ z poprawną jednostką zgadza się z kluczem, więc przyznaję pełne 3 punkty.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/19.2#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/3pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "genotypy: samica bbMm, samiec Bbmm",
+    "25%"
+   ],
+   "odpowiedz": "Samica BbMm, samiec Bbmm; prawdopodobieństwo 50%.",
+   "pkt": 1,
+   "brakuje": [
+    "poprawny genotyp samicy (bbMm, czekoladowa marmurkowa)",
+    "krzyżówka z gametami (bM, bm × Bm, bm) i potomstwem",
+    "poprawne prawdopodobieństwo 25% zamiast 50%"
+   ],
+   "uzasadnienie": "Podałeś genotypy, ale w odpowiedni sposób: samica BbMm jest błędna (powinna być bbMm, czekoladowa marmurkowa), a samiec Bbmm jest poprawny tylko co do locus B, lecz nie jest zgodny z treścią zadania. Krzyżówka nie została przedstawiona, a wynik 50% jest błędny (poprawne prawdopodobieństwo to 25%). Zgodnie z zasadami przyznaję 1 punkt za jeden poprawnie wskazany element.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [
+    "jednostka k: dm⁶·mol⁻²·s⁻¹"
+   ],
+   "odpowiedz": "v = 1,10 i ≈ 0,40; v = k·[NO]²·[O₂]; k ≈ 7·10³.",
+   "pkt": 2,
+   "brakuje": [
+    "Jednostka stałej szybkości k: dm⁶·mol⁻²·s⁻¹"
+   ],
+   "uzasadnienie": "Wartości v = 1,10 i ≈ 0,40 są poprawnie odczytane z wykresu, a wyrażenie v = k·[NO]²·[O₂] poprawnie określa wykładniki (2 dla NO, 1 dla O₂). Stała k ≈ 7·10³ jest liczbowo zgodna z kluczem, ale podana bez jednostki, dlatego ten element nie otrzymuje punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-redoks-03/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "SEM = 0 − (−0,44) = 0,44 V.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano poprawną metodę (SEM = E(katody) − E(anody), z E(H⁺/H₂) = 0 V) oraz poprawny wynik 0,44 V z jednostką, zgodny z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "równanie kinetyczne z wykładnikami",
+    "k z jednostką"
+   ],
+   "odpowiedz": "v = 1,10 i ≈ 0,40.",
+   "pkt": 1,
+   "brakuje": [
+    "wykładniki reakcji: rząd 2 względem NO i rząd 1 względem O₂ (z zależności v = k·[NO]²·[O₂])",
+    "zapis równania szybkości v = k·[NO]²·[O₂]",
+    "obliczenie k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹ z podaną jednostką"
+   ],
+   "uzasadnienie": "Poprawnie uzupełniono dwie wartości szybkości z wykresu (v = 1,10 dla c(NO) = 0,056 M oraz v ≈ 0,40 dla c = 0,034 M), co odpowiada pierwszemu elementowi klucza. Brak jednak wykładników reakcji, wzoru na szybkość i obliczenia stałej k z jednostką, więc pozostałe punkty nie są przyznane.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/8#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/3pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 3,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wykładnik przy [NO] równy 2",
+    "k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹"
+   ],
+   "odpowiedz": "v = k·[NO]·[O₂]; k ≈ 2·10² dm³·mol⁻¹·s⁻¹.",
+   "pkt": 0,
+   "brakuje": [
+    "odczytane wartości szybkości dla c(NO) = 0,056 M (v = 1,10) i c(NO) = 0,034 M (v ≈ 0,40)",
+    "poprawne wykładniki: rząd 2 względem NO i rząd 1 względem O₂",
+    "poprawna wartość k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹ z jednostką"
+   ],
+   "uzasadnienie": "Tabela nie została uzupełniona, a podane równanie szybkości ma błędne wykładniki: powinno być v = k·[NO]²·[O₂], a nie k·[NO]·[O₂]. Wynik k ≈ 2·10² dm³·mol⁻¹·s⁻¹ jest błędny, bo wynika z błędnego rzędu reakcji i nie zgadza się z kluczem (k ≈ 7·10³ dm⁶·mol⁻²·s⁻¹).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-redoks-03/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "0,44 V",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podany wynik 0,44 V jest zgodny z kluczem i poleceniem: SEM ogniwa wynosi E = E(katody) − E(anody) = 0 − (−0,44 V) = 0,44 V, a jednostka jest poprawna.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-redoks-03/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "SEM = 0,44 V (E° katody − E° anody)"
+   ],
+   "odpowiedz": "SEM = −0,44 V.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna wartość SEM: 0,44 V (dodatnia)"
+   ],
+   "uzasadnienie": "Klucz wymaga wartości SEM równej 0,44 V. Podanie −0,44 V jest błędnym wynikiem: SEM ogniwa to różnica E(+) − E(−) = 0 − (−0,44) = 0,44 V, a znak minus nie jest tu dopuszczalny. Odpowiedź zawiera więc błąd merytoryczny.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-redoks-03/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "SEM = 0,44 V"
+   ],
+   "odpowiedz": "SEM = 0,88 V.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna wartość SEM: 0,44 V"
+   ],
+   "uzasadnienie": "Podana wartość SEM = 0,88 V jest błędna. Ogniwo ma elektrodę wodorową o E° = 0 V, więc SEM = E°(katody) − E°(anody) = 0 − (−0,44) = 0,44 V; wynik 0,88 V wynika z błędnego podwojenia wartości potencjału.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "n(C₂H₂) = 22,4/22,4 = 1 mol; z równania CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ n(CaC₂) = 1 mol, m = 64 g; 64/80 · 100% = 80%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Obliczyłeś poprawnie liczbę moli etynu (1 mol), wykorzystałeś stechiometrię reakcji CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ i wyznaczyłeś masę czystego CaC₂ (64 g), a następnie zawartość procentową 64/80·100% = 80%. Obie wymagane części, czyli metoda i wynik, są poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wynik 80%"
+   ],
+   "odpowiedz": "n(C₂H₂) = 1 mol, więc n(CaC₂) = 1 mol i m = 64 g. 64/80 = 0,8, czyli 8%.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawny wynik końcowy: 80% (0,8 należy pomnożyć przez 100%, a nie przez 10%)"
+   ],
+   "uzasadnienie": "Uczeń poprawnie obliczył n(C₂H₂) = 1 mol i masę CaC₂ = 64 g, ale podał zły wynik procentowy: 64/80 = 0,8 to 80%, a nie 8%. Ponadto wynik 8% jest sprzeczny z kluczem (80%), więc odpowiedź końcowa jest błędna i nie spełnia kryteriów punktowych (elementy wymagane: poprawna metoda i poprawny wynik).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda); sam wynik bez metody nie daje punktu"
+   ],
+   "odpowiedz": "80%",
+   "pkt": 0,
+   "brakuje": [
+    "Obliczenie liczby moli etynu: n = 22,4 dm³ / 22,4 dm³/mol = 1 mol",
+    "Wyznaczenie z równania CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂ liczby moli CaC₂ (1 mol) i jego masy: m = 1 mol · 64 g/mol = 64 g",
+    "Obliczenie zawartości procentowej: 64 g / 80 g · 100% = 80%"
+   ],
+   "uzasadnienie": "Podano wyłącznie wynik końcowy 80% bez żadnych obliczeń i bez wskazania metody. Zasady wymagają obu elementów (poprawnej metody i wyniku), a sam wynik nie jest nagradzany wprost, więc nie można przyznać punktów.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "n(C₂H₂) = 1 mol → m(CaC₂) = 64 g",
+    "80%"
+   ],
+   "odpowiedz": "m(CaC₂) = 22,4 g, więc 22,4/80 · 100% = 28%.",
+   "pkt": 0,
+   "brakuje": [
+    "Obliczenie liczby moli etynu: n(C₂H₂) = 22,4 dm³ : 22,4 dm³/mol = 1 mol",
+    "Wykorzystanie stechiometrii reakcji (1 mol CaC₂ daje 1 mol C₂H₂) i masy molowej CaC₂: m(CaC₂) = 1 mol · 64 g/mol = 64 g",
+    "Poprawny wynik zawartości procentowej: 64 g / 80 g · 100% = 80%"
+   ],
+   "uzasadnienie": "Uczeń przyjął masę CaC₂ równą 22,4 g, czyli objętość etynu w dm³ potraktował jako masę karbidu, co jest błędem merytorycznym. Nie wykazał przeliczenia 22,4 dm³ C₂H₂ na liczbę moli i masę CaC₂ z reakcji CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂, więc końcowy wynik 28% jest błędny.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-stechiometria-67/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Z równania: 1 mol C₂H₂ powstaje z 1 mola CaC₂ = 64 g, więc czystość karbidu to 64/80 = 80%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wyznaczyłeś masę czystego CaC₂ odpowiadającą 22,4 dm³ etynu (1 mol, 64 g) i poprawnie obliczyłeś zawartość procentową: 64/80 = 80%. Obie wymagane części są poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Z równania bufora pH = pKa + log([A⁻]/[HA]) mam pKa = 5 − log 2 ≈ 4,7, a Ka = 10^(−4,7) ≈ 2·10⁻⁵.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano poprawną metodę (równanie Hendersona-Hasselbalcha z właściwym stosunkiem [A⁻]/[HA] = 2), otrzymano pKa ≈ 4,7 oraz Ka = 10^(−4,7) ≈ 2·10⁻⁵, zgodnie z kluczem. Oba wymagane elementy są poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "pKa = 5,0 − log(0,2/0,1) = 4,7; Ka = 10^(−4,7) ≈ 2·10⁻⁵.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie zastosował równanie Hendersona-Hasselbalcha z właściwym stosunkiem stężeń soli do kwasu, otrzymując pKa = 4,7, a z niego poprawnie Ka ≈ 2·10⁻⁵. Oba wymagane elementy są obecne i poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Ka = 2·10⁻⁵"
+   ],
+   "odpowiedz": "pKa = 4,7.",
+   "pkt": 1,
+   "brakuje": [
+    "Wartość Ka = 2·10⁻⁵ (wraz z jednostką lub bez niej, jako wynik przeliczenia z pKa)"
+   ],
+   "uzasadnienie": "Podana wartość pKa = 4,7 jest zgodna z kluczem, więc przyznaje się 1 pkt za ten element. Brakuje natomiast wartości Ka, która jest drugim wymaganym elementem odpowiedzi.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "pKa = 4,7",
+    "Ka = 2·10⁻⁵"
+   ],
+   "odpowiedz": "pKa = 5,3; Ka = 5·10⁻⁶.",
+   "pkt": 0,
+   "brakuje": [
+    "poprawna wartość pKa = 4,7",
+    "poprawna wartość Ka = 2·10⁻⁵"
+   ],
+   "uzasadnienie": "Podane wartości pKa = 5,3 i Ka = 5·10⁻⁶ są błędne. Klucz wymaga pKa = 4,7 i Ka = 2·10⁻⁵, co wynika z równania Hendersona-Hasselbalcha: pKa = pH − log([A⁻]/[HA]) = 5,0 − log(2) ≈ 4,7. Obie wartości są niepoprawne, więc nie przyznaje się punktów.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-przemysl-26/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "3,75 GW · 8000 h = 30 000 GWh = 30 TWh; 30/165 ≈ 18%.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie obliczyłeś roczną produkcję elektrowni (3,75 GW · 8000 h = 30 000 GWh = 30 TWh) i porównałeś ją z produkcją w Polsce (165 TWh), otrzymując ok. 18%. Wynik jest zgodny z kluczem, a metoda jest jasno pokazana.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/b-roztwory-wodne-11/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uwzględnienie stosunku stężeń soli i kwasu: pKa = 4,7"
+   ],
+   "odpowiedz": "pKa = 5, Ka = 10⁻⁵.",
+   "pkt": 0,
+   "brakuje": [
+    "pKa = 4,7 (podano 5)",
+    "Ka = 2·10⁻⁵ (podano 10⁻⁵)"
+   ],
+   "uzasadnienie": "Obie wartości są niepoprawne. Z buforu Hendersona-Hasselbalcha Ka = [H⁺]·[A⁻]/[HA] = 10⁻⁵·0,2/0,1 = 2·10⁻⁵, a więc pKa = 4,7. Wynik pKa = 5 i Ka = 10⁻⁵ wynika z pominięcia stosunku stężeń soli do kwasu.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-przemysl-26/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "ok. 18% (30 TWh z 165 TWh)"
+   ],
+   "odpowiedz": "3,75 · 8000 = 30 000, 30 000/165 ≈ 182%.",
+   "pkt": 0,
+   "brakuje": [
+    "Przeliczenie 30 000 GWh na 30 TWh przed porównaniem z produkcją 165 TWh",
+    "Poprawny wynik końcowy: ok. 18% (30/165 ≈ 0,18)"
+   ],
+   "uzasadnienie": "Obliczenie energii elektrowni jest poprawne (3,75 GW · 8000 h = 30 000 GWh = 30 TWh), ale w ostatnim kroku uczeń podzielił przez 165 TWh i otrzymał 182% zamiast ok. 18%. Dodatkowo nie przeliczył jednostek (GWh i TWh), przez co wynik jest błędny.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-przemysl-26/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Ok. 18%.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wynik 18% jest poprawny i zgodny z kluczem: 3,75 GW × 8000 h = 30 TWh, a 30 TWh / 165 TWh ≈ 18%. W zadaniu za 1 pkt poprawny wynik z jednostką wystarcza.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-przemysl-26/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "ok. 18%"
+   ],
+   "odpowiedz": "Ok. 1,8%.",
+   "pkt": 0,
+   "brakuje": [
+    "poprawny wynik ok. 18% (30 TWh / 165 TWh)"
+   ],
+   "uzasadnienie": "Obliczenie: 3,75 GW × 8000 h = 30 TWh rocznie; 30 / 165 ≈ 18,2%, czyli ok. 18%. Odpowiedź 1,8% wynika z błędu rachunkowego (przesunięcie przecinka), więc wynik jest błędny.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-ludnosc-20/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "A: 70/1 = 70 lat; B: 70/3,5 = 20 lat.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Zastosowałeś regułę 70 poprawnie: 70/1 = 70 lat dla kraju A i 70/3,5 = 20 lat dla kraju B, czyli zgodnie z kluczem. Obliczenia są przedstawione, a wynik ma właściwą jednostkę (lata).",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-ludnosc-20/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Kraj A podwoi ludność po 70 latach, a kraj B po 20 latach.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano poprawne czasy podwojenia zgodne z regułą 70: dla A 70/1 = 70 lat, dla B 70/3,5 = 20 lat. Odpowiedź jest zgodna z poleceniem i kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-ludnosc-20/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – 70 lat, B – 20 lat"
+   ],
+   "odpowiedz": "A – 20 lat, B – 70 lat.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawny czas podwojenia dla kraju A: 70 lat",
+    "Poprawny czas podwojenia dla kraju B: 20 lat"
+   ],
+   "uzasadnienie": "Odpowiedź ma zamienione wartości: dla kraju A przy wzroście 1% rocznie czas podwojenia wynosi 70 lat (70/1), a dla kraju B przy 3,5% – 20 lat (70/3,5). Podane przez ucznia wyniki są błędne, a zastosowana zależność odwrotna do reguły 70.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-ludnosc-20/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "B – 20 lat"
+   ],
+   "odpowiedz": "A – 70 lat, B – 35 lat.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawny czas podwojenia ludności kraju B: 20 lat (70 : 3,5)."
+   ],
+   "uzasadnienie": "Dla kraju A podano poprawny czas podwojenia (70 lat, 70/1%). Dla kraju B wynik jest błędny: 70/3,5 = 20 lat, a nie 35 lat. Odpowiedź zawiera błąd merytoryczny, więc nie spełnia kryterium.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "26,5 mln km³ / 361 mln km² ≈ 0,0734 km ≈ 73 m.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie zastosował metodę (objętość podzielona przez powierzchnię oceanów) i otrzymał wynik ok. 73 m z jednostką, zgodny z kluczem. Oba wymagane elementy – metoda i wynik – są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Objętość dzielę przez powierzchnię: 26,5 : 361 = 0,0734 km, czyli ok. 73 m.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano metodę (objętość podzielona przez powierzchnię oceanów), poprawną jednostkę pośrednią i poprawny wynik końcowy ok. 73 m po zaokrągleniu. Oba wymagane elementy są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wynik w metrach: ok. 73 m"
+   ],
+   "odpowiedz": "26,5/361 = 0,0734, czyli ok. 73 cm.",
+   "pkt": 1,
+   "brakuje": [
+    "Poprawna jednostka końcowego wyniku: ok. 73 m, a nie 73 cm"
+   ],
+   "uzasadnienie": "Metoda jest poprawna: dzielisz objętość lądolodu przez powierzchnię oceanów, co daje wysokość podniesienia poziomu. Wynik 0,0734 km to ok. 73 m, ale zapisałeś go jako ok. 73 cm, czyli z błędną jednostką, więc końcowy wynik nie jest poprawny.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#5",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "objętość podzielona przez powierzchnię",
+    "ok. 73 m"
+   ],
+   "odpowiedz": "361/26,5 ≈ 13,6 m.",
+   "pkt": 0,
+   "brakuje": [
+    "poprawna metoda: objętość lądolodu / powierzchnia oceanów",
+    "poprawny wynik ok. 73 m"
+   ],
+   "uzasadnienie": "Podzieliłeś powierzchnię oceanów przez objętość lądolodu, czyli odwróciłeś wzór. Poprawna metoda to objętość lądolodu podzielona przez powierzchnię oceanów (26,5 mln km³ / 361 mln km² ≈ 0,073 km), co daje ok. 73 m. Wynik 13,6 m jest więc błędny, a metoda nie jest poprawna.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/b-hydrosfera-36/1#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/oblicz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda); sam wynik bez metody nie daje punktu"
+   ],
+   "odpowiedz": "Ok. 73 m.",
+   "pkt": 0,
+   "brakuje": [
+    "Zapis metody: objętość lądolodu podzielona przez powierzchnię oceanów",
+    "Przeliczenie jednostek (km³ na m³, km² na m²) lub przynajmniej wskazanie tego kroku",
+    "Obliczenie wyniku z użytą wartością liczbową"
+   ],
+   "uzasadnienie": "Podajesz poprawny wynik (ok. 73 m), ale bez żadnych obliczeń i bez wskazania metody. W zadaniu za 2 pkt sam wynik nie wystarcza, a zasady nie nagradzają go osobno. Brakuje zapisu, że podzieliłeś objętość lodu przez powierzchnię oceanów, z zachowaniem jednostek.",
+   "niepewne": true
+  }
+ ]
+}
