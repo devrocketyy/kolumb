@@ -32,25 +32,25 @@ Status: ✅ scenariusz gotowy · ⬜ do napisania.
 
 ## Dział: Atmosfera i klimat
 
-**11. Budowa atmosfery, temperatura i bilans cieplny** `g-atmosfera` ⬜
+**11. Budowa atmosfery, temperatura i bilans cieplny** `g-atmosfera` ✅
 
-**12. Ciśnienie, wiatry i cyrkulacja atmosferyczna** `g-cisnienie` ⬜
+**12. Ciśnienie, wiatry i cyrkulacja atmosferyczna** `g-cisnienie` ✅
 
-**13. Masy powietrza, fronty, niże i wyże, opady** `g-pogoda` ⬜
+**13. Masy powietrza, fronty, niże i wyże, opady** `g-pogoda` ✅
 
-**14. Strefy klimatyczne i klimatogramy** `g-klimaty` ⬜
+**14. Strefy klimatyczne i klimatogramy** `g-klimaty` ✅
 
-**15. Powtórka działu: Atmosfera i klimat** `atmosfera` ⬜
+**15. Powtórka działu: Atmosfera i klimat** `atmosfera` ✅
 
 ## Dział: Hydrosfera
 
-**16. Obieg wody, oceany, prądy i pływy** `g-oceany` ⬜
+**16. Obieg wody, oceany, prądy i pływy** `g-oceany` ✅
 
-**17. Rzeki, ustroje rzeczne i jeziora** `g-rzeki` ⬜
+**17. Rzeki, ustroje rzeczne i jeziora** `g-rzeki` ✅
 
-**18. Lodowce, wody podziemne i zasoby wodne** `g-lodowce` ⬜
+**18. Lodowce, wody podziemne i zasoby wodne** `g-lodowce` ✅
 
-**19. Powtórka działu: Hydrosfera** `hydrosfera` ⬜
+**19. Powtórka działu: Hydrosfera** `hydrosfera` ✅
 
 ## Dział: Litosfera i rzeźba
 
