@@ -4226,7 +4226,8 @@ let ladowanie = Promise.resolve();   // wszystkie przedmioty wczytane
 async function startTresci() {
   let zrodlo;
   if (dostep.wlaczone()) {
-    await dostep.odswiez().catch(() => null);
+    // stan dostępu najwyżej 10 s — bez niego i tak wczytają się treści demo / z pamięci
+    await Promise.race([dostep.odswiez(), new Promise((r) => setTimeout(r, 10000))]).catch(() => null);
     zrodlo = await dostep.pobierzTresci();
   }
   const wpisy = await loadIndex(zrodlo);

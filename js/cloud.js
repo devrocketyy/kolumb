@@ -7,8 +7,15 @@ export const enabled = () => !!(CLOUD.url && CLOUD.anonKey);
 const base = () => CLOUD.url.replace(/\/+$/, '');
 const TABLE = CLOUD.table || 'postepy';
 
-export async function api(path, { method = 'GET', body, token, headers = {} } = {}) {
-  const res = await fetch(base() + path, {
+// Limit czasu: bez niego zawieszone połączenie z bazą trzymało aplikację na ekranie wczytywania bez końca.
+export async function api(path, { method = 'GET', body, token, headers = {}, limit } = {}) {
+  const ms = limit || (path.startsWith('/functions/') ? 90000 : 25000);
+  const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const t = ctl && setTimeout(() => ctl.abort(), ms);
+  let res;
+  try {
+    res = await fetch(base() + path, {
+    signal: ctl?.signal,
     method,
     headers: {
       apikey: CLOUD.anonKey,
@@ -19,7 +26,11 @@ export async function api(path, { method = 'GET', body, token, headers = {} } = 
     },
     body: body ? JSON.stringify(body) : undefined,
   });
-  const text = await res.text();
+  } catch (e) {
+    clearTimeout(t);
+    throw new Error(e?.name === 'AbortError' ? 'Serwer nie odpowiada — spróbuj ponownie za chwilę.' : 'Brak połączenia z serwerem.');
+  }
+  const text = await res.text().finally(() => clearTimeout(t));
   let data = null;
   try { data = text ? JSON.parse(text) : null; } catch { data = text; }
   if (!res.ok) {
