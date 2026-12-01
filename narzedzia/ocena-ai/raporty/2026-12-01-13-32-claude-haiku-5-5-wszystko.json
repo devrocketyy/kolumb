@@ -1,0 +1,3305 @@
+{
+ "data": "2026-12-01T13:32:12.609Z",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "czesc": "wszystko",
+ "tokeny": {
+  "wej": 353390,
+  "wyj": 46390
+ },
+ "koszt_usd": 0.058534,
+ "ogolem": {
+  "n": 152,
+  "bledy": 0,
+  "zgodnosc": 0.9671052631578947,
+  "powazne": 0,
+  "zawyza": 0.006578947368421052,
+  "zaniza": 0.02631578947368421
+ },
+ "przedmiot": {
+  "biologia": {
+   "n": 40,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia": {
+   "n": 29,
+   "bledy": 0,
+   "zgodnosc": 0.9310344827586207,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.06896551724137931
+  },
+  "geografia": {
+   "n": 28,
+   "bledy": 0,
+   "zgodnosc": 0.9285714285714286,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.07142857142857142
+  },
+  "historia": {
+   "n": 27,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos": {
+   "n": 28,
+   "bledy": 0,
+   "zgodnosc": 0.9642857142857143,
+   "powazne": 0,
+   "zawyza": 0.03571428571428571,
+   "zaniza": 0
+  }
+ },
+ "typ": {
+  "oblicz": {
+   "n": 11,
+   "bledy": 0,
+   "zgodnosc": 0.9090909090909091,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.09090909090909091
+  },
+  "okresl": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "opisz": {
+   "n": 3,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "podaj": {
+   "n": 43,
+   "bledy": 0,
+   "zgodnosc": 0.9534883720930233,
+   "powazne": 0,
+   "zawyza": 0.023255813953488372,
+   "zaniza": 0.023255813953488372
+  },
+  "porownaj": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "rozstrzygnij": {
+   "n": 26,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "uzasadnij": {
+   "n": 19,
+   "bledy": 0,
+   "zgodnosc": 0.9473684210526315,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.05263157894736842
+  },
+  "wyjasnij": {
+   "n": 30,
+   "bledy": 0,
+   "zgodnosc": 0.9666666666666667,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.03333333333333333
+  },
+  "wykaz": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "punkty": {
+  "1": {
+   "n": 108,
+   "bledy": 0,
+   "zgodnosc": 0.9814814814814815,
+   "powazne": 0,
+   "zawyza": 0.009259259259259259,
+   "zaniza": 0.009259259259259259
+  },
+  "2": {
+   "n": 44,
+   "bledy": 0,
+   "zgodnosc": 0.9318181818181818,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.06818181818181818
+  }
+ },
+ "formula": {
+  "f2015": {
+   "n": 11,
+   "bledy": 0,
+   "zgodnosc": 0.9090909090909091,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.09090909090909091
+  },
+  "inna": {
+   "n": 141,
+   "bledy": 0,
+   "zgodnosc": 0.9716312056737588,
+   "powazne": 0,
+   "zawyza": 0.0070921985815602835,
+   "zaniza": 0.02127659574468085
+  }
+ },
+ "przedmiot_typ": {
+  "biologia/oblicz": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/okresl": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/podaj": {
+   "n": 9,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/uzasadnij": {
+   "n": 3,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/wyjasnij": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/wykaz": {
+   "n": 6,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/oblicz": {
+   "n": 9,
+   "bledy": 0,
+   "zgodnosc": 0.8888888888888888,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.1111111111111111
+  },
+  "chemia/opisz": {
+   "n": 3,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/podaj": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/uzasadnij": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 0.875,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.125
+  },
+  "chemia/wyjasnij": {
+   "n": 1,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/podaj": {
+   "n": 9,
+   "bledy": 0,
+   "zgodnosc": 0.8888888888888888,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.1111111111111111
+  },
+  "geografia/wyjasnij": {
+   "n": 17,
+   "bledy": 0,
+   "zgodnosc": 0.9411764705882353,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.058823529411764705
+  },
+  "geografia/wykaz": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/podaj": {
+   "n": 6,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/porownaj": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/rozstrzygnij": {
+   "n": 14,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/uzasadnij": {
+   "n": 3,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/wyjasnij": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/podaj": {
+   "n": 11,
+   "bledy": 0,
+   "zgodnosc": 0.9090909090909091,
+   "powazne": 0,
+   "zawyza": 0.09090909090909091,
+   "zaniza": 0
+  },
+  "wos/rozstrzygnij": {
+   "n": 12,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/uzasadnij": {
+   "n": 5,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "przedmiot_pkt": {
+  "biologia/1pkt": {
+   "n": 26,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/2pkt": {
+   "n": 14,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/1pkt": {
+   "n": 19,
+   "bledy": 0,
+   "zgodnosc": 0.9473684210526315,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.05263157894736842
+  },
+  "chemia/2pkt": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 0.9,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.1
+  },
+  "geografia/1pkt": {
+   "n": 17,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/2pkt": {
+   "n": 11,
+   "bledy": 0,
+   "zgodnosc": 0.8181818181818182,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.18181818181818182
+  },
+  "historia/1pkt": {
+   "n": 18,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/2pkt": {
+   "n": 9,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/1pkt": {
+   "n": 28,
+   "bledy": 0,
+   "zgodnosc": 0.9642857142857143,
+   "powazne": 0,
+   "zawyza": 0.03571428571428571,
+   "zaniza": 0
+  }
+ },
+ "niepewne": {
+  "tak": {
+   "n": 3,
+   "bledy": 0,
+   "zgodnosc": 0.3333333333333333,
+   "powazne": 0,
+   "zawyza": 0.3333333333333333,
+   "zaniza": 0.3333333333333333
+  },
+  "nie": {
+   "n": 149,
+   "bledy": 0,
+   "zgodnosc": 0.9798657718120806,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.020134228187919462
+  }
+ },
+ "wyniki": [
+  {
+   "id": "biologia/2023-maj/3.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Przy zapłodnieniu liczba chromosomów się podwaja, więc bez mejozy, która ją zmniejsza o połowę, w każdym pokoleniu byłoby ich coraz więcej.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera oba elementy klucza: zapłodnienie podwaja liczbę chromosomów, a mejoza ją redukuje o połowę. Wynika z tego, że bez mejozy liczba chromosomów rosłaby z pokolenia na pokolenie, więc wykazanie konieczności mejozy jest poprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/1.3#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "przekształcenie pirogronianu w acetylo-CoA",
+    "acetylo-CoA jako substrat cyklu Krebsa"
+   ],
+   "odpowiedz": "Bo łączy te dwa procesy i dzięki niej oddychanie działa dalej.",
+   "pkt": 0,
+   "brakuje": [
+    "wskazanie, że kompleks przekształca pirogronian (produkt glikolizy)",
+    "wskazanie, że powstaje acetylo-CoA, będący substratem cyklu Krebsa"
+   ],
+   "uzasadnienie": "Odpowiedź tylko ogólnie stwierdza, że kompleks łączy procesy, bez wskazania produktu glikolizy (pirogronianu) ani substratu cyklu Krebsa (acetylo-CoA). Brak konkretnego mechanizmu oznacza, że to ogólnik, który nie spełnia kryterium.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/1.3#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "błędna lokalizacja cyklu Krebsa (macierz mitochondrium)"
+   ],
+   "odpowiedz": "Przekształca pirogronian w acetylo-CoA w cytozolu, który potem trafia do cyklu Krebsa w jądrze komórkowym.",
+   "pkt": 0,
+   "brakuje": [
+    "Kompleks działa w macierzy mitochondrialnej, a nie w cytozolu.",
+    "Cykl Krebsa zachodzi w macierzy mitochondrialnej, a nie w jądrze komórkowym."
+   ],
+   "uzasadnienie": "Poprawnie wskazujesz, że kompleks przekształca pirogronian w acetylo-CoA, ale błędnie umiejscawiasz proces: dehydrogenaza pirogronianowa działa w macierzy mitochondrialnej, a cykl Krebsa zachodzi także w mitochondriach, nie w jądrze komórkowym. Podanie tak błędnej informacji obok poprawnej uniemożliwia przyznanie punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/1.3#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Dehydrogenaza pirogronianowa zamienia pirogronian powstały w glikolizie w acetylo-CoA, a acetylo-CoA wchodzi do cyklu Krebsa.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź wskazuje, że kompleks przekształca pirogronian z glikolizy w acetylo-CoA, który wchodzi do cyklu Krebsa, co jest zgodne z kluczem. Brak błędnych informacji.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/3.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Mejoza daje gamety haploidalne, więc po połączeniu dwóch gamet zygota ma znów 2n — stała liczba chromosomów w kolejnych pokoleniach.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wskazał, że mejoza tworzy gamety haploidalne, a zapłodnienie przywraca diploidalność (2n), dzięki czemu liczba chromosomów pozostaje stała w kolejnych pokoleniach. Odpowiedź jest zgodna z kluczem, choć nie wprost wyraża, że mejoza redukuje liczbę chromosomów „w cyklu”, to sens jest pełny.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/3.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "powiązanie z zapłodnieniem / utrzymanie stałej liczby chromosomów w pokoleniach"
+   ],
+   "odpowiedz": "Mejoza zmniejsza liczbę chromosomów o połowę.",
+   "pkt": 0,
+   "brakuje": [
+    "wyjaśnienia, że zapłodnienie podwaja liczbę chromosomów",
+    "wniosku, że dzięki redukcji w mejozie liczba chromosomów gatunku pozostaje stała w kolejnych pokoleniach"
+   ],
+   "uzasadnienie": "Uczeń poprawnie stwierdza, że mejoza zmniejsza liczbę chromosomów o połowę, ale nie wyjaśnia roli zapłodnienia, które ją podwaja, ani nie pokazuje, że dzięki temu liczba chromosomów gatunku pozostaje stała z pokolenia na pokolenie. Bez tego związku odpowiedź nie wykazuje niezbędności mejozy dla cyklu życiowego.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/4.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Żeby na początku drugiego etapu wszystkie rośliny były takie same i żeby różnice wynikały tylko z oświetlenia, a nie z innych czynników.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wskazał, że jednakowe warunki mają sprawić, by rośliny były podobne na starcie i by na wynik wpływał tylko badany czynnik, a nie inne czynniki. To jest zgodne z kluczem, więc przyznaję 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/4.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wyrównanie materiału / wykluczenie wpływu innych czynników"
+   ],
+   "odpowiedz": "Żeby rośliny szybciej rosły.",
+   "pkt": 0,
+   "brakuje": [
+    "uzyskanie roślin możliwie podobnych (np. o zbliżonej zawartości chlorofilu)",
+    "wykluczenie wpływu innych czynników na wynik doświadczenia"
+   ],
+   "uzasadnienie": "Odpowiedź ucznia jest niepoprawna: szybszy wzrost roślin nie jest celem wyrównywania warunków. Klucz wymaga wskazania, że chodzi o uzyskanie roślin podobnych i wykluczenie wpływu innych czynników na wynik doświadczenia.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/5.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "A – karboksylacja, B – redukcja, C – regeneracja RuBP.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano trzy poprawne nazwy etapów: A – karboksylacja (wiązanie CO₂ z RuBP), B – redukcja, C – regeneracja RuBP, co zgadza się z kluczem. Zgodnie z zasadami oceniania za trzy poprawne nazwy przyznaje się 2 punkty.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/5.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "C – regeneracja RuBP"
+   ],
+   "odpowiedz": "A – karboksylacja, B – redukcja, C – fosforylacja.",
+   "pkt": 1,
+   "brakuje": [
+    "C – poprawnie: regeneracja RuBP (zamiast fosforylacji)"
+   ],
+   "uzasadnienie": "Poprawnie podano nazwy dla etapów A (karboksylacja) i B (redukcja), natomiast etap C to regeneracja RuBP, a nie fosforylacja. Zgodnie z progiem, dwie poprawne nazwy dają 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/5.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – karboksylacja",
+    "B – redukcja"
+   ],
+   "odpowiedz": "A – glikoliza, B – fotoliza wody, C – regeneracja.",
+   "pkt": 0,
+   "brakuje": [
+    "A – karboksylacja (wiązanie CO₂ z RuBP) zamiast glikolizy",
+    "B – redukcja (PGA do aldehydu 3-fosfoglicerynowego) zamiast fotolizy wody"
+   ],
+   "uzasadnienie": "Poprawna jest tylko nazwa C (regeneracja RuBP). A to glikoliza, która nie jest etapem cyklu Calvina (poprawnie: karboksylacja), a B to fotoliza wody, będąca reakcją fazy jasnej, a nie cyklu Calvina (poprawnie: redukcja PGA). Przy jednej poprawnej nazwie z trzech przyznaje się 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Polimeraza syntetyzuje nić DNA na matrycy RNA wirusa, a rybonukleaza rozkłada RNA z hybrydy RNA–DNA, żeby można było dobudować drugą nić DNA.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Opisałeś poprawnie obie funkcje: polimeraza syntetyzuje DNA na matrycy RNA, a rybonukleaza hydrolizuje RNA w hybrydzie RNA–DNA, umożliwiając powstanie drugiej nici DNA. Zgodnie z kluczem przyznaje się 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "funkcja rybonukleazy (rozkład RNA z hybrydy)"
+   ],
+   "odpowiedz": "Polimeraza tworzy DNA na podstawie RNA wirusa.",
+   "pkt": 1,
+   "brakuje": [
+    "Funkcja obszaru o aktywności rybonukleazy: hydroliza (rozkład) RNA z hybrydy RNA-DNA, aby powstała druga nić DNA."
+   ],
+   "uzasadnienie": "Poprawnie opisałeś funkcję polimerazy: syntetyzuje DNA na matrycy RNA wirusa, co odpowiada pierwszemu elementowi klucza. Brakuje natomiast opisu obszaru rybonukleazy, czyli rozkładu RNA w hybrydzie RNA-DNA, dzięki któremu może powstać druga nić DNA.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/2#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "rybonukleaza rozkłada RNA, a nie syntetyzuje"
+   ],
+   "odpowiedz": "Polimeraza syntetyzuje DNA na matrycy RNA, a rybonukleaza syntetyzuje nowe RNA wirusa.",
+   "pkt": 1,
+   "brakuje": [
+    "Rybonukleaza rozkłada (hydrolizuje) RNA w hybrydzie RNA-DNA, a nie syntetyzuje RNA wirusa.",
+    "Brak wyjaśnienia, że rozkład RNA jest potrzebny do powstania drugiej nici DNA."
+   ],
+   "uzasadnienie": "Funkcja polimerazy jest poprawna: syntetyzuje DNA na matrycy RNA, zgodnie z kluczem. Funkcja rybonukleazy jest błędna, bo rybonukleaza nie syntetyzuje RNA, lecz rozkłada (hydrolizuje) RNA w hybrydzie RNA-DNA. Zgodnie z progiem (jedna poprawna funkcja) przyznano 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/2#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "funkcja polimerazy",
+    "funkcja rybonukleazy"
+   ],
+   "odpowiedz": "Polimeraza rozkłada DNA gospodarza, a rybonukleaza łączy RNA z DNA.",
+   "pkt": 0,
+   "brakuje": [
+    "Polimeraza syntetyzuje DNA na matrycy RNA (a następnie drugą nić DNA na matrycy DNA).",
+    "Rybonukleaza hydrolizuje (rozkłada) RNA w hybrydzie RNA-DNA, dzięki czemu powstaje druga nić DNA."
+   ],
+   "uzasadnienie": "Obie funkcje podane przez ucznia są odwrotne do poprawnych: polimeraza nie rozkłada DNA, lecz syntetyzuje DNA na matrycy RNA, a rybonukleaza nie łączy RNA z DNA, lecz rozkłada RNA w hybrydzie RNA-DNA. Brak poprawnej funkcji, więc 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/12.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Wirus niszczy mikrokosmki, więc brakuje enzymów rozkładających dwucukry; niestrawione dwucukry zostają w jelicie i osmotycznie zatrzymują wodę. Dodatkowo zakażone komórki wydzielają jony chlorkowe, a za nimi woda osmotycznie przechodzi do światła jelita.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie opisał osmotyczne zatrzymywanie wody przez niestrawione dwucukry wynikające z zaniku mikrokosmków i niedoboru disacharydaz, a także osmotyczne wydzielanie wody do światła jelita za jonami Cl⁻ wydzielanymi przez zakażone komórki. Oba mechanizmy są obecne, więc przyznaję 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/12.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wydzielanie Cl⁻ i osmotyczny wypływ wody do światła jelita"
+   ],
+   "odpowiedz": "Niestrawione disacharydy zostają w świetle jelita i przyciągają wodę osmotycznie, więc jest biegunka.",
+   "pkt": 1,
+   "brakuje": [
+    "wydzielanie jonów Cl⁻ przez zakażone komórki enterocytów",
+    "osmotyczne przechodzenie wody do światła jelita za jonami chlorkowymi"
+   ],
+   "uzasadnienie": "Poprawnie opisujesz mechanizm osmotycznego zatrzymywania wody przez niestrawione disacharydy pozostające w świetle jelita, co daje 1 pkt. Brakuje jednak drugiego mechanizmu: wydzielania jonów Cl⁻ przez zakażone komórki, za którymi woda przechodzi do treści jelitowej.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/17.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Ramię akceptorowe przyłącza aminokwas, a antykodon łączy się komplementarnie z kodonem na mRNA, dzięki czemu wstawiany jest właściwy aminokwas.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Ramię akceptorowe zostało poprawnie wskazane jako miejsce przyłączania aminokwasu, a antykodon jako element komplementarnie wiążący się z kodonem mRNA, co zapewnia wstawienie właściwego aminokwasu. Obie funkcje są podane zgodnie z kluczem, więc przyznaję pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/17.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "funkcja antykodonu"
+   ],
+   "odpowiedz": "Ramię akceptorowe przyłącza aminokwas.",
+   "pkt": 1,
+   "brakuje": [
+    "Funkcja antykodonu: komplementarne wiązanie się z kodonem mRNA, zapewniające wstawienie właściwego aminokwasu."
+   ],
+   "uzasadnienie": "Poprawnie wskazałeś, że ramię akceptorowe przyłącza aminokwas, co odpowiada pierwszej funkcji z klucza. Brakuje jednak opisu funkcji antykodonu, więc zgodnie z zasadami przysługuje 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/12.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "zatrzymywanie wody przez niestrawione disacharydy",
+    "wydzielanie Cl⁻"
+   ],
+   "odpowiedz": "Wirus uszkadza jelito i woda ucieka z organizmu, dlatego jest odwodnienie.",
+   "pkt": 0,
+   "brakuje": [
+    "zanik mikrokosmków i niedobór disacharydaz",
+    "niestrawione disacharydy zatrzymujące wodę osmotycznie w świetle jelita",
+    "wydzielanie jonów Cl⁻ przez zakażone komórki i osmotyczne przechodzenie wody do jelita"
+   ],
+   "uzasadnienie": "Odpowiedź jest ogólnikiem: stwierdza, że wirus uszkadza jelito i woda ucieka, ale nie podaje żadnego z dwóch wymaganych mechanizmów osmotycznych. Nie wspomina o zaniku mikrokosmków, niestrawionych disacharydach ani o wydzielaniu jonów Cl⁻ i wodzie przechodzącej do światła jelita.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/1.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/uzasadnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "III-rzędową, bo rybonukleaza ma tylko jeden łańcuch polipeptydowy.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś poprawnie strukturę III-rzędową i uzasadniłeś to jednym łańcuchem polipeptydowym rybonukleazy, co odpowiada kluczowi. Odpowiedź jest pełna i merytorycznie poprawna.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/17.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "funkcja ramienia akceptorowego",
+    "funkcja antykodonu"
+   ],
+   "odpowiedz": "Ramię akceptorowe transportuje tRNA do jądra, a antykodon tnie mRNA.",
+   "pkt": 0,
+   "brakuje": [
+    "ramię akceptorowe przyłącza aminokwas (koniec 3′)",
+    "antykodon komplementarnie wiąże się z kodonem mRNA, zapewniając wstawienie właściwego aminokwasu"
+   ],
+   "uzasadnienie": "Ramię akceptorowe nie transportuje tRNA do jądra – jego funkcją jest przyłączanie aminokwasu na końcu 3′. Antykodon nie tnie mRNA, lecz komplementarnie wiąże się z kodonem mRNA. Obie podane funkcje są błędne, więc nie przyznano punktów.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-maj/17.2#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Do końca 3′ (CCA) doczepia się aminokwas; trójka nukleotydów antykodonu paruje się z kodonem mRNA na rybosomie.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Opisujesz ramię akceptorowe poprawnie: aminokwas przyłącza się do końca 3′ (CCA). Antykodon też opisujesz poprawnie jako trójkę nukleotydów parującą z kodonem mRNA, co zapewnia dobór właściwego aminokwasu. Obie funkcje są podane, więc otrzymujesz 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/1.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/uzasadnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "struktura III-rzędowa – jeden łańcuch"
+   ],
+   "odpowiedz": "IV-rzędową, bo mostki łączą różne białka.",
+   "pkt": 0,
+   "brakuje": [
+    "Rozstrzygnięcia: struktura III-rzędowa.",
+    "Poprawnego uzasadnienia: rybonukleaza to jeden łańcuch polipeptydowy, więc mostki są wewnątrzłańcuchowe."
+   ],
+   "uzasadnienie": "Wskazałeś strukturę IV-rzędową, a poprawna odpowiedź to III-rzędową, ponieważ rybonukleaza jest jednym łańcuchem polipeptydowym, a mostki tworzą się w obrębie tego łańcucha. Uzasadnienie „łączą różne białka” jest błędne, bo w tym przypadku nie ma kilku białek ani łańcuchów.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/2.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Wszystkie są otoczone dwiema błonami.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz cechę budowy wspólną dla wszystkich plastydów: otoczenie dwiema błonami. To zgodne z kluczem, więc przyznaję pełny punkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/1.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/uzasadnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uzasadnienie (jeden łańcuch polipeptydowy)"
+   ],
+   "odpowiedz": "III-rzędową.",
+   "pkt": 0,
+   "brakuje": [
+    "uzasadnienie, że rybonukleaza jest jednym łańcuchem polipeptydowym",
+    "wyjaśnienie, że mostki powstają w obrębie tego samego łańcucha, a struktura IV-rzędowa wymagałaby kilku łańcuchów"
+   ],
+   "uzasadnienie": "Wskazujesz poprawnie strukturę III-rzędową, ale polecenie wymaga także uzasadnienia. Klucz wymaga wyjaśnienia, że rybonukleaza to jeden łańcuch polipeptydowy, więc mostki tworzą się w obrębie tego łańcucha; bez tego odpowiedź jest niepełna.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/2.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "cecha wspólna: dwie błony / własne DNA / rybosomy 70S"
+   ],
+   "odpowiedz": "Wszystkie zawierają chlorofil.",
+   "pkt": 0,
+   "brakuje": [
+    "cecha wspólna dla wszystkich pięciu form plastydów, np. otoczenie dwiema błonami, obecność własnego DNA lub rybosomów 70S"
+   ],
+   "uzasadnienie": "Chlorofil nie występuje we wszystkich formach plastydów (np. w chromoplastach i leukoplastach brak chlorofilu), więc cecha nie jest wspólna dla wszystkich pięciu form. Klucz wymaga cechy budowy wspólnej dla wszystkich, a podana cecha takiej nie jest.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/3.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Strefa wydłużania.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano nazwę strefy wydłużania, która zgodnie z kluczem jest poprawną odpowiedzią. Nie ma błędnych dodatkowych informacji.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/3.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Strefa wzrostu komórek na długość.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano strefę wzrostu komórek na długość, co jest merytorycznie równoważne kluczowemu określeniu strefy wydłużania (elongacyjnej). Odpowiedź jest poprawna i nie zawiera elementów sprzecznych z treścią zadania.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-czerwiec/19.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "p = 1 − 0,3 = 0,7; 2pq = 2 · 0,7 · 0,3 = 0,42.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie obliczyłeś p = 1 − 0,3 = 0,7 oraz częstość heterozygot 2pq = 2 · 0,7 · 0,3 = 0,42, co jest zgodne z kluczem. Odpowiedź jest pełna i bez błędów.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/2.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Mają własny kolisty DNA.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś cechę wspólną wszystkich plastydów: posiadanie własnego DNA, który w klasycznym ujęciu jest kolisty. Jest to element zgodny z kluczem, więc otrzymujesz 1 punkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/3.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "strefa wydłużania"
+   ],
+   "odpowiedz": "Stożek wzrostu (merystem wierzchołkowy).",
+   "pkt": 0,
+   "brakuje": [
+    "strefa wydłużania (elongacyjna) jako strefa, w której zachodzi wzrost wygięciowy"
+   ],
+   "uzasadnienie": "Wskazałeś stożek wzrostu (merystem wierzchołkowy), a zadanie pyta o strefę wydłużania, w której zachodzi wzrost prowadzący do wygięcia wierzchołka. Stożek wzrostu to strefa podziałów komórkowych, a nie wydłużania komórek, więc odpowiedź nie zgadza się z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-czerwiec/19.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/oblicz",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "oblicz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "p = 0,7; 2pq = 0,42"
+   ],
+   "odpowiedz": "2pq = 2 · 0,3 · 0,3 = 0,18.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna wartość p = 0,7 (częstość allelu B, wyliczona jako 1 − 0,3).",
+    "Poprawny wynik częstości heterozygot 2pq = 0,42."
+   ],
+   "uzasadnienie": "Uczeń podstawił do wzoru 2pq zamiast częstości allelu dominującego p=0,7 wartość 0,3 dwukrotnie, więc wynik 0,18 jest błędny. Klucz wymaga p = 0,7 i wyniku 0,42.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-czerwiec/14.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Amoniak jest silnie toksyczny i trzeba go rozcieńczać dużą ilością wody – zwierzęta wodne mają jej dużo. Lądowe muszą oszczędzać wodę, więc przekształcają amoniak w mniej toksyczny mocznik lub kwas moczowy.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera oba elementy klucza: toksyczność amoniaku wymagającą dużej ilości wody do rozcieńczenia u zwierząt wodnych oraz przekształcanie amoniaku w mniej toksyczny mocznik lub kwas moczowy u zwierząt lądowych, które oszczędzają wodę.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/14.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "HIV niszczy limfocyty T pomocnicze, więc odporność komórkowa słabnie i nie utrzymuje uśpionych prątków w ryzach – zaczynają się namnażać.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazujesz, że HIV niszczy limfocyty T pomocnicze, co osłabia odporność komórkową, a wtedy uśpione prątki nie są utrzymywane w uśpieniu i zaczynają się namnażać. To jest zgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2024-czerwiec/14.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "powiązanie z dostępnością wody / oszczędzaniem wody na lądzie"
+   ],
+   "odpowiedz": "Bo amoniak jest bardzo toksyczny.",
+   "pkt": 0,
+   "brakuje": [
+    "wyjaśnienie, że zwierzęta wodne mają dostęp do dużej ilości wody, która rozcieńcza amoniak",
+    "informacja, że zwierzęta lądowe muszą oszczędzać wodę",
+    "przekształcenie amoniaku w mocznik lub kwas moczowy jako mniej toksyczne, wydalane z małą ilością wody"
+   ],
+   "uzasadnienie": "Odpowiedź wskazuje tylko, że amoniak jest toksyczny, ale nie wyjaśnia, dlaczego zwierzęta wodne mogą go wydalać (brak rozcieńczenia w dużej ilości wody) ani dlaczego lądowe przekształcają go w mocznik lub kwas moczowy, oszczędzając wodę. Element kluczowy, czyli kwestia oszczędzania wody, jest pominięty, więc odpowiedź jest niepełna.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/14.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "HIV niszczy limfocyty T pomocnicze (CD4)"
+   ],
+   "odpowiedz": "HIV niszczy limfocyty B, więc organizm nie wytwarza przeciwciał i prątki się namnażają.",
+   "pkt": 0,
+   "brakuje": [
+    "HIV niszczy limfocyty T pomocnicze (nie B)",
+    "osłabiona odporność komórkowa nie utrzymuje prątków w stanie uśpienia"
+   ],
+   "uzasadnienie": "Uczeń błędnie wskazuje, że HIV niszczy limfocyty B, podczas gdy kluczowe są limfocyty T pomocnicze. Mechanizm odporności komórkowej, który utrzymuje prątki w uśpieniu, nie został poprawnie wyjaśniony.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2026-maj/15.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Genom HCV to RNA, a PCR powiela tylko DNA, więc najpierw odwrotna transkryptaza robi cDNA na matrycy RNA.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazujesz, że genom HCV jest RNA, a PCR powiela DNA, i że odwrotna transkryptaza tworzy cDNA na matrycy RNA. To zgodne z kluczem, więc otrzymujesz pełny punkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/14.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "zniszczenie limfocytów T pomocniczych"
+   ],
+   "odpowiedz": "Bo chorzy na AIDS mają słabą odporność.",
+   "pkt": 0,
+   "brakuje": [
+    "wskazanie, że HIV niszczy limfocyty T pomocnicze",
+    "związek z brakiem kontroli nad prątkami w stanie uśpienia i ich namnażaniem się"
+   ],
+   "uzasadnienie": "Odpowiedź stwierdza tylko ogólnie, że chorzy na AIDS mają słabą odporność, bez wskazania mechanizmu: HIV niszczy limfocyty T pomocnicze, co uniemożliwia utrzymanie prątków w uśpieniu. Ogólnik bez konkretu z materiału nie jest elementem punktowanym.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-maj/24#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/uzasadnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Projekt 2, bo najpierw wprowadzamy grupę nitrową, a ona kieruje następny podstawnik (chlor) w położenie meta.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazano projekt 2 zgodnie z kluczem i poprawnie uzasadniono, że grupa –NO₂ jako silny podstawnik kierujący w położenie meta determinuje położenie kolejnego podstawnika. Uzasadnienie jest merytorycznie zgodne z kluczem, choć nie wspomniano wprost o –Cl kierującym w orto/para, co nie jest konieczne do przyznania punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2026-maj/15.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wyjasnij",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "RNA jako materiał genetyczny HCV, synteza cDNA do PCR"
+   ],
+   "odpowiedz": "Bo odwrotna transkryptaza namnaża RNA wirusa.",
+   "pkt": 0,
+   "brakuje": [
+    "Informacji, że materiałem genetycznym HCV jest RNA, a PCR namnaża DNA.",
+    "Wskazania, że odwrotna transkryptaza syntetyzuje cDNA na matrycy RNA wirusa."
+   ],
+   "uzasadnienie": "Uczeń twierdzi, że odwrotna transkryptaza namnaża RNA wirusa, co jest błędne. Kluczowe jest to, że genom HCV jest RNA, a PCR wymaga DNA, więc enzym syntetyzuje cDNA na matrycy RNA; odpowiedź ucznia tego nie wyjaśnia i zawiera błędny opis działania enzymu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-maj/24#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/uzasadnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "projekt 2: –NO₂ kieruje w meta, –Cl w orto/para"
+   ],
+   "odpowiedz": "Projekt 1, bo chlor kieruje w położenie meta.",
+   "pkt": 0,
+   "brakuje": [
+    "Wskazanie właściwego projektu 2 (nitrowanie → chlorowanie → redukcja).",
+    "Poprawne uzasadnienie: grupa –NO₂ kieruje kolejny podstawnik w położenie meta, a –Cl kieruje w położenie orto/para."
+   ],
+   "uzasadnienie": "Wskazany został projekt 1, który jest błędny. Dodatkowo uczeń twierdzi, że chlor kieruje w położenie meta, co jest sprzeczne z kluczem (–Cl kieruje w orto/para).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-maj/24#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/uzasadnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uzasadnienie (kierujący wpływ grupy –NO₂)"
+   ],
+   "odpowiedz": "Projekt 2.",
+   "pkt": 0,
+   "brakuje": [
+    "uzasadnienie wyboru projektu 2",
+    "wskazanie, że grupa –NO₂ kieruje kolejny podstawnik w położenie meta",
+    "informacja, że –Cl kieruje w położenie orto/para, więc w projekcie 1 produktem nie byłby meta"
+   ],
+   "uzasadnienie": "Wskazano poprawny projekt 2, ale zadanie wymaga także uzasadnienia, a uczeń podał jedynie numer projektu. Bez argumentu (grupa –NO₂ kieruje w położenie meta) odpowiedź jest niepełna.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2015-maj-f2015/5.1#2",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "hybrydyzacja sp²"
+   ],
+   "odpowiedz": "sp³, płaska.",
+   "pkt": 0,
+   "brakuje": [
+    "Hybrydyzacja atomu S: sp² (podano błędnie sp³)"
+   ],
+   "uzasadnienie": "Geometria płaska jest poprawna, ale hybrydyzacja podana jako sp³ jest błędna; w SO₃ atom siarki ma trzy domeny elektronowe (sp²). Zadanie wymaga obu elementów, więc punktu nie przyznaję.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2015-maj-f2015/5.1#1",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "sp², cząsteczka płaska (trójkątna).",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano hybrydyzację sp² zgodnie z kluczem oraz geometrię płaską; określenie „trójkątna” jest poprawnym doprecyzowaniem płaskiej geometrii SO₃ (trygonalna płaska), bez sprzecznych informacji.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-styczen/22.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/uzasadnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "CH₃CH₂COOK – największa Kb anionu"
+   ],
+   "odpowiedz": "C₆H₅COOK, bo pierścień benzenowy zwiększa zasadowość.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawny wybór: CH₃CH₂COOK (najwyższe pH).",
+    "Poprawne uzasadnienie Kb: grupa etylowa jest elektronodonorowa, więc zwiększa gęstość elektronową na grupie karboksylowej i zasadowość anionu; kwas benzoesowy jest mocniejszy niż kwas propanowy, więc jego anion ma mniejszą Kb."
+   ],
+   "uzasadnienie": "Wskazałeś C₆H₅COOK, a poprawnie jest CH₃CH₂COOK, bo jego anion ma największą Kb (najsłabszy kwas sprzężony to kwas propanowy, przy większym wpływie grupy alkilowej zasadowość rośnie). Twoje uzasadnienie o pierścieniu benzenowym jest błędne, bo pierścień benzenowy działa raczej elektronoakceptorowo i osłabia zasadowość anionu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-styczen/22.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/uzasadnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "CH₃CH₂COOK — kwas propanowy jest najsłabszy, więc jego anion jest najmocniejszą zasadą (największa Kb) i najsilniej hydrolizuje.",
+   "pkt": 0,
+   "brakuje": [
+    "poprawne uzasadnienie oparte na mocy kwasów: kwas propanowy jest słabszy od kwasu octowego i benzoesowego (Ka propanowego < Ka octowego), więc jego anion ma większą Kb",
+    "zgodne z faktami porównanie kwasów (nie wskazywanie kwasu propanowego jako najsłabszego spośród trzech kwasów)"
+   ],
+   "uzasadnienie": "Wskazałeś poprawny roztwór (CH₃CH₂COOK) i poprawnie uzasadniłeś, że jego anion ma największą Kb. Jednak sformułowanie „kwas propanowy jest najsłabszy” jest błędne: najsłabszym kwasem spośród podanych kwasów jest kwas propanowy tylko wobec kwasu octowego, ale kwas benzoesowy jest słabszy od obu... w rzeczywistości kwas benzoesowy (pKa ok. 4,2) jest mocniejszy od octowego i propanowego, więc uzasadnienie zawiera błąd merytoryczny i nie jest pełne (brak wskazania, że anion propanianowy jest najsłabiej stabilizowaną zasadą wobec mocniejszego kwasu benzoesowego).",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2016-maj-f2015/24.2#1",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "A – kwas propanowy, B – propanon (aceton).",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz kwas propanowy dla A oraz propanon dla B, czyli dokładnie to, co wymaga klucz. Dopisanie nazwy zwyczajowej acetonu nie zmienia poprawności, bo nie jest sprzeczne z treścią zadania.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-styczen/22.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/uzasadnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Roztwór propanianu potasu, bo jon propanianowy ma największą stałą zasadowości.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś właściwy roztwór (propanianu potasu, CH₃CH₂COOK) i poprawnie uzasadniłeś, że jon propanianowy ma największą stałą zasadowości Kb, zgodnie z kluczem. Odpowiedź jest pełna i poprawna.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2016-maj-f2015/24.2#2",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – kwas propanowy"
+   ],
+   "odpowiedz": "A – propanal, B – propanon.",
+   "pkt": 0,
+   "brakuje": [
+    "A: kwas propanowy (uczeń podał propanal)"
+   ],
+   "uzasadnienie": "Klucz wymaga produktów utleniania A i B: kwasu propanowego i propanonu. Uczeń podał propanal dla A, co jest produktem utleniania niepełnego (aldehyd), a nie kwasem propanowym, więc odpowiedź jest niepoprawna; B (propanon) jest zgodne z kluczem, ale do punktu potrzebne są obie poprawne nazwy.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2016-maj-f2015/30#1",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/opisz",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "opisz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Woda bromowa (Br₂ w CCl₄) się odbarwia, a z Cu(OH)₂ po ogrzaniu wytrąca się ceglastoczerwony osad.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Opisałeś odbarwienie bromu oraz ceglastoczerwony osad po ogrzaniu z Cu(OH)₂, czyli oba elementy klucza są obecne i poprawne. Drobna nieścisłość w nazwie (woda bromowa zamiast roztworu Br₂ w CCl₄) nie wpływa na sens odpowiedzi.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2016-maj-f2015/30#2",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/opisz",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "opisz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "ceglasty osad z Cu(OH)₂"
+   ],
+   "odpowiedz": "Brom się odbarwia.",
+   "pkt": 0,
+   "brakuje": [
+    "opis zachowania aldehydu cynamonowego wobec Cu(OH)₂ na gorąco: powstaje ceglasty osad (Cu₂O)"
+   ],
+   "uzasadnienie": "Odpowiedź zawiera tylko jeden z dwóch elementów klucza: odbarwienie bromu jest poprawne, ale brak opisu reakcji z Cu(OH)₂ na gorąco, czyli powstania ceglastego osadu. Zadanie jest 1-punktowe, a odpowiedź jest niepełna, więc zgodnie z zasadami nie otrzymuje punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2016-maj-f2015/30#3",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/opisz",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "opisz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "odbarwienie bromu",
+    "ceglasty osad"
+   ],
+   "odpowiedz": "Brom się nie odbarwia, a powstaje szafirowy roztwór.",
+   "pkt": 0,
+   "brakuje": [
+    "Odbarwienie bromu w reakcji z wiązaniem C=C aldehydu cynamonowego",
+    "Ceglasty osad Cu₂O przy redukcji Cu(OH)₂ na gorąco"
+   ],
+   "uzasadnienie": "Uczeń napisał, że brom się nie odbarwia, co jest błędne – aldehyd cynamonowy zawiera wiązanie wielokrotne C=C i odbarwia wodę bromową/brom w CCl₄. Podał też, że powstaje szafirowy roztwór, co nie odpowiada kluczowi (powinien być ceglasty osad Cu₂O); oba elementy odpowiedzi są błędne.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2017-maj-f2015/1.3#1",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "X: H₂Se, Z: CrO₃",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś wzór wodorku X w postaci H₂Se oraz tlenku Z w postaci CrO₃, czyli dokładnie zgodnie z kluczem. Odpowiedź jest pełna i poprawna.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2022-grudzien/1.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "X1 (tlen): n = 2, l = 1; X3 (mangan): n = 3, l = 2.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie podał liczby n i l niesparowanych elektronów dla tlenu (n = 2, l = 1) oraz manganu (n = 3, l = 2), zgodnie z kluczem. Odpowiedź jest pełna i bez błędów, więc otrzymuje 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2017-maj-f2015/1.3#2",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "tlenek na maksymalnym stopniu utlenienia: CrO₃"
+   ],
+   "odpowiedz": "X: H₂Se, Z: Cr₂O₃",
+   "pkt": 0,
+   "brakuje": [
+    "Wzór tlenku Z na maksymalnym stopniu utlenienia chromu: CrO₃ (zamiast Cr₂O₃)"
+   ],
+   "uzasadnienie": "Wodorek X podany poprawnie (H₂Se), ale tlenek Z to Cr₂O₃, w którym chrom ma stopień utlenienia +3, a nie maksymalny +6; maksymalnemu stopniowi utlenienia chromu odpowiada CrO₃. Zadanie wymaga obu wzorów, więc odpowiedź jest niepełna i niepoprawna.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/11.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "W 150 g wody rozpuści się 1,5 · 20 g = 30 g soli, a dodano 70 g, więc roztwór jest nasycony z osadem. Cp = 30 / (30 + 150) · 100% ≈ 16,7%.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie rozstrzygnięto, że roztwór jest nasycony z osadem, bo w 150 g wody rozpuszcza się najwyżej 30 g soli, a dodano 70 g. Cp obliczono z masy faktycznie rozpuszczonej substancji (30 g) i masy roztworu (180 g), otrzymując poprawny wynik ok. 16,7%.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2022-grudzien/1.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "O: n=2, l=1; Mn: n=3, l=2"
+   ],
+   "odpowiedz": "X1: n = 2, l = 0; X3: n = 4, l = 0.",
+   "pkt": 0,
+   "brakuje": [
+    "X1: poprawna liczba l = 1 (podpowłoka 2p z niesparowanymi elektronami) zamiast l = 0",
+    "X3: poprawne n = 3 i l = 2 (podpowłoka 3d) zamiast n = 4, l = 0"
+   ],
+   "uzasadnienie": "Klucz wymaga dla atomu tlenu (X1) n = 2, l = 1 oraz dla atomu manganu (X3) n = 3, l = 2. Uczeń podał l = 0 dla X1 oraz n = 4, l = 0 dla X3, czyli wartości niezgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/11.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "roztwór nasycony",
+    "Cp ≈ 16,7%"
+   ],
+   "odpowiedz": "Roztwór nienasycony, Cp = 70/150 = 46,7%.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawne rozstrzygnięcie: roztwór nasycony z osadem (w 150 g wody rozpuszcza się tylko 30 g CuSO₄).",
+    "Poprawne obliczenie Cp z masy faktycznie rozpuszczonej: 30 g / (150 g + 30 g) · 100% ≈ 16,7%."
+   ],
+   "uzasadnienie": "Rozstrzygnięcie jest błędne: przy rozpuszczalności 20 g/100 g wody w 150 g wody maksymalnie rozpuści się 30 g CuSO₄, więc 70 g tworzy roztwór nasycony z osadem (nie nienasycony). Obliczenie Cp wliczyło całą masę soli, w tym nierozpuszczony osad, do masy substancji rozpuszczonej, co jest metodą błędną, więc za Cp również 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/11.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Cp liczone tylko z rozpuszczonej soli (30 g) – ok. 16,7%"
+   ],
+   "odpowiedz": "Roztwór nasycony. Cp = 70 / 220 · 100% = 31,8%.",
+   "pkt": 1,
+   "brakuje": [
+    "Masa substancji rozpuszczonej: w 150 g wody rozpuszcza się 30 g CuSO₄ (20 g na 100 g wody), a nie 70 g.",
+    "Masa roztworu: 150 g wody + 30 g rozpuszczonej soli = 180 g, a nie 220 g.",
+    "Poprawny wynik: Cp = 30/180 · 100% ≈ 16,7%."
+   ],
+   "uzasadnienie": "Za rozstrzygnięcie, że roztwór jest nasycony (z osadem), przyznaję 1 pkt. Obliczenie Cp jest błędne: do masy roztworu wliczono cały CuSO₄ (70 g), mimo że w 150 g wody rozpuszcza się tylko 30 g, więc za obliczenie 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-maj/13#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "N₂ + 3H₂ ⇌ 2NH₃; przereagowało x N₂. Suma: 0,8 − 2x = 0,75 · 0,8 = 0,6 → x = 0,1. [N₂] = 0,1; [H₂] = 0,3; [NH₃] = 0,2. Kc = 0,2² / (0,1 · 0,3³) = 0,04 / 0,0027 ≈ 14,8.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie zapisano równanie reakcji i bilans z wykorzystaniem spadku ciśnienia (liczba moli proporcjonalna do ciśnienia, suma 0,8 → 0,6 mol/dm³, x = 0,1). Stężenia równowagowe są prawidłowe, a wyrażenie na Kc ma poprawne wykładniki, więc otrzymujesz wynik ≈ 14,8 zgodny z kluczem. Brak jednostki nie obniża punktacji, bo Kc dla tej reakcji jest bezwymiarowe w zapisie klucza.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-maj/13#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "metoda: bilans stężeń z warunku spadku ciśnienia",
+    "Kc ≈ 14,8"
+   ],
+   "odpowiedz": "Kc = 0,75",
+   "pkt": 0,
+   "brakuje": [
+    "Wyrażenie na stałą równowagi Kc dla reakcji N₂ + 3H₂ ⇌ 2NH₃",
+    "Stężenia równowagowe wyliczone z bilansu reakcji i ze spadku ciśnienia do 75%",
+    "Poprawny wynik Kc ≈ 14,8 (dm⁶·mol⁻²)"
+   ],
+   "uzasadnienie": "Podany wynik Kc = 0,75 nie zgadza się z kluczem (Kc ≈ 14,8), a odpowiedź nie zawiera żadnego wyrażenia na stałą równowagi ani metody obliczeń. Zasady wymagają poprawnej metody i poprawnego wyniku, więc nie przyznaję punktów.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2019-maj-f2015/35#1",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "n(I₂) = 0,0108 · 0,052 = 5,616 · 10⁻⁴ mol = n(wit. C) w 10 cm³. W 100 cm³: 5,616 · 10⁻³ mol. m = 5,616 · 10⁻³ · 176 ≈ 0,99 g.",
+   "pkt": 1,
+   "brakuje": [
+    "Wyraźne uzasadnienie stosunku stechiometrycznego 1:1 między I₂ a witaminą C",
+    "Jawne przeliczenie 10,8 cm³ na 0,0108 dm³ (jednostki)"
+   ],
+   "uzasadnienie": "Metoda jest poprawna: z objętości i stężenia I₂ wyznaczasz liczbę moli, przeliczasz na 100 cm³ roztworu i mnożysz przez masę molową witaminy C, co daje wynik zgodny z kluczem. Jednak uczeń nie podał jednostki objętości w przeliczeniu (0,0108 dm³ bez wyjaśnienia) oraz nie zapisał stechiometrii reakcji 1:1 wprost, a wynik końcowy zapisany jest bez jednostki g w pierwszym zapisie, choć w ostatnim jest już z g.",
+   "niepewne": true
+  },
+  {
+   "id": "chemia/2025-maj/13#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "błędne wyrażenie na Kc (brak potęg) – błąd metody, wynik ok. 14,8"
+   ],
+   "odpowiedz": "x = 0,1, więc [N₂] = 0,1, [H₂] = 0,3, [NH₃] = 0,2. Kc = 0,2 / (0,1 · 0,3) = 6,67.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawne wyrażenie na Kc z wykładnikami: Kc = [NH₃]²/([N₂]·[H₂]³)",
+    "Poprawny wynik Kc ≈ 14,8 (dm⁶·mol⁻²)"
+   ],
+   "uzasadnienie": "Stężenia równowagowe są poprawne (N₂ 0,10, H₂ 0,30, NH₃ 0,20 mol·dm⁻³), ale wyrażenie na stałą równowagi jest błędne: pominięto wykładniki stechiometryczne (powinno być [NH₃]²/([N₂]·[H₂]³)). Przez to wynik 6,67 jest błędny, więc nie przyznaje się punktów za Kc.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2024-maj/27#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/uzasadnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Produkt: BrCH₂–C₆H₄–NH₂ (brom podstawia wodór w grupie metylowej). Tak, to reakcja redoks – zmieniają się stopnie utlenienia węgla i bromu.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz produkt BrCH₂–C₆H₄–NH₂ z podstawieniem w grupie metylowej, zgodnie z kluczem, oraz poprawnie rozstrzygasz, że to reakcja redoks. Odpowiedź jest pełna i poprawna.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/6#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/wyjasnij",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "To glin. W AlCl₃ glin ma tylko 6 elektronów walencyjnych (luka elektronowa), więc przyjmuje wolną parę elektronową od atomu chloru sąsiedniej cząsteczki i tworzy wiązanie koordynacyjne – powstaje dimer Al₂Cl₆. [wzór elektronowy: Al z trzema wiązaniami do Cl, każdy Cl z trzema wolnymi parami]",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie zidentyfikowano glin oraz AlCl₃ jako monomer z trzema wiązaniami Al–Cl i wolnymi parami na chlorze, co odpowiada wzorowi elektronowemu z klucza. Wyjaśnienie dimeryzacji jest poprawne: glin ma 6 elektronów walencyjnych i przyjmuje wolną parę chloru sąsiedniej cząsteczki, tworząc wiązanie koordynacyjne.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/6.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Flisz to na przemian ułożone warstwy piaskowców i łupków. Łupki nasiąkają wodą i robią się śliskie, więc warstwy położone wyżej na nachylonym stoku zsuwają się po nich.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Opisałeś flisz jako naprzemianległe piaskowce i łupki, wskazałeś, że łupki nasiąkają wodą i stają się śliskie, a nachylone warstwy zsuwają się po nich. To pełna, merytorycznie zgodna z kluczem odpowiedź.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2024-maj/27#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/uzasadnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "podstawienie w grupie CH₃ (warunki: światło)"
+   ],
+   "odpowiedz": "Brom podstawia wodór w pierścieniu benzenowym; reakcja redoks.",
+   "pkt": 0,
+   "brakuje": [
+    "Produkt reakcji: bromek benzylowy z podstawieniem atomu Br w grupie CH₃ (BrCH₂–C₆H₄–NH₂), a nie podstawienie w pierścieniu."
+   ],
+   "uzasadnienie": "Podajesz podstawienie w pierścieniu benzenowym, a klucz wskazuje podstawienie w grupie CH₃ (bromowanie łańcucha bocznego, BrCH₂–C₆H₄–NH₂). Rozstrzygnięcie, że to redoks, jest zgodne z kluczem, ale sam produkt jest błędny, więc punktu nie przyznaję.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2019-maj-f2015/35#2",
+   "formula": "f2015",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "przeliczenie z 10 cm³ na całą próbkę (100 cm³)"
+   ],
+   "odpowiedz": "n(I₂) = 0,0108 · 0,052 = 5,616 · 10⁻⁴ mol; m = 5,616 · 10⁻⁴ · 176 = 0,099 g.",
+   "pkt": 1,
+   "brakuje": [
+    "przeliczenie liczby moli witaminy C na całą próbkę (współczynnik 100/10 = 10)",
+    "poprawna masa witaminy C w próbce ok. 0,99 g"
+   ],
+   "uzasadnienie": "Poprawnie obliczyłeś liczbę moli I₂ (5,616·10⁻⁴ mol) i założyłeś stosunek 1:1 z witaminą C, więc ten etap jest zaliczony. Końcowy wynik 0,099 g jest jednak błędny, bo nie uwzględniłeś, że 10 cm³ to tylko część roztworu o objętości 100 cm³. Po przeliczeniu n = 5,616·10⁻³ mol i m ≈ 0,99 g.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/6.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "naprzemianległe piaskowce i łupki",
+    "łupki nasiąknięte wodą jako powierzchnia poślizgu"
+   ],
+   "odpowiedz": "Bo flisz jest miękki i się osuwa.",
+   "pkt": 0,
+   "brakuje": [
+    "budowa fliszu: naprzemianległe piaskowce i łupki",
+    "łupki chłoną wodę i stają się śliską powierzchnią poślizgu",
+    "nachylone warstwy zsuwają się po stoku"
+   ],
+   "uzasadnienie": "Odpowiedź jest ogólnikowa: stwierdza, że flisz jest miękki i się osuwa, ale nie wskazuje naprzemianległych piaskowców i łupków ani tego, że łupki chłoną wodę i tworzą śliską powierzchnię poślizgu. Nie podaje więc mechanizmu, który klucz wymaga.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2025-maj/6#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Gdy dwa lodowce dolinne się łączą, ich wewnętrzne moreny boczne zlewają się i tworzą jeden wał materiału niesiony środkiem lodowca – to morena środkowa.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wyjaśnia, że morena środkowa powstaje, gdy łączą się dwa lodowce dolinne i ich moreny boczne zlewają się w jeden wał niesiony środkiem lodowca. Sens zgodny z kluczem, więc przyznaję pełny punkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/6.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "rola łupków / wody jako powierzchni poślizgu"
+   ],
+   "odpowiedz": "Flisz składa się z różnych warstw skał.",
+   "pkt": 0,
+   "brakuje": [
+    "wskazanie naprzemianległych piaskowców i łupków jako budowy fliszu",
+    "wyjaśnienie roli łupków, które chłoną wodę i stają się śliską powierzchnią poślizgu",
+    "odniesienie do zsuwania się nachylonych warstw po stoku"
+   ],
+   "uzasadnienie": "Odpowiedź tylko stwierdza ogólnie, że flisz składa się z warstw skał, i nie wskazuje naprzemianległych piaskowców i łupków. Nie wyjaśnia też, dlaczego łupki (chłonące wodę i śliskie) sprzyjają zsuwaniu się warstw po stoku, więc nie spełnia kryterium.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2022-grudzien/8#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/oblicz",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "oblicz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "obliczenia (metoda)"
+   ],
+   "odpowiedz": "Około 38% glinu, bo tyle wychodzi z proporcji.",
+   "pkt": 0,
+   "brakuje": [
+    "Obliczenie liczby moli H₂ wydzielonego przez Mg (8 mol Mg daje 8 mol H₂) i Cu, który z HCl nie reaguje.",
+    "Wyznaczenie liczby moli Al, który daje 8 mol H₂ (1,5 mol H₂ na 1 mol Al, czyli 16/3 mol Al).",
+    "Obliczenie masy Al (ok. 144 g) i masy mieszaniny (384 g) oraz wynik zapisany jako 37,5%."
+   ],
+   "uzasadnienie": "Podajesz wynik około 38% Al, który zgadza się z kluczem, ale nie pokazujesz żadnej metody. Zasady wymagają poprawnej metody i obliczeń, a samo „bo tyle wychodzi z proporcji” nie jest uzasadnieniem.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2025-maj/6#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "połączenie dwóch lodowców i ich moren bocznych"
+   ],
+   "odpowiedz": "Morena środkowa powstaje, gdy lodowiec topnieje na środku doliny.",
+   "pkt": 0,
+   "brakuje": [
+    "połączenie dwóch lodowców dolinnych",
+    "zlanie się moren bocznych w jeden wał niesiony środkiem lodowca"
+   ],
+   "uzasadnienie": "Odpowiedź wiąże powstanie moreny środkowej z topnieniem lodowca na środku doliny, co jest błędne. Brakuje kluczowego elementu: połączenia dwóch lodowców dolinnych i zlania się ich moren bocznych.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/10.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Stacja A leży na wybrzeżu, przy zimnym Prądzie Benguelskim, który ochładza powietrze i utrudnia parowanie i powstawanie chmur, więc opadów jest mało. Stacja B leży w głębi lądu, gdzie latem dociera strefa zbieżności i występują deszcze zenitalne.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź zawiera oba elementy klucza: dla stacji A wskazujesz zimny Prąd Benguelski, który chłodzi powietrze i ogranicza parowanie, dla stacji B strefę zbieżności i deszcze zenitalne latem. Wyjaśnienie jest poprawne merytorycznie i pełne.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/10.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wyjaśnienie dla stacji B (strefa zbieżności, deszcze zenitalne)"
+   ],
+   "odpowiedz": "Na stacji A jest mało opadów przez zimny prąd morski.",
+   "pkt": 1,
+   "brakuje": [
+    "wyjaśnienia wysokich opadów na stacji B (w głębi lądu latem dociera strefa zbieżności z deszczami zenitalnymi)",
+    "nazwy prądu Benguelskiego lub wyjaśnienia mechanizmu chłodzenia powietrza i hamowania parowania"
+   ],
+   "uzasadnienie": "Poprawnie wskazano przyczynę niskich opadów na stacji A: zimny prąd morski (Benguelski) ogranicza parowanie i opady, co odpowiada pierwszemu elementowi klucza. Brak jednak wyjaśnienia dla stacji B, czyli dotarcia strefy zbieżności z deszczami zenitalnymi latem w głębi lądu, dlatego przyznaje się 1 pkt za odpowiedź częściową.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/10.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "zimny prąd przy A",
+    "deszcze zenitalne przy B"
+   ],
+   "odpowiedz": "Stacja B jest wyżej, a im wyżej, tym zawsze mniej opadów, a na wybrzeżu pada dużo przez bliskość morza.",
+   "pkt": 0,
+   "brakuje": [
+    "Wyjaśnienia roli zimnego prądu Benguelskiego (chłodzenie powietrza, hamowanie parowania) na stacji A",
+    "Wskazania strefy zbieżności i deszczów zenitalnych jako przyczyny opadów na stacji B",
+    "Poprawnego uzasadnienia różnicy opadów zamiast ogólnej i błędnej zależności od wysokości"
+   ],
+   "uzasadnienie": "Odpowiedź zawiera błędy: twierdzisz, że na wybrzeżu pada dużo przez bliskość morza, co jest sprzeczne z klucz (zimny prąd Benguelski hamuje parowanie i daje mało opadów), a zasada 'im wyżej, tym mniej opadów' jest nieprawdziwa dla stacji B. Nie podajesz też strefy zbieżności ani deszczów zenitalnych.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/1.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Od strony otwartego morza fale i prąd przybrzeżny są silne i wyrównują brzeg, a w Zatoce Puckiej falowanie jest słabe, więc brzeg pozostaje urozmaicony.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazujesz, że od strony otwartego morza silne fale i prąd przybrzeżny wyrównują brzeg, a w Zatoce Puckiej słabe falowanie i prądy pozostawiają brzeg urozmaicony. To zgodne z kluczem, bez błędnych informacji.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/1.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wyrównywanie brzegu przez fale i prąd przybrzeżny (pływy na Bałtyku są znikome)"
+   ],
+   "odpowiedz": "W zatoce fale są słabe; od strony morza brzeg jest wyrównany przez pływy.",
+   "pkt": 0,
+   "brakuje": [
+    "wzmiankę o prądzie przybrzeżnym jako czynniku wyrównującym brzeg od strony morza",
+    "poprawne wskazanie, że w zatoce słabe są także prądy (nie tylko fale)",
+    "błędne przypisanie wyrównywania brzegu pływom"
+   ],
+   "uzasadnienie": "Uczeń poprawnie wskazał, że w zatoce fale są słabe, ale błędnie przypisał wyrównywanie brzegu od strony morza pływom; kluczowym czynnikiem jest prąd przybrzeżny oraz fale, a nie pływy. Odpowiedź zawiera więc błąd merytoryczny i jest niepełna.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/10.3#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Las zatrzymuje wodę (retencja), więc po wycięciu woda szybko spływa w porze deszczowej i w porze suchej brakuje jej do zasilania rzeki – niżówki są niższe.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wskazuje, że las zatrzymuje wodę (retencja), a po wycięciu woda szybko spływa w porze deszczowej i brakuje jej w porze suchej, co obniża niżówki. Jest to zgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-maj/10.3#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "spadek retencji, szybki odpływ w porze deszczowej"
+   ],
+   "odpowiedz": "Bo wylesianie szkodzi środowisku.",
+   "pkt": 0,
+   "brakuje": [
+    "wyjaśnienie spadku retencji po wylesieniu",
+    "szybki spływ wody w porze deszczowej",
+    "niedobór wody w porze suchej, czyli obniżenie niżówek"
+   ],
+   "uzasadnienie": "Odpowiedź jest ogólnikiem: stwierdza, że wylesianie szkodzi środowisku, ale nie wyjaśnia mechanizmu związanego z retencją wody w dorzeczu. Brak odwołania do szybszego spływu wody w porze deszczowej i niedoboru wody w porze suchej.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/10#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Baryczne: wiatr wieje od wyżów zwrotnikowych do niżu równikowego. Astronomiczne: ruch obrotowy Ziemi (siła Coriolisa) odchyla go – na półkuli północnej w prawo, na południowej w lewo.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś uwarunkowanie baryczne (różnica ciśnień: od wyżów zwrotnikowych do niżu równikowego) oraz astronomiczne (ruch obrotowy Ziemi, siła Coriolisa odchylająca wiatr w prawo na półkuli północnej i w lewo na południowej). Oba elementy klucza są obecne i poprawne, więc otrzymujesz pełne 2 punkty.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/10#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "uwarunkowanie astronomiczne – siła Coriolisa"
+   ],
+   "odpowiedz": "Wieje od wyżu zwrotnikowego do niżu równikowego.",
+   "pkt": 1,
+   "brakuje": [
+    "uwarunkowanie astronomiczne: ruch obrotowy Ziemi (siła Coriolisa) odchylający wiatr na N w prawo, na S w lewo",
+    "wyjaśnienia powstania pasatów NE i SE"
+   ],
+   "uzasadnienie": "Podałeś poprawnie uwarunkowanie baryczne: wiatr wieje od wyżu zwrotnikowego do niżu równikowego. Brakuje jednak uwarunkowania astronomicznego, czyli wpływu ruchu obrotowego Ziemi (siły Coriolisa), który odchyla wiatr na północy w prawo, a na południu w lewo. Za część poprawną przyznaję 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-maj/14#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "To granit. Powstał z magmy, która powoli stygła głęboko w skorupie ziemskiej, dlatego kryształy minerałów są duże i dobrze widoczne.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Nazwano poprawnie granit i wyjaśniono powstanie: powolne krzepnięcie magmy głęboko w skorupie, co daje duże, widoczne kryształy. Oba elementy klucza są obecne.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/10#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "kierunek: od wyżu do niżu"
+   ],
+   "odpowiedz": "Wiatr wieje od niżu równikowego do wyżów zwrotnikowych, a odchyla go ruch obrotowy Ziemi.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawne uwarunkowanie baryczne: wiatr wieje od wyżu zwrotnikowego do niżu równikowego (uczeń podał odwrotnie)",
+    "Uwarunkowanie astronomiczne nie zostało rozwinięte: brak wyjaśnienia, że siła Coriolisa odchyla wiatr na północy w prawo, a na południu w lewo (stąd pasaty NE i SE)"
+   ],
+   "uzasadnienie": "Uczeń podał kierunek ruchu powietrza odwrotny do poprawnego: wiatr wieje od wyżów zwrotnikowych do niżu równikowego, a nie odwrotnie. Wskazanie ruchu obrotowego Ziemi jako przyczyny odchylenia jest poprawne, ale brak poprawnego uwarunkowania barycznego i błędny kierunek wiatru oznaczają brak wymaganych elementów, więc punktów nie przyznaję.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-maj/14#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wyjaśnienie powstania: powolne krzepnięcie magmy w głębi skorupy"
+   ],
+   "odpowiedz": "Granit – skała magmowa.",
+   "pkt": 0,
+   "brakuje": [
+    "wyjaśnienie powstania: powolne krzepnięcie magmy głęboko w skorupie",
+    "informacja o dużych, widocznych kryształach (struktura jawnokrystaliczna, skała głębinowa)"
+   ],
+   "uzasadnienie": "Nazwa skały jest poprawna, ale uczeń nie wyjaśnił jej powstania, a wymagane było wyjaśnienie. Samo określenie 'skała magmowa' to ogólnik, bez informacji o powolnym krzepnięciu magmy głęboko w skorupie i o dużych kryształach.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-czerwiec/28#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Duże, zasobne w wodę rzeki (np. Parana) i wysokie opady w strefie równikowej.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano dwie cechy zgodne z kluczem: duże, zasobne w wodę rzeki o dużych przepływach (Parana) oraz wysokie opady. Odpowiedź jest poprawna i pełna, bo zadanie wymaga dwóch cech.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-maj/14#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "nazwa: granit",
+    "powstanie: głębinowe, powolne krzepnięcie"
+   ],
+   "odpowiedz": "Bazalt, powstał z lawy na powierzchni.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna nazwa skały: granit",
+    "Wyjaśnienie, że magma krzepnie powoli głęboko w skorupie",
+    "Informacja, że minerały tworzą duże, widoczne kryształy"
+   ],
+   "uzasadnienie": "Uczeń podał nazwę skały bazalt, która jest błędna, a wyjaśnienie dotyczy skały wylewnej, a nie właściwej odpowiedzi. Nie ma ani poprawnej nazwy, ani poprawnego wyjaśnienia powstania (powolne krzepnięcie magmy głęboko w skorupie).",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-czerwiec/28#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "druga cecha (np. wysokie opady, duże spadki rzek)"
+   ],
+   "odpowiedz": "Dużo rzek.",
+   "pkt": 0,
+   "brakuje": [
+    "Brak wyjaśnienia, że rzeki muszą mieć duże przepływy (zasobność w wodę).",
+    "Brak drugiej cechy środowiska, np. wysokich opadów lub dużych spadków rzek."
+   ],
+   "uzasadnienie": "Uczeń podał jedną cechę, \"dużo rzek\", która jest zbyt ogólna i nie precyzuje, że chodzi o rzeki zasobne w wodę o dużych przepływach. Zadanie wymaga dwóch cech, a zasady przyznają punkt tylko za odpowiedź poprawną i pełną.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/30#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Szybki wzrost gospodarczy krajów wschodzących, zwłaszcza Chin i Indii, do których przeniesiono dużą część produkcji.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń wskazał szybki rozwój krajów wschodzących (Chiny, Indie) oraz przeniesienie do nich produkcji, co jest zgodne z kluczem. Brak wzmianki o wolnym wzroście PKB w G7 nie obniża punktacji, bo uwarunkowanie główne zostało poprawnie wskazane.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/30#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "szybki rozwój gospodarek wschodzących"
+   ],
+   "odpowiedz": "Kraje G7 zmniejszyły liczbę ludności.",
+   "pkt": 0,
+   "brakuje": [
+    "szybki rozwój gospodarczy krajów wschodzących (np. Chin, Indii)",
+    "przeniesienie produkcji do krajów wschodzących",
+    "wolniejszy wzrost PKB krajów G7"
+   ],
+   "uzasadnienie": "Odpowiedź ucznia podaje zmianę liczby ludności w krajach G7, która nie jest uwarunkowaniem spadku ich udziału w PKB świata zgodnym z kluczem. Klucz wskazuje szybki rozwój krajów wschodzących (Chiny, Indie) i wolny wzrost PKB w G7, a tych elementów brak.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-maj/27#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Praca dzieci – biedne rodziny potrzebują ich zarobku albo pomocy w gospodarstwie, więc dzieci nie chodzą do szkoły.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano czynnik inny niż pieniądze (praca dzieci) i poprawnie go wyjaśniono: rodziny potrzebują zarobku dzieci, więc nie posyłają ich do szkoły. Odpowiedź jest zgodna z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-styczen/24#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "W Australii większość kraju ma suchy klimat, dlatego dominują pastwiska (wypas owiec), a uprawy są tylko na wilgotniejszym południowym wschodzie. W Danii są równiny, klimat umiarkowany i żyzne gleby, więc przeważają grunty orne.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wskazał dla Australii suchy klimat, dominację pastwisk z wypasem owiec oraz uprawy ograniczone do południowego wschodu. Dla Danii podał równiny, umiarkowany klimat i żyzne gleby oraz dominację gruntów ornych, co odpowiada kluczowi.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-maj/27#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wyjaśnienie wpływu czynnika na edukację"
+   ],
+   "odpowiedz": "Wojny.",
+   "pkt": 0,
+   "brakuje": [
+    "wyjaśnienie, jak wojny i niestabilność ograniczają dostęp do edukacji (np. zniszczenie szkół, przerwy w nauce, zagrożenie bezpieczeństwa uczniów, uchodźstwo)"
+   ],
+   "uzasadnienie": "Podano czynnik (wojny), który jest zgodny z kluczem, ale odpowiedź nie zawiera wyjaśnienia, a polecenie wymaga jego wyjaśnienia. Zasady przyznają punkt tylko za odpowiedź poprawną, a ta jest niepełna.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/25.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Rozdrobnione, małe gospodarstwa o niskiej efektywności.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano uwarunkowanie zgodne z kluczem: rozdrobnione, małe gospodarstwa o niskiej efektywności. Jest to pozaprzyrodnicze uwarunkowanie (struktura agrarna), więc odpowiedź jest poprawna.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2026-styczen/24#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Australia: suchy klimat → przewaga pastwisk"
+   ],
+   "odpowiedz": "W Danii dominują grunty orne dzięki równinom i żyznym glebom.",
+   "pkt": 1,
+   "brakuje": [
+    "Australia: suchy klimat w większości kraju",
+    "Australia: dominują pastwiska (wypas owiec)",
+    "Australia: uprawy ograniczone do płd.-wsch. części kraju",
+    "Dania: wzmianka o umiarkowanym klimacie"
+   ],
+   "uzasadnienie": "Uczeń poprawnie wskazał dla Danii dominację gruntów ornych wynikającą z równin i żyznych gleb, co odpowiada części klucza dotyczącej Danii. Brak natomiast jakiegokolwiek elementu dotyczącego Australii (suchy klimat, dominujące pastwiska, uprawy tylko na południowym wschodzie), więc odpowiedź jest częściowa.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-maj/4#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "A – franciszkanie, B – benedyktyni, C – jezuici.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano trzy poprawne nazwy zakonów: A – franciszkanie, B – benedyktyni, C – jezuici, zgodnie z kluczem. Zgodnie z zasadami oceniania trzy poprawne nazwy dają pełne 2 punkty.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/25.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Silnie rozwinięty przemysł (np. na Śląsku) i usługi, które dają więcej miejsc pracy niż rolnictwo.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazujesz silnie rozwinięty przemysł (przykład Śląska) oraz usługi, które oferują więcej miejsc pracy niż rolnictwo, co jest pozaprzyrodniczym uwarunkowaniem niskiego udziału I sektora. Odpowiedź jest zgodna z kluczem (np. silny przemysł wydobywczy, odpływ ludzi do miast), więc otrzymuje punkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-maj/4#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "B – benedyktyni"
+   ],
+   "odpowiedz": "A – franciszkanie, B – cystersi, C – jezuici.",
+   "pkt": 1,
+   "brakuje": [
+    "B: benedyktyni (zamiast cystersów)"
+   ],
+   "uzasadnienie": "Poprawnie podano nazwy dla A (franciszkanie) i C (jezuici). Dla B uczeń wpisał cystersów, a klucz wymaga benedyktynów (Monte Cassino). Zgodnie z progiem dwie poprawne nazwy dają 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-maj/4#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – franciszkanie",
+    "B – benedyktyni"
+   ],
+   "odpowiedz": "A – dominikanie, B – cystersi, C – jezuici.",
+   "pkt": 0,
+   "brakuje": [
+    "A: franciszkanie (uczeń podał dominikanie)",
+    "B: benedyktyni (uczeń podał cystersi)"
+   ],
+   "uzasadnienie": "Poprawna jest tylko nazwa C (jezuici). A to franciszkanie, a nie dominikanie (dominikanie to bracia kaznodzieje, założeni w 1216), a B to benedyktyni, a nie cystersi. Przy jednej poprawnej nazwie z trzech zasady przyznają 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2026-maj/18.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Nie. Znaczek upamiętnia traktat wersalski z 1919 r., a dokument dotyczy ustaleń konferencji poczdamskiej z 1945 r. – granica na Odrze i Nysie, Gdańsk pod polską administracją.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie rozstrzygnąłeś, że dokument nie jest częścią traktatu z znaczka, i uzasadniłeś to, wskazując traktat wersalski (1919) oraz konferencję poczdamską (1945) wraz z ich treścią: granicą na Odrze i Nysie oraz Gdańskiem. Odwołanie do źródeł jest wystarczające.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2026-maj/18.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uzasadnienie: Wersal 1919 vs Poczdam 1945"
+   ],
+   "odpowiedz": "Nie, bo to są różne dokumenty.",
+   "pkt": 0,
+   "brakuje": [
+    "wskazanie, że znaczek upamiętnia traktat wersalski (1919)",
+    "wskazanie, że dokument dotyczy postanowień konferencji poczdamskiej (1945)",
+    "odwołanie do treści dokumentu, np. granicy na Odrze, Gdańska lub administracji polskiej na części Prus Wschodnich"
+   ],
+   "uzasadnienie": "Rozstrzygnięcie „nie” jest poprawne, ale brak jakiegokolwiek uzasadnienia odwołującego się do źródeł. Samo stwierdzenie, że to „różne dokumenty”, jest ogólnikiem, który nie wskazuje ani traktatu wersalskiego, ani postanowień poczdamskich.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2026-maj/18.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "dokument dotyczy konferencji poczdamskiej"
+   ],
+   "odpowiedz": "Nie. Znaczek dotyczy traktatu wersalskiego, a dokument konferencji w Jałcie.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna nazwa konferencji: poczdamska (1945), a nie jałtańska",
+    "Odniesienie do treści dokumentu, np. granicy na Odrze i Nysie, Gdańska lub administracji polskiej na Prusach Wschodnich"
+   ],
+   "uzasadnienie": "Rozstrzygnięcie „nie” jest poprawne i uczeń słusznie wskazał traktat wersalski jako temat znaczka. Jednak błędnie określił dokument jako pochodzący z konferencji w Jałcie, podczas gdy chodzi o konferencję poczdamską (1945), więc uzasadnienie zawiera błąd i nie odwołuje się poprawnie do źródeł.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2026-czerwiec/7#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Fotografia B – widać ostrołukowe okna i witraże typowe dla gotyku.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś właściwą fotografię B i poprawnie uzasadniłeś wybór cechami gotyku: ostrołukowymi oknami oraz witrażami, zgodnie z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2026-czerwiec/7#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uzasadnienie cechą stylu (ostrołuki, witraże)"
+   ],
+   "odpowiedz": "Fotografia B.",
+   "pkt": 0,
+   "brakuje": [
+    "uzasadnienie wyboru cechą stylu gotyckiego (np. witraże, ostrołuki) odwołujące się do tekstu źródłowego"
+   ],
+   "uzasadnienie": "Wskazałeś właściwą fotografię B, ale nie podałeś uzasadnienia cechą budowli, a zasady wymagają uzasadnienia odwołującego się do źródeł. Bez uzasadnienia odpowiedź jest niepełna, więc punkt nie przysługuje.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-maj/24#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Nie. Mapa przedstawia interwencję Układu Warszawskiego w Czechosłowacji w 1968 r., a tekst – stłumienie powstania na Węgrzech w 1956 r. (Imre Nagy).",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie rozstrzygasz, że mapa i tekst dotyczą różnych wydarzeń, i wskazujesz właściwe: inwazję na Czechosłowację w 1968 r. oraz powstanie węgierskie w 1956 r. z Imre Nagym. Uzasadnienie odwołuje się do źródeł, zgodnie z kryterium.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-maj/24#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Nie – tekst wspomina Nagya i wystąpienie z Układu Warszawskiego, czyli Węgry 1956, a mapa pokazuje wkroczenie wojsk do Czechosłowacji w 1968.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie rozstrzygnąłeś, że to nie są te same wydarzenia, i odwołałeś się do źródeł: tekst dotyczy Węgier 1956 (Nagy, wystąpienie z Układu Warszawskiego), a mapa inwazji na Czechosłowację w 1968 roku.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-maj/24#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "mapa: Czechosłowacja 1968, tekst: Węgry 1956"
+   ],
+   "odpowiedz": "Tak, obie dotyczą Praskiej Wiosny.",
+   "pkt": 0,
+   "brakuje": [
+    "Rozstrzygnięcie 'Nie' - uczeń napisał 'Tak'.",
+    "Wskazanie, że tekst dotyczy powstania węgierskiego (1956), a nie Praskiej Wiosny.",
+    "Uzasadnienie odwołujące się do treści mapy i tekstu."
+   ],
+   "uzasadnienie": "Odpowiedź jest błędna: uczeń twierdzi, że mapa i tekst dotyczą Praskiej Wiosny, podczas gdy mapa pokazuje inwazję na Czechosłowację w 1968 r., a tekst stłumienie powstania węgierskiego w 1956 r. Brak też uzasadnienia odwołującego się do źródeł.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2023-maj/7#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "drugi styl: renesans z cechą"
+   ],
+   "odpowiedz": "Gotyk – ostrołukowe okna; barok – bogate zdobienia.",
+   "pkt": 1,
+   "brakuje": [
+    "Drugi styl musi być renesansem (np. okna półkoliste lub prostokątne, równowaga poziomu i pionu, wieża z hełmem), a nie barokiem"
+   ],
+   "uzasadnienie": "Gotyk z cechą ostrołukowych okien jest poprawny i zgodny z kluczem. Barok z cechą bogatych zdobień jest merytorycznie poprawny, ale klucz wymaga stylu renesansowego, więc drugi element nie spełnia kryterium. Przyznano 1 pkt za jeden poprawny element.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2023-maj/7#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Gotyk – ostrołukowe okna i przypory; renesans – półkoliste okna i wieża z hełmem.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz dwa style zgodnie z kluczem: gotyk z ostrołukowymi oknami i przyporami oraz renesans z półkolistymi oknami i wieżą z hełmem. Każdy styl ma poprawnie wskazaną cechę, więc oba wymagane elementy są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-grudzien/5.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/wyjasnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Dictatus papae głosił wyższość papieża nad cesarzem. Henryk IV się temu sprzeciwił, został ekskomunikowany i musiał ukorzyć się przed papieżem w Canossie w 1077 r.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazujesz związek przyczynowo-skutkowy: głoszenie wyższości papieża (Dictatus papae) wywołało sprzeciw Henryka IV, który skutkował ekskomuniką i upokorzeniem w Canossie w 1077 r. Odpowiedź jest zgodna z kluczem i nie zawiera błędów.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2023-maj/7#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "widoczne cechy obu stylów"
+   ],
+   "odpowiedz": "Gotyk i renesans, bo kościół jest stary i ładny.",
+   "pkt": 0,
+   "brakuje": [
+    "cecha stylu gotyckiego (np. ostrołukowe okna, przypory, strzelistość)",
+    "cecha stylu renesansowego (np. półkolisте okna, równowaga poziomu i pionu, wieża z hełmem)"
+   ],
+   "uzasadnienie": "Uczeń podał dwa poprawne style (gotyk i renesans), ale nie podał żadnej cechy widocznej w kościele; określenia „stary i ładny” są ogólnikiem, nie są cechą stylu.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-grudzien/5.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/wyjasnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "wyjasnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "ekskomunika Henryka IV i Canossa"
+   ],
+   "odpowiedz": "Dokument wywołał konflikt między papieżem a cesarzem.",
+   "pkt": 0,
+   "brakuje": [
+    "wskazanie treści dokumentu: wyższość papieża nad cesarzem (Dictatus papae)",
+    "wskazanie reakcji Henryka IV i jego ekskomuniki",
+    "wskazanie skutku: upokorzenie cesarza w Canossie (1077)"
+   ],
+   "uzasadnienie": "Odpowiedź stwierdza ogólnie, że dokument wywołał konflikt, ale nie wskazuje treści dokumentu (wyższość papieża nad cesarzem), nie podaje wydarzenia (ekskomunika Henryka IV, Canossa 1077) ani nie wyjaśnia mechanizmu przyczynowo-skutkowego. Brak uzasadnienia odwołującego się do źródeł.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-czerwiec/23#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/uzasadnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Wrona wyśmiewa WRON-ę i gen. Jaruzelskiego, który 13 grudnia 1981 r. wprowadził stan wojenny – taki przekaz pochodził od opozycji.",
+   "pkt": 1,
+   "brakuje": [
+    "Brak odwołania do konkretnego źródła (np. treści karykatury, podpisu, kontekstu wydawniczego), które wskazywałoby na opozycyjne pochodzenie."
+   ],
+   "uzasadnienie": "Odpowiedź poprawnie wskazuje, że wrona nawiązuje do WRON i gen. Jaruzelskiego oraz do wprowadzenia stanu wojennego 13 XII 1981 r. Zasady wymagają uzasadnienia odwołującego się do źródeł; zapis 'taki przekaz pochodził od opozycji' jest jedynie stwierdzeniem, bez wskazania źródła, więc punkt jest przyznany warunkowo.",
+   "niepewne": true
+  },
+  {
+   "id": "historia/2026-maj/22#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Nie. Na wykresie są Polska i Czechosłowacja, które pod naciskiem ZSRS odrzuciły plan Marshalla, a także państwa spoza Europy, np. Chiny – a plan dotyczył Europy.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie rozstrzygasz, że pomoc nie była udzielona w ramach planu Marshalla, i uzasadniasz to wykresem: Polska i Czechosłowacja odrzuciły plan pod naciskiem ZSRS, a na wykresie są też państwa spoza Europy, np. Chiny, podczas gdy plan dotyczył Europy.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-czerwiec/23#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/uzasadnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "nawiązanie do WRON i stanu wojennego"
+   ],
+   "odpowiedz": "Bo krytykuje Solidarność.",
+   "pkt": 0,
+   "brakuje": [
+    "nawiązanie do WRON (Wojskowej Rady Ocalenia Narodowego) i gen. Jaruzelskiego",
+    "odniesienie do wprowadzenia stanu wojennego 13 XII 1981 r.",
+    "wskazanie, że atak jest skierowany przeciw władzy komunistycznej, co świadczy o opozycyjnym źródle"
+   ],
+   "uzasadnienie": "Odpowiedź jest błędna: karykatura z wroną nawiązuje do WRON i gen. Jaruzelskiego (stan wojenny), a nie krytykuje Solidarności. Brak też uzasadnienia odwołującego się do źródeł, które wskazywałyby na opozycyjne pochodzenie.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2026-maj/22#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "Polska odrzuciła udział pod presją ZSRS"
+   ],
+   "odpowiedz": "Nie, bo Polska nie wzięła udziału w planie Marshalla, gdyż nie została zaproszona przez USA.",
+   "pkt": 0,
+   "brakuje": [
+    "odwołanie do wykresu: obecność krajów spoza Europy (Chiny, Filipiny, Etiopia)",
+    "poprawna przyczyna: Polska odrzuciła plan Marshalla pod presją ZSRS, a nie została pominięta przez USA"
+   ],
+   "uzasadnienie": "Rozstrzygnięcie „nie” jest poprawne, ale uzasadnienie nie odwołuje się do źródeł: uczeń podaje błędną przyczynę, bo Polska nie została zaproszona przez USA, lecz sama odrzuciła plan pod presją ZSRS. Brakuje też odwołania do wykresu (Chiny, Filipiny, Etiopia spoza Europy).",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-maj/21.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Źródło 1 – Centralny Okręg Przemysłowy budowano od 1936 r., czyli po przewrocie majowym, za sanacji. Gdynię zaczęto budować wcześniej, w 1921 r.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazujesz właściwie Źródło 1 jako dotyczące COP-u rozpoczętego w czasach sanacji (po przewrocie majowym) i poprawnie uzasadniasz to datą rozpoczęcia budowy oraz odniesieniem do Gdyni jako wcześniejszej inwestycji. Odpowiedź jest zgodna z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-maj/21.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "COP (źródło 1) – lata 30., okres sanacji"
+   ],
+   "odpowiedz": "Źródło 2 – budowa Gdyni, bo prowadził ją Kwiatkowski.",
+   "pkt": 0,
+   "brakuje": [
+    "Wskazanie Źródła 1 jako inwestycji z czasów sanacji (COP)",
+    "Uzasadnienie odwołujące się do treści źródeł",
+    "Poprawna data rozpoczęcia budowy Gdyni (przed 1926 r.)"
+   ],
+   "uzasadnienie": "Wskazano Źródło 2 (Gdynia), a klucz wskazuje Źródło 1 (COP), którego budowa rozpoczęła się w latach 30., za rządów sanacji. Uczeń nie odwołał się też do treści źródeł, a samo nazwisko Kwiatkowskiego nie uzasadnia rozstrzygnięcia, bo budowa Gdyni rozpoczęła się przed przewrotem majowym.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-grudzien/4#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Tak. Oba źródła dotyczą Bolesława Chrobrego – napis mówi o synu poganina i chrześcijanki, a źródło 2 o zjeździe gnieźnieńskim, gdy Otton III włożył mu na głowę diadem.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Rozstrzygnąłeś poprawnie, że oba źródła dotyczą Bolesława Chrobrego, i uzasadniłeś to odwołaniem do obu źródeł: napisu nagrobnego (syn poganina i chrześcijanki) oraz źródła 2 (zjazd gnieźnieński, koronacja przez Ottona III). Spełnia to kryterium z zasad oceniania.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2026-czerwiec/26#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/porownaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "porownaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Podobieństwo: obaj uważają udział w powstaniu za patriotyczny obowiązek. Różnica: Bartoszewski podkreśla znaczenie powstania dla niepodległości, a Danysz ocenia je krytycznie.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podobieństwo zostało wskazane poprawnie: obaj traktują udział w powstaniu jako patriotyczny obowiązek. Różnica również jest poprawna: Bartoszewski widzi w powstaniu znaczenie dla niepodległości, a Danysz ocenia je krytycznie. Oba elementy klucza są spełnione, więc przyznaję pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-grudzien/4#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "oba – Bolesław Chrobry"
+   ],
+   "odpowiedz": "Nie, pierwsze dotyczy Mieszka I, a drugie Bolesława Chrobrego.",
+   "pkt": 0,
+   "brakuje": [
+    "Rozstrzygnięcie, że oba źródła dotyczą tego samego władcy (Bolesława Chrobrego)",
+    "Uzasadnienie oparte na źródłach: syn poganina i chrześcijanki z napisu nagrobnego oraz zjazd gnieźnieński i korona nałożona przez Ottona III"
+   ],
+   "uzasadnienie": "Odpowiedź jest błędna: twierdzisz, że źródła dotyczą różnych władców, podczas gdy oba opisują Bolesława Chrobrego. Nie podałeś też żadnego uzasadnienia odwołującego się do treści źródeł.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2026-czerwiec/26#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/porownaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "porownaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "różnica w ocenie powstania"
+   ],
+   "odpowiedz": "Obaj traktują udział w powstaniu jako obowiązek.",
+   "pkt": 1,
+   "brakuje": [
+    "różnica między opiniami Bartoszewskiego i Danysza"
+   ],
+   "uzasadnienie": "Podobieństwo zostało wskazane poprawnie: obaj traktują udział w powstaniu jako obowiązek, co jest zgodne z kluczem (obowiązek patriotyczny). Brakuje jednak różnicy, czyli wskazania, że Bartoszewski podkreśla znaczenie powstania dla niepodległości, a Danysz ocenia je bardziej krytycznie. Zgodnie z zasadami przyznaje się 1 pkt za jeden z dwóch elementów.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2026-czerwiec/22#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/uzasadnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "uzasadnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Fragment o ziemiach polskich mówi o powołaniu rządu w Lublinie i powrocie Piłsudskiego do Warszawy (10 XI 1918), a fragment o Europie – o abdykacji Wilhelma II i rewolucji w Niemczech (9 XI 1918).",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz dwa argumenty zgodne z kluczem: dla ziem polskich powołanie Rządu Tymczasowego w Lublinie i powrót Piłsudskiego (10 XI 1918) oraz dla Europy abdykację Wilhelma II i rewolucję w Niemczech (9 XI 1918). Za każdy z tych dwóch elementów przysługuje punkt, więc zasady przyznają 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-maj/17.4#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/uzasadnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Europejski Trybunał Praw Człowieka nie jest instytucją UE – działa w ramach Rady Europy.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś Europejski Trybunał Praw Człowieka i poprawnie uzasadniłeś, że nie jest on instytucją UE, bo działa w ramach Rady Europy. To zgodne z kluczem, więc otrzymujesz pełny punkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-maj/16.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Organizacja Narodów Zjednoczonych",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś pełną, poprawną polską nazwę organizacji międzynarodowej zgodną z kluczem, co spełnia kryterium 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-maj/17.4#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/uzasadnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "ETPC – Rada Europy"
+   ],
+   "odpowiedz": "ETPC nie należy do UE, bo jest organem ONZ.",
+   "pkt": 0,
+   "brakuje": [
+    "Wskazania, że ETPC należy do systemu ochrony praw człowieka Rady Europy, a nie do systemu UE",
+    "Poprawnej informacji o przynależności organizacyjnej (zamiast błędnego wskazania ONZ)"
+   ],
+   "uzasadnienie": "Wskazujesz, że ETPC nie należy do UE, co jest poprawne, ale uzasadnienie jest błędne: ETPC nie jest organem ONZ, tylko instytucją Rady Europy. Poprawne uzasadnienie wymaga wskazania właściwej przynależności instytucji.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-maj/17.4#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/uzasadnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wskazanie ETPC (Rada Europy)"
+   ],
+   "odpowiedz": "Trybunał Sprawiedliwości UE nie należy do systemu instytucjonalnego UE.",
+   "pkt": 0,
+   "brakuje": [
+    "Wskazania instytucji spoza systemu instytucjonalnego UE (np. Europejskiego Trybunału Praw Człowieka).",
+    "Uzasadnienia, że działa ona w ramach innej organizacji (np. Rady Europy)."
+   ],
+   "uzasadnienie": "Twoja odpowiedź jest błędna merytorycznie: Trybunał Sprawiedliwości UE jest jedną z głównych instytucji systemu instytucjonalnego Unii Europejskiej, więc stwierdzenie, że do niego nie należy, jest nieprawdziwe. Uzasadnienie musi wskazywać instytucję spoza systemu UE, np. Europejski Trybunał Praw Człowieka z systemu Rady Europy.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-maj/16.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "pełna nazwa (polecenie wymaga pełnej nazwy)"
+   ],
+   "odpowiedz": "ONZ",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń podał skrót ONZ, który oznacza Organizację Narodów Zjednoczonych. Skrót jest poprawnie rozwinięty i merytorycznie równoważny pełnej nazwie z klucza, więc zadanie zostaje zaliczone.",
+   "niepewne": true
+  },
+  {
+   "id": "wos/2026-czerwiec/17.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Reprywatyzacja",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś poprawną nazwę rodzaju przekształceń własnościowych zdefiniowanego w tekście 1, zgodną z kluczem: reprywatyzacja. Otrzymujesz 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-maj/16.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "Organizacja Narodów Zjednoczonych"
+   ],
+   "odpowiedz": "NATO",
+   "pkt": 0,
+   "brakuje": [
+    "Pełna polska nazwa organizacji: Organizacja Narodów Zjednoczonych"
+   ],
+   "uzasadnienie": "Podana nazwa NATO jest inną organizacją niż Organizacja Narodów Zjednoczonych, która zgodnie z kluczem podjęła decyzję o misji pokojowej. Odpowiedź jest błędna, więc nie otrzymujesz punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-czerwiec/17.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "reprywatyzacja"
+   ],
+   "odpowiedz": "Prywatyzacja",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna nazwa: reprywatyzacja"
+   ],
+   "uzasadnienie": "Podana nazwa „prywatyzacja” nie jest zgodna z kluczem, którym jest „reprywatyzacja”. Prywatyzacja to ogólne przekształcenie własnościowe, a reprywatyzacja to zwrot majątku dawnym właścicielom, czyli inny rodzaj przekształcenia zdefiniowanego w tekście 1.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-maj/14.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Kodeks cywilny",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano poprawną nazwę kodeksu, zgodną z kluczem: Kodeks cywilny. Zadanie jest w pełni spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-czerwiec/3.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Normy prawne i normy moralne.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś dwie poprawne nazwy rodzajów norm społecznych: normy prawne i normy moralne, które są zgodne z kluczem (prawne, moralne/etyczne). Zasady przyznają 1 pkt za podanie dwóch poprawnych nazw.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-maj/14.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "Kodeks cywilny"
+   ],
+   "odpowiedz": "Kodeks karny",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna nazwa kodeksu: Kodeks cywilny"
+   ],
+   "uzasadnienie": "Podana nazwa „Kodeks karny” nie jest zgodna z kluczem, którym jest Kodeks cywilny. Zasady przyznają punkt tylko za poprawną nazwę, a inna odpowiedź oznacza 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-czerwiec/3.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "druga nazwa normy"
+   ],
+   "odpowiedz": "Normy prawne.",
+   "pkt": 0,
+   "brakuje": [
+    "Drugi rodzaj normy społecznej, np. normy moralne/etyczne lub religijne."
+   ],
+   "uzasadnienie": "Podano tylko jedną poprawną nazwę (normy prawne). Zasady wymagają podania dwóch poprawnych nazw, a odpowiedź z jedną nazwą otrzymuje 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-czerwiec/13.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Tak. Przepis dotyczy Prezesa NIK (sposób powołania), a tekst opisuje działalność Najwyższej Izby Kontroli.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Rozstrzygnięcie „Tak” jest poprawne, a uzasadnienie wskazuje Prezesa NIK i odwołuje się do działalności Najwyższej Izby Kontroli, czyli zawiera wymaganą nazwę organu. Spełnione jest kryterium na 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-czerwiec/2.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/uzasadnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Ludzie prowadzą koczowniczy tryb życia – przemieszczają się razem ze stadami zwierząt, co jest typowe dla nomadów.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wskazał, że ludzie prowadzą koczowniczy tryb życia i przemieszczają się wraz ze stadami zwierząt, co odpowiada kluczowemu uzasadnieniu nomadyzmu opartemu na hodowli. Sformułowanie jest merytorycznie równoważne kluczowi.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-czerwiec/13.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uzasadnienie z nazwą organu (NIK)"
+   ],
+   "odpowiedz": "Tak, bo to ten sam organ.",
+   "pkt": 0,
+   "brakuje": [
+    "Nazwa organu konstytucyjnego (Najwyższa Izba Kontroli) w uzasadnieniu",
+    "Odwołanie do przepisu Konstytucji i do treści tekstu źródłowego"
+   ],
+   "uzasadnienie": "Rozstrzygnięcie „Tak” jest poprawne, ale uzasadnienie nie zawiera nazwy Najwyższej Izby Kontroli ani odwołania do treści przepisu i tekstu źródłowego. Stwierdzenie „to ten sam organ” jest zbyt ogólne, by spełnić wymóg zasad oceniania.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-czerwiec/2.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/uzasadnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "uzasadnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "koczowniczy tryb życia / przemieszczanie się ze stadami"
+   ],
+   "odpowiedz": "Bo to społeczeństwo tradycyjne.",
+   "pkt": 0,
+   "brakuje": [
+    "wskazanie koczowniczego trybu życia",
+    "odwołanie do przemieszczania się ludzi w związku z hodowlą zwierząt",
+    "powiązanie cech z tekstem"
+   ],
+   "uzasadnienie": "Odpowiedź „Bo to społeczeństwo tradycyjne” nie odwołuje się do koczowniczego trybu życia ani do przemieszczania się w związku z hodowlą zwierząt, czyli do elementów wymaganych w kluczu. Podanie ogólnej cechy („tradycyjne”) nie uzasadnia tezy o nomadyzmie.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-maj/16.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Tak – operację prowadzono na podstawie rezolucji Rady Bezpieczeństwa ONZ.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Rozstrzygnięcie „Tak” jest zgodne z kluczem, a uzasadnienie poprawnie wskazuje na rezolucję Rady Bezpieczeństwa ONZ jako podstawę operacji. Oba elementy zasad oceniania są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2024-maj/16.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "tak – rezolucja RB ONZ"
+   ],
+   "odpowiedz": "Nie, NATO działało samodzielnie.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawne rozstrzygnięcie: tak, operacja była prowadzona na podstawie mandatu ONZ.",
+    "Uzasadnienie wskazujące na rezolucję Rady Bezpieczeństwa ONZ."
+   ],
+   "uzasadnienie": "Rozstrzygnięcie ucznia (nie) jest sprzeczne z kluczem (tak), a podane uzasadnienie nie odwołuje się do rezolucji Rady Bezpieczeństwa ONZ. Zasady przyznają punkt tylko za poprawne rozstrzygnięcie wraz z poprawnym uzasadnieniem.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-czerwiec/10.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Przynależność do strefy euro – Szwajcaria (nr 3) nie używa euro.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś poprawnie przynależność do strefy euro jako kryterium, które nie jest wspólne wszystkim państwom, oraz podałeś poprawne uzasadnienie: Szwajcaria (nr 3) nie używa euro. Spełnia to kryterium 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/12.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Tak – zaplanowane wydatki są wyższe niż dochody.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Rozstrzygnięcie „Tak” jest poprawne, a uzasadnienie, że planowane wydatki są wyższe od dochodów, jest merytorycznie równoważne kluczowi. Za poprawne rozstrzygnięcie z poprawnym uzasadnieniem przyznaje się 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2025-czerwiec/17.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Nie. Zbrodnia to czyn zagrożony karą co najmniej 3 lat, a tu dolna granica kary wynosi rok.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Rozstrzygnięcie „Nie” jest poprawne, a uzasadnienie odwołuje się do dolnej granicy kary wynoszącej rok, czyli krótszej niż 3 lata wymagane dla zbrodni, zgodnie z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/12.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wydatki > dochody → deficyt"
+   ],
+   "odpowiedz": "Nie, bo budżet musi być zrównoważony.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawne rozstrzygnięcie: tak, deficyt jest założony.",
+    "Odwołanie do danych z dokumentu: planowane wydatki są wyższe niż dochody budżetowe."
+   ],
+   "uzasadnienie": "Rozstrzygnięcie jest błędne: uczeń odpowiedział „Nie”, a z przytoczonego fragmentu wynika, że wydatki przewyższają dochody, czyli deficyt jest założony. Uzasadnienie („budżet musi być zrównoważony”) jest ogólnikiem, nie odnosi się do treści dokumentu i jest sprzeczne z tym, co faktycznie w nim zapisano.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-czerwiec/10.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "Szwajcaria należy do Schengen"
+   ],
+   "odpowiedz": "Strefa euro, bo Szwajcaria nie należy do strefy Schengen ani do strefy euro.",
+   "pkt": 0,
+   "brakuje": [
+    "numer państwa (3) przy nazwie Szwajcaria",
+    "poprawne uzasadnienie: Szwajcaria nie należy do strefy euro",
+    "usunięcie błędnej informacji, że Szwajcaria nie należy do strefy Schengen"
+   ],
+   "uzasadnienie": "Rozstrzygnięcie 'strefa euro' jest poprawne, ale uzasadnienie zawiera błąd: Szwajcaria należy do strefy Schengen, więc twierdzenie, że nie należy do niej, jest nieprawdziwe. Nie podano też numeru państwa (3), a poprawne uzasadnienie wymaga wskazania państwa spoza strefy euro, np. Szwajcarii (nr 3).",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2025-czerwiec/17.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "dolna granica kary < 3 lat → występek"
+   ],
+   "odpowiedz": "Tak, bo sąd orzekł karę więzienia.",
+   "pkt": 0,
+   "brakuje": [
+    "Rozstrzygnięcie 'Nie' zamiast 'Tak'",
+    "Odniesienie do dolnej granicy kary (rok) i porównanie z progiem 3 lat"
+   ],
+   "uzasadnienie": "Rozstrzygnięcie jest niezgodne z kluczem (klucz: Nie, bo dolna granica kary to rok, czyli mniej niż 3 lata). Twoje uzasadnienie opiera się jedynie na fakcie orzeczenia kary więzienia, nie odnosi się do dolnej granicy ustawowego zagrożenia ani do progu 3 lat, który decyduje o zbrodni.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/10.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "1. Francja, 2. Stany Zjednoczone",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podałeś dwie poprawne nazwy państw: Francję oraz Stany Zjednoczone, zgodne z kluczem. Zasady przyznają 1 pkt za podanie dwóch poprawnych nazw.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2025-czerwiec/3.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Tak. Rodzina jest małą grupą pierwotną, a w takich grupach najłatwiej skłonić jednostkę do zachowań zgodnych z oczekiwaniami grupy.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Rozstrzygnięcie „Tak” jest poprawne, a uzasadnienie wskazuje, że rodzina jest małą grupą pierwotną, w której łatwiej skłonić jednostkę do zachowań zgodnych z oczekiwaniami grupy, co odpowiada kluczowi.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/10.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "2. USA"
+   ],
+   "odpowiedz": "1. Francja, 2. Wielka Brytania",
+   "pkt": 0,
+   "brakuje": [
+    "Stany Zjednoczone (USA) jako drugie państwo – zamiast tego podano Wielką Brytanię"
+   ],
+   "uzasadnienie": "Zasady przyznają 1 pkt tylko za podanie dwóch poprawnych nazw. Uczeń podał Francję (poprawnie), ale jako drugie państwo wskazał Wielką Brytanię zamiast Stanów Zjednoczonych, więc odpowiedź nie spełnia warunku.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2025-czerwiec/3.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uzasadnienie: mała grupa pierwotna, nacisk na zgodność z normami"
+   ],
+   "odpowiedz": "Tak, bo rodzina jest ważna.",
+   "pkt": 0,
+   "brakuje": [
+    "wskazanie, że rodzina jest grupą małą i pierwotną",
+    "wyjaśnienie, że w takiej grupie łatwiej skłonić jednostkę do zachowania zgodnego z oczekiwaniami grupy",
+    "odwołanie do obu tekstów"
+   ],
+   "uzasadnienie": "Rozstrzygnięcie „Tak” jest poprawne, ale uzasadnienie („bo rodzina jest ważna”) to ogólnik i nie odwołuje się do cechy grupy małej i pierwotnej ani do łatwiejszego skłaniania jednostki do zachowań zgodnych z oczekiwaniami grupy. Brak też odwołania do obu tekstów, a zgodnie z zasadami punkt przysługuje tylko za poprawne uzasadnienie.",
+   "niepewne": false
+  }
+ ]
+}

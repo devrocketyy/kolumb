@@ -80,7 +80,7 @@ async function ocen(x) {
     if (out.stop_reason === 'refusal') return { blad: 'refusal' };
     const t = out.content.find((c) => c.type === 'text');
     const r = JSON.parse(t.text);
-    return { pkt: Math.max(0, Math.min(x.max, Math.round(Number(r.pkt) || 0))), brakuje: r.brakuje, uzasadnienie: r.uzasadnienie };
+    return { pkt: Math.max(0, Math.min(x.max, Math.round(Number(r.pkt) || 0))), brakuje: r.brakuje, uzasadnienie: r.uzasadnienie, niepewne: !!r.niepewne };
   } catch (e) { return { blad: String(e.message || e) }; }
 }
 const rownolegle = Number(arg('rownolegle', 4));
@@ -88,7 +88,7 @@ await Promise.all(Array.from({ length: rownolegle }, async () => {
   while (i < pozycje.length) {
     const x = pozycje[i++];
     const r = await ocen(x);
-    wyniki.push({ id: x.id, przedmiot: x.przedmiot, typ: x.typ, max: x.max, wzor_pkt: x.wzor_pkt, wzor_brakuje: x.wzor_brakuje, odpowiedz: x.odpowiedz, ...r });
+    wyniki.push({ id: x.id, formula: x.ref.includes('f2015') ? 'f2015' : 'inna', przedmiot_typ: `${x.przedmiot}/${x.typ}`, przedmiot_pkt: `${x.przedmiot}/${x.max}pkt`, przedmiot: x.przedmiot, typ: x.typ, max: x.max, wzor_pkt: x.wzor_pkt, wzor_brakuje: x.wzor_brakuje, odpowiedz: x.odpowiedz, ...r });
     process.stdout.write(r.blad ? 'E' : r.pkt === x.wzor_pkt ? '.' : 'x');
   }
 }));
@@ -105,14 +105,15 @@ function metryki(ws) {
 const grupuj = (klucz) => Object.fromEntries([...new Set(wyniki.map((w) => w[klucz]))].sort().map((k) => [k, metryki(wyniki.filter((w) => w[klucz] === k))]));
 const koszt = (wejT * CENY[model][0] + wyjT * CENY[model][1]) / 1e6;
 const raport = { data: new Date().toISOString(), model, effort, czesc, tokeny: { wej: wejT, wyj: wyjT }, koszt_usd: koszt,
-  ogolem: metryki(wyniki), przedmiot: grupuj('przedmiot'), typ: grupuj('typ'), punkty: grupuj('max'), wyniki };
+  ogolem: metryki(wyniki), przedmiot: grupuj('przedmiot'), typ: grupuj('typ'), punkty: grupuj('max'), formula: grupuj('formula'), przedmiot_typ: grupuj('przedmiot_typ'), przedmiot_pkt: grupuj('przedmiot_pkt'),
+  niepewne: { tak: metryki(wyniki.filter((w) => w.niepewne)), nie: metryki(wyniki.filter((w) => !w.niepewne && !w.blad)) }, wyniki };
 const proc = (v) => `${(v * 100).toFixed(1)}%`;
 const wiersz = (k, m) => `| ${k} | ${m.n} | ${proc(m.zgodnosc)} | ${proc(m.powazne)} | ${proc(m.zawyza)} | ${proc(m.zaniza)} | ${m.bledy} |`;
 const tab = (t, o) => [`### ${t}`, '| | n | zgodność | poważne | zawyża | zaniża | błędy |', '|---|---|---|---|---|---|---|', ...Object.entries(o).map(([k, m]) => wiersz(k, m)), ''].join('\n');
 const md = [`# Test oceny AI — ${model} (effort ${effort}), część ${czesc}`, '', `${raport.data} · tokeny ${wejT}/${wyjT} · koszt ${zl(koszt)}`, '',
   '| | n | zgodność | poważne | zawyża | zaniża | błędy |', '|---|---|---|---|---|---|---|', wiersz('**ogółem**', raport.ogolem), '',
   'Progi: zgodność ≥ 90%, poważne ≤ 2%, trafność „czego zabrakło” ≥ 85% (przegląd ręczny poniżej).', '',
-  tab('Przedmioty', raport.przedmiot), tab('Typy zadań', raport.typ), tab('Punktacja', raport.punkty),
+  tab('Przedmioty', raport.przedmiot), tab('Typy zadań', raport.typ), tab('Punktacja', raport.punkty), tab('Formuła arkusza', raport.formula), tab('Przedmiot × typ', raport.przedmiot_typ), tab('Przedmiot × punkty', raport.przedmiot_pkt), tab('Pole „niepewne”', raport.niepewne),
   '## Rozbieżności', ...wyniki.filter((w) => w.blad || w.pkt !== w.wzor_pkt).map((w) => `- **${w.id}** wzór ${w.wzor_pkt}/${w.max}, AI ${w.blad ? `BŁĄD ${w.blad}` : `${w.pkt}/${w.max}`} — „${w.odpowiedz.slice(0, 160)}”${w.uzasadnienie ? `\n  - AI: ${w.uzasadnienie}` : ''}`),
   '', '## „Czego zabrakło” — do przeglądu', ...wyniki.filter((w) => !w.blad && w.wzor_brakuje?.length).map((w) => `- **${w.id}** wzór: ${w.wzor_brakuje.join('; ')}\n  - AI: ${(w.brakuje || []).join('; ') || '—'}`),
 ].join('\n');
