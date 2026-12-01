@@ -49,3 +49,66 @@
 .wyglad-nowy .chip-flame.on svg path,
 .wyglad-nowy .lv-row svg path { fill: var(--flame); stroke: var(--flame); }
 .wyglad-nowy .lv-row svg, .wyglad-nowy .goal-text > span:last-child svg { color: var(--flame); }
+
+/* ===== Upgrade wyglądu (12.2026): kolor przedmiotu jako akcent, przycisk AI, pasek postępu, jaśniejsze pola ===== */
+/* Akcent = kolor bieżącego przedmiotu (główne przyciski zostają czarne). */
+.wyglad-nowy[data-przedmiot]:not([data-przedmiot=""]) {
+  --accent: var(--s-kolor); --accent-shadow: var(--s-kolor); --accent-text: var(--s-kolor);
+  --accent-soft: var(--s-kolor-soft);
+}
+.wyglad-nowy[data-przedmiot]:not([data-przedmiot=""]) .eyebrow { color: var(--s-kolor); }
+.wyglad-nowy[data-przedmiot]:not([data-przedmiot=""]) .tab.active,
+.wyglad-nowy[data-przedmiot]:not([data-przedmiot=""]) .seg-tabs a.active { color: var(--s-kolor); border-color: var(--s-kolor); }
+.wyglad-nowy[data-przedmiot]:not([data-przedmiot=""]) .option.selected,
+.wyglad-nowy[data-przedmiot]:not([data-przedmiot=""]) .match-item.selected { border-color: var(--s-kolor); background: var(--s-kolor-soft); color: var(--text); }
+.wyglad-nowy[data-przedmiot]:not([data-przedmiot=""]) .option.selected .option-letter { border-color: var(--s-kolor); background: var(--s-kolor); color: #fff; }
+
+/* Pasek postępu: jasny tor z obwódką, wypełnienie w kolorze przedmiotu z połyskiem, bez „kropki” na starcie */
+.wyglad-nowy .progress { height: 10px; background: color-mix(in srgb, var(--accent) 12%, var(--surface-2)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 14%, transparent); }
+.wyglad-nowy .progress span { min-width: 10px; background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 70%, #fff), var(--accent)); }
+.wyglad-nowy .progress span::after { content: ""; position: absolute; inset: 2px 6px auto; height: 3px; border-radius: 999px; background: rgba(255,255,255,.35); }
+.wyglad-nowy .session-progress .progress { height: 12px; }
+
+/* Jaśniejsze pola: białe tło, cienka ramka, miękka poświata przy fokusie */
+.wyglad-nowy textarea, .wyglad-nowy .type-input {
+  background: var(--surface); border: 1px solid var(--border-2); font-weight: 500;
+  transition: border-color .15s, box-shadow .15s;
+}
+.wyglad-nowy .type-input { font-weight: 700; }
+.wyglad-nowy textarea::placeholder, .wyglad-nowy .type-input::placeholder { color: var(--text-2); opacity: .65; font-weight: 400; }
+.wyglad-nowy textarea:hover, .wyglad-nowy .type-input:hover { border-color: var(--text-2); }
+.wyglad-nowy textarea:focus, .wyglad-nowy .type-input:focus {
+  border-color: var(--accent); background: var(--surface);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+/* Przycisk „Oceń moją odpowiedź (AI)”: opalizująca ramka i iskra — wyróżniony, ale nie główny */
+.wyglad-nowy #ai-ocen {
+  position: relative; isolation: isolate; border: 2px solid transparent; font-weight: 700;
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    linear-gradient(120deg, #7B5CFF, #2FB8FF, #3DDC97, #7B5CFF) border-box;
+  background-size: 100% 100%, 300% 100%;
+  animation: ai-ramka 6s linear infinite;
+}
+.wyglad-nowy #ai-ocen svg { color: #7B5CFF; }
+.wyglad-nowy #ai-ocen span {
+  background: linear-gradient(90deg, #6A4BFF, #1E9BE0); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.wyglad-nowy #ai-ocen::after {
+  content: "✦"; margin-left: 2px; font-size: .9em; color: #7B5CFF; animation: ai-iskra 2.4s ease-in-out infinite;
+}
+.wyglad-nowy #ai-ocen:hover { box-shadow: 0 6px 22px -8px rgba(123, 92, 255, .55); filter: none; }
+.wyglad-nowy #ai-ocen:disabled { animation-duration: 1.2s; opacity: 1; }
+.wyglad-nowy #ai-ocen:disabled::after { animation-duration: .6s; }
+@keyframes ai-ramka { to { background-position: 0 0, 300% 0; } }
+@keyframes ai-iskra { 0%, 100% { opacity: .35; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.15) rotate(20deg); } }
+@media (prefers-color-scheme: dark) {
+  :root.wyglad-nowy:not([data-theme="light"]) #ai-ocen span { background-image: linear-gradient(90deg, #A994FF, #6CCBFF); }
+}
+:root.wyglad-nowy[data-theme="dark"] #ai-ocen span { background-image: linear-gradient(90deg, #A994FF, #6CCBFF); }
+@media (prefers-reduced-motion: reduce) { .wyglad-nowy #ai-ocen, .wyglad-nowy #ai-ocen::after { animation: none; } }
+
+/* Karta oceny AI: delikatne fioletowe tło i pasek z lewej */
+.wyglad-nowy .ai-ocena:not(.err) { border-left: 4px solid #7B5CFF; background: linear-gradient(135deg, color-mix(in srgb, #7B5CFF 7%, var(--surface)), var(--surface) 60%); }
+.wyglad-nowy .ai-ocena .card-title b { color: #7B5CFF; }
