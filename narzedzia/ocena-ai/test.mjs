@@ -46,6 +46,11 @@ function zadanie(ref) { // arkusz: „biologia/2024-maj/17.2”; bank autorski: 
 }
 let lista = zbior.filter((x) => (czesc === 'wszystko' || x.czesc === czesc) && (!x.przeglad || process.argv.includes('--z-spornymi'))); // pozycje „do przeglądu” (sporny wzorzec) pomijamy
 if (arg('przedmiot')) lista = lista.filter((x) => x.przedmiot === arg('przedmiot'));
+if (arg('z-raportu')) { // routing: tylko odpowiedzi, które Haiku oznaczył „niepewne”, oraz zadania za 3+ pkt (wg raportu Haiku)
+  const R = JSON.parse(readFileSync(new URL(arg('z-raportu'), katalog), 'utf8')).wyniki;
+  const ids = new Set(R.filter((w) => w.niepewne || w.max >= 3).map((w) => w.id));
+  lista = lista.filter((x) => ids.has(x.id));
+}
 if (arg('typ')) lista = lista.filter((x) => x.typ === arg('typ'));
 if (arg('min-pkt')) lista = lista.filter((x) => (zadanie(x.ref).punkty || 1) >= Number(arg('min-pkt')));
 if (arg('limit')) lista = lista.slice(0, Number(arg('limit')));
