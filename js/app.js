@@ -2215,9 +2215,9 @@ function renderTask() {
 
     <section class="card task-body">
       ${pre(z.polecenie)}
-      <label class="answer-label" for="draft">Twoja odpowiedź <span class="muted">(${aiOn() ? 'AI oceni ją według klucza CKE' : 'opcjonalnie, nie jest zapisywana'})</span></label>
+      <label class="answer-label" for="draft">Twoja odpowiedź <span class="muted">(${aiDlaZadania(z) ? 'AI oceni ją według klucza CKE' : 'opcjonalnie, nie jest zapisywana'})</span></label>
       <textarea id="draft" rows="4" placeholder="Zapisz odpowiedź, zanim zajrzysz do klucza…">${esc(zs.drafts[k] || '')}</textarea>
-      ${aiOn() && z.odpowiedz ? `<button type="button" class="btn btn-ghost" id="ai-ocen">${ICONS.check}<span>Oceń moją odpowiedź (AI)</span></button>` : ''}
+      ${aiDlaZadania(z) ? `<button type="button" class="btn btn-ghost" id="ai-ocen">${ICONS.check}<span>Oceń moją odpowiedź (AI)</span></button>` : ''}
     </section>
     <div id="ai-area" aria-live="polite">${zs.ai?.[k] ? aiHtml(zs.ai[k]) : ''}</div>
 
@@ -2268,6 +2268,12 @@ function keyHtml(z, prev) {
 
 // ---------- ocena AI odpowiedzi otwartej ----------
 const aiOn = () => cloud.enabled() && CFG.AI?.ocena !== false;
+// Zadania zamknięte (A/B/C/D, prawda–fałsz, sama litera lub ciąg P/F w kluczu) sprawdza porównanie z kluczem — AI nie jest tu potrzebne.
+const KLUCZ_ZAMKNIETY = /^\s*(?:[A-F]|[1-9]\s*[–\-.:]\s*[A-FPF](?:\s*[,;]\s*[1-9]\s*[–\-.:]\s*[A-FPF])*|[PF](?:\s*[,;]\s*[PF])*|[1-9]\s*[A-F](?:\s*[,;]?\s*[1-9]\s*[A-F])*)\s*\.?\s*$/;
+const POLECENIE_OTWARTE = /uzasadnij|wyja[śs]nij|oblicz|podaj|wykaż|napisz|sformułuj|opisz/i;
+const zamkniete = (z) => z.typ === 'abcd' || z.typ === 'pf'
+  || (!z.typ && KLUCZ_ZAMKNIETY.test(String(z.odpowiedz || '')) && !POLECENIE_OTWARTE.test(String(z.polecenie || '')));
+const aiDlaZadania = (z) => aiOn() && !!z.odpowiedz && !zamkniete(z);
 const aiHtml = (r) => r.error
   ? `<section class="card ai-ocena err"><p>${esc(r.error)}</p></section>`
   : `<section class="card ai-ocena">
