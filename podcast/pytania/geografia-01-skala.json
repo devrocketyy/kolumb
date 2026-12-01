@@ -1,0 +1,8 @@
+{
+  "odcinek": "geografia-01-skala",
+  "pytania": [
+    {"id": "mianowana", "typ": "abcd", "pytanie": "Skala 1 : 200 000 to w postaci mianowanej:", "odpowiedzi": ["1 cm – 2 km", "1 cm – 20 km", "1 cm – 200 m", "1 cm – 0,2 km"], "poprawna": 0, "wyjasnienie": "Odcinamy pięć zer — wynik w kilometrach."},
+    {"id": "odleglosc", "typ": "abcd", "pytanie": "Odcinek 6 cm na mapie w skali 1 : 50 000 to w terenie:", "odpowiedzi": ["3 km", "30 km", "300 m", "0,3 km"], "poprawna": 0, "wyjasnienie": "1 cm = 500 m."},
+    {"id": "powierzchnia", "typ": "abcd", "pytanie": "Na mapie 1 : 100 000 powierzchnia 4 cm² to w terenie:", "odpowiedzi": ["4 km²", "40 km²", "0,4 km²", "400 km²"], "poprawna": 0, "wyjasnienie": "Skalę podnosimy do kwadratu: 1 cm² = 1 km²."}
+  ]
+}
