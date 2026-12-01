@@ -10,7 +10,7 @@
 // Raport: narzedzia/ocena-ai/raporty/<data>-<model>-<czesc>.{json,md}
 // Metryki: zgodność punktów (cel ≥ 90%), poważne pomyłki (|różnica| ≥ 2 albo 0↔pełna; cel ≤ 2%),
 // „czego zabrakło” — do przeglądu ręcznego (lista w raporcie; cel trafności ≥ 85%).
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
 import { instrukcja, SCHEMAT } from '../../supabase/functions/_shared/ocena-instrukcja.ts';
 
 const arg = (n, d) => { const i = process.argv.indexOf(`--${n}`); return i < 0 ? d : (process.argv[i + 1] ?? true); };
@@ -27,11 +27,21 @@ const korzen = new URL('../../', import.meta.url);
 // --- zbiór i zadania ---
 const zbior = readFileSync(new URL('zbior.jsonl', katalog), 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('//')).map((l) => JSON.parse(l));
 const arkusze = new Map();
-function zadanie(ref) { // „biologia/2024-maj/17.2”
+function zadanie(ref) { // arkusz: „biologia/2024-maj/17.2”; bank autorski: „chemia/b-redoks-01/2”
   const [p, a, nr] = ref.split('/');
   const k = `${p}/${a}`;
-  if (!arkusze.has(k)) arkusze.set(k, JSON.parse(readFileSync(new URL(`przedmioty/${p}/arkusze/${a}.json`, korzen), 'utf8')));
-  for (const w of arkusze.get(k).wiazki) for (const z of w.zadania ?? []) if (String(z.nr) === nr) return z;
+  if (!arkusze.has(k)) {
+    if (!existsSync(new URL(`przedmioty/${p}/arkusze/${a}.json`, korzen))) { // wiązka z banku autorskiego
+      let znaleziona = null;
+      for (const f of readdirSync(new URL(`przedmioty/${p}/bank/`, korzen))) {
+        const w = JSON.parse(readFileSync(new URL(`przedmioty/${p}/bank/${f}`, korzen), 'utf8')).wiazki.find((x) => x.id === a);
+        if (w) { znaleziona = w; break; }
+      }
+      arkusze.set(k, { wiazki: znaleziona ? [znaleziona] : [] });
+    } else arkusze.set(k, JSON.parse(readFileSync(new URL(`przedmioty/${p}/arkusze/${a}.json`, korzen), 'utf8')));
+  }
+  // Materiał należy do wiązki — aplikacja przekazuje go funkcji „ocen” (w?.material), więc test też musi.
+  for (const w of arkusze.get(k).wiazki) for (const z of w.zadania ?? []) if (String(z.nr) === nr) return { ...z, material: w.material };
   throw new Error(`Brak zadania ${ref}`);
 }
 let lista = zbior.filter((x) => (czesc === 'wszystko' || x.czesc === czesc) && (!x.przeglad || process.argv.includes('--z-spornymi'))); // pozycje „do przeglądu” (sporny wzorzec) pomijamy
