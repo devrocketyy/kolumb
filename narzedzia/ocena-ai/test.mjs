@@ -54,10 +54,16 @@ if (arg('z-raportu')) { // routing: tylko odpowiedzi, które Haiku oznaczył „
 if (arg('typ')) lista = lista.filter((x) => x.typ === arg('typ'));
 if (arg('min-pkt')) lista = lista.filter((x) => (zadanie(x.ref).punkty || 1) >= Number(arg('min-pkt')));
 if (arg('limit')) lista = lista.slice(0, Number(arg('limit')));
+// Kryteria rozbite z góry (eksperyment): plik kryteria.json {ref: tekst}; używane tylko z flagą --kryteria.
+const plikKryteriow = new URL('kryteria.json', katalog);
+const kryteriaWszystkie = (jest('kryteria') || jest('baza-kryteriow')) && existsSync(plikKryteriow) ? JSON.parse(readFileSync(plikKryteriow, 'utf8')) : {};
+const kryteria = jest('kryteria') ? kryteriaWszystkie : {}; // --baza-kryteriow: te same zadania, ale BEZ kryteriów (punkt odniesienia)
+if (arg('przedmioty')) lista = lista.filter((x) => String(arg('przedmioty')).split(',').includes(x.przedmiot));
+if (jest('kryteria') || jest('baza-kryteriow')) lista = lista.filter((x) => kryteriaWszystkie[x.ref]);
 const pozycje = lista.map((x) => {
   const z = zadanie(x.ref);
   const max = Number(z.punkty) || 1;
-  return { ...x, max, ...instrukcja(x.przedmiot, { polecenie: z.polecenie, material: z.material, klucz: z.odpowiedz, zasady: z.zasady }, max, x.odpowiedz) };
+  return { ...x, max, z, ...instrukcja(x.przedmiot, { polecenie: z.polecenie, material: z.material, klucz: z.odpowiedz, zasady: z.zasady, kryteria: kryteria[x.ref] }, max, x.odpowiedz) };
 });
 
 // --- szacunek (bez API): ~3 znaki/token dla polskiego tekstu, wyjście ~350 tokenów z rozumowaniem ---
@@ -74,6 +80,30 @@ console.log(`Zbiór: ${pozycje.length} pozycji (część: ${czesc}${arg('przedmi
 for (const m of jest('szacuj') ? Object.values(MODELE) : [model]) {
   const s = szacuj(m);
   console.log(`  ${m}: ~${s.wej} tok. wejścia → szacunkowo ${zl(s.typ)} (najgorszy przypadek ${zl(s.max)})`);
+}
+if (jest('generuj-kryteria')) { // jedno wywołanie na zadanie: lista punktowanych elementów klucza (płatne: wymaga --tak)
+  const refy = [...new Set(pozycje.filter((x) => x.max >= 2).map((x) => x.ref))];
+  console.log(`Zadań do rozbicia: ${refy.length}`);
+  if (!jest('tak')) { console.log('Dodaj --tak (zgoda na koszt), aby wygenerować.'); process.exit(0); }
+  const { default: Anthropic } = await import('@anthropic-ai/sdk');
+  const cl = new Anthropic({ apiKey: process.env.INDEXLAB_KLUCZ_TESTOWY || process.env.ANTHROPIC_API_KEY });
+  const SCH = { type: 'object', properties: { elementy: { type: 'array', items: { type: 'string', description: 'Jeden punktowany element odpowiedzi: co dokładnie musi zawierać, aby go zaliczyć.' } }, punktacja: { type: 'string', description: 'Jak z elementów policzyć punkty (np. „2 pkt za oba, 1 pkt za jeden, 0 za żaden”), zgodnie z zasadami oceniania zadania.' }, nie_zalicza: { type: 'string', description: 'Typowe odpowiedzi, które NIE zasługują na punkt (ogólniki, sam wynik bez metody, odwrócone zależności).' } }, required: ['elementy', 'punktacja', 'nie_zalicza'], additionalProperties: false };
+  const wynik = existsSync(plikKryteriow) ? JSON.parse(readFileSync(plikKryteriow, 'utf8')) : {};
+  let kt = 0;
+  for (const ref of refy) {
+    const z = zadanie(ref);
+    const out = await cl.messages.create({ model: MODELE.sonnet, max_tokens: 900,
+      system: 'Jesteś egzaminatorem CKE. Na podstawie polecenia, materiału, klucza i zasad oceniania rozbij klucz zadania na listę osobnych, punktowanych elementów odpowiedzi, które da się sprawdzić jeden po drugim. Nie dodawaj elementów spoza klucza. Pisz po polsku, zwięźle.',
+      output_config: { effort: 'low', format: { type: 'json_schema', schema: SCH } },
+      messages: [{ role: 'user', content: `<polecenie>\n${z.polecenie}\n</polecenie>\n${z.material ? `<material>\n${String(z.material).slice(0, 3000)}\n</material>\n` : ''}<klucz>\n${z.odpowiedz}\n</klucz>\n<zasady_oceniania>\n${z.zasady}\n</zasady_oceniania>\n<punkty>${z.punkty}</punkty>` }] });
+    kt += (out.usage.input_tokens * CENY[MODELE.sonnet][0] + out.usage.output_tokens * CENY[MODELE.sonnet][1]) / 1e6;
+    const r = JSON.parse(out.content.find((c) => c.type === 'text').text);
+    wynik[ref] = `Elementy do sprawdzenia:\n${r.elementy.map((e, i) => `${i + 1}. ${e}`).join('\n')}\nPunktacja: ${r.punktacja}\nNie zalicza się: ${r.nie_zalicza}`;
+    process.stdout.write('.');
+  }
+  writeFileSync(plikKryteriow, JSON.stringify(wynik, null, 1));
+  console.log(`\nZapisano ${Object.keys(wynik).length} kryteriów w narzedzia/ocena-ai/kryteria.json · koszt ${zl(kt * 1)}`);
+  process.exit(0);
 }
 if (jest('szacuj')) process.exit(0);
 if (!jest('tak')) { console.log('\nPłatny przebieg wymaga flagi --tak (po zgodzie właściciela na powyższy koszt).'); process.exit(1); }
@@ -135,7 +165,7 @@ const md = [`# Test oceny AI — ${model} (effort ${effort}), część ${czesc}`
   '', '## „Czego zabrakło” — do przeglądu', ...wyniki.filter((w) => !w.blad && w.wzor_brakuje?.length).map((w) => `- **${w.id}** wzór: ${w.wzor_brakuje.join('; ')}\n  - AI: ${(w.brakuje || []).join('; ') || '—'}`),
 ].join('\n');
 mkdirSync(new URL('raporty/', katalog), { recursive: true });
-const nazwa = `${raport.data.slice(0, 16).replace(/[:T]/g, '-')}-${model}-${czesc}`;
+const nazwa = `${raport.data.slice(0, 16).replace(/[:T]/g, '-')}-${model}-${czesc}${jest('kryteria') ? '-z-kryteriami' : jest('baza-kryteriow') ? '-baza-kryteriow' : ''}${arg('typ') ? `-${arg('typ')}` : ''}`;
 writeFileSync(new URL(`raporty/${nazwa}.json`, katalog), JSON.stringify(raport, null, 1));
 writeFileSync(new URL(`raporty/${nazwa}.md`, katalog), md);
 console.log(md.split('\n').slice(0, 8).join('\n'));
