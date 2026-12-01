@@ -1399,7 +1399,7 @@ function renderExercise() {
       <h2 class="ex-prompt">${esc(e.f.przod)}</h2>
       <div class="tf-claim">${esc(e.f.tyl)}</div>
       ${e.f.zrodlo ? `<p class="muted small">${esc(e.f.zrodlo)}</p>` : ''}`;
- else if (e.type === 'tf') {
+  } else if (e.type === 'tf') {
     body = `<p class="ex-kind">Prawda czy fałsz?</p>
       <h2 class="ex-prompt">${kindOf(e.f) === 'def' ? `Czy to znaczenie pojęcia „${esc(termOf(e.f))}”?` : esc(e.f.przod)}</h2>
       <div class="tf-claim"><span>Odpowiedź:</span> ${esc(e.shown)}</div>
