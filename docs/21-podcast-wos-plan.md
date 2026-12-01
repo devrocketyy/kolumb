@@ -96,23 +96,23 @@ Status: ✅ scenariusz gotowy · ✏️ do przerobienia na format 2.0 · ⬜ do 
 
 ## Dział: Prawo w Rzeczypospolitej Polskiej
 
-**40. Prawo i system źródeł prawa** `prawo-system` ⬜
+**40. Prawo i system źródeł prawa** `prawo-system` ✅
 
-**41. Prawo cywilne** `prawo-cywilne` ⬜
+**41. Prawo cywilne** `prawo-cywilne` ✅
 
-**42. Prawo rodzinne i opiekuńcze** `prawo-rodzinne` ⬜
+**42. Prawo rodzinne i opiekuńcze** `prawo-rodzinne` ✅
 
-**43. Prawo pracy** `prawo-pracy` ⬜
+**43. Prawo pracy** `prawo-pracy` ✅
 
-**44. Prawo karne i wykroczeń** `prawo-karne` ⬜
+**44. Prawo karne i wykroczeń** `prawo-karne` ✅
 
-**45. Prawo i postępowanie administracyjne** `prawo-administracyjne` ⬜
+**45. Prawo i postępowanie administracyjne** `prawo-administracyjne` ✅
 
-**46. Postępowanie sądowe i ochrona prawna** `prawo-postepowania` ⬜
+**46. Postępowanie sądowe i ochrona prawna** `prawo-postepowania` ✅
 
-**47. Pisma procesowe i użytkowe** `prawo-pisma` ⬜
+**47. Pisma procesowe i użytkowe** `prawo-pisma` ✅
 
-**48. Powtórka działu: Prawo w Rzeczypospolitej Polskiej** `prawo` ⬜
+**48. Powtórka działu: Prawo w Rzeczypospolitej Polskiej** `prawo` ✅
 
 ## Dział: Prawa człowieka i ich ochrona
 
