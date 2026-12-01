@@ -1,0 +1,1825 @@
+{
+ "data": "2026-12-01T13:37:58.112Z",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "czesc": "swiezy",
+ "tokeny": {
+  "wej": 178855,
+  "wyj": 25213
+ },
+ "koszt_usd": 0.030492,
+ "ogolem": {
+  "n": 77,
+  "bledy": 0,
+  "zgodnosc": 0.974025974025974,
+  "powazne": 0,
+  "zawyza": 0,
+  "zaniza": 0.025974025974025976
+ },
+ "przedmiot": {
+  "biologia": {
+   "n": 19,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia": {
+   "n": 13,
+   "bledy": 0,
+   "zgodnosc": 0.9230769230769231,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.07692307692307693
+  },
+  "geografia": {
+   "n": 16,
+   "bledy": 0,
+   "zgodnosc": 0.9375,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.0625
+  },
+  "historia": {
+   "n": 14,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos": {
+   "n": 15,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "typ": {
+  "okresl": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "podaj": {
+   "n": 33,
+   "bledy": 0,
+   "zgodnosc": 0.9696969696969697,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.030303030303030304
+  },
+  "rozstrzygnij": {
+   "n": 21,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wyjasnij": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wykaz": {
+   "n": 11,
+   "bledy": 0,
+   "zgodnosc": 0.9090909090909091,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.09090909090909091
+  }
+ },
+ "punkty": {
+  "1": {
+   "n": 35,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "2": {
+   "n": 42,
+   "bledy": 0,
+   "zgodnosc": 0.9523809523809523,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.047619047619047616
+  }
+ },
+ "formula": {
+  "inna": {
+   "n": 77,
+   "bledy": 0,
+   "zgodnosc": 0.974025974025974,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.025974025974025976
+  }
+ },
+ "przedmiot_typ": {
+  "biologia/okresl": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/podaj": {
+   "n": 11,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/wykaz": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/podaj": {
+   "n": 9,
+   "bledy": 0,
+   "zgodnosc": 0.8888888888888888,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.1111111111111111
+  },
+  "chemia/rozstrzygnij": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/podaj": {
+   "n": 2,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/rozstrzygnij": {
+   "n": 3,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/wyjasnij": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/wykaz": {
+   "n": 7,
+   "bledy": 0,
+   "zgodnosc": 0.8571428571428571,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.14285714285714285
+  },
+  "historia/podaj": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/rozstrzygnij": {
+   "n": 10,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/podaj": {
+   "n": 7,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/rozstrzygnij": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/wyjasnij": {
+   "n": 4,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "przedmiot_pkt": {
+  "biologia/1pkt": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "biologia/2pkt": {
+   "n": 11,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/1pkt": {
+   "n": 7,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "chemia/2pkt": {
+   "n": 6,
+   "bledy": 0,
+   "zgodnosc": 0.8333333333333334,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.16666666666666666
+  },
+  "geografia/1pkt": {
+   "n": 7,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "geografia/2pkt": {
+   "n": 9,
+   "bledy": 0,
+   "zgodnosc": 0.8888888888888888,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.1111111111111111
+  },
+  "historia/1pkt": {
+   "n": 6,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "historia/2pkt": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/1pkt": {
+   "n": 7,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "wos/2pkt": {
+   "n": 8,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  }
+ },
+ "niepewne": {
+  "tak": {
+   "n": 1,
+   "bledy": 0,
+   "zgodnosc": 1,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0
+  },
+  "nie": {
+   "n": 76,
+   "bledy": 0,
+   "zgodnosc": 0.9736842105263158,
+   "powazne": 0,
+   "zawyza": 0,
+   "zaniza": 0.02631578947368421
+  }
+ },
+ "wyniki": [
+  {
+   "id": "biologia/2025-czerwiec/22.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Milin amerykański → koliberek, orlik kanadyjski → koliberek, wywilżna → koliberek, koliberek → kot domowy.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Twoja sieć zawiera wszystkie cztery zależności z klucza: milin amerykański, orlik kanadyjski i wywilżna są konsumentami koliberka, a koliberek jest pokarmem kota domowego. Kierunki strzałek są poprawne, więc odpowiedź otrzymuje pełny punkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/22.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "trzy powiązania: milin, orlik i wywilżna → koliberek"
+   ],
+   "odpowiedz": "Koliberek → kot domowy.",
+   "pkt": 0,
+   "brakuje": [
+    "milin amerykański → koliberek",
+    "orlik kanadyjski → koliberek",
+    "wywilżna → koliberek"
+   ],
+   "uzasadnienie": "Podałeś tylko zależność koliberek → kot domowy, a brakuje trzech połączeń: milin amerykański → koliberek, orlik kanadyjski → koliberek oraz wywilżna → koliberek. Fragment sieci pokarmowej jest więc niepełny, a zadanie wymaga wszystkich zależności.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/22.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Koliberek odżywia się milinem, orlikiem i wywilżną, a koliberka zjada kot domowy.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź poprawnie przedstawia wszystkie relacje z klucza: koliberek zjada milina, orlika i wywilżnę (strzałki od tych organizmów do koliberka oznaczają przepływ energii w odwrotnym kierunku, ale tu zapis słowny jest jednoznaczny) oraz kot domowy zjada koliberka. Brak elementów sprzecznych z treścią zadania.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2026-czerwiec/5.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Naświetlanie nasion czerwonym światłem (660 nm) wpływa na suchą masę siewek soi – w zależności od dawki może ją zwiększać lub zmniejszać.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Twoja odpowiedź zgadza się z kluczem: wskazujesz, że naświetlanie nasion czerwonym światłem wpływa na suchą masę siewek soi i że w zależności od dawki może ją zwiększać lub zmniejszać. Odpowiedź jest poprawna i kompletna.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2026-czerwiec/5.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Czerwone światło działa na przyrost suchej masy siewek soi, a efekt zależy od dawki: raz ją zwiększa, raz zmniejsza.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wskazał, że czerwone światło wpływa na suchą masę siewek soi, a jego efekt zależy od dawki: może ją zwiększać lub zmniejszać, co jest zgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2026-czerwiec/5.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "czerwone światło 660 nm, sucha masa siewek soi, zależność od dawki"
+   ],
+   "odpowiedz": "Światło wpływa na wzrost roślin.",
+   "pkt": 0,
+   "brakuje": [
+    "wskazanie czerwonego światła (660 nm) jako czynnika naświetlania nasion",
+    "odniesienie do suchej masy siewek soi",
+    "informacja, że efekt zależy od dawki i może być wzrostem lub spadkiem masy"
+   ],
+   "uzasadnienie": "Odpowiedź jest zbyt ogólna: stwierdza, że światło wpływa na wzrost, ale nie wskazuje, że to czerwone światło o długości 660 nm działa na suchą masę siewek soi ani że efekt zależy od dawki (może zwiększać lub zmniejszać masę). Brak konkretu z doświadczenia, więc nie spełnia kryterium.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-czerwiec/22.1#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "kierunek zależności pokarmowych (do koliberka, potem do kota)"
+   ],
+   "odpowiedz": "Kot domowy → koliberek → milin amerykański, orlik kanadyjski, wywilżna.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawny kierunek przepływu energii: milin amerykański, orlik kanadyjski i wywilżna jako pokarm koliberka (strzałki od roślin do koliberka).",
+    "Poprawne połączenie koliberka z kotem domowym: strzałka od koliberka do kota domowego."
+   ],
+   "uzasadnienie": "Kierunek strzałek jest odwrotny niż w kluczu. W sieci pokarmowej strzałka idzie od producenta lub ofiary do konsumenta (np. koliberek → kot domowy), a Ty zapisałeś kot domowy → koliberek → rośliny, co oznacza, że kot jest źródłem energii dla koliberka, a koliberek dla roślin. Taka sieć jest błędna.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/5.4#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "1. Wstępne wiązanie CO₂ i jego uwolnienie w pochwie okołowiązkowej daje tam wysokie stężenie CO₂ przy RuBisCO. 2. Bez PS II nie ma fotolizy wody, więc nie powstaje tlen konkurujący z CO₂ o RuBisCO.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wykazałeś oba związki: wstępne wiązanie CO₂ i jego uwolnienie w pochwie okołowiązkowej zwiększa stężenie CO₂ przy RuBisCO (punkt 1), a brak PS II oznacza brak fotolizy wody i brak tlenu konkurującego z CO₂ (punkt 2). Zgodnie z kluczem i zasadami otrzymujesz pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2026-czerwiec/5.1#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/okresl",
+   "przedmiot_pkt": "biologia/1pkt",
+   "przedmiot": "biologia",
+   "typ": "okresl",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "zależność od dawki – efekt może być dodatni lub ujemny"
+   ],
+   "odpowiedz": "Soja do kiełkowania potrzebuje ciemności, a światło czerwone zawsze hamuje wzrost.",
+   "pkt": 0,
+   "brakuje": [
+    "Informacja, że wpływ światła czerwonego zależy od dawki (może zwiększać lub zmniejszać suchą masę siewek soi)."
+   ],
+   "uzasadnienie": "Twoja odpowiedź twierdzi, że światło czerwone zawsze hamuje wzrost soi, co jest sprzeczne z kluczem: w zależności od dawki czerwone światło (660 nm) może zwiększać lub zmniejszać suchą masę siewek. Wniosek z doświadczenia nie uwzględnia więc zależności od dawki.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/5.4#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "związek z brakiem PS II (brak fotolizy wody, brak O₂)"
+   ],
+   "odpowiedz": "Dzięki dwuetapowemu wiązaniu CO₂ w pochwie jest duże stężenie CO₂, więc RuBisCO rzadziej wiąże tlen.",
+   "pkt": 1,
+   "brakuje": [
+    "Brak wyjaśnienia, że w komórkach pochwy okołowiązkowej nie ma PS II, więc nie zachodzi fotoliza wody.",
+    "Brak wniosku, że bez tlenu z fotolizy mniej O₂ konkuruje z CO₂ o RuBisCO."
+   ],
+   "uzasadnienie": "Za punkt 1 uczeń otrzymuje zaliczenie: poprawnie wskazał, że dwuetapowe wiązanie CO₂ daje wysokie stężenie CO₂ w pochwie okołowiązkowej, co ogranicza fotooddychanie. Brakuje natomiast wykazania związku z brakiem PS II w pochwie okołowiązkowej, czyli braku fotolizy wody i powstawania tlenu konkurującego z CO₂ o RuBisCO.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2026-czerwiec/2.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Wakuola – gromadzi substancje i utrzymuje turgor; ściana komórkowa – chroni komórkę i nadaje kształt; chloroplast – miejsce fotosyntezy.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wszystkie trzy struktury zostały nazwane poprawnie wraz z ich funkcjami: wakuola gromadzi substancje i utrzymuje turgor, ściana komórkowa chroni komórkę i nadaje jej kształt, a chloroplast jest miejscem fotosyntezy. Zgadza się to z kluczem, więc przyznaję pełne 2 punkty.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/5.4#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "brak fotolizy wody i tlenu w komórkach pochwy"
+   ],
+   "odpowiedz": "1. Wstępne wiązanie CO₂ zwiększa jego stężenie w pochwie. 2. Brak PS II oznacza, że w pochwie nie zachodzi cykl Calvina.",
+   "pkt": 1,
+   "brakuje": [
+    "w punkcie 1: uwolnienie CO₂ z kwasów C4 w pochwie okołowiązkowej i jego wysokie stężenie dla RuBisCO",
+    "w punkcie 2: brak fotolizy wody, a przez to brak powstawania O₂, który konkurowałby z CO₂ o RuBisCO",
+    "w punkcie 2: błędne twierdzenie, że w pochwie nie zachodzi cykl Calvina"
+   ],
+   "uzasadnienie": "Punkt 1 jest zaliczony: wskazujesz, że wstępne wiązanie CO₂ zwiększa jego stężenie w pochwie okołowiązkowej, co odpowiada kluczowi, choć nie piszesz wprost o uwalnianiu CO₂ i dostarczaniu go do RuBisCO. Punktu 2 nie przyznano, bo podany powód jest błędny: w pochwie okołowiązkowej cykl Calvina zachodzi, a brak PS II oznacza brak fotolizy wody i brak tlenu, który konkurowałby z CO₂ o RuBisCO.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2023-maj/5.4#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/wykaz",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "oba związki: wysokie stężenie CO₂ w pochwie; brak tlenu z fotolizy"
+   ],
+   "odpowiedz": "Rośliny C4 lepiej radzą sobie z suszą i wysoką temperaturą.",
+   "pkt": 0,
+   "brakuje": [
+    "wyjaśnienie, że dwuetapowe wiązanie CO₂ (PEP-karboksylaza, potem cykl Calvina w pochwie okołowiązkowej) podnosi stężenie CO₂ wokół RuBisCO",
+    "wyjaśnienie, że brak PS II w komórkach pochwy okołowiązkowej oznacza brak fotolizy wody i brak powstawania tlenu, który konkurowałby z CO₂ o RuBisCO",
+    "wskazanie, że w efekcie ogranicza się fotooddychanie"
+   ],
+   "uzasadnienie": "Odpowiedź zawiera jedynie ogólne stwierdzenie o tolerancji roślin C4 na suszę i wysoką temperaturę, bez wykazania związku z dwuetapowym wiązaniem CO₂ ani z brakiem PS II w komórkach pochwy okołowiązkowej. Zgodnie z zasadami ogólnik nie jest elementem punktowanym, więc przyznaje się 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2026-czerwiec/2.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "funkcja chloroplastu: fotosynteza"
+   ],
+   "odpowiedz": "Wakuola – gromadzenie substancji, turgor; ściana komórkowa – ochrona i kształt; chloroplast – oddychanie komórkowe.",
+   "pkt": 1,
+   "brakuje": [
+    "chloroplast – funkcja: fotosynteza (uczeń podał oddychanie komórkowe, które zachodzi w mitochondriach)"
+   ],
+   "uzasadnienie": "Wakuola (gromadzenie substancji, turgor) i ściana komórkowa (ochrona, kształt) są poprawne, a dla chloroplastu podano błędną funkcję – oddychanie komórkowe zamiast fotosyntezy. Z trzech elementów dwa są poprawne, co odpowiada 1 pkt (większość).",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/14.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "E1 – restryktaza: tnie DNA plazmidu i obcego DNA w określonych miejscach; E2 – ligaza: łączy fragmenty DNA wiązaniami fosfodiestrowymi.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie wskazano E1 jako restryktazę, która tnie plazmid i obce DNA w określonych miejscach, oraz E2 jako ligazę łączącą fragmenty DNA wiązaniami fosfodiestrowymi. Oba wiersze klucza są spełnione, więc przyznaję 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2026-czerwiec/2.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "funkcje wszystkich trzech struktur"
+   ],
+   "odpowiedz": "Wakuola – synteza białek; ściana komórkowa – ruch komórki; chloroplast – oddychanie.",
+   "pkt": 0,
+   "brakuje": [
+    "Wakuola: gromadzenie substancji i utrzymanie turgoru (podano syntezę białek, błędnie)",
+    "Ściana komórkowa: ochrona i nadawanie kształtu (podano ruch komórki, błędnie)",
+    "Chloroplast: fotosynteza (podano oddychanie, błędnie)"
+   ],
+   "uzasadnienie": "Wszystkie trzy funkcje są podane błędnie: wakuola nie służy do syntezy białek, a gromadzenia substancji i utrzymania turgoru nie wskazano; ściana komórkowa nie odpowiada za ruch komórki, lecz za ochronę i nadawanie kształtu; chloroplast nie jest miejscem oddychania, tylko fotosyntezy. Brak poprawnych elementów oznacza 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/14.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "E1 to restryktaza, która przecina DNA w konkretnych sekwencjach, a E2 to ligaza, która skleja fragmenty DNA.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie wskazałeś E1 jako restryktazę, która tnie DNA w określonych miejscach, oraz E2 jako ligazę łączącą fragmenty DNA. Oba wiersze klucza są spełnione, więc przyznaję 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/14.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "E2 – ligaza łącząca fragmenty DNA"
+   ],
+   "odpowiedz": "E1 – restryktaza, tnie DNA. E2 – helikaza, rozplata nici.",
+   "pkt": 1,
+   "brakuje": [
+    "E2 – ligaza (zamiast helikazy)",
+    "funkcja ligazy: łączenie fragmentów DNA wiązaniami fosfodiestrowymi"
+   ],
+   "uzasadnienie": "E1 jako restryktazę i jej funkcję (cięcie DNA) podano poprawnie, więc jeden wiersz jest zaliczony. E2 uczeń określił jako helikazę, która rozplata nici, a według klucza E2 to ligaza łącząca fragmenty DNA; ten wiersz nie otrzymuje punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "biologia/2025-maj/14.1#4",
+   "formula": "inna",
+   "przedmiot_typ": "biologia/podaj",
+   "przedmiot_pkt": "biologia/2pkt",
+   "przedmiot": "biologia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "E1 – restryktaza (cięcie), E2 – ligaza (łączenie)"
+   ],
+   "odpowiedz": "E1 – helikaza rozplata DNA, E2 – restryktaza łączy plazmid.",
+   "pkt": 0,
+   "brakuje": [
+    "E1 – restryktaza (enzym tnący DNA w określonych miejscach), a nie helikaza",
+    "E2 – ligaza (łączy fragmenty DNA wiązaniami fosfodiestrowymi), a nie restryktaza"
+   ],
+   "uzasadnienie": "Oba enzymy zostały przypisane błędnie: E1 jako helikaza (a w zadaniu E1 to restryktaza tnąca DNA), a E2 jako restryktaza, która w rzeczywistości tnie DNA, a nie łączy fragmentów. Funkcje są więc sprzeczne z kluczem, a odpowiedź nie zawiera żadnego poprawnego wiersza.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2024-czerwiec/31#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/rozstrzygnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "1 – F, 2 – P.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Oba stwierdzenia ocenione poprawnie: lecytyna zawiera asymetryczne atomy węgla (np. w reszcie glicerolowej), więc wszystkie jej cząsteczki są chiralne, czyli (1) jest fałszywe (F). Lecytyna ma część hydrofilową i hydrofobową, więc jest powierzchniowo czynna, czyli (2) jest prawdziwe (P). Odpowiedź F, P jest zgodna z kluczem i zawiera oba elementy.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2024-czerwiec/31#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/rozstrzygnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Pierwsze zdanie jest fałszywe, a drugie prawdziwe.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź wskazuje poprawnie, że zdanie (1) jest fałszywe (lecytyna, jako cząsteczka z atomem węgla asymetrycznego, jest chiralna), a zdanie (2) prawdziwe (lecytyna jest substancją powierzchniowo czynną). Oba wartościowania zgodne z kluczem F, P, więc przyznaję 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2024-czerwiec/31#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/rozstrzygnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "1 – F (nie istnieją achiralne cząsteczki lecytyny)"
+   ],
+   "odpowiedz": "1 – P, 2 – P.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna odpowiedź dla (1) to F – cząsteczki lecytyny są chiralne, nie achiralne."
+   ],
+   "uzasadnienie": "W pierwszym stwierdzeniu poprawną odpowiedzią jest F, bo cząsteczki lecytyny mają centrum stereogeniczne (atom węgla w glicerolu), więc są chiralne. Uczeń podał P, co jest błędne, a odpowiedź nie jest w pełni poprawna, więc otrzymuje 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-czerwiec/14#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "2Cr + 6H⁺ + O₂ → 2Cr³⁺ + H₂ + 2H₂O",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Równanie ucznia jest identyczne z kluczem: poprawnie zbilansowane pod względem atomów i ładunku (lewa strona: +6 od 6H⁺; prawa: +6 od 2Cr³⁺), więc otrzymuje 1 pkt za odpowiedź zgodną z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-czerwiec/14#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "2Cr + 6H⁺ + O₂ → 2Cr³⁺ + 2H₂O + H₂",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Równanie ucznia zawiera te same substraty i produkty co klucz (2Cr, 6H⁺, O₂ po stronie substratów; 2Cr³⁺, H₂ i 2H₂O po stronie produktów), a jedyna różnica to kolejność zapisu produktów, która nie zmienia sensu. Bilans atomów i ładunków jest poprawny, więc odpowiedź jest zgodna z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-czerwiec/14#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "równanie sumaryczne z O₂ i Cr³⁺"
+   ],
+   "odpowiedz": "Cr + 2H⁺ → Cr²⁺ + H₂",
+   "pkt": 0,
+   "brakuje": [
+    "udział tlenu O₂ jako substratu",
+    "produkt Cr³⁺ zamiast Cr²⁺",
+    "woda jako produkt (2H₂O)",
+    "bilans 2 moli chromu i 6 H⁺"
+   ],
+   "uzasadnienie": "Twoje równanie opisuje reakcję chromu z kwasem z wydzieleniem wodoru i powstaniem jonów Cr²⁺, a klucz wymaga reakcji z udziałem tlenu, z jonami Cr³⁺ i z bilansem 2Cr + 6H⁺ + O₂ → 2Cr³⁺ + H₂ + 2H₂O. Równanie nie jest zgodne z kluczem, więc nie otrzymuje punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2024-czerwiec/31#4",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/rozstrzygnij",
+   "przedmiot_pkt": "chemia/1pkt",
+   "przedmiot": "chemia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "2 – P (lecytyna jest powierzchniowo czynna)"
+   ],
+   "odpowiedz": "1 – F, 2 – F.",
+   "pkt": 0,
+   "brakuje": [
+    "Ocena punktu 2 jako P: lecytyna jest powierzchniowo czynna."
+   ],
+   "uzasadnienie": "Odpowiedź na punkt 1 (F) jest poprawna, bo cząsteczki lecytyny są chiralne, ponieważ atom węgla C-2 reszty glicerolowej jest asymetryczny. Punkt 2 jest błędny: lecytyna jest powierzchniowo czynna (ma część hydrofilową i hydrofobową), więc powinno być P, a nie F. Zadanie wymaga obu poprawnych ocen, więc odpowiedź jest niepełna i otrzymuje 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/27#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "NaOH(aq); anion (CH₃)₂CH–CH=CH–(CH₂)₄–COO⁻",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś odczynnik NaOH(aq), zgodny z kluczem, oraz poprawny wzór anionu kwasu karboksylowego (CH₃)₂CH–CH=CH–(CH₂)₄–COO⁻ jako drugiego produktu hydrolizy. Oba elementy są zgodne z kluczem, więc przyznaję pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/27#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "wzór drugiego produktu: anion kwasu karboksylowego"
+   ],
+   "odpowiedz": "NaOH(aq); amina (CH₃)₂CH–CH=CH–(CH₂)₄–CH₂NH₂",
+   "pkt": 1,
+   "brakuje": [
+    "Wzór drugiego produktu: powinien być anion kwasu karboksylowego (CH₃)₂CH–CH=CH–(CH₂)₄–COO⁻, a nie amina."
+   ],
+   "uzasadnienie": "Odczynnik NaOH(aq) jest poprawny, więc otrzymujesz 1 pkt za wybór odczynnika. Drugi produkt podałeś błędnie: hydroliza wiązania amidowego (–CO–NH–) daje sól kwasu karboksylowego (anion –COO⁻), a nie aminę, dlatego za wzór drugiego produktu nie przyznaję punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2026-czerwiec/27#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "odczynnik NaOH(aq)",
+    "wzór anionu kwasu karboksylowego"
+   ],
+   "odpowiedz": "H₂SO₄(aq); fenol",
+   "pkt": 0,
+   "brakuje": [
+    "odczynnik: NaOH(aq) zamiast H₂SO₄(aq)",
+    "wzór drugiego produktu: anion (CH₃)₂CH–CH=CH–(CH₂)₄–COO⁻ (zamiast fenolu)"
+   ],
+   "uzasadnienie": "Odczynnik H₂SO₄(aq) jest błędny – do hydrolizy zasadowej, prowadzącej do fenolanu, potrzebny jest wodorotlenek (NaOH). Podany produkt „fenol” jest także błędny: fenolan to produkt reakcji w środowisku zasadowym, a drugim produktem jest anion kwasu karboksylowego, którego uczeń nie podał.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-czerwiec/10.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "NaI – jodek sodu; chlor jest silniejszym utleniaczem niż jod.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wybrałeś poprawną sól NaI i podałeś poprawną nazwę jodek sodu. Uzupełniłeś też poprawnie zdanie: chlor jest silniejszym utleniaczem niż jod, więc oba elementy zadania są spełnione.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-czerwiec/10.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "chlor jest silniejszym utleniaczem niż jod"
+   ],
+   "odpowiedz": "NaI – jodek sodu; chlor jest słabszym utleniaczem niż jod.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawne uzupełnienie: chlor jest silniejszym utleniaczem niż jod (uczeń napisał 'słabszym')."
+   ],
+   "uzasadnienie": "Wybór soli NaI i jej nazwa (jodek sodu) są poprawne, ale stwierdzenie, że chlor jest słabszym utleniaczem niż jod, jest błędne; chlor jest silniejszym utleniaczem. Brak zatem punktu za uzupełnienie zdania, a z kluczem nie jest zgodna także część dotycząca porównania.",
+   "niepewne": false
+  },
+  {
+   "id": "chemia/2025-czerwiec/10.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "chemia/podaj",
+   "przedmiot_pkt": "chemia/2pkt",
+   "przedmiot": "chemia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "NaI – jodek sodu",
+    "chlor jest silniejszym utleniaczem niż jod"
+   ],
+   "odpowiedz": "NaF – fluorek sodu; chlor jest silniejszym utleniaczem niż fluor.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna sól: NaI (jodek sodu) zamiast NaF",
+    "Poprawne porównanie: chlor jest silniejszym utleniaczem niż jod (jod, nie fluor)"
+   ],
+   "uzasadnienie": "Wybrałeś NaF zamiast NaI, a klucz wymaga soli NaI (jodku sodu). Zdanie o chlorze jest błędne: chlor jest silniejszym utleniaczem niż jod, a nie fluor, więc oba elementy odpowiedzi są niepoprawne.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/19.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Z powiatów o wysokim bezrobociu ludzie wyjeżdżają, a do powiatów o niskim bezrobociu, np. wokół Warszawy, napływają.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wskazał, że z powiatów o wysokim bezrobociu ludzie odpływają, a do powiatów o niskim bezrobociu (wokół Warszawy) napływają, co jest zgodne z kluczem. Sformułowanie 'wyjeżdżają' jest merytorycznie równoważne 'odpływają'.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/19.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Mieszkańcy regionów z dużym bezrobociem przenoszą się w okolice Warszawy, gdzie bezrobocie jest niskie.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Uczeń poprawnie wskazał kierunek migracji: z obszarów o wysokim bezrobociu do okolic Warszawy, gdzie bezrobocie jest niskie, co jest zgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/19.1#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "kierunek migracji: z powiatów o wysokim bezrobociu"
+   ],
+   "odpowiedz": "Do powiatów z wysokim bezrobociem napływają ludzie, bo tam jest taniej.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawny kierunek migracji: odpływ z powiatów o wysokim bezrobociu, napływ do powiatów o niskim bezrobociu (np. wokół Warszawy)."
+   ],
+   "uzasadnienie": "Uczeń odwrócił kierunek migracji: według klucza ludzie odpływają z powiatów o wysokim bezrobociu i napływają do powiatów o niskim bezrobociu (wokół Warszawy). Podane wyjaśnienie („tam jest taniej”) nie rozwiązuje tego błędu merytorycznego.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/19.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "odpływ z powiatów o wysokim bezrobociu, napływ tam, gdzie jest niskie"
+   ],
+   "odpowiedz": "Ludzie migrują za pracą.",
+   "pkt": 0,
+   "brakuje": [
+    "wskazanie, że z powiatów o wysokim bezrobociu ludzie odpływają",
+    "wskazanie, że do powiatów o niskim bezrobociu (np. wokół Warszawy) napływają",
+    "powiązanie zróżnicowania bezrobocia z kierunkiem migracji"
+   ],
+   "uzasadnienie": "Odpowiedź stwierdza jedynie ogólnie, że ludzie migrują za pracą, ale nie wskazuje zróżnicowania bezrobocia ani kierunku migracji (z powiatów o wysokim bezrobociu do powiatów o niskim, np. wokół Warszawy). To ogólnik, który nie spełnia wymogu wykazania wpływu.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2025-czerwiec/5.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/rozstrzygnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "1 – P, 2 – F.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Oba zdania oceniono zgodnie z kluczem: zdanie 1 (P) i zdanie 2 (F). Odpowiedź jest pełna i poprawna, więc przyznaję 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2025-czerwiec/5.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/rozstrzygnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "1 – P",
+    "2 – F"
+   ],
+   "odpowiedz": "1 – F, 2 – P.",
+   "pkt": 0,
+   "brakuje": [
+    "Zdanie 1 powinno być ocenione jako prawdziwe (P).",
+    "Zdanie 2 powinno być ocenione jako fałszywe (F)."
+   ],
+   "uzasadnienie": "Odpowiedź ucznia (1 – F, 2 – P) jest odwrotna do klucza (1 – P, 2 – F), więc zadanie nie zostało poprawnie rozstrzygnięte i nie przysługuje punkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2025-czerwiec/5.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/rozstrzygnij",
+   "przedmiot_pkt": "geografia/1pkt",
+   "przedmiot": "geografia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "2 – F"
+   ],
+   "odpowiedz": "1 – P, 2 – P.",
+   "pkt": 0,
+   "brakuje": [
+    "Zdanie 2 powinno być ocenione jako F (prędkość liniowa punktu B nie jest największa; największą prędkość liniową mają punkty na równiku, a punkt B leży poza równikiem)."
+   ],
+   "uzasadnienie": "Zdanie 1 oznaczono poprawnie jako P, ale zdanie 2 jako P zamiast F, więc odpowiedź nie jest w pełni zgodna z kluczem. Zadanie wymaga poprawnej oceny obu zdań, a przy jednym błędzie przyznaje się 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/12.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Wietrzenie fizyczne (wahania temperatury, zamarzanie wody w szczelinach) rozkruszyło skałę, a okruchy spadły grawitacyjnie i zgromadziły się u podnóża.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś wietrzenie fizyczne z przykładami (wahania temperatury, zamarzanie wody w szczelinach) jako pierwszy proces oraz grawitacyjne spadanie okruchów i ich gromadzenie się u podnóża jako drugi. Oba procesy są poprawne i zgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/12.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "przemieszczenie okruchów: spadanie (odpadanie) pod wpływem grawitacji"
+   ],
+   "odpowiedz": "Skała została rozkruszona przez wietrzenie fizyczne, a okruchy leżą u podnóża.",
+   "pkt": 1,
+   "brakuje": [
+    "proces grawitacyjnego przemieszczania/odpadania okruchów ze zbocza",
+    "wyjaśnienie, dlaczego wietrzenie fizyczne rozkrusza skałę (np. dobowe wahania temperatury, zamarzanie wody w szczelinach)"
+   ],
+   "uzasadnienie": "Uczeń poprawnie wskazał wietrzenie fizyczne jako proces rozkruszający skałę, ale nie podał drugiego procesu, czyli transportu okruchów (odpadanie/grawitacyjne przemieszczanie) — jedynie stwierdził, że okruchy leżą u podnóża, co jest skutkiem, a nie wyjaśnieniem procesu. Otrzymuje więc odpowiedź częściową.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/12.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "okruchy spadły grawitacyjnie (odpadanie)"
+   ],
+   "odpowiedz": "Wietrzenie fizyczne rozkruszyło skałę, a okruchy naniosła rzeka.",
+   "pkt": 1,
+   "brakuje": [
+    "Proces grawitacyjnego odpadania/spadania okruchów skalnych",
+    "Zgromadzenie okruchów u podnóża jako efekt drugiego procesu"
+   ],
+   "uzasadnienie": "Poprawnie wskazano wietrzenie fizyczne jako pierwszy proces, który rozkruszył skałę. Drugi proces jest jednak błędny: okruchy nie zostały przeniesione przez rzekę (transport fluwialny), lecz spadły grawitacyjnie (odpadanie) i zgromadziły się u podnóża.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-maj/4.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "X to hałdy, czyli zwałowiska skały płonnej wydobytej razem z węglem; Y to nasyp, po którym biegła bocznica kolejowa do wywozu węgla.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie wskazano X jako hałdy, czyli zwałowiska skały płonnej wydobytej razem z węglem, oraz Y jako nasyp z bocznicą kolejową do wywozu węgla. Odpowiedź zawiera oba elementy klucza, więc otrzymujesz pełne 2 punkty.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2023-czerwiec/12.2#4",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wyjasnij",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "wietrzenie fizyczne",
+    "odpadanie grawitacyjne okruchów"
+   ],
+   "odpowiedz": "Rumowisko utworzył lodowiec, który wypchnął skały.",
+   "pkt": 0,
+   "brakuje": [
+    "wietrzenie fizyczne skały (np. dobowe wahania temperatury, zamarzanie wody w szczelinach)",
+    "odpadanie grawitacyjne okruchów i gromadzenie ich u podnóża"
+   ],
+   "uzasadnienie": "Uczeń podaje działanie lodowca (transport/wypychanie skał), który nie jest zgodny z kluczem. Klucz wymaga wietrzenia fizycznego rozkruszającego skałę oraz odpadania grawitacyjnego okruchów; żaden z tych dwóch procesów nie został wskazany.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-maj/4.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Y – nasyp bocznicy kolejowej do wywozu węgla"
+   ],
+   "odpowiedz": "X to hałdy skały płonnej, a Y to staw osiadania.",
+   "pkt": 0,
+   "brakuje": [
+    "Y to nasyp, a nie staw osiadania",
+    "brak informacji, że po nasypie biegła bocznica kolejowa służąca do wywozu węgla"
+   ],
+   "uzasadnienie": "Obiekt X został poprawnie rozpoznany jako hałdę skały płonnej, ale Y określono jako staw osiadania, co jest błędne – klucz wskazuje nasyp z bocznicą kolejową do wywozu węgla. Brak także wykazania związku obu obiektów z wydobyciem węgla przez tę część odpowiedzi.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-maj/4.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/wykaz",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "wykaz",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "X – hałdy",
+    "Y – nasyp bocznicy kolejowej"
+   ],
+   "odpowiedz": "X to wyrobiska odkrywkowe, a Y to zbiornik wodny.",
+   "pkt": 0,
+   "brakuje": [
+    "X: hałdy (zwałowisko skały płonnej wydobytej razem z węglem)",
+    "Y: nasyp, po którym biegła bocznica kolejowa do wywozu węgla"
+   ],
+   "uzasadnienie": "Oba wskazania są błędne: X to hałdy (zwałowiska skały płonnej), a nie wyrobiska odkrywkowe, a Y to nasyp z bocznicą kolejową, a nie zbiornik wodny. Brak jakiegokolwiek poprawnego elementu oraz związku z wywozem węgla.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/15.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "A – 2, kenozoik; B – 3, kenozoik; C – 1, mezozoik.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wszystkie trzy przyporządkowania (A–2, kenozoik; B–3, kenozoik; C–1, mezozoik) są zgodne z kluczem, a odpowiedź jest kompletna i poprawnie zapisana. Otrzymujesz pełne 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-czerwiec/15#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "A. Źródło 1 wzywa do pracy w przemyśle i handlu, a A to regulamin polskiej fabryki, czyli program pracy organicznej; B wzywa do walki zbrojnej.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Wskazałeś poprawnie ilustrację A i uzasadniłeś wybór odwołaniem do treści źródła 1 (praca w przemyśle i handlu), co odpowiada kluczowi: program pracy organicznej. Uzasadnienie jest rzeczowe i zgodne z kluczem.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-czerwiec/15#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uzasadnienie odwołujące się do źródeł (praca organiczna, przemysł)"
+   ],
+   "odpowiedz": "A.",
+   "pkt": 0,
+   "brakuje": [
+    "uzasadnienie wyboru ilustracji A odwołujące się do treści źródła 1 (np. hasła pracy organicznej, rozwoju przemysłu i budowania siły gospodarczej)"
+   ],
+   "uzasadnienie": "Wskazanie ilustracji A jest poprawne, ale brak jakiegokolwiek uzasadnienia odwołującego się do źródeł, a zasady wymagają uzasadnienia przy rozstrzygnięciu. Odpowiedź jest więc niepełna.",
+   "niepewne": false
+  },
+  {
+   "id": "geografia/2024-grudzien/15.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "geografia/podaj",
+   "przedmiot_pkt": "geografia/2pkt",
+   "przedmiot": "geografia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – 2, kenozoik",
+    "B – 3, kenozoik",
+    "C – 1, mezozoik"
+   ],
+   "odpowiedz": "A – 1, mezozoik; B – 2, mezozoik; C – 3, kenozoik.",
+   "pkt": 0,
+   "brakuje": [
+    "A – fotografia 2, wiek kenozoik",
+    "B – fotografia 3, wiek kenozoik",
+    "C – fotografia 1, wiek mezozoik"
+   ],
+   "uzasadnienie": "Żadne z trzech przyporządkowań nie zgadza się z kluczem: A powinno być 2 (kenozoik), B – 3 (kenozoik), C – 1 (mezozoik). Uczeń nie podał ani jednej poprawnej pary fotografia–wiek, więc brak wymaganych elementów i 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2025-czerwiec/15#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – praca w przemyśle (praca organiczna)"
+   ],
+   "odpowiedz": "B, bo odezwa wzywa do działania dla odrodzenia narodu.",
+   "pkt": 0,
+   "brakuje": [
+    "Wskazanie ilustracji A jako nawiązującej do programu ze źródła 1",
+    "Uzasadnienie odwołujące się do treści źródła 1 (np. pracy u podstaw, rozwoju gospodarczego, przemysłu)"
+   ],
+   "uzasadnienie": "Wskazałeś ilustrację B, a według klucza właściwa jest A, bo program pracy organicznej (pozytywizm) to praca w przemyśle i budowanie siły gospodarczej. Uzasadnienie o odezwie wzywającej do odrodzenia narodu odwołuje się do programu romantycznego (działania zbrojnego i walki o niepodległość), a nie do pracy organicznej, więc nie spełnia wymogu uzasadnienia odwołującego się do źródeł.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-maj/7#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "A. Fragment A opisuje wyprawę Henryka V w 1109 r., a fragment B spór Bolesława Śmiałego z biskupem Stanisławem w 1079 r., czyli wcześniej.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Poprawnie wskazujesz fragment A jako późniejszy i podajesz datę wyprawy Henryka V (1109) oraz sporu Bolesława Śmiałego z biskupem Stanisławem (1079), co uzasadnia rozstrzygnięcie na podstawie dat wydarzeń opisanych w źródłach.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-maj/7#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "uzasadnienie z datami lub wydarzeniami z fragmentów"
+   ],
+   "odpowiedz": "Późniejszy jest fragment A.",
+   "pkt": 0,
+   "brakuje": [
+    "uzasadnienie odwołujące się do treści fragmentów (np. wyprawa Henryka V z 1109 r. w obronie Zbigniewa vs. spór Bolesława Śmiałego z biskupem Stanisławem z 1079 r.)"
+   ],
+   "uzasadnienie": "Wskazanie fragmentu A jako późniejszego jest poprawne, ale brak uzasadnienia odwołującego się do źródeł, a zasady wymagają uzasadnienia przy rozstrzygnięciu. Odpowiedź jest więc niepełna.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-maj/7#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/1pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "A – późniejsze (1109 r.); B – 1079 r."
+   ],
+   "odpowiedz": "B, bo spór z biskupem był po wyprawie cesarza.",
+   "pkt": 0,
+   "brakuje": [
+    "Wskazanie fragmentu A jako późniejszego",
+    "Uzasadnienie oparte na datach wydarzeń zawartych w źródłach (1109 i 1079)"
+   ],
+   "uzasadnienie": "Wskazałeś fragment B jako późniejszy, co jest błędne: według klucza to fragment A (wyprawa Henryka V z 1109 r.) jest późniejszy, a B (spór Bolesława Śmiałego z biskupem Stanisławem, 1079) jest wcześniejszy. Ponadto uzasadnienie odwołuje się do 'wyprawy cesarza', a nie do treści źródeł, więc nie spełnia wymogu.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-grudzien/23#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "1 – F, 2 – P, 3 – F.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Wszystkie trzy oceny są zgodne z kluczem: zdanie 1 (F), zdanie 2 (P), zdanie 3 (F). Trzy poprawne odpowiedzi dają pełne 2 punkty zgodnie z zasadami oceniania.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-grudzien/23#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "3 – F"
+   ],
+   "odpowiedz": "1 – F, 2 – P, 3 – P.",
+   "pkt": 1,
+   "brakuje": [
+    "Poprawna ocena zdania 3 (F) – zdanie 3 jest fałszywe."
+   ],
+   "uzasadnienie": "Zdania 1 (F) i 2 (P) oceniono zgodnie z kluczem, a zdanie 3 oznaczono jako P, podczas gdy klucz wskazuje F. Dwie poprawne oceny dają 1 pkt zgodnie z zasadami.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-grudzien/23#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "1 – F"
+   ],
+   "odpowiedz": "1 – P, 2 – P, 3 – F.",
+   "pkt": 1,
+   "brakuje": [
+    "Poprawna ocena zdania 1 (F): aksamitna rewolucja to wydarzenia z 1989 r., późniejsze niż interwencja w Czechosłowacji w 1968 r."
+   ],
+   "uzasadnienie": "Zdanie 1 oznaczyłeś jako prawdziwe, a według klucza jest fałszywe (interwencja z 1968 r. nie była poprzedzona aksamitną rewolucją, która nastąpiła później, w 1989 r.). Zdania 2 i 3 są zgodne z kluczem, więc są dwa poprawne elementy, co daje 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2023-czerwiec/4#1",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Karol Wielki; Cesarstwo Bizantyjskie.",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano poprawnie imię i przydomek władcy (Karol Wielki) oraz nazwę państwa (Cesarstwo Bizantyjskie), zgodnie z kluczem. Oba wymagane elementy są poprawne, więc przyznaję pełne 2 punkty.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2024-grudzien/23#4",
+   "formula": "inna",
+   "przedmiot_typ": "historia/rozstrzygnij",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "rozstrzygnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "1 – F",
+    "2 – P",
+    "3 – F"
+   ],
+   "odpowiedz": "1 – P, 2 – F, 3 – P.",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna ocena zdania 1: F (interwencja w 1968 r. nie została poprzedzona aksamitną rewolucją, która miała miejsce w 1989 r.)",
+    "Poprawna ocena zdania 2: P (w interwencji uczestniczyły wojska PRL)",
+    "Poprawna ocena zdania 3: F (fragmenty A i B nie pozostają w relacji przyczyna–skutek w takim sensie, jak podano)"
+   ],
+   "uzasadnienie": "Porównując z kluczem: zdanie 1 (klucz F, uczeń P) – błędnie; zdanie 2 (klucz P, uczeń F) – błędnie; zdanie 3 (klucz F, uczeń P) – błędnie. Żadna z trzech ocen nie zgadza się z kluczem, więc nie przyznaję punktów.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2023-czerwiec/4#2",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Cesarstwo Bizantyjskie (wschodniorzymskie)"
+   ],
+   "odpowiedz": "Karol Wielki; Święte Cesarstwo Rzymskie.",
+   "pkt": 1,
+   "brakuje": [
+    "Nazwa państwa: Cesarstwo Bizantyjskie (wschodniorzymskie) – podano Święte Cesarstwo Rzymskie"
+   ],
+   "uzasadnienie": "Imię i przydomek władcy (Karol Wielki) są poprawne, co daje 1 pkt. Nazwa państwa jest błędna: Święte Cesarstwo Rzymskie to państwo z późniejszego okresu, a klucz wskazuje Cesarstwo Bizantyjskie (wschodniorzymskie), którego cesarze byli zaniepokojeni koronacją Karola.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2023-czerwiec/4#3",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "Karol Wielki"
+   ],
+   "odpowiedz": "Otton I; Cesarstwo Bizantyjskie.",
+   "pkt": 1,
+   "brakuje": [
+    "Imię i przydomek władcy: Karol Wielki (uczeń podał Otton I)"
+   ],
+   "uzasadnienie": "Poprawnie wskazano państwo – Cesarstwo Bizantyjskie, co daje jeden z dwóch wymaganych elementów. Imię i przydomek władcy są błędne: Otton I to nie Karol Wielki, a według klucza należało podać Karola Wielkiego.",
+   "niepewne": false
+  },
+  {
+   "id": "historia/2023-czerwiec/4#4",
+   "formula": "inna",
+   "przedmiot_typ": "historia/podaj",
+   "przedmiot_pkt": "historia/2pkt",
+   "przedmiot": "historia",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "Karol Wielki",
+    "Cesarstwo Bizantyjskie"
+   ],
+   "odpowiedz": "Karol Młot; państwo Franków.",
+   "pkt": 0,
+   "brakuje": [
+    "Karol Wielki (uczeń podał Karol Młot)",
+    "Cesarstwo Bizantyjskie (uczeń podał państwo Franków)"
+   ],
+   "uzasadnienie": "Imię władcy jest podane błędnie: przydomek „Młot” (Karol Martell) nie odpowiada Karolowi Wielkiemu. Podane państwo (Franków) również nie jest tym, którego cesarze byli zaniepokojeni, czyli Cesarstwem Bizantyjskim. Brak poprawnych elementów oznacza 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/6.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "1. P 2. P",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Oba stwierdzenia zostały ocenione zgodnie z kluczem: pierwsze jako prawdziwe (P) i drugie jako prawdziwe (P). Poprawne ocenienie dwóch stwierdzeń daje 1 punkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/6.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "Oba stwierdzenia są prawdziwe.",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Odpowiedź 'Oba stwierdzenia są prawdziwe' oznacza poprawne ocenienie obu punktów jako P, czyli dwóch stwierdzeń zgodnych z kluczem. Zasady przyznają 1 pkt za poprawne ocenienie prawdziwości dwóch stwierdzeń.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/6.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "2. P"
+   ],
+   "odpowiedz": "1. P 2. F",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna ocena stwierdzenia 2 (P, a nie F)"
+   ],
+   "uzasadnienie": "Stwierdzenie 1 zostało ocenione poprawnie jako P, ale stwierdzenie 2 jest ocenione jako F, podczas gdy klucz wskazuje P. Zasady przyznają 1 pkt tylko za poprawne ocenienie obu stwierdzeń, więc punktu nie ma.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-czerwiec/18.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [],
+   "odpowiedz": "1. Kodeks wykroczeń 2. Kodeks postępowania karnego",
+   "pkt": 1,
+   "brakuje": [],
+   "uzasadnienie": "Podano obie poprawne nazwy zgodnie z kluczem: przepis 1 – Kodeks wykroczeń, przepis 2 – Kodeks postępowania karnego. Zasady przyznają 1 pkt za poprawne przyporządkowanie dwóch nazw.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/6.1#4",
+   "formula": "inna",
+   "przedmiot_typ": "wos/rozstrzygnij",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "rozstrzygnij",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "1. P"
+   ],
+   "odpowiedz": "1. F 2. P",
+   "pkt": 0,
+   "brakuje": [
+    "Poprawna odpowiedź na stwierdzenie 1: P (większość respondentów w każdym badaniu wskazywała autoidentyfikację)."
+   ],
+   "uzasadnienie": "Stwierdzenie 1 według klucza jest prawdziwe (P), a Ty wskazałeś F, więc jest błędne. Stwierdzenie 2 oceniłeś poprawnie jako P. Zasady wymagają poprawnej oceny obu stwierdzeń, więc zadanie nie otrzymuje punktu.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-czerwiec/18.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "przepis 1 – Kodeks wykroczeń"
+   ],
+   "odpowiedz": "1. Kodeks karny 2. Kodeks postępowania karnego",
+   "pkt": 0,
+   "brakuje": [
+    "Przepis 1 powinien być przyporządkowany do Kodeksu wykroczeń, a nie do Kodeksu karnego."
+   ],
+   "uzasadnienie": "Pierwszy przepis uczeń przyporządkował do Kodeksu karnego, a w kluczu jest to Kodeks wykroczeń. Drugie przyporządkowanie jest poprawne, ale zasady przyznają 1 pkt tylko za poprawne przyporządkowanie obu nazw, więc punkt nie przysługuje.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-czerwiec/18.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/1pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 1,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "oba przyporządkowania"
+   ],
+   "odpowiedz": "1. Kodeks postępowania karnego 2. Kodeks wykroczeń",
+   "pkt": 0,
+   "brakuje": [
+    "Przepis 1: Kodeks wykroczeń (podano Kodeks postępowania karnego)",
+    "Przepis 2: Kodeks postępowania karnego (podano Kodeks wykroczeń)"
+   ],
+   "uzasadnienie": "Uczeń przyporządkował przepis 1 do Kodeksu postępowania karnego, a przepis 2 do Kodeksu wykroczeń, podczas gdy klucz wymaga odwrotnie: przepis 1 to Kodeks wykroczeń, a przepis 2 to Kodeks postępowania karnego. Zasady przyznają 1 pkt tylko za poprawne przyporządkowanie obu nazw, więc przy dwóch błędnych przyporządkowaniach punktu nie ma.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/9.1#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/wyjasnij",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "Senatorowie RP są wybierani w wyborach powszechnych i bezpośrednich, a członkowie Bundesratu są powoływani przez rządy krajów związkowych. Senatorowie mają mandat wolny, a członkowie Bundesratu mandat związany (imperatywny).",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podajesz dwie poprawne różnice: w sposobie powoływania (Senatorowie wybierani w wyborach powszechnych i bezpośrednich, a członkowie Bundesratu powoływani przez rządy krajów związkowych) oraz w koncepcji mandatu (Senatorowie mają mandat wolny, a członkowie Bundesratu mandat imperatywny). Zgodnie z zasadami oceniania to 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/9.1#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/wyjasnij",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "różnica w koncepcji mandatu: wolny (Senat) – związany (Bundesrat)"
+   ],
+   "odpowiedz": "Senatorów wybierają obywatele, a do Bundesratu delegują rządy krajów.",
+   "pkt": 1,
+   "brakuje": [
+    "Różnica w koncepcji mandatu (np. mandat wolny senatorów wobec mandatu związanego/imperatywnego członków Bundesratu)",
+    "Różnica w możliwości odwołania członków (senatorów nie można odwołać przez wyborców, a członkowie Bundesratu mogą być odwołani przez rządy krajów)"
+   ],
+   "uzasadnienie": "Poprawnie wskazano różnicę w sposobie powoływania: senatorów wybierają obywatele w wyborach, a członków Bundesratu delegują rządy krajów związkowych. Brak natomiast jakiejkolwiek różnicy dotyczącej koncepcji mandatu, więc jest tylko jedna poprawna różnica (1 pkt).",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/9.1#4",
+   "formula": "inna",
+   "przedmiot_typ": "wos/wyjasnij",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "różnica w sposobie powoływania",
+    "różnica w koncepcji mandatu"
+   ],
+   "odpowiedz": "Obie izby są wybierane w wyborach powszechnych i w obu mandat jest wolny.",
+   "pkt": 0,
+   "brakuje": [
+    "Sposób powoływania członków Bundesratu: delegowani przez rządy krajów związkowych, a nie wybierani w wyborach.",
+    "Koncepcja mandatu w Bundesracie: mandat związany (imperatywny), a nie wolny.",
+    "Poprawne wskazanie różnic między Senatem RP a Bundesratem."
+   ],
+   "uzasadnienie": "Twierdzisz, że obie izby są wybierane w wyborach powszechnych i że w obu mandat jest wolny. Oba stwierdzenia są błędne: członkowie Bundesratu są delegowani przez rządy krajów związkowych, a ich mandat jest związany (imperatywny), więc nie zdobywasz żadnego z wymaganych elementów.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2023-maj/9.1#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/wyjasnij",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "wyjasnij",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "mandat wolny senatorów, związany członków Bundesratu"
+   ],
+   "odpowiedz": "Senatorowie są wybierani w wyborach, a członków Bundesratu powołują rządy krajów. Senatorowie mają mandat imperatywny, a członkowie Bundesratu wolny.",
+   "pkt": 1,
+   "brakuje": [
+    "Poprawne określenie koncepcji mandatu: senatorowie mają mandat wolny, a członkowie Bundesratu mandat imperatywny (związany)."
+   ],
+   "uzasadnienie": "Poprawnie wskazano pierwszą różnicę: senatorów wybierają wyborcy, a członków Bundesratu powołują rządy krajów związkowych. Druga różnica jest błędna, bo zamieniono rodzaje mandatu: to senatorowie mają mandat wolny, a członkowie Bundesratu imperatywny. Za jedną poprawną różnicę przysługuje 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-maj/8.2#1",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 2,
+   "wzor_brakuje": [],
+   "odpowiedz": "1. Rzecznik Praw Obywatelskich 2. Sejm 3. 5 lat",
+   "pkt": 2,
+   "brakuje": [],
+   "uzasadnienie": "Podano poprawną nazwę organu jednoosobowego (Rzecznik Praw Obywatelskich), poprawnie wskazano organ powołujący (Sejm) oraz poprawny okres kadencji (5 lat). Odpowiedź spełnia kryterium na 2 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-maj/8.2#2",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "okres kadencji: 5 lat"
+   ],
+   "odpowiedz": "1. Rzecznik Praw Obywatelskich 2. Sejm 3. 4 lata",
+   "pkt": 1,
+   "brakuje": [
+    "Okres kadencji RPO to 5 lat (podano 4 lata)."
+   ],
+   "uzasadnienie": "Poprawnie wskazano Rzecznika Praw Obywatelskich (1.) oraz Sejm jako organ powołujący (2.), co daje dwie poprawne nazwy organów. Okres kadencji podano błędnie: RPO kadencja trwa 5 lat, a nie 4, więc zgodnie z progiem punktowym przyznaje się 1 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-maj/8.2#4",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 0,
+   "wzor_brakuje": [
+    "Rzecznik Praw Obywatelskich",
+    "Sejm",
+    "5 lat"
+   ],
+   "odpowiedz": "1. Prezydent 2. Senat 3. 6 lat",
+   "pkt": 0,
+   "brakuje": [
+    "1. Rzecznik Praw Obywatelskich (uczeń podał Prezydenta)",
+    "2. Sejm (uczeń podał Senat)",
+    "3. 5 lat (uczeń podał 6 lat)"
+   ],
+   "uzasadnienie": "Na pierwsze miejsce uczeń wpisał Prezydenta, a na drugie Senat – obie nazwy są niepoprawne (organem stojącym na straży wolności słowa jest RPO, powoływanym przez Sejm). Okres kadencji (6 lat) też jest błędny, bo kadencja RPO wynosi 5 lat. Brak poprawnych elementów oznacza 0 pkt.",
+   "niepewne": false
+  },
+  {
+   "id": "wos/2026-maj/8.2#3",
+   "formula": "inna",
+   "przedmiot_typ": "wos/podaj",
+   "przedmiot_pkt": "wos/2pkt",
+   "przedmiot": "wos",
+   "typ": "podaj",
+   "max": 2,
+   "wzor_pkt": 1,
+   "wzor_brakuje": [
+    "organ jednoosobowy: Rzecznik Praw Obywatelskich"
+   ],
+   "odpowiedz": "1. Krajowa Rada Radiofonii i Telewizji 2. Sejm 3. 5 lat",
+   "pkt": 1,
+   "brakuje": [
+    "Nazwa jednoosobowego organu: Rzecznik Praw Obywatelskich (zamiast KRRiT)",
+    "Okres kadencji 5 lat dotyczy RPO, a nie KRRiT (kadencja KRRiT wynosi 6 lat)"
+   ],
+   "uzasadnienie": "Poprawnie podano organ powołujący (Sejm) oraz okres kadencji zgodny z kluczem (5 lat), więc spełniony jest warunek na 1 pkt. Pierwszy element jest błędny: Krajowa Rada Radiofonii i Telewizji to organ kolegialny, a nie jednoosobowy, a szukany organ to Rzecznik Praw Obywatelskich. Nie ma więc dwóch poprawnych nazw, a 2 pkt nie przyznaję.",
+   "niepewne": true
+  }
+ ]
+}
