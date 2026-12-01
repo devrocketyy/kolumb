@@ -72,15 +72,15 @@ Status: ✅ scenariusz gotowy · ⬜ do napisania.
 
 ## Dział: Środowisko przyrodnicze Polski
 
-**27. Budowa geologiczna, rzeźba i surowce Polski** `g-pl-geologia` ⬜
+**27. Budowa geologiczna, rzeźba i surowce Polski** `g-pl-geologia` ✅
 
-**28. Klimat Polski** `g-pl-klimat` ⬜
+**28. Klimat Polski** `g-pl-klimat` ✅
 
-**29. Wody Polski i Bałtyk** `g-pl-wody` ⬜
+**29. Wody Polski i Bałtyk** `g-pl-wody` ✅
 
-**30. Gleby, krajobrazy i ochrona przyrody Polski** `g-pl-krajobrazy` ⬜
+**30. Gleby, krajobrazy i ochrona przyrody Polski** `g-pl-krajobrazy` ✅
 
-**31. Powtórka działu: Środowisko przyrodnicze Polski** `polska-przyroda` ⬜
+**31. Powtórka działu: Środowisko przyrodnicze Polski** `polska-przyroda` ✅
 
 ## Dział: Ludność i urbanizacja
 
