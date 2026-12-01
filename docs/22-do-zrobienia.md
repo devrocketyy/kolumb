@@ -12,7 +12,7 @@ Kolejność orientacyjna. Odhaczaj ✅ po zrobieniu.
 
 - ⬜ **Poprawa schematów** we wszystkich przedmiotach — obecne nie dorównują jakością reszcie produktów IndexLab (do przejrzenia: czytelność, poprawność merytoryczna, wygląd na telefonie, spójność stylu).
 - ⬜ **Wydłużenie podcastów** do formatu 7–9 min (750–1000 słów, 5–6 pytań): historia 46–72 i WOS 2–63 (dziś zwykle 3–5 min, 3 pytania).
-- ⬜ **Podcast z geografii** — plan gotowy (docs/23), odcinki 1–19 gotowe, zostało 35.
+- ⬜ **Podcast z geografii** — plan gotowy (docs/23), odcinki 1–26 gotowe, zostało 28.
 - ⬜ **Nagrania mp3** — chemia 3–58, historia, WOS (tylko po zgodzie i szacunku kosztu).
 - ⬜ **Dział „Jak zdobywać punkty na maturze”** — sprawdzić nową lekcję-poradnik na telefonie; ewentualnie dalsze zmiany treści (decyzja właściciela).
 - ⬜ **Fiszki odwrotne „Rozpoznaj…”** w pozostałych działach — ok. 1900 z odpowiedzią na 3+ słowa; rozważyć usunięcie lub zamianę na ABCD.

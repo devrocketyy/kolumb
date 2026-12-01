@@ -54,21 +54,21 @@ Status: ✅ scenariusz gotowy · ⬜ do napisania.
 
 ## Dział: Litosfera i rzeźba
 
-**20. Budowa Ziemi, tektonika płyt, wulkanizm i trzęsienia ziemi** `g-tektonika` ⬜
+**20. Budowa Ziemi, tektonika płyt, wulkanizm i trzęsienia ziemi** `g-tektonika` ✅
 
-**21. Minerały, skały i dzieje Ziemi** `g-skaly` ⬜
+**21. Minerały, skały i dzieje Ziemi** `g-skaly` ✅
 
-**22. Procesy rzeźbotwórcze: wietrzenie, rzeki, lodowce, wiatr, morze, kras** `g-rzezba` ⬜
+**22. Procesy rzeźbotwórcze: wietrzenie, rzeki, lodowce, wiatr, morze, kras** `g-rzezba` ✅
 
-**23. Powtórka działu: Litosfera i rzeźba** `litosfera` ⬜
+**23. Powtórka działu: Litosfera i rzeźba** `litosfera` ✅
 
 ## Dział: Pedosfera i biosfera
 
-**24. Gleby, profile i procesy glebotwórcze** `g-gleby` ⬜
+**24. Gleby, profile i procesy glebotwórcze** `g-gleby` ✅
 
-**25. Strefowość roślinności i biomy** `g-biomy` ⬜
+**25. Strefowość roślinności i biomy** `g-biomy` ✅
 
-**26. Powtórka działu: Pedosfera i biosfera** `pedosfera` ⬜
+**26. Powtórka działu: Pedosfera i biosfera** `pedosfera` ✅
 
 ## Dział: Środowisko przyrodnicze Polski
 
