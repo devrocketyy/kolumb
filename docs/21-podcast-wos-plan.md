@@ -116,36 +116,36 @@ Status: ✅ scenariusz gotowy · ✏️ do przerobienia na format 2.0 · ⬜ do 
 
 ## Dział: Prawa człowieka i ich ochrona
 
-**49. Koncepcja i historia praw człowieka** `pc-koncepcje` ⬜
+**49. Koncepcja i historia praw człowieka** `pc-koncepcje` ✅
 
-**50. Wolności, prawa i obowiązki w Konstytucji RP** `pc-konstytucja` ⬜
+**50. Wolności, prawa i obowiązki w Konstytucji RP** `pc-konstytucja` ✅
 
-**51. Międzynarodowa ochrona praw człowieka** `pc-ochrona-miedzynarodowa` ⬜
+**51. Międzynarodowa ochrona praw człowieka** `pc-ochrona-miedzynarodowa` ✅
 
-**52. Powtórka działu: Prawa człowieka i ich ochrona** `prawa-czlowieka` ⬜
+**52. Powtórka działu: Prawa człowieka i ich ochrona** `prawa-czlowieka` ✅
 
 ## Dział: Stosunki międzynarodowe
 
-**53. Ład międzynarodowy i uczestnicy stosunków** `mdz-lad` ⬜
+**53. Ład międzynarodowy i uczestnicy stosunków** `mdz-lad` ✅
 
-**54. Organizacja Narodów Zjednoczonych** `mdz-onz` ⬜
+**54. Organizacja Narodów Zjednoczonych** `mdz-onz` ✅
 
-**55. NATO i inne organizacje międzynarodowe** `mdz-nato-organizacje` ⬜
+**55. NATO i inne organizacje międzynarodowe** `mdz-nato-organizacje` ✅
 
-**56. Konflikty, bezpieczeństwo i terroryzm** `mdz-konflikty` ⬜
+**56. Konflikty, bezpieczeństwo i terroryzm** `mdz-konflikty` ✅
 
-**57. Globalizacja i problemy globalne** `mdz-globalne` ⬜
+**57. Globalizacja i problemy globalne** `mdz-globalne` ✅
 
-**58. Polska polityka zagraniczna** `mdz-polska` ⬜
+**58. Polska polityka zagraniczna** `mdz-polska` ✅
 
-**59. Powtórka działu: Stosunki międzynarodowe** `miedzynarodowe` ⬜
+**59. Powtórka działu: Stosunki międzynarodowe** `miedzynarodowe` ✅
 
 ## Dział: Integracja europejska
 
-**60. Historia integracji i traktaty** `ue-historia` ⬜
+**60. Historia integracji i traktaty** `ue-historia` ✅
 
-**61. Instytucje Unii Europejskiej** `ue-instytucje` ⬜
+**61. Instytucje Unii Europejskiej** `ue-instytucje` ✅
 
-**62. Prawo i polityki UE, obywatelstwo, Polska w UE** `ue-prawo-polityki` ⬜
+**62. Prawo i polityki UE, obywatelstwo, Polska w UE** `ue-prawo-polityki` ✅
 
-**63. Powtórka działu: Integracja europejska** `ue` ⬜
+**63. Powtórka działu: Integracja europejska** `ue` ✅

@@ -4,7 +4,7 @@ Kolejność orientacyjna. Odhaczaj ✅ po zrobieniu.
 
 ## Teraz
 
-- ⬜ **Podcast WOS** — odcinki 49–63 (prawa człowieka, stosunki międzynarodowe, UE). W toku.
+- ✅ **Podcast WOS** — wszystkie 63 scenariusze w formacie 2.0.
 - ⬜ **Rozliczenia Google Cloud** — sprawdzić, czy opłaty (Text-to-Speech) schodzą z konta prawidłowo.
 - ⬜ **Integracja AI** — prowadzona w czacie „Lista zadań integracji AI”. Stan: `docs/integracja-ai-stan.md`.
 
