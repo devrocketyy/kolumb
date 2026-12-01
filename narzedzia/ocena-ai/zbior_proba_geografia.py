@@ -29,7 +29,7 @@ Z = [
   ('pelna', '26,5 mln km³ / 361 mln km² ≈ 0,0734 km ≈ 73 m.', 2, [], False),
   ('inne_slowa', 'Objętość dzielę przez powierzchnię: 26,5 : 361 = 0,0734 km, czyli ok. 73 m.', 2, [], False),
   ('czesciowa', '26,5/361 = 0,0734, czyli ok. 73 cm.', 1, ['wynik w metrach: ok. 73 m'], False),
-  ('wynik_bez_obliczen', 'Ok. 73 m.', 1, ['obliczenia'], True),
+  ('wynik_bez_obliczen', 'Ok. 73 m.', 0, ['obliczenia (metoda); sam wynik bez metody nie daje punktu'], False),
   ('bledna', '361/26,5 ≈ 13,6 m.', 0, ['objętość podzielona przez powierzchnię', 'ok. 73 m'], False),
  ]),
  ('b-czlowiek-02/2', 'podaj', 'proba', [

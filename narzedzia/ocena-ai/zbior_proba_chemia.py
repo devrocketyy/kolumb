@@ -29,7 +29,7 @@ Z = [
   ('pelna', 'n(C₂H₂) = 22,4/22,4 = 1 mol; z równania CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ n(CaC₂) = 1 mol, m = 64 g; 64/80 · 100% = 80%.', 2, [], False),
   ('inne_slowa', 'Z równania: 1 mol C₂H₂ powstaje z 1 mola CaC₂ = 64 g, więc czystość karbidu to 64/80 = 80%.', 2, [], False),
   ('czesciowa', 'n(C₂H₂) = 1 mol, więc n(CaC₂) = 1 mol i m = 64 g. 64/80 = 0,8, czyli 8%.', 1, ['wynik 80%'], False),
-  ('wynik_bez_obliczen', '80%', 1, ['obliczenia'], True),
+  ('wynik_bez_obliczen', '80%', 0, ['obliczenia (metoda); sam wynik bez metody nie daje punktu'], False),
   ('bledna', 'm(CaC₂) = 22,4 g, więc 22,4/80 · 100% = 28%.', 0, ['n(C₂H₂) = 1 mol → m(CaC₂) = 64 g', '80%'], False),
  ]),
  ('b-roztwory-wodne-11/1', 'oblicz', 'proba', [

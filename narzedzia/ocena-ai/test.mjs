@@ -46,6 +46,7 @@ function zadanie(ref) { // arkusz: „biologia/2024-maj/17.2”; bank autorski: 
 }
 let lista = zbior.filter((x) => (czesc === 'wszystko' || x.czesc === czesc) && (!x.przeglad || process.argv.includes('--z-spornymi'))); // pozycje „do przeglądu” (sporny wzorzec) pomijamy
 if (arg('przedmiot')) lista = lista.filter((x) => x.przedmiot === arg('przedmiot'));
+if (arg('min-pkt')) lista = lista.filter((x) => (zadanie(x.ref).punkty || 1) >= Number(arg('min-pkt')));
 if (arg('limit')) lista = lista.slice(0, Number(arg('limit')));
 const pozycje = lista.map((x) => {
   const z = zadanie(x.ref);

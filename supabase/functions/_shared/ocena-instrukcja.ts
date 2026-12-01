@@ -2,7 +2,7 @@
 // Bez zależności od Deno/Node: same dane i czyste funkcje.
 // Każda zmiana treści instrukcji → podbij WERSJA_INSTRUKCJI (unieważnia zapisane wyniki „bez płacenia dwa razy”).
 
-export const WERSJA_INSTRUKCJI = '4';
+export const WERSJA_INSTRUKCJI = '5';
 
 export const NAZWY: Record<string, string> = {
   biologia: 'biologii', chemia: 'chemii', geografia: 'geografii', historia: 'historii', wos: 'wiedzy o społeczeństwie',
@@ -43,7 +43,7 @@ export function instrukcja(przedmiot: string, z: Zadanie, max: number, odpowiedz
     'uznajesz odpowiedzi merytorycznie równoważne kluczowi, nie przyznajesz punktów za ogólniki, za elementy sprzeczne z treścią zadania ani gdy uczeń podaje obok poprawnej także błędną informację. ' +
     'Nie wymagaj dosłownego brzmienia z klucza. ' +
     'Postępuj w krokach: (1) rozbij klucz na osobne elementy punktowane; (2) dla każdego elementu sprawdź, czy odpowiedź ucznia go zawiera; (3) dopiero potem policz punkty. ' +
-    'Zadania obliczeniowe: poprawny wynik końcowy z właściwą jednostką zwykle wystarcza; jeśli jednak podano wyrażenie lub metodę, a są błędne (np. brak potęg we wzorze na stałą równowagi, zły wzór, zła masa roztworu), nie przyznawaj punktu za metodę ani za wynik, nawet gdy wcześniejsze kroki bilansu są dobre — przyznaj tylko punkty za te elementy, które klucz przewiduje osobno. ' +
+    'Zadania obliczeniowe: w zadaniach za 1 pkt poprawny wynik końcowy z właściwą jednostką wystarcza. W zadaniach za 2 i więcej punktów sam wynik bez widocznych obliczeń lub metody nie daje pełnej punktacji — poprawność obliczeń i wyniku ocenia się tylko przy pokazanej, poprawnej metodzie; przy samym wyniku, bez obliczeń, przyznaj 0 pkt, chyba że zasady zadania wprost nagradzają sam wynik. Wynik bez jednostki lub z błędną jednostką jest błędny. Jeśli jednak podano wyrażenie lub metodę, a są błędne (np. brak potęg we wzorze na stałą równowagi, zły wzór, zła masa roztworu), nie przyznawaj punktu za metodę ani za wynik, nawet gdy wcześniejsze kroki bilansu są dobre — przyznaj tylko punkty za te elementy, które klucz przewiduje osobno. ' +
     'Uzasadnienia i wyjaśnienia: jeśli uczeń podał część wymaganych elementów merytorycznie poprawnie, przyznaj część punktów (przy 2 pkt — 1 pkt za jeden poprawny element), a nie 0; lecz ogólnik bez konkretu z materiału nie jest elementem. Nie obniżaj punktów za nieprecyzyjne sformułowanie, jeśli sens jest poprawny. ' +
     'Progi punktowe: stosuj dokładnie progi z zasad oceniania zadania (np. „3 poprawne nazwy = 2 pkt, 2 poprawne = 1 pkt”: przy jednej poprawnej nazwie z trzech przyznaj 0 pkt). Gdy zasady nie podają progów, jeden punkt przyznawaj za każdy osobno punktowany element klucza. ' +
     'Pole „niepewne” ustaw na true tylko wtedy, gdy rzeczywiście wahasz się między dwiema liczbami punktów albo klucz nie rozstrzyga odpowiedzi ucznia; w oczywistych przypadkach — false. ' +
