@@ -16,7 +16,7 @@ SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'chemia')
 
 # (id działu, nazwa, opis, [(id poddziału, wymaganie, nazwa)]) — plan: docs/13-chemia-plan.md
 DZIALY = [
- ('umiejetnosci', 'Umiejętności egzaminacyjne', 'Czytanie poleceń, model obliczeń, jednostki i zaokrąglenia, doświadczenia: obserwacje i wnioski.', [
+ ('umiejetnosci', 'Jak zdobywać punkty na maturze', 'Czytanie poleceń, model obliczeń, jednostki i zaokrąglenia, doświadczenia: obserwacje i wnioski.', [
   ('c-polecenia', 'og. I–II', 'Czytanie poleceń, czasowniki operacyjne i warunki zadania'),
   ('c-obliczenia', 'og. II', 'Model obliczeń, jednostki, zaokrąglenia i sens wyniku'),
   ('c-doswiadczenia', 'og. III', 'Doświadczenia: projekt, obserwacje, wnioski i identyfikacja substancji')]),
@@ -238,6 +238,8 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     known = set()
     aktywne = []
+    # poradnik „Jak zdobywać punkty” na końcu kursu — kurs zaczyna się od treści przedmiotu
+    DZIALY[:] = [d for d in DZIALY if d[0] != 'umiejetnosci'] + [d for d in DZIALY if d[0] == 'umiejetnosci']
     for did, dn, opis, tematy in DZIALY:
         if not any(t[0] in T for t in tematy):
             continue  # dział jeszcze bez treści — nie pokazujemy go w aplikacji
@@ -248,6 +250,8 @@ def main():
             if uid not in T:
                 continue
             u = build_unit(uid, nr, nazwa, T.get(uid, {}))
+            if did == 'umiejetnosci':  # poradnik: bez odwrotek „Rozpoznaj/Podaj nazwę” (ich odpowiedź to nasz tytuł karty)
+                u['fiszki'] = [x for x in u['fiszki'] if not re.match(r'(Rozpoznaj|Podaj nazwę pojęcia):', x['przod'])]
             if S.get(uid):
                 u['schematy'] = S[uid]
             units.append(u)
@@ -297,6 +301,12 @@ def main():
 
     ap = os.path.join(SRC, 'arkusze.py')
     arkusze = runpy.run_path(ap)['ARKUSZE'] if os.path.exists(ap) else []
+    # Archiwum: matury starszej formuły (2015) — do ćwiczeń, poza planem, prognozą i próbną maturą.
+    aa = os.path.join(SRC, 'arkusze_archiwum.py')
+    arch = runpy.run_path(aa)['ARKUSZE'] if os.path.exists(aa) else []
+    for a in arch:
+        a['archiwum'] = True
+    arkusze = arkusze + arch
     op = os.path.join(SRC, 'omowienia_ark.py')
     OM = runpy.run_path(op)['OM'] if os.path.exists(op) else {}
     uzyte_om = set()
@@ -319,6 +329,7 @@ def main():
         'id': 'chemia', 'nazwa': 'Chemia', 'skrot': 'CHE',
         'opis': 'Matura rozszerzona z chemii — wymagania egzaminacyjne 2027, obliczenia krok po kroku, zadania w stylu CKE.',
         'dzialy': [{'id': d, 'plik': f'chemia/{d}.json'} for d in aktywne],
+        'egzamin': '2027-05-13',  # harmonogram CKE 2027: chemia (pr) — 13 maja 2027, godz. 9:00
         'arkusze': [{'id': a['id'], 'plik': f'chemia/arkusze/{a["id"]}.json'} for a in arkusze],
         'bank': [{'plik': f'chemia/bank/{d}.json'} for d in sorted(bank)],
         # data matury z chemii 2027 — do uzupełnienia z harmonogramu CKE (docs/13-chemia-plan.md)

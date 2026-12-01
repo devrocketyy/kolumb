@@ -1,0 +1,66 @@
+# IndexLab · WOS · Odcinek 55 · „Artykuł piąty”
+Temat: NATO i inne organizacje międzynarodowe
+Dział: Stosunki międzynarodowe
+Długość: ok. 6 minut, jeden narrator, spokojnie.
+Uwaga dla lektora: nagłówki „##” nie są czytane.
+Pytania: podcast/pytania/wos-55-mdz-nato-organizacje.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
+
+---
+
+[muzyka, cicho, kilka sekund]
+
+Dwunasty września dwa tysiące pierwszego roku. Dzień po zamachach na Nowy Jork i Waszyngton. Państwa NATO pierwszy i jedyny raz w historii uruchamiają artykuł piąty Traktatu Północnoatlantyckiego: atak na jednego członka to atak na wszystkich.
+
+[pauza]
+
+Ten artykuł jest sercem sojuszu, do którego od tysiąc dziewięćset dziewięćdziesiątego dziewiątego roku należy Polska.
+
+[muzyka, krótko]
+
+Dzień dobry, tu IndexLab. Dziś NATO i inne organizacje międzynarodowe.
+
+## NATO
+
+Organizacja Traktatu Północnoatlantyckiego powstała w tysiąc dziewięćset czterdziestym dziewiątym roku w Waszyngtonie. Założyło ją dwanaście państw, w tym USA, Kanada, Wielka Brytania i Francja. Siedziba mieści się w Brukseli. To sojusz obronny: zgodnie z artykułem piątym zbrojna napaść na jednego członka uważana jest za napaść na wszystkich.
+
+Polska weszła do NATO dwunastego marca tysiąc dziewięćset dziewięćdziesiątego dziewiątego roku, razem z Czechami i Węgrami. Po agresji Rosji na Ukrainę do sojuszu dołączyły Finlandia w dwa tysiące dwudziestym trzecim i Szwecja w dwa tysiące dwudziestym czwartym roku. Na wschodniej flance, także w Polsce, stacjonują wojska sojusznicze.
+
+[pytanie: art5]
+
+Sprawdź się. Co mówi artykuł piąty Traktatu Północnoatlantyckiego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Że zbrojna napaść na jedno lub więcej państw członkowskich jest uważana za napaść na wszystkie, a sojusznicy udzielą pomocy.
+
+[koniec odpowiedzi]
+
+## Inne organizacje
+
+Rada Europy, z siedzibą w Strasburgu, zajmuje się prawami człowieka, demokracją i praworządnością. OBWE, czyli Organizacja Bezpieczeństwa i Współpracy w Europie, wyrosła z konferencji w Helsinkach z tysiąc dziewięćset siedemdziesiątego piątego roku i zajmuje się między innymi obserwacją wyborów i zapobieganiem konfliktom.
+
+Organizacje gospodarcze: Światowa Organizacja Handlu, Międzynarodowy Fundusz Walutowy i Bank Światowy, OECD, czyli Organizacja Współpracy Gospodarczej i Rozwoju. Grupa G7 skupia najbardziej rozwinięte gospodarki, a G20 największe gospodarki świata.
+
+Regionalne organizacje z udziałem Polski to między innymi Grupa Wyszehradzka z Czechami, Słowacją i Węgrami, Trójmorze i Rada Państw Morza Bałtyckiego.
+
+[pytanie: v4]
+
+Sprawdź się. Jakie państwa tworzą Grupę Wyszehradzką?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Polska, Czechy, Słowacja i Węgry.
+
+[koniec odpowiedzi]
+
+## Na koniec
+
+NATO od tysiąc dziewięćset czterdziestego dziewiątego roku, Bruksela, artykuł piąty, Polska od tysiąc dziewięćset dziewięćdziesiątego dziewiątego, Finlandia i Szwecja. Rada Europy, OBWE. WTO, MFW, Bank Światowy, OECD, G7 i G20. Grupa Wyszehradzka i Trójmorze.
+
+W następnym odcinku konflikty, bezpieczeństwo i terroryzm.
+
+[muzyka, cicho]

@@ -5,10 +5,6 @@
  "opis": "Matura rozszerzona z chemii — wymagania egzaminacyjne 2027, obliczenia krok po kroku, zadania w stylu CKE.",
  "dzialy": [
   {
-   "id": "umiejetnosci",
-   "plik": "chemia/umiejetnosci.json"
-  },
-  {
    "id": "atom",
    "plik": "chemia/atom.json"
   },
@@ -55,8 +51,13 @@
   {
    "id": "chemia-zycia",
    "plik": "chemia/chemia-zycia.json"
+  },
+  {
+   "id": "umiejetnosci",
+   "plik": "chemia/umiejetnosci.json"
   }
  ],
+ "egzamin": "2027-05-13",
  "arkusze": [
   {
    "id": "2026-maj",
@@ -101,6 +102,38 @@
   {
    "id": "2026-styczen",
    "plik": "chemia/arkusze/2026-styczen.json"
+  },
+  {
+   "id": "2022-maj-f2015",
+   "plik": "chemia/arkusze/2022-maj-f2015.json"
+  },
+  {
+   "id": "2021-maj-f2015",
+   "plik": "chemia/arkusze/2021-maj-f2015.json"
+  },
+  {
+   "id": "2020-maj-f2015",
+   "plik": "chemia/arkusze/2020-maj-f2015.json"
+  },
+  {
+   "id": "2019-maj-f2015",
+   "plik": "chemia/arkusze/2019-maj-f2015.json"
+  },
+  {
+   "id": "2018-maj-f2015",
+   "plik": "chemia/arkusze/2018-maj-f2015.json"
+  },
+  {
+   "id": "2017-maj-f2015",
+   "plik": "chemia/arkusze/2017-maj-f2015.json"
+  },
+  {
+   "id": "2016-maj-f2015",
+   "plik": "chemia/arkusze/2016-maj-f2015.json"
+  },
+  {
+   "id": "2015-maj-f2015",
+   "plik": "chemia/arkusze/2015-maj-f2015.json"
   }
  ],
  "bank": [

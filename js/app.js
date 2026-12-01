@@ -81,6 +81,9 @@ function resolveScope(sid, type, id) {
 const scopePath = (sc) => `${enc(sc.s.id)}/${sc.type}/${enc(sc.id)}`;
 const scopeQuestions = (sc) => sc.units.flatMap((u) => u.pytania.map((q) => ({ q, u })));
 
+// Archiwum: arkusze starszej formuły (np. chemia 2015–2022) — do ćwiczeń, ale poza planem, prognozą i próbną maturą.
+const isArch = (a) => !!a.archiwum || /-f2015$/.test(a.id);
+const glowne = (s) => s.arkusze.filter((a) => !isArch(a));
 const tasksOf = (s, did) => s.arkusze.flatMap((a) => a.zadania.filter((z) => !did || z.dzialy.includes(did)));
 const taskKey = (sid, z) => `${sid}/${z.arkusz}/${z.nr}`;
 
@@ -404,7 +407,7 @@ function coreCard(s) {
   const tematy = all.filter((u) => { const x = summary(s.id, [u], 0); return x.total && x.seen === x.total; }).length;
   const rows = s.dzialy.map((d) => { const x = summary(s.id, d.poddzialy, 0); return { d, p: x.total ? x.seen / x.total : 0, m: x.total ? x.mastered / x.total : 0 }; });
   return `<section class="core-card" aria-label="Postęp w podstawie programowej">
-    <div class="core-head"><span class="eyebrow">Podstawa programowa · ${esc(s.skrot || s.nazwa)}</span><a href="#/nauka" class="core-link">Nauka ${ICONS.next}</a></div>
+    <div class="core-head"><span class="eyebrow">Podstawa programowa · ${esc(s.nazwa)}</span><a href="#/nauka" class="core-link">Nauka ${ICONS.next}</a></div>
     <div class="core-num"><b>${pctFine(done)}</b><span>%</span></div>
     <p class="core-sub">materiału przerobione</p>
     <div class="core-bar" role="img" aria-label="Przerobione ${pct(done)}%, opanowane ${pct(mast)}%"><i style="width:${done * 100}%"></i><i class="m" style="width:${mast * 100}%"></i></div>
@@ -446,7 +449,7 @@ const isoDay = (t) => { const d = new Date(t); return `${d.getFullYear()}-${Stri
 const fmtDay = (t) => new Date(t).toLocaleDateString('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' });
 const fmtShort = (t) => new Date(t).toLocaleDateString('pl-PL', { day: 'numeric', month: 'short' });
 const todayStart = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d.getTime(); };
-const allTasks = (s) => [...tasksOf(s), ...bankTasks(s)];
+const allTasks = (s) => [...glowne(s).flatMap((a) => a.zadania), ...bankTasks(s)];
 
 function planOf(s, over) {
   const p = { ...(store.get().settings.plan?.[s.id] || {}), ...(over || {}) };
@@ -462,7 +465,7 @@ function planOf(s, over) {
   const st = store.get().zadania;
   const zad = allTasks(s);
   // zadania za kłódką (arkusze i bank bez dostępu) też należą do materiału — plan pokazuje całość
-  const zZablok = s.arkusze.reduce((n, a) => n + (a.zablokowany ? a.liczbaZadan || 0 : 0), 0) + (s.bankZablokowany || []).reduce((n, b) => n + b.liczba, 0);
+  const zZablok = glowne(s).reduce((n, a) => n + (a.zablokowany ? a.liczbaZadan || 0 : 0), 0) + (s.bankZablokowany || []).reduce((n, b) => n + b.liczba, 0);
   const zLeft = zad.filter((z) => !st[taskKey(s.id, z)]).length + zZablok;
   const dk = store.dayKey();
   const zDzis = zad.filter((z) => { const r = st[taskKey(s.id, z)]; return r?.at && store.dayKey(r.at) === dk; }).length;
@@ -489,7 +492,7 @@ function nextTasksHref(s) {
     if (open(bankTasks(s, d.id))) return `#/zadania/${enc(s.id)}/b/${enc(d.id)}`;
     if (open(tasksOf(s, d.id))) return `#/zadania/${enc(s.id)}/d/${enc(d.id)}`;
   }
-  const a = s.arkusze.find((x) => !x.zablokowany && open(x.zadania));
+  const a = glowne(s).find((x) => !x.zablokowany && open(x.zadania)) || s.arkusze.find((x) => !x.zablokowany && open(x.zadania));
   return a ? `#/zadania/${enc(s.id)}/a/${enc(a.id)}` : '#/matura';
 }
 
@@ -527,7 +530,7 @@ const A_CEL = 0.72; // skuteczność w zadaniach osiągalna przy regularnym ćwi
 function wagiDzialow(s) {
   const w = {};
   const ids = new Set(s.dzialy.map((d) => d.id));
-  for (const a of s.arkusze) for (const z of a.zadania) {
+  for (const a of glowne(s)) for (const z of a.zadania) {
     const ds = z.dzialy.filter((d) => ids.has(d));
     ds.forEach((d) => (w[d] = (w[d] || 0) + z.punkty / ds.length));
   }
@@ -1065,7 +1068,7 @@ function subjSwitch() {
   const cur = currentSubject();
   return `<a class="course-pill" href="#/przedmiot" data-course-pill>
     <span class="course-pill-icon">${subjectIcon(cur)}</span>
-    <span class="course-pill-text"><small>Twój kurs</small><b>${esc(cur.nazwa)}</b></span>
+    <span class="course-pill-text"><small>Uczysz się</small><b>${esc(cur.nazwa)}</b></span>
     <span class="course-pill-change">Zmień</span></a>`;
 }
 function bindSubjSwitch() {
@@ -1131,7 +1134,7 @@ function viewNauka() {
 function updateTopStats() {
   const sb = document.getElementById('subj-btn');
   const cs = subjects.length ? currentSubject() : null;
-  if (sb) sb.innerHTML = `${BRAND_MARK}${cs ? `<span class="subj-btn-name">${esc(cs.skrot || cs.nazwa)}</span>` : ''}`;
+  if (sb) sb.innerHTML = cs ? `<span class="subj-icon subj-icon-mini" data-sid="${esc(cs.id)}">${subjectIcon(cs)}</span><span class="subj-btn-name">${esc(cs.nazwa)}</span>` : BRAND_MARK;
   const newsTab = document.querySelector('.tabbar [data-tab="news"]');
   if (newsTab) {
     newsTab.hidden = !cs?.aktualnosci; // zakładka tylko dla przedmiotów z modułem aktualności
@@ -1202,7 +1205,22 @@ function pickDistractors(pool, item, n, val) {
   return out;
 }
 
+const ODWROTKA = /^(Rozpoznaj|Podaj nazwę pojęcia):/;
+// Dział „Jak zdobywać punkty” (dawne Umiejętności) to poradnik: karta z wyjaśnieniem, potem sprawdzenie ABCD
+function buildPoradnik(sc) {
+  const karty = shuffle(sc.units.flatMap((u) => u.fiszki.filter((f) => !ODWROTKA.test(f.przod)).map((f) => ({ f, u }))));
+  const qs = shuffle(scopeQuestions(sc));
+  const ex = [];
+  for (let i = 0; ex.length < LESSON_SIZE && (i < karty.length || qs.length); i++) {
+    if (karty[i]) ex.push({ type: 'learn', u: karty[i].u, f: karty[i].f });
+    if (i % 2 === 1 && qs.length) { const { q, u } = qs.shift(); ex.push({ type: 'abcd', u, q, order: shuffle(q.odpowiedzi.map((_, j) => j)) }); }
+    if (i >= karty.length && !qs.length) break;
+  }
+  return ex.slice(0, LESSON_SIZE);
+}
+
 function buildLesson(sc) {
+  if (sc.units.length && sc.units.every((u) => u.dzialId === 'umiejetnosci')) return buildPoradnik(sc);
   const own = sc.units.flatMap((u) => u.fiszki.map((f) => ({ f, u })));
   const wide = (sc.dzial ? sc.dzial.poddzialy : sc.units).flatMap((u) => u.fiszki.map((f) => ({ f, u })));
   const qs = shuffle(scopeQuestions(sc));
@@ -1221,7 +1239,8 @@ function buildLesson(sc) {
   if (pick.length === 4) { pick.forEach((x) => used.add(x.f)); ex.push({ type: 'match', u: pick[0].u, items: pick, right: shuffle(pick.map((_, i) => i)) }); }
   // wpisywanie
   for (let i = 0; i < 2; i++) {
-    const it = take((x) => (kindOf(x.f) === 'term' || kindOf(x.f) === 'q') && x.f.tyl.length <= 28 && !/\d{3,}/.test(x.f.tyl));
+    // tylko prawdziwe pojęcia: odwrotki „Rozpoznaj: …” mają w odpowiedzi nasz tytuł fiszki, którego nie da się zgadnąć
+    const it = take((x) => kindOf(x.f) === 'term' && x.f.tyl.length <= 28 && x.f.tyl.split(/\s+/).length <= 3 && !/\d{3,}/.test(x.f.tyl));
     if (it) ex.push({ type: 'type', u: it.u, f: it.f });
   }
   // prawda / fałsz
@@ -1375,7 +1394,12 @@ function renderExercise() {
     body = `<p class="ex-kind">${e.type === 'abcd' ? 'Wybierz poprawną odpowiedź' : kindOf(e.f) === 'term' ? 'Jak nazywa się to pojęcie?' : kindOf(e.f) === 'def' ? 'Co oznacza to pojęcie?' : 'Wybierz właściwą odpowiedź'}</p>
       <h2 class="ex-prompt">${esc(prompt)}</h2>
       <div class="options" role="group" aria-label="Odpowiedzi">${opts.map((o, i) => `<button type="button" class="option" data-i="${i}"><span class="option-letter">${i + 1}</span><span class="option-text">${esc(o)}</span></button>`).join('')}</div>`;
-  } else if (e.type === 'tf') {
+  } else if (e.type === 'learn') {
+    body = `<p class="ex-kind">Poradnik maturalny</p>
+      <h2 class="ex-prompt">${esc(e.f.przod)}</h2>
+      <div class="tf-claim">${esc(e.f.tyl)}</div>
+      ${e.f.zrodlo ? `<p class="muted small">${esc(e.f.zrodlo)}</p>` : ''}`;
+ else if (e.type === 'tf') {
     body = `<p class="ex-kind">Prawda czy fałsz?</p>
       <h2 class="ex-prompt">${kindOf(e.f) === 'def' ? `Czy to znaczenie pojęcia „${esc(termOf(e.f))}”?` : esc(e.f.przod)}</h2>
       <div class="tf-claim"><span>Odpowiedź:</span> ${esc(e.shown)}</div>
@@ -1394,8 +1418,13 @@ function renderExercise() {
       </div>`;
   }
   app.innerHTML = `${lessonTop()}<section class="exercise" data-type="${e.type}">${body}</section>
-    <div class="lesson-bar" id="bar">${e.type === 'match' ? '<p class="muted center">Dotknij pojęcia, a potem jego znaczenia.</p>' : '<button type="button" class="btn btn-primary btn-lg btn-cta" id="check" disabled>Sprawdź</button>'}</div>`;
+    <div class="lesson-bar" id="bar">${e.type === 'match' ? '<p class="muted center">Dotknij pojęcia, a potem jego znaczenia.</p>' : e.type === 'learn' ? '<button type="button" class="btn btn-primary btn-lg btn-cta" id="learned">Rozumiem, dalej</button>' : '<button type="button" class="btn btn-primary btn-lg btn-cta" id="check" disabled>Sprawdź</button>'}</div>`;
 
+  if (e.type === 'learn') {
+    app.querySelector('#learned').addEventListener('click', nextExercise);
+    keyHandler = (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); nextExercise(); } };
+    return;
+  }
   const check = app.querySelector('#check');
   if (e.type === 'type') {
     const inp = app.querySelector('#typed');
@@ -2038,6 +2067,17 @@ function lockedRow(name, opis) {
   </a>`;
 }
 
+// Termin arkusza z identyfikatora (np. 2026-maj, 2024-grudzien, 2026-styczen-probna):
+// rok matury (próbna grudniowa należy do matury następnego roku), nazwa terminu i klucz do sortowania od najnowszych.
+const TERMINY = { maj: ['Termin główny', 3], czerwiec: ['Termin dodatkowy', 2], lipiec: ['Termin dodatkowy', 2], sierpien: ['Termin poprawkowy', 1], grudzien: ['Próbna CKE', 4], styczen: ['Próbna CKE', 4], marzec: ['Próbna CKE', 4], luty: ['Próbna CKE', 4] };
+function terminArkusza(a) {
+  const m = String(a.id).match(/^(\d{4})-([a-z]+)/);
+  if (!m) return { rok: '', nazwa: a.nazwa, klucz: 0 };
+  const rok = Number(m[1]) + (m[2] === 'grudzien' ? 1 : 0);
+  const [nazwa, kol] = TERMINY[m[2]] || [a.nazwa, 0];
+  return { rok, nazwa, klucz: rok * 10 + kol };
+}
+
 function taskRow(href, name, sc, right = '') {
   return `<a class="dzial-row" href="${href}">
     <div class="dzial-row-top"><span class="dzial-name">${esc(name)}</span>${scoreTag(sc)}</div>
@@ -2055,8 +2095,20 @@ function viewMatura(tab) {
   if (tab === 'proba') {
     body = examSection(s);
   } else if (tab === 'cke') {
-    body = `<div class="dzial-list">${s.arkusze.map((a) => a.zablokowany ? lockedRow(a.nazwa, a.liczbaZadan ? `Premium · ${nZadan(a.liczbaZadan)} · ${a.punkty} pkt, z omówieniem` : '') : taskRow(`#/zadania/${enc(s.id)}/a/${enc(a.id)}`, a.nazwa, taskScore(s.id, a.zadania), `<span>${a.punkty} pkt</span>`)).join('')}</div>`
-      || '<p class="muted">Brak arkuszy CKE.</p>';
+    const row = (a) => { const n = terminArkusza(a).nazwa; return a.zablokowany ? lockedRow(n, a.liczbaZadan ? `Premium · ${nZadan(a.liczbaZadan)} · ${a.punkty} pkt, z omówieniem` : '') : taskRow(`#/zadania/${enc(s.id)}/a/${enc(a.id)}`, n, taskScore(s.id, a.zadania), `<span>${a.punkty} pkt</span>`); };
+    const grupy = (lista) => {
+      const g = new Map();
+      [...lista].sort((x, y) => terminArkusza(y).klucz - terminArkusza(x).klucz).forEach((a) => {
+        const r = terminArkusza(a).rok; if (!g.has(r)) g.set(r, []); g.get(r).push(a);
+      });
+      return [...g].map(([rok, as]) => `<h2 class="ark-rok">Matura ${rok}</h2><div class="dzial-list">${as.map(row).join('')}</div>`).join('');
+    };
+    const arch = s.arkusze.filter(isArch);
+    const lata = arch.map((a) => terminArkusza(a).rok).sort();
+    body = (glowne(s).length ? grupy(glowne(s)) : '<p class="muted">Brak arkuszy CKE.</p>')
+      + (arch.length ? `<details class="card archiwum"><summary><strong>Archiwum — matury ${lata[0]}–${lata[lata.length - 1]} (formuła 2015)</strong> <span class="muted">${arch.length} arkuszy</span></summary>
+          <p class="muted small">Starsza formuła egzaminu. Większość zadań nadal pasuje do matury 2027, ale część zakresu i punktacja się różnią. Archiwum nie wlicza się do planu, prognozy wyniku ani próbnej matury.</p>
+          ${grupy(arch)}</details>` : '');
   } else {
     body = `<div class="dzial-list">${s.dzialy.map((d) => {
         const cke = tasksOf(s, d.id);
@@ -2356,7 +2408,7 @@ const isExt = (w) => w.zadania.length === 1 && w.zadania[0].punkty >= 5;
 
 // Wiązki z arkuszy CKE w tym samym formacie co bank autorski.
 function ckeWiazki(s) {
-  return s.arkusze.flatMap((a) => a.wiazki.map((w) => {
+  return glowne(s).flatMap((a) => a.wiazki.map((w) => {
     const c = {};
     w.zadania.forEach((z) => z.dzialy.forEach((d) => (c[d] = (c[d] || 0) + z.punkty)));
     const dzial = Object.keys(c).sort((x, y) => c[y] - c[x])[0] || 'spoleczenstwo';
@@ -3244,8 +3296,8 @@ function viewPrzedmiot() {
         <span class="subj-icon" data-sid="${esc(s.id)}">${subjectIcon(s)}</span>
         <span class="subj-body"><span class="subj-name">${esc(s.nazwa)}</span>
           <small>Matura rozszerzona${dni > 0 ? ` · egzamin za ${dni} ${plural(dni, 'dzień', 'dni', 'dni')}` : ''}</small>
-          ${sm ? `<span class="subj-prog"><span class="core-mini"><i style="width:${sm.progress * 100}%"></i></span><b>${pct(sm.progress)}%</b></span>` : ''}</span>
-        ${s.id === cur ? '<span class="subj-badge">Twój kurs</span>' : ICONS.next}</button>`; }).join('')}</div>
+          ${sm ? `<span class="subj-prog"><span class="core-mini"><i style="width:${sm.progress * 100}%"></i></span><b>${pctFine(sm.progress)}%</b></span>` : ''}</span>
+        ${s.id === cur ? '<span class="subj-badge">Wybrany</span>' : ICONS.next}</button>`; }).join('')}</div>
     <button type="button" class="link-btn" data-act="logout">Zmień profil</button>
   </section>`;
   app.querySelector('.subj-grid').addEventListener('click', (e) => {
@@ -3410,7 +3462,7 @@ function viewStats() {
     <section class="card">
       <h2 class="card-title">Opanowanie działów</h2>
       ${per.map(({ s, d, sm }) => `<a class="stat-row" href="${hrefDzial(s.id, d.id)}">
-        <div class="stat-row-top"><span>${esc(s.skrot)} · ${esc(d.nazwa)}</span><strong>${pct(sm.progress)}%</strong></div>
+        <div class="stat-row-top"><span>${esc(s.nazwa)} · ${esc(d.nazwa)}</span><strong>${pct(sm.progress)}%</strong></div>
         ${progressBar(sm.progress, d.nazwa)}
       </a>`).join('') || '<p class="muted">Brak działów.</p>'}
     </section>

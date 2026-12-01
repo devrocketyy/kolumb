@@ -3,6 +3,7 @@ Temat: Analiza i interpretacja źródeł
 Dział: Wprowadzenie i umiejętności egzaminacyjne
 Długość: ok. 8 minut (ok. 940 słów), jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
+Pytania: podcast/pytania/historia-03-zrodla.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
 ---
 
@@ -62,11 +63,17 @@ Obrazy historyczne, jak dzieła Jana Matejki, to osobny przypadek. „Bitwa pod 
 
 [pauza]
 
+[pytanie: matejko]
+
 Zatrzymaj się. Do czego obraz Matejki „Bitwa pod Grunwaldem” jest dobrym źródłem, a do czego nie?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Jest dobrym źródłem do historii dziewiętnastego wieku, do tego, jak Polacy pod zaborami postrzegali przeszłość i jakie nastroje panowały. Nie jest wiarygodnym źródłem do przebiegu samej bitwy w 1410 roku, bo powstał prawie pięćset lat później.
+
+[koniec odpowiedzi]
 
 ## Mapy
 
@@ -96,23 +103,41 @@ Podsumujmy. Do każdego źródła zadaj pięć pytań: kto, kiedy, dla kogo, po 
 
 Trzy pytania. Po każdym pauza.
 
+[pytanie: plakat]
+
 Pierwsze: plakat z 1920 roku wzywa do obrony Warszawy przed bolszewikami. Jaki był jego cel?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Mobilizacja społeczeństwa do walki i wstąpienia do armii. To źródło propagandowe, które ma przekonywać, a nie informować bezstronnie.
+
+[koniec odpowiedzi]
+
+[pytanie: napodstawie]
 
 Drugie: polecenie brzmi „na podstawie źródła”. Czy możesz dopisać informację, którą znasz z podręcznika, a której nie ma w tekście?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Możesz, ale nie dostaniesz za nią punktu. Odpowiedź musi wynikać z treści źródła.
+
+[koniec odpowiedzi]
+
+[pytanie: dlugosz]
 
 Trzecie: dlaczego relacje Długosza i kronikarzy krzyżackich o Grunwaldzie się różnią?
 
 [pauza, dłuższa]
 
+[odpowiedź]
+
 Bo autorzy stali po przeciwnych stronach konfliktu i pisali dla innych odbiorców. Każdy przedstawiał wydarzenia w sposób korzystny dla swojej strony.
+
+[koniec odpowiedzi]
 
 [pauza]
 

@@ -1244,6 +1244,60 @@
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
     },
     {
+     "id": "f3f548b91",
+     "przod": "Przykład: związek zawiera 40% C, 6,7% H i 53,3% O",
+     "tyl": "n(C) : n(H) : n(O) = 3,33 : 6,7 : 3,33 = 1 : 2 : 1 → wzór empiryczny CH₂O.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
+     "id": "f969f8799",
+     "przod": "Przykład: wzór empiryczny CH₂O, M = 180 g/mol",
+     "tyl": "180 / 30 = 6 → wzór rzeczywisty C₆H₁₂O₆.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
+     "id": "f7a3ce470",
+     "przod": "Przykład: 0,1 mola węglowodoru spalono do 0,4 mola CO₂ i 0,5 mola H₂O",
+     "tyl": "C: 0,4/0,1 = 4; H: 2·0,5/0,1 = 10 → C₄H₁₀.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
+     "id": "f056e7e44",
+     "przod": "Masa molowa gazu z gęstości względnej",
+     "tyl": "M = D · M(odniesienia); np. D względem H₂ = 22 → M = 44 g/mol.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
+     "id": "f722e8026",
+     "przod": "Masa molowa gazu z gęstości w warunkach normalnych",
+     "tyl": "M = d · 22,4 dm³/mol; np. d = 1,25 g/dm³ → M = 28 g/mol.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
+     "id": "f07229727",
+     "przod": "Przykład: hydrat CuSO₄·xH₂O stracił 36% masy po prażeniu",
+     "tyl": "Na 64 g CuSO₄ przypada 36 g H₂O: x = (36/18)/(64/160) = 2/0,4 = 5 → CuSO₄·5H₂O.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
+     "id": "f5d221256",
+     "przod": "Ile % wody zawiera CuSO₄·5H₂O?",
+     "tyl": "90 / 250 · 100% = 36%.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
+     "id": "feaf94e92",
+     "przod": "Ile % azotu zawiera NH₄NO₃?",
+     "tyl": "28 / 80 · 100% = 35%.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
+     "id": "f69cede3c",
+     "przod": "Przy jakim stosunku mnożyć przez 4?",
+     "tyl": "Gdy wychodzi ok. x,25 lub x,75 (np. 1 : 1,25 → 4 : 5).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
      "id": "ff567a73f",
      "przod": "Rozpoznaj: Chloran(I) sodu.",
      "tyl": "Nazwa systematyczna NaClO",
@@ -1295,6 +1349,12 @@
      "id": "f64f2855d",
      "przod": "Rozpoznaj: %E = (liczba atomów · masa atomowa) / masa molowa · 100%.",
      "tyl": "Zawartość procentowa pierwiastka",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
+    },
+    {
+     "id": "ff1485872",
+     "przod": "Rozpoznaj: M = d · 22,4 dm³/mol; np. d = 1,25 g/dm³ → M = 28 g/mol.",
+     "tyl": "Masa molowa gazu z gęstości w warunkach normalnych",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. I.6"
     }
    ],
@@ -1687,6 +1747,45 @@
      ],
      "poprawna": "A",
      "wyjasnienie": "32 / 80.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "pa9fb792f",
+     "pytanie": "Wzór empiryczny związku o składzie 75% C i 25% H to:",
+     "odpowiedzi": [
+      "CH₃",
+      "C₃H₈",
+      "CH₄",
+      "C₂H₆"
+     ],
+     "poprawna": "C",
+     "wyjasnienie": "C : H = 6,25 : 25 = 1 : 4.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p4a721187",
+     "pytanie": "Gaz o gęstości względnej względem wodoru równej 16 ma masę molową:",
+     "odpowiedzi": [
+      "32 g/mol",
+      "64 g/mol",
+      "16 g/mol",
+      "8 g/mol"
+     ],
+     "poprawna": "A",
+     "wyjasnienie": "M = 16 · 2 g/mol.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "pdc345d18",
+     "pytanie": "Wzór empiryczny CH₂, M = 56 g/mol. Wzór rzeczywisty to:",
+     "odpowiedzi": [
+      "C₄H₈",
+      "C₃H₆",
+      "C₅H₁₀",
+      "C₂H₄"
+     ],
+     "poprawna": "A",
+     "wyjasnienie": "56 / 14 = 4.",
      "zrodlo": "Zadanie autorskie IndexLab"
     }
    ],

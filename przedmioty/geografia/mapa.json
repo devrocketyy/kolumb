@@ -1401,6 +1401,42 @@
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.3"
     },
     {
+     "id": "f43448250",
+     "przod": "Długość 1° równoleżnika — wzór",
+     "tyl": "111,2 km · cos φ; np. na 60° to ok. 55,6 km.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.3"
+    },
+    {
+     "id": "fcb77dda8",
+     "przod": "Przykład: odległość wzdłuż równoleżnika 60°N między 10°E a 30°E",
+     "tyl": "20° · 55,6 km ≈ 1112 km.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.3"
+    },
+    {
+     "id": "f3a8d5771",
+     "przod": "Przykład: różnica długości punktów 20°W i 40°E",
+     "tyl": "60° — punkty po przeciwnych stronach południka 0° dodajemy.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.3"
+    },
+    {
+     "id": "f4f2d642b",
+     "przod": "Przykład: różnica długości punktów 170°E i 170°W",
+     "tyl": "20° — przez południk 180° (nie 340°).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.3"
+    },
+    {
+     "id": "f5a58caa8",
+     "przod": "Przykład: szerokość, gdy 22 VI Słońce góruje na 60°30′",
+     "tyl": "h = 90° − φ + 23°26′ → φ = 90° + 23°26′ − 60°30′ = 52°56′N.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.3"
+    },
+    {
+     "id": "f667f8e1a",
+     "przod": "Przykład: szerokość, gdy 22 XII Słońce góruje na 14°",
+     "tyl": "h = 90° − φ − 23°26′ → φ = 90° − 23°26′ − 14° = 52°34′N.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.3"
+    },
+    {
      "id": "f5e8de6ef",
      "przod": "Zapis współrzędnych",
      "tyl": "Najpierw szerokość (N/S), potem długość (E/W), np. 52°14′N, 21°01′E — Warszawa.",
@@ -1928,6 +1964,45 @@
      "zrodlo": "Zadanie autorskie IndexLab"
     },
     {
+     "id": "p8711b546",
+     "pytanie": "Odległość wzdłuż południka między 50°N a 54°N wynosi ok.:",
+     "odpowiedzi": [
+      "556 km",
+      "222 km",
+      "445 km",
+      "111 km"
+     ],
+     "poprawna": "C",
+     "wyjasnienie": "4 · 111,2 km.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p7f2a53b1",
+     "pytanie": "Różnica długości geograficznej punktów 150°E i 160°W wynosi:",
+     "odpowiedzi": [
+      "50°",
+      "10°",
+      "90°",
+      "310°"
+     ],
+     "poprawna": "A",
+     "wyjasnienie": "30° do 180° i 20° dalej.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p02dfa0fa",
+     "pytanie": "Antypody punktu 52°N, 21°E mają współrzędne:",
+     "odpowiedzi": [
+      "38°S, 159°E",
+      "52°S, 21°W",
+      "52°S, 159°W",
+      "52°N, 159°W"
+     ],
+     "poprawna": "C",
+     "wyjasnienie": "Szerokość — przeciwna półkula; długość 180° − 21°, przeciwna półkula.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
      "id": "pd419eaa4",
      "pytanie": "Odległość między punktami 50°N, 20°E i 54°N, 20°E wynosi około:",
      "odpowiedzi": [
@@ -2208,6 +2283,48 @@
    "opis": "Wymaganie I.4 podstawy programowej.",
    "wymaganie": "I.4",
    "fiszki": [
+    {
+     "id": "feece2d68",
+     "przod": "Przykład: wysokość punktu między poziomicami 300 i 320 m",
+     "tyl": "Punkt w połowie odległości — ok. 310 m (interpolacja liniowa).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f0d9b7817",
+     "przod": "Przykład: nachylenie stoku",
+     "tyl": "Różnica wysokości 50 m na odległości 500 m → spadek 10% (ok. 5,7°).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f6c3a0fda",
+     "przod": "Odległość w terenie do obliczenia nachylenia",
+     "tyl": "Odczytaj odległość na mapie i przelicz przez skalę: 2 cm w skali 1 : 25 000 = 500 m.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f3f6ff3a5",
+     "przod": "Przykład: wysokość względna szczytu",
+     "tyl": "Szczyt 1250 m n.p.m., dno doliny 830 m n.p.m. → wysokość względna 420 m.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "fa724a280",
+     "przod": "Jak rysować profil terenu?",
+     "tyl": "Przenieś punkty przecięcia linii z poziomicami na oś poziomą i nanieś ich wysokości na oś pionową; połącz punkty łagodną linią.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f3a4d1f07",
+     "przod": "Przewyższenie profilu",
+     "tyl": "Skala pionowa większa niż pozioma — rzeźba wydaje się bardziej stroma niż w rzeczywistości.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f4b0f3376",
+     "przod": "Kierunek spływu wody na mapie poziomicowej",
+     "tyl": "Prostopadle do poziomic, od wyższych do niższych — wzdłuż dolin poziomice wygięte są w górę doliny.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
     {
      "id": "ffd521685",
      "przod": "Cięcie poziomicowe",
@@ -2521,12 +2638,6 @@
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
     },
     {
-     "id": "f3a4d1f07",
-     "przod": "Przewyższenie profilu",
-     "tyl": "Skala pionowa profilu jest zwykle większa niż pozioma, by uwidocznić rzeźbę. Np. 1 cm — 10 m w pionie i 1 cm — 500 m w poziomie.",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
-    },
-    {
      "id": "f912c726d",
      "przod": "Kierunek spływu wody",
      "tyl": "Woda płynie prostopadle do poziomic, od wyższych ku niższym.",
@@ -2560,6 +2671,12 @@
      "id": "fa5ac86f9",
      "przod": "Stok o ekspozycji południowej",
      "tyl": "Zwrócony ku S — najlepiej nasłoneczniony na półkuli N (sady, winnice, stoki narciarskie topnieją szybciej).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f98aaaade",
+     "przod": "Rozpoznaj: Skala pionowa większa niż pozioma — rzeźba wydaje się bardziej stroma niż w rzeczywistości.",
+     "tyl": "Przewyższenie profilu",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
     },
     {
@@ -2720,6 +2837,45 @@
     }
    ],
    "pytania": [
+    {
+     "id": "p6712e29e",
+     "pytanie": "Różnica wysokości 40 m na odległości 800 m to nachylenie:",
+     "odpowiedzi": [
+      "2%",
+      "20%",
+      "5%",
+      "0,5%"
+     ],
+     "poprawna": "C",
+     "wyjasnienie": "40 / 800 · 100%.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "pf4f26828",
+     "pytanie": "Na mapie poziomicowej dolina ma poziomice wygięte:",
+     "odpowiedzi": [
+      "w dół doliny",
+      "w górę doliny (pod prąd)",
+      "równolegle do rzeki",
+      "w kształt zamkniętych okręgów"
+     ],
+     "poprawna": "B",
+     "wyjasnienie": "Litera V skierowana ku źródłom.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "pc63a720a",
+     "pytanie": "Przewyższenie profilu terenu oznacza, że:",
+     "odpowiedzi": [
+      "skala pozioma jest większa od pionowej",
+      "skala pionowa jest większa od poziomej",
+      "obie skale są jednakowe",
+      "profil pomija punkty wysokościowe"
+     ],
+     "poprawna": "B",
+     "wyjasnienie": "Rzeźba wydaje się bardziej urozmaicona.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
     {
      "id": "p997299b0",
      "pytanie": "Różnica wysokości między sąsiednimi poziomicami to:",
@@ -3389,6 +3545,48 @@
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
     },
     {
+     "id": "f14bc8e84",
+     "przod": "Azymut — definicja",
+     "tyl": "Kąt między kierunkiem północy a kierunkiem do obiektu, mierzony zgodnie z ruchem wskazówek zegara (0–360°).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f0e2aef5b",
+     "przod": "Azymut 90°, 180°, 270°",
+     "tyl": "90° — wschód, 180° — południe, 270° — zachód; 45° — północny wschód.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f9b3c295c",
+     "przod": "Azymut powrotny",
+     "tyl": "Azymut ± 180°: idąc w kierunku 60°, wracasz w kierunku 240°.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f17e7e70e",
+     "przod": "Orientacja mapy w terenie",
+     "tyl": "Ustawienie mapy tak, by jej północ wskazywała północ w terenie — za pomocą kompasu lub charakterystycznych obiektów.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f45676a83",
+     "przod": "Wyznaczanie północy w południe słoneczne",
+     "tyl": "Na półkuli północnej (poza zwrotnikami) Słońce góruje na południu — cień wskazuje północ.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "ffd7053d6",
+     "przod": "Gwiazda Polarna a kierunek",
+     "tyl": "Wskazuje północ geograficzną z dokładnością do ok. 1° — widoczna tylko na półkuli północnej.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
+     "id": "f2bc23d53",
+     "przod": "Kierunek z mapy — pułapka",
+     "tyl": "Kierunek odczytuje się względem siatki kartograficznej (południków), a nie zawsze względem górnej krawędzi mapy.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
+    },
+    {
      "id": "fa50b1229",
      "przod": "Azymut magnetyczny i geograficzny",
      "tyl": "Różnią się o deklinację magnetyczną; w Polsce jest ona niewielka (kilka stopni na wschód).",
@@ -3530,12 +3728,6 @@
      "id": "ff8acb7f1",
      "przod": "Biegun magnetyczny",
      "tyl": "Punkt, w którym linie pola magnetycznego są pionowe; przesuwa się w czasie.",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
-    },
-    {
-     "id": "f17e7e70e",
-     "przod": "Orientacja mapy w terenie",
-     "tyl": "Ustawienie mapy tak, by jej północ wskazywała północ w terenie (kompas, obiekty, Słońce).",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, geografia (zakres rozszerzony), dz. I.4"
     },
     {
@@ -3865,6 +4057,45 @@
      ],
      "poprawna": "B",
      "wyjasnienie": "Zimą — na południowym wschodzie.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p5f6f17bf",
+     "pytanie": "Azymut kierunku północno-zachodniego wynosi:",
+     "odpowiedzi": [
+      "225°",
+      "45°",
+      "135°",
+      "315°"
+     ],
+     "poprawna": "D",
+     "wyjasnienie": "Między 270° a 360°.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "pf44e2334",
+     "pytanie": "Turysta szedł w kierunku o azymucie 110°. Azymut drogi powrotnej to:",
+     "odpowiedzi": [
+      "290°",
+      "70°",
+      "200°",
+      "250°"
+     ],
+     "poprawna": "A",
+     "wyjasnienie": "110° + 180°.",
+     "zrodlo": "Zadanie autorskie IndexLab"
+    },
+    {
+     "id": "p09b09c64",
+     "pytanie": "Na półkuli północnej (poza zwrotnikami) w południe słoneczne cień pionowego patyka wskazuje:",
+     "odpowiedzi": [
+      "zachód",
+      "południe",
+      "wschód",
+      "północ"
+     ],
+     "poprawna": "D",
+     "wyjasnienie": "Słońce góruje po stronie południowej.",
      "zrodlo": "Zadanie autorskie IndexLab"
     },
     {

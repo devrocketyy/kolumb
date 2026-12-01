@@ -30,7 +30,58 @@ WYMOWA = [
 ]
 
 
+# Wzory chemiczne z indeksami (H₂O, Cu²⁺, Ca(OH)₂, SO₄²⁻) czytamy po szkolnemu: „ha dwa o”, „ce u dwa plus”.
+LITERY = dict(A='a', B='be', C='ce', D='de', E='e', F='ef', G='gie', H='ha', I='i', J='jot', K='ka', L='el', M='em',
+              N='en', O='o', P='pe', R='er', S='es', T='te', U='u', V='fau', W='wu', X='iks', Y='igrek', Z='zet')
+LICZBY = ['zero', 'jeden', 'dwa', 'trzy', 'cztery', 'pięć', 'sześć', 'siedem', 'osiem', 'dziewięć', 'dziesięć',
+          'jedenaście', 'dwanaście', 'trzynaście', 'czternaście', 'piętnaście', 'szesnaście', 'siedemnaście',
+          'osiemnaście', 'dziewiętnaście', 'dwadzieścia', 'dwadzieścia jeden', 'dwadzieścia dwa']
+DOL, GORA = '₀₁₂₃₄₅₆₇₈₉', '⁰¹²³⁴⁵⁶⁷⁸⁹'
+IDX = DOL + GORA + '⁺⁻'
+WZOR = re.compile(r'(?<![\w])(\d*)([A-Z(\[][A-Za-z()\[\]' + IDX + r']*[' + IDX + r'][A-Za-z()\[\]' + IDX + r']*)')
+
+
+def liczba(cyfry, tabela=None):
+    n = int(''.join(str(tabela.index(c)) for c in cyfry)) if tabela else int(cyfry)
+    return LICZBY[n] if n < len(LICZBY) else str(n)
+
+
+def czytaj_wzor(m):
+    out = [liczba(m.group(1))] if m.group(1) else []
+    for t in re.findall('[A-Z][a-z]?|[a-z]+|[' + DOL + ']+|[' + GORA + ']+|[⁺⁻()\\[\\]]', m.group(2)):
+        if t[0] in DOL: out.append(liczba(t, DOL))
+        elif t[0] in GORA: out.append(liczba(t, GORA))
+        elif t == '⁺': out.append('plus')
+        elif t == '⁻': out.append('minus')
+        elif t in '([': out.append('nawias')
+        elif t in ')]': out.append('zamknąć nawias')
+        elif t[0].isupper(): out.append(' '.join(LITERY.get(c.upper(), c) for c in t))
+        else: out.append(t)
+    return ' '.join(out)
+
+
+BEZ_INDEKSOW = ['NaCl', 'NaOH', 'KOH', 'HCl', 'KCl', 'HBr', 'HI', 'HF', 'AgCl', 'AgBr', 'CaO', 'MgO', 'ZnO', 'CuO',
+                'FeO', 'NaHCO', 'LiOH', 'NaBr', 'KBr', 'KI', 'NaI', 'CuS', 'ZnS', 'FeS', 'PbS', 'BaO', 'NO', 'CO', 'HCN', 'NH']
+JEDNOSTKI = [(r'CnH₂n₊₂', 'ce en ha dwa en plus dwa'), (r'CnH₂n₋₂', 'ce en ha dwa en minus dwa'),
+             (r'CnH₂n₋₆', 'ce en ha dwa en minus sześć'), (r'CnH₂n', 'ce en ha dwa en'), (r'ΔH', 'delta ha'),
+             (r'½', 'pół '), (r'C–C', 'ce ce'), (r'C=C', 'ce ce'), (r'mol/dm³', 'mola na decymetr sześcienny'), (r'g/cm³', 'grama na centymetr sześcienny'),
+             (r'g/dm³', 'grama na decymetr sześcienny'), (r'\bdm³', 'decymetrów sześciennych'),
+             (r'\bcm³', 'centymetrów sześciennych'), (r'\bsp³', 'es pe trzy'), (r'\bsp²', 'es pe dwa'),
+             (r'\bkJ/mol\b', 'kilodżuli na mol'), (r'\bg/mol\b', 'grama na mol')]
+
+
+def wzory(tekst):
+    tekst = re.sub(r'\s*(→|⇄|⇌)\s*', lambda m: ' daje ' if m.group(1) == '→' else ' w równowadze z ', tekst)
+    for wz, zam in JEDNOSTKI:
+        tekst = re.sub(wz, zam, tekst)
+    tekst = WZOR.sub(czytaj_wzor, tekst)
+    tekst = re.sub(r'\b(\d*)(' + '|'.join(sorted(BEZ_INDEKSOW, key=len, reverse=True)) + r')\b',
+                   lambda m: (liczba(m.group(1)) + ' ' if m.group(1) else '') + ' '.join(' '.join(LITERY[c.upper()] for c in e) for e in re.findall('[A-Z][a-z]?', m.group(2))), tekst)
+    return re.sub(r' \+ ', ' plus ', tekst)
+
+
 def wymowa(tekst):
+    tekst = wzory(tekst)
     for wz, zam in WYMOWA:
         tekst = re.sub(wz, zam, tekst)
     return tekst

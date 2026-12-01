@@ -3,7 +3,7 @@
 Numer odcinka → id tematu/działu bierze z planu (docs/10 biologia, docs/11 historia).
   python3 narzedzia/spis-podcastu.py"""
 import glob, json, math, os, re
-PLANY = {'biologia': 'docs/10-podcast-biologia-plan.md', 'historia': 'docs/11-podcast-historia-plan.md', 'chemia': 'docs/17-podcast-chemia-plan.md'}
+PLANY = {'biologia': 'docs/10-podcast-biologia-plan.md', 'historia': 'docs/11-podcast-historia-plan.md', 'chemia': 'docs/17-podcast-chemia-plan.md', 'wos': 'docs/21-podcast-wos-plan.md', 'geografia': 'docs/23-podcast-geografia-plan.md'}
 ids = {}
 for przedmiot, plan in PLANY.items():
     if os.path.exists(plan):

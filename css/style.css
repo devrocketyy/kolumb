@@ -740,6 +740,7 @@ body.in-lesson .toast { bottom: calc(250px + env(safe-area-inset-bottom)); }
   .end-tile strong { font-size: 1.1rem; }
   .match { grid-template-columns: 1fr 1.2fr; }
 }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
@@ -1598,3 +1599,27 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 .schem-fig .hotf { fill: var(--g-cieplo); } .schem-fig .coldf { fill: var(--g-zimno); }
 .schem-fig .ol { stroke: currentColor; stroke-width: 1.2; stroke-linejoin: round; }
 .schem-fig .ts { fill: var(--text-2); font-size: 9.5px; } .schem-fig .tb { fill: var(--text); font-size: 11px; font-weight: 650; }
+.archiwum { margin-top: 16px; }
+.archiwum summary { cursor: pointer; display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+.archiwum .dzial-list { margin-top: 12px; }
+.subj-icon-mini { width: 30px; height: 30px; border-radius: 9px; flex: none; }
+.subj-icon-mini svg { width: 62%; height: 62%; }
+.ark-rok { font-family: var(--font-head); font-size: 1.05rem; margin: 22px 0 10px; }
+.ark-rok:first-child { margin-top: 4px; }
+.archiwum .ark-rok { font-size: .95rem; margin-top: 16px; }
+
+/* ---------- płynne przejścia przy najechaniu (myszka) ---------- */
+:root { --ease-out: cubic-bezier(.22, .8, .3, 1); --t-hover: .22s; }
+.top-chip, .icon-btn, .btn, .btn-ghost, .btn-report, .option, .subj-tile, .dzial-row, .tile, .card a, .material-link,
+.course-pill, .auth-alt, .auth-eye, .auth-dalej-btn, .pod-speed, .kup-chip, .schem-tabs a, .os-karta, .tabbar a, .subj-btn, .core-link {
+  transition-property: transform, box-shadow, background-color, border-color, color, filter, opacity;
+  transition-duration: var(--t-hover); transition-timing-function: var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .dzial-row:hover, .subj-tile:hover, .course-pill:hover, .material-link:hover, .os-karta:hover, .auth-dalej-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 18px -10px rgb(0 0 0 / .35); }
+  .dzial-row:hover { border-color: var(--text-2); }
+  .option:hover:not(:disabled) { transform: translateY(-1px); }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active, .dzial-row:active, .subj-tile:active, .option:active:not(:disabled) { transform: translateY(0) scale(.99); transition-duration: .08s; }
+}
+

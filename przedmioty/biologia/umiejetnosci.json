@@ -1,6 +1,6 @@
 {
  "id": "umiejetnosci",
- "nazwa": "Umiejętności egzaminacyjne",
+ "nazwa": "Jak zdobywać punkty na maturze",
  "opis": "Czasowniki operacyjne, metodologia badań, analiza danych i konstruowanie wykresów.",
  "poddzialy": [
   {
@@ -1005,84 +1005,6 @@
      "przod": "Doświadczenie wieloczynnikowe",
      "tyl": "Badanie wpływu kilku czynników jednocześnie wymaga prób dla wszystkich kombinacji (np. 2 temperatury × 2 natężenia światła = 4 próby).",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "ff01ee31d",
-     "przod": "Podaj nazwę pojęcia: Pytanie, na które odpowiada doświadczenie, np. „Czy temperatura wpływa na aktywność katalazy?”.",
-     "tyl": "problem badawczy",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "f0892da3b",
-     "przod": "Podaj nazwę pojęcia: Przypuszczenie (zdanie oznajmujące) przewidujące wynik doświadczenia, np. „Wraz ze wzrostem temperatury do 40°C aktywność katalazy rośnie”.",
-     "tyl": "hipoteza badawcza",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "f41ba980d",
-     "przod": "Podaj nazwę pojęcia: Zestaw, w którym działa badany czynnik (zmienna niezależna ma wartość badaną).",
-     "tyl": "próba badawcza",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "fd80ad344",
-     "przod": "Podaj nazwę pojęcia: Zestaw identyczny z badawczym, ale bez działania badanego czynnika (lub z jego wartością odniesienia) — pozwala stwierdzić, że wynik zależy właśnie od tego czynnika.",
-     "tyl": "próba kontrolna",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "ffdbac6ee",
-     "przod": "Podaj nazwę pojęcia: Substancja lub zjawisko pozwalające wykryć wynik, np. płyn Lugola (skrobia), woda wapienna (CO₂), błękit bromotymolowy (zmiana pH).",
-     "tyl": "wskaźnik (w doświadczeniu)",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "f2a95387c",
-     "przod": "Rozpoznaj: Substancja obojętna podawana grupie kontrolnej, by wykluczyć wpływ samej świadomości przyjmowania leku.",
-     "tyl": "Placebo",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "faaf4ef3e",
-     "przod": "Rozpoznaj: Czynniki inne niż badany, które mogą wpływać na wynik — trzeba je kontrolować (utrzymywać stałe).",
-     "tyl": "Zmienne uboczne (zakłócające)",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "f1496fd7b",
-     "przod": "Rozpoznaj: Im więcej osobników w każdej próbie, tym mniejszy wpływ zmienności osobniczej na wynik.",
-     "tyl": "Wielkość próby",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "f67a38520",
-     "przod": "Rozpoznaj: Próby powinny różnić się tylko jednym czynnikiem — inaczej nie wiadomo, który spowodował różnicę wyników.",
-     "tyl": "Doświadczenie z jedną zmienną",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "fa4db7b89",
-     "przod": "Rozpoznaj: Organizm lub materiał, na którym prowadzi się doświadczenie (np. moczarka kanadyjska, nasiona fasoli).",
-     "tyl": "Obiekt badawczy",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "ff1fcf9f2",
-     "przod": "Rozpoznaj: Zasada 3R: zastąpienie (replacement), ograniczenie liczby (reduction), udoskonalenie metod, by zmniejszyć cierpienie (refinement).",
-     "tyl": "Etyka badań na zwierzętach",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "f1f100fbe",
-     "przod": "Rozpoznaj: Organizm lub układ łatwy do badania (muszka owocowa, mysz, E. coli, rzodkiewnik) — wyniki przenosi się ostrożnie na inne organizmy.",
-     "tyl": "Model badawczy",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
-    },
-    {
-     "id": "f61d005e0",
-     "przod": "Rozpoznaj: Badanie wpływu kilku czynników jednocześnie wymaga prób dla wszystkich kombinacji (np. 2 temperatury × 2 natężenia światła = 4 próby).",
-     "tyl": "Doświadczenie wieloczynnikowe",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne II"
     }
    ],
    "pytania": [
@@ -1696,72 +1618,6 @@
      "przod": "Korelacja dodatnia a ujemna",
      "tyl": "Dodatnia — wzrost jednej zmiennej towarzyszy wzrostowi drugiej; ujemna — wzrost jednej wiąże się ze spadkiem drugiej.",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f6204c412",
-     "przod": "Podaj nazwę pojęcia: Wartość czynnika, przy której badany proces przebiega najintensywniej (szczyt krzywej).",
-     "tyl": "optimum (na wykresie)",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f970cde3f",
-     "przod": "Podaj nazwę pojęcia: Suma wszystkich wartości podzielona przez ich liczbę.",
-     "tyl": "średnia arytmetyczna",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f8e7a88d5",
-     "przod": "Podaj nazwę pojęcia: Wartość środkowa w uporządkowanym zbiorze danych; mniej wrażliwa na wartości skrajne niż średnia.",
-     "tyl": "mediana",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "fc4649f37",
-     "przod": "Podaj nazwę pojęcia: Miara rozrzutu wyników wokół średniej — im większe, tym bardziej zróżnicowane są wyniki.",
-     "tyl": "odchylenie standardowe",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f371aed0e",
-     "przod": "Podaj nazwę pojęcia: Ocena, czy różnica między grupami jest na tyle duża, że raczej nie wynika z przypadku (często podawana jako p < 0,05).",
-     "tyl": "istotność statystyczna",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "ff0bdb708",
-     "przod": "Podaj nazwę pojęcia: Przewidywanie wartości poza zakresem zbadanych danych — ryzykowne, bo zależność może się zmienić.",
-     "tyl": "ekstrapolacja",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f481a0f6c",
-     "przod": "Rozpoznaj: Odcinek, na którym mimo wzrostu zmiennej niezależnej zmienna zależna przestaje rosnąć — działa inny czynnik ograniczający.",
-     "tyl": "Plateau na wykresie",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f12b1e240",
-     "przod": "Rozpoznaj: Różnica między największą a najmniejszą wartością w zbiorze — prosta miara rozrzutu.",
-     "tyl": "Rozstęp",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f2b6135f6",
-     "przod": "Rozpoznaj: Pojedyncze wyniki wyraźnie odbiegające od pozostałych — mogą wynikać z błędu; należy je zauważyć i rozważyć ich przyczynę, a nie ignorować bez uzasadnienia.",
-     "tyl": "Wartości odstające",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "fab5d188f",
-     "przod": "Podaj nazwę pojęcia: Wartość występująca w zbiorze danych najczęściej.",
-     "tyl": "dominanta (moda)",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f5a2a490c",
-     "przod": "Rozpoznaj: Wynik wyraźnie różny od pozostałych — może świadczyć o błędzie pomiaru; nie wolno go usuwać bez uzasadnienia.",
-     "tyl": "Wartość odstająca",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
     }
    ],
    "pytania": [
@@ -2222,54 +2078,6 @@
      "id": "fec860980",
      "przod": "Dwie osie Y na jednym wykresie",
      "tyl": "Stosowane, gdy dwie zmienne zależne mają różne jednostki — każda seria musi być opisana na właściwej osi.",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f0e1aa525",
-     "przod": "Rozpoznaj: Tytuł, nagłówki kolumn z nazwą wielkości i jednostką (jednostka w nagłówku, nie przy każdej liczbie), uporządkowane wiersze.",
-     "tyl": "Elementy poprawnej tabeli",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f0cafe37f",
-     "przod": "Rozpoznaj: Kolejne podziałki rosną wielokrotnie (1, 10, 100…) — pozwala przedstawić dane obejmujące wiele rzędów wielkości.",
-     "tyl": "Skala logarytmiczna na wykresie",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f8ac2b956",
-     "przod": "Rozpoznaj: Pokazują rozrzut (np. odchylenie standardowe) wokół średniej — ułatwiają ocenę wiarygodności różnic.",
-     "tyl": "Słupki błędów na wykresie",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "fa2b1b7f7",
-     "przod": "Rozpoznaj: Każda oś musi mieć nazwę wielkości i jednostkę (np. „temperatura, °C”) oraz równomierną skalę.",
-     "tyl": "Podpis osi wykresu",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f50151cfb",
-     "przod": "Rozpoznaj: Pokazuje zależność dwóch zmiennych ciągłych dla wielu pomiarów (np. masa ciała a wzrost) — pozwala ocenić korelację.",
-     "tyl": "Wykres punktowy",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "ffe5ade96",
-     "przod": "Rozpoznaj: Pozwala porównać kilka grup w tych samych kategoriach (np. dwie odmiany w trzech temperaturach) — potrzebna legenda.",
-     "tyl": "Wykres słupkowy z kilkoma seriami",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f66d77e4b",
-     "przod": "Rozpoznaj: Odczytanie wartości pomiędzy zmierzonymi punktami wykresu — bezpieczniejsze niż ekstrapolacja.",
-     "tyl": "Interpolacja",
-     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
-    },
-    {
-     "id": "f28d575a5",
-     "przod": "Rozpoznaj: Wykres słupkowy przedstawiający rozkład liczebności w przedziałach wartości (np. liczba osób w przedziałach wzrostu).",
-     "tyl": "Histogram",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, biologia (zakres rozszerzony), wymagania ogólne III"
     }
    ],
