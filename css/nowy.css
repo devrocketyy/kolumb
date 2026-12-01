@@ -152,3 +152,14 @@
 @media (min-width: 1400px) {
   .wyglad-nowy main { max-width: 960px; }
 }
+
+/* Ekran „Dziś”: telefon — jedna kolumna w dotychczasowej kolejności; komputer — dwie kolumny */
+.today-cols { display: flex; flex-direction: column; }
+.today-main, .today-side { display: contents; }
+.t-blk:empty { display: none; }
+@media (min-width: 1100px) {
+  .wyglad-nowy main:has(.today-cols) { max-width: 1180px; }
+  .wyglad-nowy .today-cols { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(300px, 1fr); gap: 24px; align-items: start; }
+  .wyglad-nowy .today-main, .wyglad-nowy .today-side { display: flex; flex-direction: column; min-width: 0; }
+  .wyglad-nowy .today-side { position: sticky; top: 88px; }
+}

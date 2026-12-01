@@ -1026,24 +1026,27 @@ function viewHome() {
   }
   app.innerHTML = `
     <header class="today-head"><h1>Dziś</h1></header>
-    ${subjSwitch()}
-    ${s ? coreCard(s) : ''}
-    ${s ? (trybWlasny() ? wlasnaCard(s) : planCard(s)) : ''}
-    ${s ? prognozaCard(s) : ''}
-    ${premiumCard()}
-    ${s ? goalCard(s, rec, todo) : ''}
-    ${showInstall ? `<div class="install-banner">
+    <div class="today-cols"><div class="today-main">
+    <div class="t-blk" style="order:2">${s ? coreCard(s) : ''}</div>
+    <div class="t-blk" style="order:3">${s ? (trybWlasny() ? wlasnaCard(s) : planCard(s)) : ''}</div>
+    <div class="t-blk" style="order:6">${s ? goalCard(s, rec, todo) : ''}</div>
+    <div class="t-blk" style="order:10">${s ? planHtml(s, rec, todo, best) : ''}</div>
+    </div><div class="today-side">
+    <div class="t-blk" style="order:1">${subjSwitch()}</div>
+    <div class="t-blk" style="order:4">${s ? prognozaCard(s) : ''}</div>
+    <div class="t-blk" style="order:5">${premiumCard()}</div>
+    <div class="t-blk" style="order:7">${showInstall ? `<div class="install-banner">
         <div><strong>Zainstaluj IndexLab</strong><span>Ikona na ekranie głównym i nauka bez internetu.</span></div>
         <div class="install-actions">
           <button type="button" class="btn btn-gold btn-sm" data-act="install">Zainstaluj</button>
           <button type="button" class="icon-btn" data-act="dismiss" aria-label="Nie teraz">${ICONS.close}</button>
-        </div></div>` : ''}
-    ${loadErrors.length ? `<div class="alert">Nie udało się wczytać: ${esc(loadErrors.join('; '))}</div>` : ''}
-    ${nb ? `<a class="card mistakes-card" href="#/bledy/${enc(s.id)}">
+        </div></div>` : ''}</div>
+    <div class="t-blk" style="order:8">${loadErrors.length ? `<div class="alert">Nie udało się wczytać: ${esc(loadErrors.join('; '))}</div>` : ''}</div>
+    <div class="t-blk" style="order:9">${nb ? `<a class="card mistakes-card" href="#/bledy/${enc(s.id)}">
       <span class="quest-icon">${ICONS.redo}</span>
       <span class="mistakes-text"><strong>Błędy do poprawy: ${nb}</strong><small>Lekcja z pytań, w których była pomyłka</small></span>
-      ${ICONS.next}</a>` : ''}
-    ${s ? planHtml(s, rec, todo, best) : ''}
+      ${ICONS.next}</a>` : ''}</div>
+    </div></div>
     ${s ? '' : '<p class="muted">Brak przedmiotów.</p>'}
   `;
   bindSubjSwitch(viewHome);
