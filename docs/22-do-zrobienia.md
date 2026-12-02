@@ -10,6 +10,11 @@ Kolejność orientacyjna. Odhaczaj ✅ po zrobieniu.
 
 ## Wkrótce
 
+- ✅ **E-maile konta** — Resend + `mail.indexlab.pl` (DNS w Netlify), własne SMTP w Supabase, nowe szablony (`supabase/emaile/`). Do zrobienia przez właściciela: wgrać 3 pozostałe szablony i test rejestracji.
+- ⬜ **Newsletter** (Resend: Audiences/Broadcasts) — osobna zgoda w aplikacji, synchronizacja z listą, poddomena `news.indexlab.pl`, zapis w Polityce prywatności.
+- ⬜ **Poczta Zimbra na @indexlab.pl** — DNS jest w Netlify, brak rekordów MX; skrzynka prawdopodobnie nie odbiera poczty (decyzja: naprawić albo zrezygnować).
+- ⬜ **Wygląd** — sprawdzić nowy widok na komputerze (boczny pasek, „Dziś” w dwóch kolumnach) i karta oceny AI z kryteriami ✓/✗.
+
 - ⬜ **Poprawa schematów** we wszystkich przedmiotach — obecne nie dorównują jakością reszcie produktów IndexLab (do przejrzenia: czytelność, poprawność merytoryczna, wygląd na telefonie, spójność stylu).
 - ⬜ **Wydłużenie podcastów** do formatu 7–9 min (750–1000 słów, 5–6 pytań): historia 46–72 i WOS 2–63 (dziś zwykle 3–5 min, 3 pytania).
 - ⬜ **Podcast z geografii** — plan gotowy (docs/23), odcinki 1–31 gotowe, zostało 23.
