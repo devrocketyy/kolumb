@@ -4,45 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
 <title>Ustaw nowe hasło — IndexLab</title>
 </head>
-<body style="margin:0;padding:0;background:#F1F2F1;">
-<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Zmiana hasła do konta IndexLab.</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F1F2F1;">
-<tr><td align="center" style="padding:32px 16px;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:520px;">
+<body style="margin:0;padding:0;background:#EEEFEC;-webkit-text-size-adjust:100%;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Zmiana hasła do konta IndexLab.&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EEEFEC" style="background:#EEEFEC;">
+<tr><td align="center" style="padding:40px 14px 32px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:540px;">
+
     <!-- logo -->
-    <tr><td style="padding:0 4px 18px;font-family:'Inter',Arial,Helvetica,sans-serif;font-size:22px;font-weight:800;letter-spacing:-0.5px;color:#111111;">indexlab</td></tr>
+    <tr><td align="center" style="padding:0 0 24px;">
+      <img src="https://app.indexlab.pl/ikony/logo/znak-i-nazwa-email.png" width="142" height="40" alt="indexlab" style="display:block;width:142px;height:40px;border:0;outline:none;text-decoration:none;">
+    </td></tr>
+
     <!-- karta -->
-    <tr><td style="background:#FFFFFF;border-radius:20px;border:1px solid #E2E3E2;overflow:hidden;">
+    <tr><td bgcolor="#FFFFFF" style="background:#FFFFFF;border-radius:24px;box-shadow:0 1px 2px rgba(17,17,17,.04),0 12px 32px -12px rgba(17,17,17,.12);">
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr><td style="background:#0E0E0E;padding:28px 32px;">
-          <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#9A9D9A;">Fiszki · Zadania · Próbne matury</div>
-          <div style="font-family:'Inter',Arial,Helvetica,sans-serif;font-size:26px;line-height:32px;font-weight:800;letter-spacing:-0.5px;color:#F4F4F2;padding-top:8px;">Ustaw nowe hasło</div>
-        </td></tr>
-        <tr><td style="padding:28px 32px 8px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;color:#111111;">
-          <p style="margin:0 0 14px;">{{ if .Data.imie }}Cześć, {{ .Data.imie }}!{{ else }}Cześć!{{ end }}</p>
-          <p style="margin:0 0 14px;">Otrzymaliśmy prośbę o zmianę hasła do Twojego konta IndexLab. Kliknij przycisk, aby ustawić nowe.</p>
-        </td></tr>
-        <tr><td align="left" style="padding:12px 32px 8px;">
+
+        <!-- hero -->
+        <tr><td bgcolor="#111111" style="background:#111111;background-image:linear-gradient(140deg,#0B0B0B 0%,#17191F 55%,#1E2533 100%);border-radius:24px 24px 0 0;padding:38px 36px 34px;">
+          <!-- kolory przedmiotów -->
           <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
-            <td style="border-radius:14px;background:#111111;">
-              <a href="{{ .ConfirmationURL }}" target="_blank" style="display:inline-block;padding:16px 30px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;color:#FFFFFF;text-decoration:none;border-radius:14px;">Ustaw nowe hasło</a>
+            <td width="28" height="6" bgcolor="#2F7D4F" style="width:28px;height:6px;background:#2F7D4F;border-radius:6px;font-size:0;line-height:0;">&nbsp;</td><td width="6" style="font-size:0;">&nbsp;</td>
+            <td width="28" height="6" bgcolor="#7B3FB0" style="width:28px;height:6px;background:#7B3FB0;border-radius:6px;font-size:0;line-height:0;">&nbsp;</td><td width="6" style="font-size:0;">&nbsp;</td>
+            <td width="28" height="6" bgcolor="#0E7C70" style="width:28px;height:6px;background:#0E7C70;border-radius:6px;font-size:0;line-height:0;">&nbsp;</td><td width="6" style="font-size:0;">&nbsp;</td>
+            <td width="28" height="6" bgcolor="#A8620E" style="width:28px;height:6px;background:#A8620E;border-radius:6px;font-size:0;line-height:0;">&nbsp;</td><td width="6" style="font-size:0;">&nbsp;</td>
+            <td width="28" height="6" bgcolor="#2C5AA8" style="width:28px;height:6px;background:#2C5AA8;border-radius:6px;font-size:0;line-height:0;">&nbsp;</td>
+          </tr></table>
+          <div style="font-family:'Inter',Arial,Helvetica,sans-serif;font-size:32px;line-height:38px;font-weight:800;letter-spacing:-0.9px;color:#FFFFFF;padding-top:22px;">Ustaw nowe hasło 🔒</div>
+          <div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#B4B8C0;padding-top:12px;">Zapomniałeś hasła? Zdarza się najlepszym.</div>
+        </td></tr>
+
+        <!-- treść -->
+        <tr><td style="padding:32px 36px 0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:26px;color:#1A1A1A;">
+          <p style="margin:0 0 12px;font-weight:700;font-size:17px;">{{ if .Data.imie }}Cześć, {{ .Data.imie }}!{{ else }}Cześć!{{ end }}</p>
+          <p style="margin:0;color:#3D403D;">Otrzymaliśmy prośbę o&nbsp;zmianę hasła do Twojego konta w&nbsp;IndexLab. Kliknij przycisk poniżej i&nbsp;ustaw nowe hasło — Twoje postępy w&nbsp;nauce zostaną nietknięte.</p>
+        </td></tr>
+
+        <!-- przycisk -->
+        <tr><td style="padding:28px 36px 0;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td align="center" bgcolor="#111111" style="background:#111111;border-radius:16px;">
+              <a href="{{ .ConfirmationURL }}" target="_blank" style="display:block;padding:18px 24px;font-family:'Inter',Arial,Helvetica,sans-serif;font-size:17px;font-weight:700;letter-spacing:-0.2px;color:#FFFFFF;text-decoration:none;border-radius:16px;">Ustaw nowe hasło&nbsp;&nbsp;→</a>
             </td>
           </tr></table>
         </td></tr>
-        <tr><td style="padding:16px 32px 28px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#5E615E;">
-          <p style="margin:0;">Link działa przez godzinę. Jeśli to nie Ty prosiłeś o zmianę hasła, zignoruj tę wiadomość — dotychczasowe hasło nadal działa.</p>
-          <p style="margin:12px 0 0;">Przycisk nie działa? Skopiuj ten adres do przeglądarki:<br>
-          <a href="{{ .ConfirmationURL }}" style="color:#5E615E;word-break:break-all;">{{ .ConfirmationURL }}</a></p>
+
+        <!-- drobny druk -->
+        <tr><td style="padding:34px 36px 34px;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F6F7F5" style="background:#F6F7F5;border-radius:14px;"><tr>
+            <td style="padding:16px 18px;font-family:Arial,Helvetica,sans-serif;font-size:12.5px;line-height:19px;color:#6A6D6A;">
+              Przycisk nie działa? Wklej ten adres do przeglądarki:<br>
+              <a href="{{ .ConfirmationURL }}" style="color:#3D403D;word-break:break-all;">{{ .ConfirmationURL }}</a>
+              <div style="padding-top:10px;">Link działa tylko raz. Jeśli to nie Ty prosiłeś o&nbsp;zmianę hasła, zignoruj tę wiadomość — dotychczasowe hasło nadal działa.</div>
+            </td>
+          </tr></table>
         </td></tr>
+
       </table>
     </td></tr>
+
     <!-- stopka -->
-    <tr><td style="padding:20px 8px 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#8A8D8A;text-align:center;">
-      Fiszki, zadania i próbne matury z biologii, chemii, geografii, historii i WOS.<br>
-      Ta wiadomość została wysłana automatycznie — nie odpowiadaj na nią. Kontakt: kontakt.indexlab@gmail.com
+    <tr><td align="center" style="padding:26px 12px 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#6A6D6A;">
+      Trzymamy kciuki za Twoją maturę 🤞<br><b style="color:#111111;">Zespół IndexLab</b>
     </td></tr>
+    <tr><td align="center" style="padding:14px 12px 0;font-family:Arial,Helvetica,sans-serif;font-size:11.5px;line-height:17px;color:#9A9D9A;">
+      Biologia · Chemia · Geografia · Historia · WOS<br>
+      Wiadomość automatyczna — nie odpowiadaj na nią. Kontakt: kontakt.indexlab@gmail.com
+    </td></tr>
+
   </table>
 </td></tr>
 </table>

@@ -1,13 +1,14 @@
 # Szablony e-maili IndexLab (Supabase Auth)
 
-Gotowe szablony HTML w stylu aplikacji (czarny nagłówek, czarny przycisk, imię ucznia z konta).
+Gotowe szablony HTML w stylu aplikacji (oryginalne logo, ciemny nagłówek z kolorami przedmiotów, imię ucznia z konta).
+Uwaga: edycja szablonów w Supabase działa dopiero po włączeniu własnego SMTP (Resend, `mail.indexlab.pl`).
 
 | Plik | Szablon w Supabase | Temat (Subject) |
 |---|---|---|
-| `potwierdzenie-konta.html` | Confirm signup | `Potwierdź konto w IndexLab` |
-| `link-logowania.html` | Magic Link | `Twój link do logowania — IndexLab` |
-| `reset-hasla.html` | Reset Password | `Ustaw nowe hasło — IndexLab` |
-| `zmiana-emaila.html` | Change Email Address | `Potwierdź nowy adres e-mail — IndexLab` |
+| `potwierdzenie-konta.html` | Confirm signup | `Potwierdź konto w IndexLab 🚀` |
+| `link-logowania.html` | Magic Link | `Twój link do logowania do IndexLab 🔑` |
+| `reset-hasla.html` | Reset Password | `Ustaw nowe hasło w IndexLab 🔒` |
+| `zmiana-emaila.html` | Change Email Address | `Potwierdź nowy adres e-mail w IndexLab ✉️` |
 
 ## Jak wgrać (ok. 5 min)
 
