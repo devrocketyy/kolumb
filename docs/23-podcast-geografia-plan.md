@@ -84,21 +84,21 @@ Status: ✅ scenariusz gotowy · ⬜ do napisania.
 
 ## Dział: Ludność i urbanizacja
 
-**32. Liczba ludności, przyrost i przejście demograficzne** `g-demografia` ⬜
+**32. Liczba ludności, przyrost i przejście demograficzne** `g-demografia` ✅
 
-**33. Struktura ludności i migracje** `g-struktura` ⬜
+**33. Struktura ludności i migracje** `g-struktura` ✅
 
-**34. Osadnictwo i urbanizacja** `g-urbanizacja` ⬜
+**34. Osadnictwo i urbanizacja** `g-urbanizacja` ✅
 
-**35. Powtórka działu: Ludność i urbanizacja** `ludnosc` ⬜
+**35. Powtórka działu: Ludność i urbanizacja** `ludnosc` ✅
 
 ## Dział: Rolnictwo
 
-**36. Warunki i typy rolnictwa** `g-rolnictwo` ⬜
+**36. Warunki i typy rolnictwa** `g-rolnictwo` ✅
 
-**37. Uprawy, chów zwierząt, rybołówstwo i problem wyżywienia** `g-uprawy` ⬜
+**37. Uprawy, chów zwierząt, rybołówstwo i problem wyżywienia** `g-uprawy` ✅
 
-**38. Powtórka działu: Rolnictwo** `rolnictwo` ⬜
+**38. Powtórka działu: Rolnictwo** `rolnictwo` ✅
 
 ## Dział: Przemysł, energia i usługi
 
