@@ -120,24 +120,24 @@ Status: ✅ scenariusz gotowy · ⬜ do napisania.
 
 ## Dział: Społeczeństwo i gospodarka Polski
 
-**46. Ludność i osadnictwo Polski** `g-pl-ludnosc` ⬜
+**46. Ludność i osadnictwo Polski** `g-pl-ludnosc` ✅
 
-**47. Rolnictwo, przemysł, energetyka i usługi w Polsce** `g-pl-gospodarka` ⬜
+**47. Rolnictwo, przemysł, energetyka i usługi w Polsce** `g-pl-gospodarka` ✅
 
-**48. Powtórka działu: Społeczeństwo i gospodarka Polski** `polska-gospodarka` ⬜
+**48. Powtórka działu: Społeczeństwo i gospodarka Polski** `polska-gospodarka` ✅
 
 ## Dział: Człowiek a środowisko
 
-**49. Zagrożenia środowiska i zrównoważony rozwój** `g-srodowisko` ⬜
+**49. Zagrożenia środowiska i zrównoważony rozwój** `g-srodowisko` ✅
 
-**50. Powtórka działu: Człowiek a środowisko** `czlowiek` ⬜
+**50. Powtórka działu: Człowiek a środowisko** `czlowiek` ✅
 
 ## Dział: Jak zdobywać punkty na maturze
 
-**51. Czytanie poleceń i formułowanie odpowiedzi** `g-polecenia` ⬜
+**51. Czytanie poleceń i formułowanie odpowiedzi** `g-polecenia` ✅
 
-**52. Wykresy, tabele, kartodiagramy i kartogramy** `g-dane` ⬜
+**52. Wykresy, tabele, kartodiagramy i kartogramy** `g-dane` ✅
 
-**53. Obliczenia geograficzne: wskaźniki, gęstość, przyrost, zmiany procentowe** `g-obliczenia` ⬜
+**53. Obliczenia geograficzne: wskaźniki, gęstość, przyrost, zmiany procentowe** `g-obliczenia` ✅
 
-**54. Powtórka działu: Jak zdobywać punkty na maturze** `umiejetnosci` ⬜
+**54. Powtórka działu: Jak zdobywać punkty na maturze** `umiejetnosci` ✅
