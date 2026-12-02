@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Ustaw nowe hasło — IndexLab</title>
+</head>
+<body style="margin:0;padding:0;background:#F1F2F1;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Zmiana hasła do konta IndexLab.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F1F2F1;">
+<tr><td align="center" style="padding:32px 16px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:520px;">
+    <!-- logo -->
+    <tr><td style="padding:0 4px 18px;font-family:'Inter',Arial,Helvetica,sans-serif;font-size:22px;font-weight:800;letter-spacing:-0.5px;color:#111111;">indexlab</td></tr>
+    <!-- karta -->
+    <tr><td style="background:#FFFFFF;border-radius:20px;border:1px solid #E2E3E2;overflow:hidden;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td style="background:#0E0E0E;padding:28px 32px;">
+          <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#9A9D9A;">Matura rozszerzona 2027</div>
+          <div style="font-family:'Inter',Arial,Helvetica,sans-serif;font-size:26px;line-height:32px;font-weight:800;letter-spacing:-0.5px;color:#F4F4F2;padding-top:8px;">Ustaw nowe hasło</div>
+        </td></tr>
+        <tr><td style="padding:28px 32px 8px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;color:#111111;">
+          <p style="margin:0 0 14px;">{{ if .Data.imie }}Cześć, {{ .Data.imie }}!{{ else }}Cześć!{{ end }}</p>
+          <p style="margin:0 0 14px;">Otrzymaliśmy prośbę o zmianę hasła do Twojego konta IndexLab. Kliknij przycisk, aby ustawić nowe.</p>
+        </td></tr>
+        <tr><td align="left" style="padding:12px 32px 8px;">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td style="border-radius:14px;background:#111111;">
+              <a href="{{ .ConfirmationURL }}" target="_blank" style="display:inline-block;padding:16px 30px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;color:#FFFFFF;text-decoration:none;border-radius:14px;">Ustaw nowe hasło</a>
+            </td>
+          </tr></table>
+        </td></tr>
+        <tr><td style="padding:16px 32px 28px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#5E615E;">
+          <p style="margin:0;">Link działa przez godzinę. Jeśli to nie Ty prosiłeś o zmianę hasła, zignoruj tę wiadomość — dotychczasowe hasło nadal działa.</p>
+          <p style="margin:12px 0 0;">Przycisk nie działa? Skopiuj ten adres do przeglądarki:<br>
+          <a href="{{ .ConfirmationURL }}" style="color:#5E615E;word-break:break-all;">{{ .ConfirmationURL }}</a></p>
+        </td></tr>
+      </table>
+    </td></tr>
+    <!-- stopka -->
+    <tr><td style="padding:20px 8px 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#8A8D8A;text-align:center;">
+      Fiszki, zadania i próbne matury z biologii, chemii, geografii, historii i WOS.<br>
+      Ta wiadomość została wysłana automatycznie — nie odpowiadaj na nią. Kontakt: kontakt.indexlab@gmail.com
+    </td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>

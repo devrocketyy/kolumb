@@ -63,6 +63,8 @@ Trzy usługi:
      <p>Link działa przez godzinę. Jeśli to nie Ty — po prostu zignoruj tę wiadomość.</p>
      <p>Zespół IndexLab</p>
      ```
+> **Ładniejsze wersje:** gotowe szablony HTML w stylu IndexLab są w `supabase/emaile/` (instrukcja w README tam). Zalecane zamiast prostych poniżej.
+
 3. To samo dla **Confirm signup**:
    - **Subject:** `Potwierdź konto — IndexLab`
    - Treść jak wyżej, ale pierwsze zdanie: „Kliknij, aby potwierdzić konto w IndexLab:”, przycisk: „Potwierdzam”.
