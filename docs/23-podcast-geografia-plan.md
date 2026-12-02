@@ -102,21 +102,21 @@ Status: ✅ scenariusz gotowy · ⬜ do napisania.
 
 ## Dział: Przemysł, energia i usługi
 
-**39. Surowce mineralne i energetyka** `g-energetyka` ⬜
+**39. Surowce mineralne i energetyka** `g-energetyka` ✅
 
-**40. Przemysł i jego lokalizacja** `g-przemysl` ⬜
+**40. Przemysł i jego lokalizacja** `g-przemysl` ✅
 
-**41. Transport, łączność, turystyka i handel** `g-uslugi` ⬜
+**41. Transport, łączność, turystyka i handel** `g-uslugi` ✅
 
-**42. Powtórka działu: Przemysł, energia i usługi** `przemysl` ⬜
+**42. Powtórka działu: Przemysł, energia i usługi** `przemysl` ✅
 
 ## Dział: Świat współczesny
 
-**43. Podział polityczny świata, integracja i konflikty** `g-polityka` ⬜
+**43. Podział polityczny świata, integracja i konflikty** `g-polityka` ✅
 
-**44. Globalizacja, poziom rozwoju i jakość życia** `g-rozwoj` ⬜
+**44. Globalizacja, poziom rozwoju i jakość życia** `g-rozwoj` ✅
 
-**45. Powtórka działu: Świat współczesny** `swiat` ⬜
+**45. Powtórka działu: Świat współczesny** `swiat` ✅
 
 ## Dział: Społeczeństwo i gospodarka Polski
 
