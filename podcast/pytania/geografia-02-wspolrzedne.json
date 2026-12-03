@@ -1,8 +1,11 @@
 {
   "odcinek": "geografia-02-wspolrzedne",
   "pytania": [
-    {"id": "zapis", "typ": "abcd", "pytanie": "Największa możliwa długość geograficzna wynosi:", "odpowiedzi": ["180°", "90°", "360°", "23°26′"], "poprawna": 0, "wyjasnienie": "Szerokość — maksymalnie 90°."},
-    {"id": "poludnik", "typ": "abcd", "pytanie": "Różnica szerokości punktów 10°N i 20°S wynosi:", "odpowiedzi": ["30°", "10°", "20°", "210°"], "poprawna": 0, "wyjasnienie": "Po dwóch stronach równika — dodajemy."},
-    {"id": "antypody", "typ": "abcd", "pytanie": "Antypody punktu 30°N, 40°E to:", "odpowiedzi": ["30°S, 140°W", "30°S, 40°W", "60°S, 140°W", "30°N, 140°W"], "poprawna": 0, "wyjasnienie": "180° − 40° = 140°, przeciwne półkule."}
+    {"id": "poludniki", "typ": "abcd", "pytanie": "Najdłuższym równoleżnikiem jest:", "odpowiedzi": ["Równik", "Zwrotnik Raka", "Koło podbiegunowe", "Wszystkie są równe"], "poprawna": 0, "wyjasnienie": "Południki mają jednakową długość."},
+    {"id": "szerokosc", "typ": "abcd", "pytanie": "Maksymalna wartość długości geograficznej to:", "odpowiedzi": ["180°", "90°", "360°", "23°26′"], "poprawna": 0, "wyjasnienie": "Szerokość — maksymalnie 90°."},
+    {"id": "kolejnosc", "typ": "abcd", "pytanie": "W zapisie współrzędnych jako pierwszą podaje się:", "odpowiedzi": ["Szerokość geograficzną", "Długość geograficzną", "Wysokość n.p.m.", "Azymut"], "poprawna": 0, "wyjasnienie": "Np. 52°N, 21°E."},
+    {"id": "rozciaglosc", "typ": "abcd", "pytanie": "Punkty na jednym południku: 10°N i 5°S. Różnica szerokości wynosi:", "odpowiedzi": ["15°", "5°", "10°", "50°"], "poprawna": 0, "wyjasnienie": "Różne półkule — dodajemy."},
+    {"id": "harrison", "typ": "abcd", "pytanie": "Różnica czasu słonecznego 3 godziny odpowiada różnicy długości geograficznej:", "odpowiedzi": ["45°", "15°", "30°", "90°"], "poprawna": 0, "wyjasnienie": "3 · 15° = 45°."},
+    {"id": "antypody", "typ": "abcd", "pytanie": "Punkt antypodyczny dla 52°N, 21°E to:", "odpowiedzi": ["52°S, 159°W", "52°S, 21°W", "38°S, 159°W", "52°N, 159°W"], "poprawna": 0, "wyjasnienie": "Szerokość: ta sama wartość, przeciwna półkula. Długość: 180° − 21° = 159°, przeciwna półkula."}
   ]
 }

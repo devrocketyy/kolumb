@@ -1,8 +1,11 @@
 {
   "odcinek": "geografia-01-skala",
   "pytania": [
-    {"id": "mianowana", "typ": "abcd", "pytanie": "Skala 1 : 200 000 to w postaci mianowanej:", "odpowiedzi": ["1 cm – 2 km", "1 cm – 20 km", "1 cm – 200 m", "1 cm – 0,2 km"], "poprawna": 0, "wyjasnienie": "Odcinamy pięć zer — wynik w kilometrach."},
-    {"id": "odleglosc", "typ": "abcd", "pytanie": "Odcinek 6 cm na mapie w skali 1 : 50 000 to w terenie:", "odpowiedzi": ["3 km", "30 km", "300 m", "0,3 km"], "poprawna": 0, "wyjasnienie": "1 cm = 500 m."},
-    {"id": "powierzchnia", "typ": "abcd", "pytanie": "Na mapie 1 : 100 000 powierzchnia 4 cm² to w terenie:", "odpowiedzi": ["4 km²", "40 km²", "0,4 km²", "400 km²"], "poprawna": 0, "wyjasnienie": "Skalę podnosimy do kwadratu: 1 cm² = 1 km²."}
+    {"id": "mianowana", "typ": "abcd", "pytanie": "Skala 1:250 000 zapisana jako mianowana to:", "odpowiedzi": ["1 cm – 2,5 km", "1 cm – 25 km", "1 cm – 250 m", "1 cm – 0,25 km"], "poprawna": 0, "wyjasnienie": "Skreśl pięć zer: 250 000 cm = 2,5 km."},
+    {"id": "liniowa", "typ": "abcd", "pytanie": "Po powiększeniu mapy na ksero poprawna pozostaje skala:", "odpowiedzi": ["Liniowa", "Liczbowa", "Mianowana", "Żadna"], "poprawna": 0, "wyjasnienie": "Linijka zmienia się razem z mapą."},
+    {"id": "duza", "typ": "abcd", "pytanie": "Największą skalę ma mapa:", "odpowiedzi": ["1:10 000", "1:200 000", "1:2 000 000", "1:50 000 000"], "poprawna": 0, "wyjasnienie": "Im mniejszy mianownik, tym większa skala."},
+    {"id": "odleglosc", "typ": "abcd", "pytanie": "Odcinek 7,5 cm na mapie w skali 1:200 000 to w terenie:", "odpowiedzi": ["15 km", "1,5 km", "150 km", "7,5 km"], "poprawna": 0, "wyjasnienie": "7,5 · 2 km = 15 km."},
+    {"id": "powierzchnia", "typ": "abcd", "pytanie": "Na mapie 1:50 000 obszar zajmuje 8 cm². W terenie to:", "odpowiedzi": ["2 km²", "4 km²", "0,5 km²", "40 km²"], "poprawna": 0, "wyjasnienie": "1 cm² = 0,25 km², więc 8 · 0,25 = 2 km²."},
+    {"id": "skala-oblicz", "typ": "abcd", "pytanie": "Odległość 30 km w terenie to na mapie 6 cm. Skala mapy wynosi:", "odpowiedzi": ["1:500 000", "1:50 000", "1:5 000 000", "1:180 000"], "poprawna": 0, "wyjasnienie": "3 000 000 cm : 6 = 500 000."}
   ]
 }

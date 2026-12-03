@@ -1,8 +1,11 @@
 {
   "odcinek": "geografia-03-poziomice",
   "pytania": [
-    {"id": "gestosc", "typ": "abcd", "pytanie": "Gęsto ułożone poziomice oznaczają:", "odpowiedzi": ["Strome zbocze", "Płaską równinę", "Dno doliny", "Jezioro"], "poprawna": 0, "wyjasnienie": "Rzadkie poziomice — teren łagodny."},
-    {"id": "dolina", "typ": "abcd", "pytanie": "Poziomice wygięte w kierunku wyższych wartości wskazują:", "odpowiedzi": ["Dolinę", "Grzbiet", "Szczyt", "Przełęcz"], "poprawna": 0, "wyjasnienie": "W grzbiecie wygięcie jest w stronę niższych wartości."},
-    {"id": "nachylenie", "typ": "abcd", "pytanie": "Różnica wysokości 80 m na odcinku 2 km to nachylenie:", "odpowiedzi": ["4%", "40%", "0,4%", "8%"], "poprawna": 0, "wyjasnienie": "80 / 2000 = 0,04."}
+    {"id": "stromo", "typ": "abcd", "pytanie": "Poziomice położone bardzo blisko siebie oznaczają:", "odpowiedzi": ["Stromy stok", "Płaski teren", "Jezioro", "Dolinę rzeczną"], "poprawna": 0, "wyjasnienie": "Duże zagęszczenie — duże nachylenie."},
+    {"id": "ciecie", "typ": "abcd", "pytanie": "Cięcie poziomicowe to:", "odpowiedzi": ["Różnica wysokości między sąsiednimi poziomicami", "Odległość między poziomicami na mapie", "Najwyższy punkt na mapie", "Długość poziomicy"], "poprawna": 0, "wyjasnienie": "Np. co 10 m."},
+    {"id": "dolina", "typ": "abcd", "pytanie": "Obniżenie między dwoma szczytami, przez które często prowadzi droga, to:", "odpowiedzi": ["Przełęcz", "Grzbiet", "Kotlina", "Stok"], "poprawna": 0, "wyjasnienie": "Wygląda jak siodło."},
+    {"id": "spadek", "typ": "abcd", "pytanie": "Spadek rzeki, która obniża się o 100 m na 50 km, wynosi:", "odpowiedzi": ["2‰", "20‰", "0,2‰", "5‰"], "poprawna": 0, "wyjasnienie": "100 m : 50 000 m = 0,002 = 2‰."},
+    {"id": "splyw", "typ": "abcd", "pytanie": "Woda opadowa spływa po stoku:", "odpowiedzi": ["Prostopadle do poziomic, w stronę niższych wartości", "Wzdłuż poziomic", "Prostopadle do poziomic, w stronę wyższych wartości", "W dowolnym kierunku"], "poprawna": 0, "wyjasnienie": "Najkrótsza droga w dół przecina poziomice pod kątem prostym."},
+    {"id": "wzgledna", "typ": "abcd", "pytanie": "Szczyt ma 1200 m n.p.m., dolina 800 m n.p.m. Wysokość względna szczytu nad doliną to:", "odpowiedzi": ["400 m", "2000 m", "1200 m", "800 m"], "poprawna": 0, "wyjasnienie": "1200 − 800 = 400 m."}
   ]
 }
