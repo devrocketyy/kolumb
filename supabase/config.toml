@@ -1,3 +1,7 @@
 # Webhook Stripe nie wysyła tokenu Supabase — weryfikujemy podpis Stripe w kodzie funkcji.
 [functions.stripe-webhook]
 verify_jwt = false
+
+# Formularz e-booka na indexlab.pl wysyła tylko klucz publiczny — funkcja sama sprawdza źródło, limity i ukryte pole.
+[functions.ebook]
+verify_jwt = false

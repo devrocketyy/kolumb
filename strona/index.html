@@ -200,7 +200,14 @@ crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)).then(b=>{const h=[..
       <div class="etabs" role="tablist" id="etabs"></div>
       <ul class="elist" id="elist"></ul>
     </div>
-    <div class="ectas"><a class="btn pri" href="ebook/Najlepsze_Olimpiady_2026-2027_IndexLab.pdf" download>Pobierz e-book za darmo <span class="str">↓</span></a><small>PDF, 167 stron · bez rejestracji · stan danych: 15 października 2026</small></div>
+    <form class="eform" id="eform" novalidate>
+      <label class="sr" for="e-mail">Twój adres e-mail</label>
+      <div class="erow"><input id="e-mail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Twój adres e-mail" required><button class="btn pri" type="submit" id="e-wyslij">Wyślij mi e-book <span class="str">→</span></button></div>
+      <input class="sr" type="text" name="www" id="e-www" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="ezgoda"><input type="checkbox" id="e-zgoda"><span>Chcę dostawać od IndexLab informacje o nowych kursach i materiałach. Mogę zrezygnować w każdej chwili.</span></label>
+      <p class="einfo" id="e-info" role="status" aria-live="polite"></p>
+      <small class="enota">PDF, 169 stron · wyślemy link do pobrania na podany adres · stan danych: grudzień 2026 · <a href="https://app.indexlab.pl/prawne/prywatnosc.html">polityka prywatności</a></small>
+    </form>
   </div>
 </div></section>
 
@@ -213,7 +220,7 @@ crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)).then(b=>{const h=[..
     <details><summary>Czym różni się darmowe konto od płatnego?</summary><p>Darmowe konto daje codzienną porcję fiszek i pytań, odcinek podcastu i 3 oceny AI. Płatny plan odblokowuje cały materiał wybranych przedmiotów, arkusze z omówieniem, próbne matury i wyższy limit ocen AI.</p></details>
     <details><summary>Czy działa na telefonie bez internetu?</summary><p>Aplikację instalujesz na ekranie głównym telefonu. Fiszki i zadania z pobranych działów działają offline, a postępy zapisują się po połączeniu.</p></details>
     <details><summary>Skąd są zadania?</summary><p>Zadania autorskie piszemy sami i przeliczamy ręcznie. Do arkuszy CKE dajemy link do źródła i własne omówienie. IndexLab nie jest związany z Centralną Komisją Egzaminacyjną.</p></details>
-    <details><summary>Czy e-book naprawdę jest za darmo?</summary><p>Tak. Pobierasz PDF bez zakładania konta i bez podawania danych.</p></details>
+    <details><summary>Czy e-book naprawdę jest za darmo?</summary><p>Tak. Podajesz tylko adres e-mail, na który wyślemy link do pobrania. Wiadomości o nowych kursach dostaniesz tylko, jeśli zaznaczysz na to zgodę.</p></details>
   </div>
 </div></section>
 

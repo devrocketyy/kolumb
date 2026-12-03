@@ -256,6 +256,32 @@ const ebook = () => {
 $('#etabs').onclick = (e) => { const b = e.target.closest('[data-g]'); if (b) { eg = +b.dataset.g; ebook(); } };
 $('#etabs').onkeydown = (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { eg = (eg + (e.key === 'ArrowRight' ? 1 : 3)) % 4; ebook(); $('#etabs').children[eg].focus(); } };
 
+// ---------- e-book na maila (funkcja Supabase „ebook”) ----------
+const SUPABASE = 'https://fepprnkhuotbeyuqpqid.supabase.co';
+const KLUCZ_PUBLICZNY = 'sb_publishable_zX2SXqBqfBmfkFMVOlrm_A_YTUTm-t-'; // publiczny z założenia (jak w js/config.js aplikacji)
+const ef = $('#eform');
+if (ef) ef.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const info = $('#e-info'), btn = $('#e-wyslij'), email = $('#e-mail').value.trim();
+  info.className = 'einfo';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { info.textContent = 'Wpisz poprawny adres e-mail.'; info.classList.add('zle'); $('#e-mail').focus(); return; }
+  btn.disabled = true; info.textContent = 'Wysyłamy…';
+  try {
+    const r = await fetch(`${SUPABASE}/functions/v1/ebook`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', apikey: KLUCZ_PUBLICZNY },
+      body: JSON.stringify({ email, zgoda: $('#e-zgoda').checked, www: $('#e-www').value }),
+    });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || !d.ok) throw new Error(d.error || 'Nie udało się wysłać e-booka. Spróbuj za chwilę.');
+    info.innerHTML = `Gotowe! Wysłaliśmy link do pobrania na <b>${esc(email)}</b>. Sprawdź skrzynkę, a jeśli nie widzisz maila w ciągu kilku minut, zajrzyj do spamu lub zakładki „Oferty”.`;
+    info.classList.add('ok'); ef.querySelector('.erow').hidden = true;
+  } catch (err) {
+    info.textContent = err.message && !/fetch/i.test(err.message) ? err.message : 'Nie udało się połączyć. Sprawdź internet i spróbuj ponownie.';
+    info.classList.add('zle');
+  } finally { btn.disabled = false; }
+});
+
 // ---------- start ----------
 setAcc(cur); rysujWybor(); karta(); pokazPrzedmiot('bio'); cennik(); ebook();
 }
