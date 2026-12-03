@@ -285,6 +285,21 @@ textarea{width:100%;min-height:120px;resize:vertical;border-radius:18px;border:1
 .elist li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 18px;font-size:15px}
 .elist em{font:600 13px Inter,sans-serif;font-style:normal;color:#6f716d;font-variant-numeric:tabular-nums}
 .elist .my{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:#f2f2f1;color:#0c0c0c;white-space:nowrap}
+.eform{margin-top:28px;display:grid;gap:14px}
+.erow{display:flex;gap:10px;flex-wrap:wrap}
+.erow input{flex:1 1 240px;min-height:54px;border-radius:999px;border:1.5px solid #3a3a3d;background:#1a1a1c;color:#f2f2f1;padding:0 22px;font:16px Inter,sans-serif}
+.erow input::placeholder{color:#8a8c88}
+.erow input:focus{outline:none;border-color:#f2f2f1}
+.erow .btn.pri{background:#f2f2f1;color:#0c0c0c;border-color:#f2f2f1;min-height:54px}
+.erow .btn[disabled]{opacity:.6;cursor:wait}
+.ezgoda{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#a3a5a1;cursor:pointer}
+.ezgoda input{width:20px;height:20px;margin:1px 0 0;accent-color:#f2f2f1;flex:none}
+.einfo{font-size:15px;min-height:0}
+.einfo:empty{display:none}
+.einfo.ok{padding:14px 18px;border-radius:16px;background:color-mix(in srgb,#4fc47f 16%,#1a1a1c);color:#f2f2f1}
+.einfo.zle{color:#ff8b7e}
+.enota{color:#a3a5a1;font-size:13px}
+.enota a{color:#c9cbc7}
 .ectas{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px}
 .ectas .btn.pri{background:#f2f2f1;color:#0c0c0c;border-color:#f2f2f1}
 .ectas small{color:#a3a5a1;font-size:13px}
