@@ -19,7 +19,7 @@ Dzień dobry, tu IndexLab. Dziś powtórka działu hydrosfera. Sześć tematów,
 
 ## Ocean i zasolenie
 
-Woda pokrywa siedemdziesiąt jeden procent Ziemi. Średnie zasolenie oceanu to trzydzieści pięć promili. Zasolenie rośnie przy silnym parowaniu, maleje przy dużych opadach, dopływie rzek i topnieniu lodu. Bałtyk ma około siedmiu promili, Morze Czerwone ponad czterdzieści.
+Woda pokrywa siedemdziesiąt jeden procent Ziemi. Średnie zasolenie oceanu to trzydzieści pięć promili. Zasolenie rośnie przy silnym parowaniu, maleje przy dużych opadach, dopływie rzek i topnieniu lodu. Bałtyk ma około siedmiu promili, Morze Czerwone ponad czterdzieści. Najgłębszy jest Rów Mariański, prawie jedenaście kilometrów, a największy Ocean Spokojny, większy niż wszystkie lądy razem.
 
 [pytanie: p-zasolenie]
 
@@ -35,7 +35,7 @@ Duży dopływ wód rzecznych i małe parowanie, a także ograniczona wymiana wó
 
 ## Prądy morskie
 
-Prądy napędzają stałe wiatry. Ciepłe płyną od równika i ocieplają oraz nawilżają klimat wybrzeży. Zimne płyną od biegunów, ochładzają i osuszają, sprzyjając pustyniom nadbrzeżnym, jak Atakama i Namib. Golfsztrom ogrzewa Europę.
+Prądy napędzają stałe wiatry. Ciepłe płyną od równika i ocieplają oraz nawilżają klimat wybrzeży. Zimne płyną od biegunów, ochładzają i osuszają, sprzyjając pustyniom nadbrzeżnym, jak Atakama i Namib. Golfsztrom i Prąd Północnoatlantycki ogrzewają Europę, dlatego port w Murmańsku nie zamarza. Zimny Prąd Peruwiański osusza wybrzeże Chile, ale przynosi bogate łowiska.
 
 [pytanie: p-prad]
 
@@ -51,7 +51,7 @@ Obniża temperaturę i ogranicza opady, sprzyja powstawaniu pustyń nadbrzeżnyc
 
 ## Fale i tsunami
 
-Fale wiatrowe niszczą wybrzeża i tworzą klify, to abrazja. Tsunami wywołuje podmorskie trzęsienie ziemi, na otwartym oceanie fala jest niska i bardzo szybka, a przy brzegu spiętrza się do kilkunastu metrów.
+Fale wiatrowe niszczą wybrzeża i tworzą klify, to abrazja. Tsunami wywołuje podmorskie trzęsienie ziemi, na otwartym oceanie fala jest niska i bardzo szybka, a przy brzegu spiętrza się do kilkunastu metrów. Pływy wywołuje Księżyc, najwyższe są przy nowiu i pełni. W Polsce klify zobaczysz w Jastrzębiej Górze i na Wolinie.
 
 [pytanie: p-klif]
 
@@ -67,7 +67,7 @@ Fale morskie podcinają brzeg u podstawy, a nadwieszona część się obrywa. To
 
 ## Rzeki
 
-Dorzecze to obszar jednej rzeki, zlewisko jednego morza, a dział wodny je rozdziela. Polskie rzeki nizinne mają ustrój śnieżno-deszczowy, z najwyższymi stanami wiosną. Powodzie łagodzą zbiorniki retencyjne, poldery i rozsądne planowanie zabudowy.
+Dorzecze to obszar jednej rzeki, zlewisko jednego morza, a dział wodny je rozdziela. Polskie rzeki nizinne mają ustrój śnieżno-deszczowy, z najwyższymi stanami wiosną. Powodzie łagodzą zbiorniki retencyjne, poldery i rozsądne planowanie zabudowy. Pamiętaj o powodzi tysiąclecia z tysiąc dziewięćset dziewięćdziesiątego siódmego roku na Odrze. Rzeki allochtoniczne, jak Nil, płyną przez pustynię dzięki wodzie z odległych, wilgotnych obszarów.
 
 [pytanie: p-ustroj]
 
