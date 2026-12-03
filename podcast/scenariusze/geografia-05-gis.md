@@ -111,6 +111,20 @@ Typowe polecenia: nazwij metodę przedstawienia danych na mapie, oceń, czy meto
 
 W odpowiedzi używaj słów klucz: wartości względne, wartości bezwzględne, warstwy, dane przestrzenne, zdalne pozyskiwanie informacji. Egzaminatorzy szukają właśnie takich sformułowań.
 
+Pamiętaj też o metodzie zasięgów, czyli linii albo zakreskowanego obszaru, który pokazuje, gdzie dane zjawisko występuje, na przykład zasięg lądolodu albo upraw winorośli. I o metodzie kartodiagramu strukturalnego, gdzie koło jest podzielone na wycinki, jak tort, i pokazuje strukturę, na przykład udział sektorów gospodarki w regionach.
+
+[pytanie: zasieg]
+
+Sprawdź się. Którą metodą przedstawisz na mapie maksymalny zasięg lądolodu skandynawskiego w Polsce?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Metodą zasięgów, czyli linią lub zakreskowanym obszarem pokazującym, dokąd sięgało zjawisko.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
 Podsumujmy. GIS to dane przestrzenne w warstwach, które można nakładać i analizować. Teledetekcja to zdalne badanie Ziemi, a podczerwień pokazuje stan roślinności. Kartogram dla wartości względnych, kartodiagram dla bezwzględnych, izolinie dla zjawisk ciągłych. A pompa na Broad Street przypomina, że dobra mapa potrafi ratować życie.

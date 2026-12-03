@@ -107,6 +107,22 @@ Typowe zadania: oblicz wysokość Słońca w południe w danym dniu, wskaż, gdz
 
 Pułapka: półkula południowa. Tam w czerwcu jest zima. Dwudziestego drugiego czerwca w Sydney Słońce stoi nisko, dzień jest krótki, a święta Bożego Narodzenia Australijczycy spędzają na plaży.
 
+Druga pułapka: długość dnia. Im dalej od równika, tym większe różnice między latem a zimą. Na równiku dzień przez cały rok trwa około dwunastu godzin. W Polsce latem ponad szesnaście, zimą niecałe osiem. W Gdańsku latem dzień jest dłuższy niż w Zakopanem, a zimą krótszy, bo Gdańsk leży dalej na północ.
+
+I trzecia: miejsce wschodu Słońca. Tylko w dni równonocy Słońce wschodzi dokładnie na wschodzie. Latem wschodzi na północnym wschodzie i zachodzi na północnym zachodzie, zimą na południowym wschodzie i południowym zachodzie. Na maturze bywa rysunek drogi Słońca po niebie i trzeba dopasować do niego datę.
+
+[pytanie: wschod]
+
+Sprawdź się. Gdzie w Polsce wschodzi Słońce dwudziestego drugiego czerwca?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na północnym wschodzie, a zachodzi na północnym zachodzie. Dlatego dzień jest wtedy najdłuższy.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
 Podsumujmy. Rok trwa trzysta sześćdziesiąt pięć i ćwierć doby. Pory roku tworzy nachylenie osi, nie odległość. Równonoce: zenit nad równikiem. Przesilenia: zenit nad zwrotnikami. Wysokość Słońca w równonoc to dziewięćdziesiąt minus szerokość, w przesilenia plus albo minus dwadzieścia trzy i pół.

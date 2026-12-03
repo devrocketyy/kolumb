@@ -105,6 +105,22 @@ Tylko w czasie nowiu, gdy Księżyc znajduje się między Słońcem a Ziemią.
 
 Na maturze ten temat pojawia się rzadziej niż obliczenia czasu i wysokości Słońca, ale warto znać przyczyny pływów, zaćmień, zórz polarnych i cechy, które czynią Ziemię wyjątkową. Typowe polecenie brzmi: wyjaśnij przyczynę zjawiska. Odpowiedź musi mieć związek przyczynowo skutkowy, na przykład: Księżyc znajduje się między Słońcem a Ziemią, dlatego jego cień pada na Ziemię.
 
+Warto też znać ciekawostkę, o którą lubią pytać w zadaniach z tekstem źródłowym: Księżyc oddala się od Ziemi o mniej więcej cztery centymetry rocznie, a pływy powoli wydłużają dobę. Setki milionów lat temu doba trwała około dwudziestu dwóch godzin. To znaczy, że ruchy Ziemi wcale nie są stałe, tylko zmieniają się w skali geologicznej.
+
+I jeszcze rozróżnienie, które myli wielu uczniów. Meteoroid to okruch skalny w przestrzeni. Meteor to świecący ślad, gdy spala się w atmosferze, czyli spadająca gwiazda. Meteoryt to kawałek, który doleciał do powierzchni. Najsłynniejszy polski to meteoryt Morasko pod Poznaniem, po którym zostały kratery.
+
+[pytanie: meteoryt]
+
+Sprawdź się. Czym różni się meteor od meteorytu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Meteor to świecący ślad spalającego się w atmosferze okruchu, a meteoryt to fragment, który dotarł do powierzchni Ziemi.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
 Podsumujmy. Słońce świeci dzięki syntezie wodoru w hel, a jego burze potrafią wyłączyć prąd na Ziemi. Osiem planet: cztery skaliste i cztery olbrzymy. Pływy tworzy głównie Księżyc, najwyższe są przy nowiu i pełni. Zaćmienie Słońca tylko w nowiu, zaćmienie Księżyca tylko w pełni.

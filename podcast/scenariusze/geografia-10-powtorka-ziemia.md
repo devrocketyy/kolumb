@@ -19,7 +19,7 @@ Dzień dobry, tu IndexLab. Dziś powtórka działu Ziemia we Wszechświecie. Sze
 
 ## Ruch obrotowy
 
-Ziemia obraca się z zachodu na wschód, piętnaście stopni na godzinę, jeden stopień na cztery minuty. Skutki: dzień i noc, spłaszczenie Ziemi, siła Coriolisa, różnice czasu.
+Ziemia obraca się z zachodu na wschód, piętnaście stopni na godzinę, jeden stopień na cztery minuty. Pełny obrót względem Słońca to doba. Pamiętaj, że Słońce pozornie wędruje ze wschodu na zachód właśnie dlatego, że to my kręcimy się na wschód. Skutki: dzień i noc, spłaszczenie Ziemi, siła Coriolisa, różnice czasu.
 
 [pytanie: p-skutek]
 
@@ -35,7 +35,7 @@ Na przykład następstwo dnia i nocy oraz odchylanie ciał przez siłę Coriolis
 
 ## Czas
 
-Na wschód dodajesz czas, na zachód odejmujesz. Polska ma czas piętnastego południka wschodniego, zimą UTC plus jeden.
+Czas słoneczny zależy od południka: miejsca na tym samym południku mają tę samą godzinę słoneczną. Na wschód dodajesz czas, na zachód odejmujesz, cztery minuty na każdy stopień. Czas strefowy jest wspólny dla całej strefy, a linia zmiany daty biegnie przez Pacyfik. Polska ma czas piętnastego południka wschodniego, zimą UTC plus jeden.
 
 [pytanie: p-czas]
 
@@ -51,7 +51,7 @@ Dwunasta szesnaście. Cztery stopnie na wschód to szesnaście minut później.
 
 ## Ruch obiegowy
 
-Rok trwa trzysta sześćdziesiąt pięć i ćwierć doby. Oś nachylona pod kątem sześćdziesięciu sześciu i pół stopnia do orbity. Pory roku wynikają z nachylenia osi, nie z odległości od Słońca.
+Rok trwa trzysta sześćdziesiąt pięć i ćwierć doby. Oś nachylona pod kątem sześćdziesięciu sześciu i pół stopnia do orbity. Pory roku wynikają z nachylenia osi, nie z odległości od Słońca. Oś przez cały rok wskazuje Gwiazdę Polarną, więc raz bardziej ku Słońcu jest nachylona półkula północna, a raz południowa. Dlatego w Australii Boże Narodzenie wypada latem.
 
 [pytanie: p-peryhelium]
 
@@ -67,7 +67,7 @@ W styczniu, w peryhelium. Mimo to na półkuli północnej jest wtedy zima.
 
 ## Zenit i wysokość Słońca
 
-Równonoce: zenit nad równikiem. Przesilenie letnie: nad zwrotnikiem Raka. Przesilenie zimowe: nad zwrotnikiem Koziorożca. Wysokość Słońca w równonoc to dziewięćdziesiąt minus szerokość, w przesilenia plus albo minus dwadzieścia trzy i pół.
+Równonoce: zenit nad równikiem. Przesilenie letnie: nad zwrotnikiem Raka. Przesilenie zimowe: nad zwrotnikiem Koziorożca. Wysokość Słońca w równonoc to dziewięćdziesiąt minus szerokość, w przesilenia plus albo minus dwadzieścia trzy i pół. Uwaga na znak: dla półkuli północnej w czerwcu dodajesz, w grudniu odejmujesz, a dla półkuli południowej odwrotnie.
 
 [pytanie: p-wysokosc]
 
@@ -99,7 +99,7 @@ Trwa dzień polarny, bo na półkuli południowej jest wtedy lato.
 
 ## Słońce i Księżyc
 
-Słońce świeci dzięki syntezie termojądrowej. Pływy wywołuje głównie Księżyc, najwyższe przy nowiu i pełni. Zaćmienie Słońca tylko w nowiu, Księżyca tylko w pełni.
+Słońce świeci dzięki syntezie termojądrowej. Pływy wywołuje głównie Księżyc, najwyższe przy nowiu i pełni. Zaćmienie Słońca tylko w nowiu, Księżyca tylko w pełni. Ziemię wyróżnia ciekła woda, atmosfera z tlenem i pole magnetyczne, które odchyla wiatr słoneczny, a przy okazji daje nam zorze polarne.
 
 [pytanie: p-plywy]
 
