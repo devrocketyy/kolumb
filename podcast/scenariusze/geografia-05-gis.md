@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 5 · „Mapa w kolorach i kółkach”
-Temat: Metody prezentacji, GIS i teledetekcja
+# IndexLab · Geografia · Odcinek 5 · „Mapy, które myślą”
+Temat: GIS, teledetekcja i metody kartograficzne
 Dział: Mapa i metody badań
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-05-gis.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,74 +9,112 @@ Pytania: podcast/pytania/geografia-05-gis.json. [pytanie: id] to miejsce zatrzym
 
 [muzyka, cicho, kilka sekund]
 
-Na mapie Polski województwa mają różne odcienie zieleni: im ciemniej, tym więcej lasów. Na innej mapie w każdym województwie stoi kółko, większe tam, gdzie mieszka więcej ludzi. Na trzeciej kolorowe linie łączą miejsca o tej samej temperaturze.
+Londyn, tysiąc osiemset pięćdziesiąt cztery. W dzielnicy Soho ludzie umierają na cholerę. Lekarze uważają, że winne jest złe powietrze. Doktor John Snow robi coś innego: zaznacza na mapie każdy zgon kropką.
 
 [pauza]
 
-Trzy mapy, trzy metody prezentacji. Na maturze jedno z najczęstszych pytań brzmi: jaką metodą przedstawiono dane? I czy dobrze dobrano metodę?
+Kropki skupiają się wokół jednej ulicznej pompy wody na Broad Street. Snow każe zdjąć z niej rączkę i epidemia wygasa. To była jedna z pierwszych analiz przestrzennych w historii. Dziś robi się to samo, tylko komputerem i na milionach danych, a nazywa się to GIS.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś metody prezentacji kartograficznej, GIS i teledetekcja.
+Dzień dobry, tu IndexLab. Dziś GIS, zdjęcia satelitarne i metody przedstawiania danych na mapach.
 
-## Kartogram i kartodiagram
+## Czym jest GIS
 
-Kartogram to mapa, na której jednostki terytorialne zabarwiono w zależności od wartości zjawiska. Stosuje się go do danych względnych, czyli przeliczonych na jednostkę, na przykład gęstość zaludnienia, odsetek lesistości, przyrost naturalny w promilach.
+GIS, czyli system informacji geograficznej, to narzędzie do zbierania, przechowywania, analizowania i pokazywania danych przestrzennych, czyli takich, które mają swoje położenie.
 
-Kartodiagram to mapa z diagramami, na przykład kółkami lub słupkami, umieszczonymi w jednostkach terytorialnych. Stosuje się go do danych bezwzględnych, na przykład liczby ludności czy wielkości produkcji.
+Działa na warstwach. Wyobraź sobie przezroczyste folie nałożone na siebie: jedna z drogami, druga z rzekami, trzecia z budynkami, czwarta z gęstością zaludnienia. Nakładając je, możesz zapytać: gdzie są szkoły dalej niż kilometr od przystanku? Albo: które domy leżą w zasięgu powodzi stuletniej?
 
-Typowy błąd: przedstawianie liczby ludności kartogramem. To źle, bo duże województwo wydaje się ważniejsze tylko dlatego, że jest duże.
+Z GIS korzystasz codziennie, nawet o tym nie wiedząc. Nawigacja w telefonie, aplikacja z jakością powietrza, mapa zasięgu operatora to wszystko są systemy informacji geograficznej.
 
-[pytanie: kartogram]
+[pytanie: gis]
 
-Sprawdź się. Do jakich danych stosuje się kartogram, a do jakich kartodiagram?
-
-[pauza, dłuższa]
-
-[odpowiedź]
-
-Kartogram do danych względnych, na przykład gęstości zaludnienia. Kartodiagram do danych bezwzględnych, na przykład liczby ludności.
-
-[koniec odpowiedzi]
-
-## Inne metody
-
-Metoda izarytm, czyli izolinii, łączy punkty o tej samej wartości: izotermy temperatury, izobary ciśnienia, izohiety opadów, poziomice. Metoda sygnaturowa używa znaków, na przykład symboli kopalń czy elektrowni. Metoda kropkowa przedstawia rozmieszczenie zjawiska kropkami o stałej wartości. Metoda zasięgów pokazuje obszar występowania zjawiska. Metoda chorochromatyczna barwami odróżnia obszary jakościowo, na przykład typy gleb.
-
-[pytanie: izarytmy]
-
-Sprawdź się. Jak nazywają się izolinie łączące punkty o jednakowym ciśnieniu atmosferycznym?
+Sprawdź się. Na czym polega praca z warstwami w GIS?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Izobary.
+Dane o różnych zjawiskach są zapisane na osobnych warstwach, które można nakładać i analizować razem, na przykład drogi, rzeki i budynki.
 
 [koniec odpowiedzi]
 
-## GIS i teledetekcja
+[pytanie: gis-przyklad]
 
-GIS, czyli systemy informacji geograficznej, to programy łączące mapy z bazami danych. Pozwalają nakładać warstwy, na przykład drogi, rzeki i budynki, oraz analizować dane przestrzenne. Przykłady zastosowań: planowanie przestrzenne, zarządzanie kryzysowe, nawigacja.
+Sprawdź się. Podaj przykład analizy, którą można wykonać w GIS.
 
-Teledetekcja to pozyskiwanie informacji o Ziemi na odległość: zdjęcia satelitarne i lotnicze, skanowanie laserowe. Zdjęcia w podczerwieni pomagają ocenić stan roślinności. System nawigacji satelitarnej GPS pozwala ustalić położenie.
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład wyznaczenie budynków w zasięgu zalewu powodziowego albo wybór miejsca na nowy sklep z dala od konkurencji, a blisko osiedli.
+
+[koniec odpowiedzi]
+
+## Teledetekcja, czyli oko z kosmosu
+
+Teledetekcja to badanie powierzchni Ziemi z odległości, bez dotykania jej. Satelity, samoloty i drony rejestrują promieniowanie odbite albo wysyłane przez obiekty.
+
+Zdjęcia w podczerwieni pokazują rzeczy niewidoczne gołym okiem. Zdrowa roślinność silnie odbija bliską podczerwień, więc na zdjęciach w barwach umownych świeci na czerwono. Dzięki temu widać suszę na polach, pożary lasów, wycinkę Amazonii czy rozlewisko po powodzi, zanim ktokolwiek tam dotrze.
+
+Europejskie satelity programu Copernicus robią zdjęcia każdego miejsca w Polsce co kilka dni i są dostępne za darmo.
 
 [pytanie: teledetekcja]
 
-Sprawdź się. Co to jest teledetekcja?
+Sprawdź się. Czym jest teledetekcja?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Pozyskiwanie informacji o powierzchni Ziemi na odległość, na przykład ze zdjęć satelitarnych i lotniczych.
+To zdalne badanie powierzchni Ziemi, na przykład z satelitów, samolotów albo dronów, bez bezpośredniego kontaktu z badanym obiektem.
 
 [koniec odpowiedzi]
 
+## Jak pokazać dane na mapie
+
+Na maturze trzeba rozpoznawać metody kartograficzne. Kartogram to obszary pokolorowane w zależności od wartości względnej, na przykład gęstości zaludnienia na kilometr kwadratowy. Im ciemniej, tym więcej.
+
+Kartodiagram to diagramy, na przykład koła albo słupki, umieszczone na obszarach. Pokazuje wartości bezwzględne, na przykład liczbę ludności w tysiącach.
+
+Metoda izarytmiczna to izolinie, linie łączące punkty o tej samej wartości. Izotermy dla temperatury, izobary dla ciśnienia, izohiety dla opadów. Metoda kropkowa, jak u doktora Snowa, gdzie jedna kropka to określona liczba obiektów. I metoda sygnaturowa, czyli znaczki, na przykład symbol kopalni albo zamku.
+
+Najważniejsza zasada: kartogram nadaje się do wartości względnych, a nie bezwzględnych. Gdybyś pokolorował województwa według liczby ludności, duże województwo wyglądałoby na zatłoczone tylko dlatego, że jest duże.
+
+[pytanie: kartogram]
+
+Sprawdź się. Jakie dane przedstawia się metodą kartogramu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wartości względne, odniesione do powierzchni albo liczby ludności, na przykład gęstość zaludnienia.
+
+[koniec odpowiedzi]
+
+[pytanie: izolinie]
+
+Sprawdź się. Jak nazywają się izolinie łączące punkty o tej samej sumie opadów?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Izohiety.
+
+[koniec odpowiedzi]
+
+## Co z tego będzie na maturze
+
+Typowe polecenia: nazwij metodę przedstawienia danych na mapie, oceń, czy metoda jest poprawnie dobrana, podaj przykład zastosowania GIS albo zdjęć satelitarnych. Często dostaniesz mapę i pytanie, dlaczego autor wybrał kartodiagram, a nie kartogram.
+
+W odpowiedzi używaj słów klucz: wartości względne, wartości bezwzględne, warstwy, dane przestrzenne, zdalne pozyskiwanie informacji. Egzaminatorzy szukają właśnie takich sformułowań.
+
 ## Na koniec
 
-Kartogram dla danych względnych, kartodiagram dla bezwzględnych. Izarytmy: izotermy, izobary, izohiety. Metoda sygnaturowa, kropkowa, zasięgów, chorochromatyczna. GIS i warstwy danych. Teledetekcja i GPS.
+Podsumujmy. GIS to dane przestrzenne w warstwach, które można nakładać i analizować. Teledetekcja to zdalne badanie Ziemi, a podczerwień pokazuje stan roślinności. Kartogram dla wartości względnych, kartodiagram dla bezwzględnych, izolinie dla zjawisk ciągłych. A pompa na Broad Street przypomina, że dobra mapa potrafi ratować życie.
 
-W następnym odcinku powtórka działu o mapie.
+W następnym odcinku powtórka całego działu o mapie.
 
 [muzyka, cicho]

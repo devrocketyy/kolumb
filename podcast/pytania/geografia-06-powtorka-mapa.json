@@ -1,10 +1,11 @@
 {
   "odcinek": "geografia-06-powtorka-mapa",
   "pytania": [
-    {"id": "skala", "typ": "abcd", "pytanie": "Odcinek 9 cm w skali 1 : 50 000 to:", "odpowiedzi": ["4,5 km", "45 km", "0,45 km", "9 km"], "poprawna": 0, "wyjasnienie": "1 cm = 500 m."},
-    {"id": "nachylenie", "typ": "abcd", "pytanie": "Różnica wysokości 400 m na 2 km to nachylenie:", "odpowiedzi": ["20%", "2%", "40%", "0,2%"], "poprawna": 0, "wyjasnienie": "400 / 2000."},
-    {"id": "azymut", "typ": "abcd", "pytanie": "Azymut kierunku południowo-wschodniego wynosi:", "odpowiedzi": ["135°", "45°", "225°", "315°"], "poprawna": 0, "wyjasnienie": "Między wschodem (90°) a południem (180°)."},
-    {"id": "wspolrzedne", "typ": "abcd", "pytanie": "Jeden stopień południka ma około:", "odpowiedzi": ["111 km", "55 km", "1 km", "360 km"], "poprawna": 0, "wyjasnienie": "Stopień równoleżnika maleje ku biegunom."},
-    {"id": "metoda", "typ": "abcd", "pytanie": "Liczbę turystów (dane bezwzględne) najlepiej pokazać:", "odpowiedzi": ["Kartodiagramem", "Kartogramem", "Izarytmami", "Metodą zasięgów"], "poprawna": 0, "wyjasnienie": "Kartogram — dla danych względnych."}
+    {"id": "p-skala", "typ": "abcd", "pytanie": "Na mapie 1:100 000 obszar 3 cm² to w terenie:", "odpowiedzi": ["3 km²", "30 km²", "0,3 km²", "9 km²"], "poprawna": 0, "wyjasnienie": "1 cm² = 1 km²."},
+    {"id": "p-wsp", "typ": "abcd", "pytanie": "Punkty 20°N i 10°S na tym samym południku dzieli około:", "odpowiedzi": ["3330 km", "1110 km", "2220 km", "1665 km"], "poprawna": 0, "wyjasnienie": "30° · 111 km."},
+    {"id": "p-poziom", "typ": "abcd", "pytanie": "Spadek rzeki 60 m na 20 km wynosi:", "odpowiedzi": ["3‰", "30‰", "0,3‰", "12‰"], "poprawna": 0, "wyjasnienie": "60 : 20 000 = 0,003."},
+    {"id": "p-azymut", "typ": "abcd", "pytanie": "Azymut powrotny dla 300° to:", "odpowiedzi": ["120°", "480°", "60°", "210°"], "poprawna": 0, "wyjasnienie": "300° − 180°."},
+    {"id": "p-odwz", "typ": "abcd", "pytanie": "Odwzorowanie Merkatora wiernie oddaje:", "odpowiedzi": ["Kąty", "Powierzchnie", "Wszystkie odległości", "Kształt całej Ziemi"], "poprawna": 0, "wyjasnienie": "To odwzorowanie wiernokątne."},
+    {"id": "p-metoda", "typ": "abcd", "pytanie": "Liczbę ludności miast najlepiej przedstawić:", "odpowiedzi": ["Kartodiagramem", "Kartogramem", "Izoliniami", "Metodą zasięgów"], "poprawna": 0, "wyjasnienie": "Wartości bezwzględne — kartodiagram."}
   ]
 }

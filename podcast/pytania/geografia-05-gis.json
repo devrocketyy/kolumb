@@ -1,8 +1,10 @@
 {
   "odcinek": "geografia-05-gis",
   "pytania": [
-    {"id": "kartogram", "typ": "abcd", "pytanie": "Gęstość zaludnienia w województwach najlepiej przedstawić metodą:", "odpowiedzi": ["Kartogramu", "Kartodiagramu", "Sygnaturową", "Kropkową"], "poprawna": 0, "wyjasnienie": "Dane względne — kartogram."},
-    {"id": "izarytmy", "typ": "abcd", "pytanie": "Izolinie łączące punkty o tej samej temperaturze to:", "odpowiedzi": ["Izotermy", "Izobary", "Izohiety", "Izobaty"], "poprawna": 0, "wyjasnienie": "Izobary — ciśnienie, izohiety — opady."},
-    {"id": "teledetekcja", "typ": "abcd", "pytanie": "Zdjęcia satelitarne to przykład:", "odpowiedzi": ["Teledetekcji", "Metody kropkowej", "Kartodiagramu", "Niwelacji"], "poprawna": 0, "wyjasnienie": "Pozyskiwanie danych na odległość."}
+    {"id": "gis", "typ": "abcd", "pytanie": "Podstawową cechą GIS jest:", "odpowiedzi": ["Analiza nakładających się warstw danych przestrzennych", "Brak odniesienia do położenia", "Wyłącznie druk map papierowych", "Zastąpienie map zdjęciami"], "poprawna": 0, "wyjasnienie": "Dane mają współrzędne i są zorganizowane w warstwy."},
+    {"id": "gis-przyklad", "typ": "abcd", "pytanie": "Przykładem zastosowania GIS jest:", "odpowiedzi": ["Wyznaczanie terenów zagrożonych powodzią", "Pomiar temperatury termometrem", "Liczenie ludności w spisie papierowym", "Rysowanie mapy odręcznie"], "poprawna": 0, "wyjasnienie": "GIS łączy dane i ich położenie."},
+    {"id": "teledetekcja", "typ": "abcd", "pytanie": "Teledetekcja to:", "odpowiedzi": ["Zdalne pozyskiwanie informacji o powierzchni Ziemi", "Pomiar w terenie taśmą mierniczą", "Wywiad z mieszkańcami", "Analiza próbek gleby w laboratorium"], "poprawna": 0, "wyjasnienie": "Np. zdjęcia satelitarne."},
+    {"id": "kartogram", "typ": "abcd", "pytanie": "Metodą kartogramu najlepiej przedstawić:", "odpowiedzi": ["Gęstość zaludnienia w województwach", "Liczbę ludności miast", "Położenie zamków", "Rozkład temperatury w izotermach"], "poprawna": 0, "wyjasnienie": "Kartogram — wartości względne."},
+    {"id": "izolinie", "typ": "abcd", "pytanie": "Izolinie łączące punkty o jednakowym ciśnieniu to:", "odpowiedzi": ["Izobary", "Izotermy", "Izohiety", "Izohipsy"], "poprawna": 0, "wyjasnienie": "Izotermy — temperatura, izohiety — opady."}
   ]
 }

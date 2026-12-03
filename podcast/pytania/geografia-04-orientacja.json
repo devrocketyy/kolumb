@@ -1,8 +1,11 @@
 {
   "odcinek": "geografia-04-orientacja",
   "pytania": [
-    {"id": "azymut", "typ": "abcd", "pytanie": "Turysta idzie na azymut 60°. Azymut drogi powrotnej to:", "odpowiedzi": ["240°", "300°", "120°", "60°"], "poprawna": 0, "wyjasnienie": "Azymut powrotny = azymut ± 180°."},
-    {"id": "deklinacja", "typ": "abcd", "pytanie": "Kąt między północą geograficzną a magnetyczną to:", "odpowiedzi": ["Deklinacja magnetyczna", "Azymut", "Inklinacja orbity", "Szerokość geograficzna"], "poprawna": 0, "wyjasnienie": "Kompas wskazuje biegun magnetyczny."},
-    {"id": "cien", "typ": "abcd", "pytanie": "W południe słoneczne w Polsce cień wskazuje:", "odpowiedzi": ["Północ", "Południe", "Wschód", "Zachód"], "poprawna": 0, "wyjasnienie": "Słońce góruje na południu."}
+    {"id": "slonce", "typ": "abcd", "pytanie": "W Polsce w południe słoneczne Słońce znajduje się na:", "odpowiedzi": ["Południu", "Północy", "Wschodzie", "Zachodzie"], "poprawna": 0, "wyjasnienie": "Polska leży na północ od zwrotnika Raka."},
+    {"id": "azymut", "typ": "abcd", "pytanie": "Azymut kierunku południowo-zachodniego wynosi:", "odpowiedzi": ["225°", "135°", "315°", "45°"], "poprawna": 0, "wyjasnienie": "Południe 180° + 45°."},
+    {"id": "powrotny", "typ": "abcd", "pytanie": "Azymut powrotny dla azymutu 60° wynosi:", "odpowiedzi": ["240°", "300°", "120°", "180°"], "poprawna": 0, "wyjasnienie": "Azymut ± 180°."},
+    {"id": "orient", "typ": "abcd", "pytanie": "Zorientowanie mapy polega na:", "odpowiedzi": ["Ułożeniu mapy zgodnie z kierunkami w terenie", "Obliczeniu skali", "Odczytaniu współrzędnych", "Narysowaniu profilu"], "poprawna": 0, "wyjasnienie": "Np. za pomocą kompasu lub obiektów terenowych."},
+    {"id": "merkator", "typ": "abcd", "pytanie": "W odwzorowaniu Merkatora najbardziej zawyżona jest powierzchnia:", "odpowiedzi": ["Grenlandii", "Konga", "Ekwadoru", "Indonezji"], "poprawna": 0, "wyjasnienie": "Zniekształcenia powierzchni rosną ku biegunom."},
+    {"id": "kierunek", "typ": "abcd", "pytanie": "Jeśli B leży na północny wschód od A, to A leży od B na:", "odpowiedzi": ["Południowy zachód", "Północny zachód", "Południowy wschód", "Północny wschód"], "poprawna": 0, "wyjasnienie": "Kierunek przeciwny."}
   ]
 }
