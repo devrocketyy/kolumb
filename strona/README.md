@@ -13,16 +13,18 @@ Tej strony nie publikuje `.github/workflows/pages.yml`, który wdraża tylko apl
 | `strona.js` | pokazy (fiszki na telefonie, quiz, podcast z pytaniem, ocena AI), cennik, spis e-booka |
 | `img/` | logo, favicon, okładki e-booka (webp z Dysku) |
 | `audio/podcast-probka.mp3` | 56 s z `podcast/mp3/biologia-01-czasowniki.mp3` (173–229,5 s), pytanie o erytrocyt |
-| `ebook/` | **tu wgraj PDF** `Najlepsze_Olimpiady_2026-2027_IndexLab.pdf` (z Dysku, folder INDEXLAB) |
+| `ebook/` | pusty — repozytorium jest publiczne, więc PDF e-booka **nie trafia tutaj** (patrz „E-book na maila”) |
 | `fonty/` | Inter i Inter Tight (licencja OFL) |
 
 ## Zanim strona pójdzie na produkcję
 
-1. Wgraj PDF e-booka do `strona/ebook/` pod dokładnie tą nazwą. Bez niego przycisk „Pobierz” zwraca błąd 404.
-2. Ustal ceny: strona pokazuje 35 / 55 / 70 zł miesięcznie i 179 / 289 / 369 zł do matury (jak `js/config.js`). Regulamin ma 69 zł, więc trzeba wybrać jedną kwotę. Ceny są w `strona.js` (`CENY`).
-3. Liczby treści (`#nums` w `index.html` i obiekt `S` w `strona.js`) są ze stanu z 25.11.2026 (docs/16). Zaktualizuj je, zwłaszcza chemię.
-4. Usuń `<meta name="robots" content="noindex">` z `index.html`, gdy aplikacja wyjdzie z trybu prywatnego.
-5. Kurs OWoPC ma na razie przycisk „Zapytaj o dostęp” (e-mail), bo zakup kursów przez Stripe nie jest jeszcze zbudowany.
+1. Strona ma tryb prywatny (skrypt na górze `index.html`, `PRYWATNA = true`): bez klucza widać tylko „Wkrótce”. Klucz jest ten sam co w aplikacji — wystarczy raz otworzyć `https://indexlab.pl/?klucz=TWÓJ_KLUCZ`. Przy premierze ustaw `PRYWATNA = false`.
+   Uwaga: to blokada w przeglądarce, a kod strony jest w publicznym repozytorium — nie trzymaj tu niczego poufnego.
+2. E-book: zamiast linku do PDF ma być formularz „wyślij na maila” (do zbudowania, plan w rozmowie).
+3. Ustal ceny: strona pokazuje 35 / 55 / 70 zł miesięcznie i 179 / 289 / 369 zł do matury (jak `js/config.js`). Regulamin ma 69 zł, więc trzeba wybrać jedną kwotę. Ceny są w `strona.js` (`CENY`).
+4. Liczby treści (`#nums` w `index.html` i obiekt `S` w `strona.js`) są ze stanu z 25.11.2026 (docs/16). Zaktualizuj je, zwłaszcza chemię.
+5. Usuń `<meta name="robots" content="noindex">` z `index.html`, gdy aplikacja wyjdzie z trybu prywatnego.
+6. Kurs OWoPC ma na razie przycisk „Zapytaj o dostęp” (e-mail), bo zakup kursów przez Stripe nie jest jeszcze zbudowany.
 
 ## Hosting (propozycja: Netlify, DNS już tam jest)
 
