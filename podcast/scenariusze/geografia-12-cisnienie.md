@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 12 · „Wiatr wieje do niżu”
-Temat: Ciśnienie, wiatry i cyrkulacja atmosferyczna
-Dział: Atmosfera i klimat
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+# IndexLab · Geografia · Odcinek 12 · „Powietrze, które waży tony”
+Temat: Ciśnienie atmosferyczne, wiatry i cyrkulacja
+Dział: Atmosfera
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-12-cisnienie.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,74 +9,122 @@ Pytania: podcast/pytania/geografia-12-cisnienie.json. [pytanie: id] to miejsce z
 
 [muzyka, cicho, kilka sekund]
 
-Letnie popołudnie nad morzem. Rano było bezwietrznie, a teraz od wody wieje chłodna bryza. Wieczorem kierunek się odwróci i powieje od lądu.
+Nad Twoją głową stoi słup powietrza ważący tyle, co mały samochód na każdą dłoń. Nie zgniata Cię tylko dlatego, że to samo ciśnienie działa od środka. Zauważasz je dopiero, gdy w samolocie zatykają się uszy albo gdy pusta butelka po zejściu z gór zgniata się sama.
 
 [pauza]
 
-Ta sama zasada, która porusza bryzę na plaży, napędza wiatry na całej Ziemi: powietrze płynie od wysokiego ciśnienia do niskiego.
+Ciśnienie nie jest wszędzie takie samo. A gdy powietrze ma różne ciśnienie, zaczyna płynąć. Tak powstaje wiatr: od lekkiej bryzy na plaży w Łebie aż po pasaty, które niosły statki Kolumba do Ameryki.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś ciśnienie atmosferyczne, wiatry i cyrkulacja.
+Dzień dobry, tu IndexLab. Dziś ciśnienie atmosferyczne, wyże i niże, wiatry lokalne i globalna cyrkulacja.
 
-## Ciśnienie i wiatr
+## Ciśnienie, wyże i niże
 
-Ciśnienie atmosferyczne to nacisk słupa powietrza na powierzchnię. Normalne ciśnienie na poziomie morza to około tysiąca trzynastu hektopaskali. Ciśnienie spada z wysokością. Na mapach łączą je izobary.
+Ciśnienie atmosferyczne to nacisk słupa powietrza na powierzchnię. Normalne ciśnienie na poziomie morza to tysiąc trzynaście hektopaskali. Z wysokością spada, na początku o około jeden hektopaskal na osiem metrów.
 
-Wiatr wieje od wyżu do niżu. Im gęściej ułożone izobary, tym silniejszy wiatr. Siła Coriolisa odchyla go na półkuli północnej w prawo. Dlatego w niżu na półkuli północnej powietrze krąży przeciwnie do ruchu wskazówek zegara i wznosi się, a w wyżu zgodnie z ruchem wskazówek i opada.
+Na mapach izobary łączą punkty o tym samym ciśnieniu. Wyż, czyli antycyklon, ma w środku najwyższe ciśnienie. Powietrze w nim opada, ogrzewa się i chmury znikają, więc pogoda jest zwykle bezchmurna: latem upał, zimą mróz. Niż, czyli cyklon, ma w środku najniższe ciśnienie. Powietrze wznosi się, ochładza, para się skrapla i mamy chmury i opady.
 
-[pytanie: nizy]
+[pytanie: wyz]
 
-Sprawdź się. W którą stronę krąży powietrze w niżu na półkuli północnej?
-
-[pauza, dłuższa]
-
-[odpowiedź]
-
-Przeciwnie do ruchu wskazówek zegara, zbiegając się do środka i wznosząc.
-
-[koniec odpowiedzi]
-
-## Cyrkulacja ogólna
-
-Na Ziemi występują stałe pasy ciśnienia: niż równikowy, wyże zwrotnikowe na około trzydziestym stopniu, niże podbiegunowe na około sześćdziesiątym i wyże polarne.
-
-Z wyżów zwrotnikowych w stronę równika wieją pasaty, odchylone przez siłę Coriolisa: na półkuli północnej z północnego wschodu. Z wyżów zwrotnikowych w stronę niżów podbiegunowych wieją wiatry zachodnie, które przynoszą do Polski powietrze znad Atlantyku. Z wyżów polarnych wieją wiatry wschodnie.
-
-[pytanie: pasaty]
-
-Sprawdź się. Z jakiego kierunku wieją pasaty na półkuli północnej?
+Sprawdź się. Jaka pogoda zwykle panuje w wyżu i dlaczego?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Z północnego wschodu, od wyżów zwrotnikowych do niżu równikowego.
+Bezchmurna, bo powietrze w wyżu opada, ogrzewa się i para wodna nie skrapla się.
 
 [koniec odpowiedzi]
 
-## Wiatry lokalne i monsuny
+[pytanie: izobary]
 
-Bryza wieje w dzień od morza na ląd, a w nocy od lądu na morze, bo ląd nagrzewa się i stygnie szybciej niż woda. Monsuny to ta sama zasada w skali kontynentu i pór roku: latem wieją znad oceanu i przynoszą ulewy, na przykład w Indiach, a zimą od lądu i są suche.
+Sprawdź się. Jak nazywają się linie łączące punkty o jednakowym ciśnieniu?
 
-Fen, w Polsce wiatr halny w Tatrach, to ciepły, suchy wiatr opadający po zawietrznej stronie gór.
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Izobary.
+
+[koniec odpowiedzi]
+
+## Skąd wiatr
+
+Wiatr to poziomy ruch powietrza z obszaru wyższego ciśnienia do niższego. Im gęściej leżą izobary, tym silniejszy wiatr. Na półkuli północnej siła Coriolisa skręca go w prawo, więc wokół niżu wiatr kręci się przeciwnie do ruchu wskazówek zegara, a z wyżu wypływa zgodnie z nimi.
+
+Kierunek wiatru podajemy według tego, skąd wieje. Wiatr zachodni wieje z zachodu na wschód. To bardzo częsta pułapka.
+
+[pytanie: kierunek-wiatru]
+
+Sprawdź się. Wiatr wieje znad Atlantyku w stronę Polski. Jak go nazywamy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wiatrem zachodnim, bo nazwa wiatru mówi, skąd wieje.
+
+[koniec odpowiedzi]
+
+## Wiatry lokalne i okresowe
+
+Bryza to wiatr nad brzegiem morza. W dzień ląd nagrzewa się szybciej, powietrze nad nim się wznosi, a od morza wieje chłodna bryza morska. W nocy odwrotnie, wieje bryza lądowa.
+
+Monsun to taka bryza w skali kontynentu i pory roku. Latem nad nagrzaną Azją powstaje niż, a z oceanu napływa wilgotne powietrze. W Indiach przynosi ulewy, od których zależą zbiory ryżu dla setek milionów ludzi. Zimą kierunek się odwraca i wieje suchy monsun z lądu.
+
+A w Polsce mamy halny. Wilgotne powietrze wznosi się po słowackiej stronie Tatr, traci wilgoć w opadach, a potem spływa na polską stronę jako ciepły, suchy i porywisty wiatr. Typ takiego wiatru nazywamy fenem.
 
 [pytanie: bryza]
 
-Sprawdź się. Dlaczego w dzień bryza wieje od morza na ląd?
+Sprawdź się. Skąd wieje bryza w ciągu dnia i dlaczego?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Bo ląd nagrzewa się szybciej niż woda. Nad lądem powstaje niższe ciśnienie, a powietrze płynie od wyższego ciśnienia nad morzem.
+Od morza na ląd, bo w dzień ląd nagrzewa się szybciej, powstaje nad nim niższe ciśnienie, a znad chłodniejszego morza napływa powietrze.
+
+[koniec odpowiedzi]
+
+[pytanie: halny]
+
+Sprawdź się. Dlaczego halny jest ciepły i suchy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo powietrze traci wilgoć w opadach po stronie dowietrznej, a schodząc po stronie zawietrznej ogrzewa się szybciej, niż ochładzało się przy wznoszeniu.
+
+[koniec odpowiedzi]
+
+## Globalna cyrkulacja
+
+Na Ziemi działają trzy komórki cyrkulacji na każdej półkuli. Przy równiku powietrze silnie się nagrzewa i wznosi, tu jest niż i ulewne opady. Około trzydziestego stopnia opada i tworzy wyże zwrotnikowe, a pod nimi są największe pustynie świata, jak Sahara.
+
+Z wyżów zwrotnikowych w stronę równika wieją pasaty, stałe wiatry wschodnie. W umiarkowanych szerokościach, czyli także nad Polską, przeważają wiatry zachodnie, niosące niże znad Atlantyku. Dlatego pogoda w Polsce przychodzi najczęściej z zachodu.
+
+## Co z tego będzie na maturze
+
+Typowe zadania: wyjaśnij mechanizm bryzy, monsunu albo fenu, odczytaj z mapy synoptycznej kierunek wiatru, wskaż pogodę w wyżu i w niżu, wyjaśnij, dlaczego Sahara leży tam, gdzie leży. Przy wyjaśnieniu zawsze zacznij od różnicy nagrzewania, potem różnica ciśnienia, a na końcu kierunek ruchu powietrza.
+
+[pytanie: pasaty]
+
+Sprawdź się. W którą stronę wieją pasaty?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Od wyżów zwrotnikowych w stronę równika. Przez siłę Coriolisa są to wiatry wschodnie.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Ciśnienie i izobary, wiatr od wyżu do niżu, siła Coriolisa. Pasy ciśnienia: niż równikowy, wyże zwrotnikowe, niże podbiegunowe, wyże polarne. Pasaty, wiatry zachodnie, wschodnie. Bryza, monsuny, fen i halny.
+Podsumujmy. Wiatr wieje od wyżu do niżu, a nazwę bierze od kierunku, z którego wieje. W wyżu powietrze opada i jest pogodnie, w niżu wznosi się i pada. Bryza i monsun wynikają z różnego nagrzewania lądu i morza. Halny to fen. Pasaty wieją ku równikowi, a nad Polską przeważają wiatry zachodnie.
 
-W następnym odcinku masy powietrza, fronty, niże i wyże oraz opady.
+W następnym odcinku chmury, opady, fronty atmosferyczne i to, jak czytać mapę pogody.
 
 [muzyka, cicho]

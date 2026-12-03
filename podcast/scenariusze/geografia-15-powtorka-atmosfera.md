@@ -1,6 +1,6 @@
-# IndexLab · Geografia · Odcinek 15 · „Od równika do bieguna”
-Temat: Powtórka działu: Atmosfera i klimat
-Dział: Atmosfera i klimat (odcinki 11–14)
+# IndexLab · Geografia · Odcinek 15 · „Powtórka: atmosfera”
+Temat: Powtórka działu: atmosfera
+Dział: Atmosfera
 Długość: ok. 6 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-15-powtorka-atmosfera.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
@@ -9,90 +9,114 @@ Pytania: podcast/pytania/geografia-15-powtorka-atmosfera.json. [pytanie: id] to 
 
 [muzyka, cicho, kilka sekund]
 
-Wyobraź sobie podróż samolotem z Singapuru do Murmańska. Pod tobą przesuwają się kolejne strefy klimatyczne, pasy ciśnienia i masy powietrza.
+Powtórka działu atmosfera. Przy każdym temacie przypomnienie najważniejszych faktów, a potem pytanie. Spróbuj odpowiedzieć na głos, zanim usłyszysz odpowiedź, bo samo słuchanie daje złudzenie, że wszystko się wie.
 
 [pauza]
 
-To dobra okazja, żeby powtórzyć cały dział.
-
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. To powtórka działu „Atmosfera i klimat”.
+Dzień dobry, tu IndexLab. Dziś powtórka działu atmosfera. Sześć tematów, sześć pytań.
 
-## Singapur
+## Budowa atmosfery
 
-[pytanie: rownik]
+Powietrze to w siedemdziesięciu ośmiu procentach azot i w dwudziestu jeden tlen. Warstwy od dołu: troposfera z pogodą, stratosfera z ozonem, mezosfera i termosfera. W troposferze temperatura spada o około sześć i pół stopnia na kilometr, bo powietrze grzeje się od ziemi, a nie od Słońca. Dlatego na Kasprowym jest zimniej niż na Krupówkach.
 
-Sprawdź się. Dlaczego nad równikiem codziennie po południu pada?
+[pytanie: p-temp]
+
+Sprawdź się. Na poziomie morza jest dwadzieścia stopni. Ile w przybliżeniu jest na szczycie o wysokości dwóch tysięcy metrów?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Bo silnie nagrzane powietrze wznosi się w niżu równikowym, ochładza i powstają opady konwekcyjne.
+Około siedmiu stopni. Dwa kilometry razy sześć i pół stopnia to trzynaście stopni mniej.
 
 [koniec odpowiedzi]
 
-## Pustynie
+## Bilans cieplny
 
-[pytanie: pasaty]
+Albedo to odbita część promieniowania, największa dla świeżego śniegu. Efekt cieplarniany jest naturalny i bez niego Ziemia miałaby około minus osiemnastu stopni. Człowiek go wzmacnia, dodając dwutlenek węgla i metan. Morze nagrzewa się i stygnie wolno, więc łagodzi temperatury.
 
-Sprawdź się. Jakie wiatry wieją z wyżów zwrotnikowych w stronę równika?
+[pytanie: p-cieplarniany]
+
+Sprawdź się. Jak wyglądałaby średnia temperatura Ziemi bez naturalnego efektu cieplarnianego?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Pasaty, na półkuli północnej z północnego wschodu.
+Byłaby około minus osiemnastu stopni zamiast plus piętnastu.
 
 [koniec odpowiedzi]
 
-## Morze Śródziemne
+## Ciśnienie i wiatr
 
-[pytanie: klimat]
+Wiatr wieje od wyżu do niżu, a nazwę bierze od kierunku, z którego wieje. W wyżu powietrze opada i jest pogodnie, w niżu się wznosi i pada. Na półkuli północnej siła Coriolisa skręca wiatr w prawo.
 
-Sprawdź się. Kiedy w Rzymie pada najwięcej deszczu?
+[pytanie: p-niz]
+
+Sprawdź się. Dlaczego w niżu barycznym występują chmury i opady?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Zimą, bo to klimat śródziemnomorski z suchym latem i wilgotną zimą.
+Bo powietrze w niżu wznosi się, ochładza, osiąga punkt rosy i para wodna się skrapla.
 
 [koniec odpowiedzi]
 
-## Polska
+## Wiatry lokalne i globalne
 
-[pytanie: front]
+Bryza w dzień wieje od morza, w nocy od lądu. Monsun to sezonowa zmiana kierunku wiatru w Azji. Halny to fen: ciepły, suchy, spadający z gór. Pasaty wieją od zwrotników ku równikowi, nad Polską przeważają wiatry zachodnie.
 
-Sprawdź się. Nad Polskę przechodzi front chłodny. Jaką pogodę się spodziewasz?
+[pytanie: p-monsun]
+
+Sprawdź się. Dlaczego letni monsun w Indiach przynosi ulewy?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Krótkotrwałych, intensywnych opadów i burz, silnego wiatru, a potem ochłodzenia i przejaśnień.
+Bo latem nad nagrzanym lądem tworzy się niż, a z Oceanu Indyjskiego napływa wilgotne powietrze, które wznosi się i daje opady.
 
 [koniec odpowiedzi]
 
-## Murmańsk
+## Opady i fronty
 
-[pytanie: wysokosc]
+Opady konwekcyjne, orograficzne i frontalne. Za górami cień opadowy. Front ciepły: długi deszcz i ocieplenie. Front chłodny: burza, ulewa, ochłodzenie. Najczęściej napływa do nas powietrze polarno-morskie.
 
-Sprawdź się. Samolot leci na wysokości dziesięciu kilometrów. Ile w przybliżeniu stopni jest za oknem, jeśli na ziemi jest piętnaście?
+[pytanie: p-front]
+
+Sprawdź się. Jaka pogoda towarzyszy przejściu frontu ciepłego?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Około minus pięćdziesięciu stopni, bo temperatura spada o około sześć i pół stopnia na kilometr: piętnaście minus sześćdziesiąt pięć.
+Długotrwałe, umiarkowane opady z chmur warstwowych, a po przejściu frontu ocieplenie.
+
+[koniec odpowiedzi]
+
+## Klimaty
+
+Klimat to średnia z trzydziestu lat. Przy klimatogramie: jak ciepło, kiedy najcieplej, kiedy pada, jaka amplituda. Deszcz zimą to klimat śródziemnomorski, lato w styczniu to półkula południowa, duża amplituda to klimat kontynentalny.
+
+[pytanie: p-klimatogram]
+
+Sprawdź się. Na klimatogramie wszystkie miesiące mają około dwudziestu sześciu stopni i duże opady. Jaki to klimat?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Równikowy wilgotny.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Warstwy atmosfery i spadek temperatury z wysokością. Albedo i efekt cieplarniany. Ciśnienie, pasy ciśnienia, pasaty, wiatry zachodnie, monsuny, bryza, halny. Masy powietrza i fronty. Rodzaje opadów. Strefy klimatyczne i klimatogramy.
+Dwie rady na maturę. Przy wyjaśnieniach zawsze zapisuj ciąg przyczyn: różnica nagrzewania, różnica ciśnienia, ruch powietrza, ochłodzenie albo ogrzanie, a dopiero na końcu skutek pogodowy. Egzaminator szuka tego łańcucha. A przy klimatogramach nie zgaduj, tylko przejdź przez trzy pytania po kolei. Pamiętaj też o kilku liczbach, które warto mieć w głowie: sześć i pół stopnia na kilometr, tysiąc trzynaście hektopaskali, trzydzieści lat dla klimatu, minus osiemnaście stopni bez efektu cieplarnianego. Pojawiają się w zadaniach jako punkt wyjścia do obliczeń. Jeśli trafiłeś pięć razy, atmosferę masz opanowaną. Jeśli nie, wróć do odcinka, w którym się pomyliłeś, bo to jeden z najczęściej sprawdzanych działów na maturze.
 
-To koniec działu. W następnym odcinku hydrosfera: obieg wody, oceany, prądy i pływy.
+W następnym odcinku nowy dział: hydrosfera. Zaczniemy od oceanów, falowania i prądów morskich.
 
 [muzyka, cicho]

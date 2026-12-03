@@ -1,8 +1,11 @@
 {
   "odcinek": "geografia-11-atmosfera",
   "pytania": [
-    {"id": "gradient", "typ": "abcd", "pytanie": "W troposferze temperatura spada średnio o około:", "odpowiedzi": ["0,65°C na 100 m", "1°C na 1 km", "6,5°C na 100 m", "10°C na 1 km"], "poprawna": 0, "wyjasnienie": "Gradient termiczny ok. 6,5°C/km."},
-    {"id": "albedo", "typ": "abcd", "pytanie": "Najwyższe albedo ma:", "odpowiedzi": ["Świeży śnieg", "Las iglasty", "Ocean", "Gleba orna"], "poprawna": 0, "wyjasnienie": "Odbija większość promieniowania."},
-    {"id": "amplituda", "typ": "abcd", "pytanie": "Największa amplituda roczna temperatury występuje:", "odpowiedzi": ["W głębi kontynentu", "Nad oceanem", "Na równiku nad morzem", "Na wyspach"], "poprawna": 0, "wyjasnienie": "Woda łagodzi wahania."}
+    {"id": "sklad", "typ": "abcd", "pytanie": "Największy udział w suchym powietrzu ma:", "odpowiedzi": ["Azot", "Tlen", "Argon", "Dwutlenek węgla"], "poprawna": 0, "wyjasnienie": "N₂ ok. 78%, O₂ ok. 21%."},
+    {"id": "troposfera", "typ": "abcd", "pytanie": "Zjawiska pogodowe zachodzą głównie w:", "odpowiedzi": ["Troposferze", "Stratosferze", "Mezosferze", "Termosferze"], "poprawna": 0, "wyjasnienie": "Tu jest para wodna i chmury."},
+    {"id": "ozon", "typ": "abcd", "pytanie": "Warstwa ozonowa znajduje się w:", "odpowiedzi": ["Stratosferze", "Troposferze", "Mezosferze", "Egzosferze"], "poprawna": 0, "wyjasnienie": "Pochłania UV."},
+    {"id": "albedo", "typ": "abcd", "pytanie": "Największe albedo ma:", "odpowiedzi": ["Świeży śnieg", "Las iglasty", "Ocean", "Gleba orna"], "poprawna": 0, "wyjasnienie": "Śnieg odbija nawet 80–90%."},
+    {"id": "gradient", "typ": "abcd", "pytanie": "Przy spadku 0,65°C/100 m różnica wysokości 1000 m oznacza spadek temperatury o:", "odpowiedzi": ["6,5°C", "0,65°C", "65°C", "10°C"], "poprawna": 0, "wyjasnienie": "10 · 0,65°C."},
+    {"id": "amplituda", "typ": "abcd", "pytanie": "Średnia stycznia −5°C, lipca 19°C. Amplituda roczna wynosi:", "odpowiedzi": ["24°C", "14°C", "19°C", "7°C"], "poprawna": 0, "wyjasnienie": "19 − (−5) = 24."}
   ]
 }

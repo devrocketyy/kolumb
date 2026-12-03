@@ -1,8 +1,11 @@
 {
   "odcinek": "geografia-13-pogoda",
   "pytania": [
-    {"id": "masy", "typ": "abcd", "pytanie": "Najczęściej do Polski napływa powietrze:", "odpowiedzi": ["Polarnomorskie", "Arktyczne", "Zwrotnikowe", "Polarnokontynentalne"], "poprawna": 0, "wyjasnienie": "Znad Atlantyku."},
-    {"id": "front", "typ": "abcd", "pytanie": "Przejście frontu chłodnego przynosi:", "odpowiedzi": ["Gwałtowne opady, burze i ochłodzenie", "Długotrwałe mżawki i ocieplenie", "Bezchmurną pogodę", "Mgły i bezwietrzną pogodę"], "poprawna": 0, "wyjasnienie": "Front ciepły — długie, umiarkowane opady."},
-    {"id": "opady", "typ": "abcd", "pytanie": "Obszar o małych opadach po zawietrznej stronie gór to:", "odpowiedzi": ["Cień opadowy", "Front zokludowany", "Niż równikowy", "Strefa konwekcji"], "poprawna": 0, "wyjasnienie": "Powietrze straciło wilgoć na stoku dowietrznym."}
+    {"id": "punkt-rosy", "typ": "abcd", "pytanie": "Gdy powietrze ochładza się przy stałej ilości pary wodnej, jego wilgotność względna:", "odpowiedzi": ["Rośnie", "Maleje", "Nie zmienia się", "Spada do zera"], "poprawna": 0, "wyjasnienie": "Zimne powietrze mieści mniej pary."},
+    {"id": "chmura", "typ": "abcd", "pytanie": "Chmury powstają głównie, gdy powietrze:", "odpowiedzi": ["Wznosi się i ochładza", "Opada i ogrzewa się", "Wieje poziomo nad pustynią", "Stoi nad wyżem"], "poprawna": 0, "wyjasnienie": "Ochłodzenie do punktu rosy."},
+    {"id": "orograficzne", "typ": "abcd", "pytanie": "Opady powstające przy wznoszeniu się powietrza po stoku gór to opady:", "odpowiedzi": ["Orograficzne", "Konwekcyjne", "Frontalne", "Monsunowe"], "poprawna": 0, "wyjasnienie": "Najwięcej na stokach dowietrznych."},
+    {"id": "front-chlodny", "typ": "abcd", "pytanie": "Przejściu frontu chłodnego towarzyszą zwykle:", "odpowiedzi": ["Krótkotrwałe ulewy i burze, potem ochłodzenie", "Długotrwała mżawka, potem ocieplenie", "Bezchmurne niebo", "Mgły radiacyjne"], "poprawna": 0, "wyjasnienie": "Chmury kłębiaste, gwałtowne wznoszenie."},
+    {"id": "przyrzad", "typ": "abcd", "pytanie": "Wilgotność powietrza mierzy się:", "odpowiedzi": ["Higrometrem", "Barometrem", "Anemometrem", "Deszczomierzem"], "poprawna": 0, "wyjasnienie": "Barometr — ciśnienie, anemometr — prędkość wiatru."},
+    {"id": "masa", "typ": "abcd", "pytanie": "Zimą odwilż i opady w Polsce przynosi najczęściej masa powietrza:", "odpowiedzi": ["Polarno-morskiego", "Polarno-kontynentalnego", "Arktycznego", "Zwrotnikowo-kontynentalnego"], "poprawna": 0, "wyjasnienie": "Znad Atlantyku — łagodna i wilgotna."}
   ]
 }
