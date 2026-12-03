@@ -1,8 +1,11 @@
 {
   "odcinek": "geografia-32-demografia",
   "pytania": [
-    {"id": "przyrost", "typ": "abcd", "pytanie": "Przyrost rzeczywisty to:", "odpowiedzi": ["Przyrost naturalny plus saldo migracji", "Urodzenia minus zgony", "Imigracja minus emigracja", "Liczba urodzeń na 1000 mieszkańców"], "poprawna": 0, "wyjasnienie": "Przyrost naturalny nie uwzględnia migracji."},
-    {"id": "eksplozja", "typ": "abcd", "pytanie": "Eksplozja demograficzna następuje, gdy:", "odpowiedzi": ["Spada liczba zgonów, a urodzeń wciąż jest dużo", "Spada liczba urodzeń, a zgonów jest dużo", "Obie wartości są niskie", "Rośnie emigracja"], "poprawna": 0, "wyjasnienie": "Druga faza przejścia demograficznego."},
-    {"id": "gestosc", "typ": "abcd", "pytanie": "Gęstość zaludnienia oblicza się, dzieląc:", "odpowiedzi": ["Liczbę ludności przez powierzchnię", "Powierzchnię przez liczbę ludności", "Liczbę urodzeń przez liczbę zgonów", "Liczbę ludności miejskiej przez ogół ludności"], "poprawna": 0, "wyjasnienie": "Wynik w os./km²."}
+    {"id": "wspolczynnik", "typ": "abcd", "pytanie": "Urodzenia 9‰, zgony 12‰. Współczynnik przyrostu naturalnego wynosi:", "odpowiedzi": ["−3‰", "3‰", "21‰", "−21‰"], "poprawna": 0, "wyjasnienie": "9 − 12 = −3."},
+    {"id": "dzietnosc", "typ": "abcd", "pytanie": "Przyrost rzeczywisty to:", "odpowiedzi": ["Przyrost naturalny plus saldo migracji", "Urodzenia minus zgony", "Tylko saldo migracji", "Liczba urodzeń na 1000 osób"], "poprawna": 0, "wyjasnienie": "Uwzględnia migracje."},
+    {"id": "przejscie", "typ": "abcd", "pytanie": "Kraje Afryki Subsaharyjskiej, np. Niger, znajdują się w fazie przejścia demograficznego:", "odpowiedzi": ["Drugiej", "Pierwszej", "Czwartej", "Piątej"], "poprawna": 0, "wyjasnienie": "Zgony spadły, urodzeń nadal dużo."},
+    {"id": "gestosc", "typ": "abcd", "pytanie": "Najludniejszym krajem świata jest obecnie:", "odpowiedzi": ["Indie", "Chiny", "USA", "Indonezja"], "poprawna": 0, "wyjasnienie": "Od 2023 r."},
+    {"id": "pronatalistyczna", "typ": "abcd", "pytanie": "Polityka jednego dziecka była prowadzona w:", "odpowiedzi": ["Chinach", "Indiach", "Japonii", "Nigerii"], "poprawna": 0, "wyjasnienie": "1980–2015."},
+    {"id": "niska", "typ": "abcd", "pytanie": "Współczynnik dzietności w Polsce wynosi obecnie około:", "odpowiedzi": ["1,2", "2,1", "3,5", "0,5"], "poprawna": 0, "wyjasnienie": "Poniżej zastępowalności pokoleń."}
   ]
 }

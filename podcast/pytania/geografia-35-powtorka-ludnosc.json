@@ -1,9 +1,11 @@
 {
   "odcinek": "geografia-35-powtorka-ludnosc",
   "pytania": [
-    {"id": "niger", "typ": "abcd", "pytanie": "Niger ma bardzo wysoki przyrost naturalny, bo:", "odpowiedzi": ["Spadła umieralność, a dzietność pozostaje bardzo wysoka", "Ma ujemne saldo migracji", "Ma starzejące się społeczeństwo", "Ma bardzo niską dzietność"], "poprawna": 0, "wyjasnienie": "Eksplozja demograficzna."},
-    {"id": "japonia", "typ": "abcd", "pytanie": "Społeczeństwo Japonii jest przykładem społeczeństwa:", "odpowiedzi": ["Starzejącego się", "Bardzo młodego", "O eksplozji demograficznej", "O dodatnim saldzie migracji z Afryki"], "poprawna": 0, "wyjasnienie": "Wąska podstawa piramidy."},
-    {"id": "polska", "typ": "abcd", "pytanie": "Liczba ludności Polski maleje m.in. dlatego, że:", "odpowiedzi": ["Dzietność jest daleko poniżej zastępowalności pokoleń", "Liczba urodzeń przewyższa liczbę zgonów", "Dzietność wynosi ok. 3", "Imigracja zawsze przewyższała emigrację"], "poprawna": 0, "wyjasnienie": "Zastępowalność — ok. 2,1; w Polsce ok. 1,2."},
-    {"id": "brazylia", "typ": "abcd", "pytanie": "Szybki napływ ludności do miast bez miejsc pracy i infrastruktury to urbanizacja:", "odpowiedzi": ["Pozorna (nadmierna)", "Wtórna", "Zrównoważona", "Rolnicza"], "poprawna": 0, "wyjasnienie": "Prowadzi do powstania slumsów."}
+    {"id": "p-przyrost", "typ": "abcd", "pytanie": "Urodzenia 10‰, zgony 11‰, saldo migracji +3‰. Przyrost rzeczywisty wynosi:", "odpowiedzi": ["+2‰", "−1‰", "+4‰", "+24‰"], "poprawna": 0, "wyjasnienie": "(10 − 11) + 3 = 2."},
+    {"id": "p-faza", "typ": "abcd", "pytanie": "Ujemny przyrost naturalny jest typowy dla fazy przejścia demograficznego:", "odpowiedzi": ["Piątej", "Drugiej", "Pierwszej", "Trzeciej"], "poprawna": 0, "wyjasnienie": "Np. Polska, Japonia."},
+    {"id": "p-piramida", "typ": "abcd", "pytanie": "Skutkiem starzenia się społeczeństwa jest:", "odpowiedzi": ["Wzrost wydatków na emerytury", "Wzrost liczby uczniów", "Spadek zapotrzebowania na opiekę medyczną", "Wzrost przyrostu naturalnego"], "poprawna": 0, "wyjasnienie": "Więcej emerytów na pracującego."},
+    {"id": "p-saldo", "typ": "abcd", "pytanie": "Imigracja 80 tys., emigracja 120 tys. Saldo migracji wynosi:", "odpowiedzi": ["−40 tys.", "+40 tys.", "200 tys.", "−200 tys."], "poprawna": 0, "wyjasnienie": "Napływ minus odpływ."},
+    {"id": "p-faza-urb", "typ": "abcd", "pytanie": "Przenoszenie się ludności z centrum miasta na przedmieścia to:", "odpowiedzi": ["Suburbanizacja", "Reurbanizacja", "Urbanizacja właściwa", "Gentryfikacja"], "poprawna": 0, "wyjasnienie": "Typowe dziś dla polskich metropolii."},
+    {"id": "p-konurbacja", "typ": "abcd", "pytanie": "Megalopolis to:", "odpowiedzi": ["Pas połączonych aglomeracji", "Pojedyncze duże miasto", "Dzielnica nędzy", "Miasto satelickie"], "poprawna": 0, "wyjasnienie": "Np. Boston–Waszyngton."}
   ]
 }
