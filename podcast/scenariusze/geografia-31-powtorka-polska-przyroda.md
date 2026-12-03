@@ -19,7 +19,7 @@ Dzień dobry, tu IndexLab. Dziś powtórka działu środowisko przyrodnicze Pols
 
 ## Budowa geologiczna i rzeźba
 
-Północny wschód Polski to prastara platforma wschodnioeuropejska, Sudety to stare góry zrębowe, Karpaty to młode góry fałdowe orogenezy alpejskiej. Rzeźba układa się w pasy równoleżnikowe, od pobrzeży przez pojezierza, niziny, wyżyny i kotliny po góry. Najwyżej są Rysy, najniżej depresja na Żuławach.
+Północny wschód Polski to prastara platforma wschodnioeuropejska, Sudety to stare góry zrębowe, Karpaty to młode góry fałdowe orogenezy alpejskiej. Rzeźba układa się w pasy równoleżnikowe, od pobrzeży przez pojezierza, niziny, wyżyny i kotliny po góry. Najwyżej są Rysy, dwa tysiące czterysta dziewięćdziesiąt dziewięć metrów, najniżej depresja na Żuławach, prawie dwa metry poniżej poziomu morza. Średnia wysokość Polski to tylko około stu siedemdziesięciu metrów.
 
 [pytanie: p-pasy]
 
@@ -35,7 +35,7 @@ Pobrzeża, pojezierza, niziny środkowopolskie, wyżyny, kotliny podgórskie i g
 
 ## Surowce
 
-Węgiel kamienny ze Śląska i Lubelszczyzny, brunatny odkrywkowo z Bełchatowa, Turowa i Konina, miedź i srebro z okolic Legnicy i Głogowa, sól z Kłodawy i Wieliczki, siarka koło Tarnobrzegu. Kopalnie odkrywkowe tworzą lej depresji, głębinowe szkody górnicze.
+Węgiel kamienny ze Śląska i Lubelszczyzny, brunatny odkrywkowo z Bełchatowa, Turowa i Konina, miedź i srebro z okolic Legnicy i Głogowa, sól z Kłodawy i Wieliczki, siarka koło Tarnobrzegu. Kopalnie odkrywkowe tworzą lej depresji, głębinowe szkody górnicze. Ropy i gazu mamy mało, więc większość importujemy. Węgiel kamienny powstał w karbonie, brunatny w kenozoiku, a sól w Wieliczce wytrąciła się z wysychającego morza na przedpolu Karpat.
 
 [pytanie: p-surowiec]
 

@@ -109,6 +109,20 @@ Bo duża część opadów paruje, wody szybko odpływają uregulowanymi rzekami,
 
 Typowe zadania: wskaż dopływ Wisły lub Odry, wyjaśnij asymetrię dorzecza, podaj typ jeziora, wyjaśnij niskie zasolenie Bałtyku albo niedobór wody w Polsce, zaproponuj sposób zwiększenia retencji. W odpowiedziach o retencji sama budowa zapory to za mało, dodaj małą retencję i odtwarzanie mokradeł.
 
+Częste jest też zadanie z mapą: wskaż rzekę, która jest granicą Polski. Odra i Nysa Łużycka na zachodzie, Bug na wschodzie. Warto przejść palcem po mapie od źródła do ujścia Wisły i Odry i nazwać po drodze największe miasta: Kraków, Warszawa, Toruń, Gdańsk oraz Racibórz, Wrocław, Szczecin.
+
+[pytanie: granica]
+
+Sprawdź się. Która rzeka tworzy znaczną część wschodniej granicy Polski?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bug.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
 Podsumujmy. Prawie cała Polska leży w zlewisku Bałtyku, ponad połowa w dorzeczu Wisły, które jest asymetryczne. Śniardwy są największe, Hańcza najgłębsza. Bałtyk jest płytki, mało słony i zagrożony eutrofizacją. A wody mamy mało, bo paruje i szybko odpływa, dlatego retencja to jedno z najważniejszych wyzwań kraju.

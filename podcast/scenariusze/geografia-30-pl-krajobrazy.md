@@ -107,6 +107,22 @@ To europejska sieć obszarów chronionych, tworzona przez kraje Unii Europejskie
 
 Typowe zadania: dopasuj park narodowy do chronionego obiektu, wyjaśnij przewagę lasów mieszanych nad monokulturą, podaj różnicę między parkiem narodowym a krajobrazowym, wskaż sposób rekultywacji. Różnica, o którą pytają najczęściej: w parku krajobrazowym dopuszczona jest działalność gospodarcza, w narodowym jest silnie ograniczona.
 
+Warto znać kilka par park i jego symbol. Tatrzański: kozica i świstak. Białowieski: żubr i puszcza. Słowiński: ruchome wydmy. Biebrzański: bagna i łoś. Wigierski: jeziora. Bieszczadzki: połoniny. Kampinoski pod Warszawą: wydmy i bagna tuż obok stolicy.
+
+Na maturze pojawia się też zadanie o konflikcie: turystyka a ochrona przyrody, na przykład tłumy na szlaku do Morskiego Oka. Dobra odpowiedź pokazuje obie strony i rozwiązanie, na przykład limity wejść, płatne parkingi albo komunikację publiczną zamiast samochodów.
+
+[pytanie: slowinski]
+
+Sprawdź się. Co szczególnie chroni Słowiński Park Narodowy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Ruchome wydmy i jeziora przybrzeżne, takie jak Łebsko i Gardno.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
 Podsumujmy. W Polsce przeważają ubogie gleby z piasków, a najżyźniejsze to czarnoziemy, lessy i mady. Lasy zajmują jedną trzecią kraju, przeważa sosna. Krajobrazy są naturalne, kulturowe albo zdegradowane, a te ostatnie się rekultywuje. Mamy dwadzieścia trzy parki narodowe, najstarszy Białowieski, największy Biebrzański. A żubry wróciły do puszczy.
