@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 28 · „Pogoda, która nie może się zdecydować”
-Temat: Klimat Polski
+# IndexLab · Geografia · Odcinek 28 · „Kraj, w którym spotykają się klimaty”
+Temat: Klimat Polski: czynniki, masy powietrza, zróżnicowanie
 Dział: Środowisko przyrodnicze Polski
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-28-pl-klimat.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,55 +9,89 @@ Pytania: podcast/pytania/geografia-28-pl-klimat.json. [pytanie: id] to miejsce z
 
 [muzyka, cicho, kilka sekund]
 
-Poniedziałek: dwadzieścia stopni i słońce. Środa: deszcz i dwanaście stopni. Sobota: znów ciepło. Polacy żartują, że u nas są cztery pory roku w tygodniu.
+Marzec. W poniedziałek piętnaście stopni i słońce, w środę śnieżyca, w piątek znowu ciepło. Polacy narzekają na pogodę, ale geograf powie: to normalne. Polska leży w miejscu, gdzie ścierają się wpływy oceanu z zachodu i ogromnego kontynentu ze wschodu.
 
 [pauza]
 
-To nie przypadek. Polska leży w strefie, gdzie ścierają się powietrze oceaniczne i kontynentalne. Dziś o klimacie Polski.
+Klimat Polski nazywamy przejściowym. I właśnie ta przejściowość sprawia, że jedna zima jest łagodna i deszczowa, a następna mroźna jak na Syberii. Dziś zobaczymy, skąd to się bierze i czym różni się klimat Szczecina od klimatu Suwałk.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś klimat Polski.
+Dzień dobry, tu IndexLab. Dziś klimat Polski: czynniki, masy powietrza, zróżnicowanie i pory roku.
 
 ## Klimat przejściowy
 
-Polska leży w strefie klimatu umiarkowanego ciepłego przejściowego. Przejściowego, bo ścierają się tu wpływy oceaniczne z zachodu i kontynentalne ze wschodu. Stąd duża zmienność pogody z dnia na dzień i z roku na rok.
+Polska leży w strefie klimatu umiarkowanego ciepłego przejściowego. Przejściowego, bo na zachodzie silniej czuć wpływ Atlantyku, a na wschodzie kontynentu Eurazji.
 
-Najczęściej napływają masy powietrza polarnomorskiego znad Atlantyku, przynosząc latem ochłodzenie i deszcz, a zimą odwilż. Powietrze polarnokontynentalne ze wschodu daje latem upał i suszę, a zimą mróz. Czasem napływa powietrze arktyczne lub zwrotnikowe. Przeważają wiatry zachodnie.
+Główne czynniki to szerokość geograficzna, położenie między oceanem a kontynentem, cyrkulacja zachodnia niosąca niże znad Atlantyku, wysokość nad poziomem morza i bliskość Bałtyku. Ciepły Prąd Północnoatlantycki działa pośrednio: ogrzewa powietrze, które potem do nas napływa.
 
 [pytanie: przejsciowy]
 
-Sprawdź się. Dlaczego klimat Polski nazywamy przejściowym?
+Sprawdź się. Dlaczego klimat Polski nazywa się przejściowym?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Bo ścierają się w nim wpływy oceaniczne z zachodu i kontynentalne ze wschodu.
+Bo Polska leży między obszarem pod wpływem oceanu na zachodzie a obszarem pod wpływem kontynentu na wschodzie, więc ścierają się tu masy powietrza oceaniczne i kontynentalne.
 
 [koniec odpowiedzi]
 
-## Zróżnicowanie
+## Masy powietrza nad Polską
 
-Kontynentalizm rośnie ku wschodowi: na wschodzie zimy są mroźniejsze, a roczna amplituda temperatury większa. Najzimniej jest na Suwalszczyźnie i w górach. Najcieplej na Nizinie Śląskiej i w zachodniej Polsce.
+Najczęściej, przez ponad połowę dni w roku, napływa powietrze polarno-morskie znad Atlantyku. Latem przynosi ochłodzenie i deszcz, zimą odwilż i mżawkę. Powietrze polarno-kontynentalne ze wschodu daje latem upał i suszę, a zimą siarczyste mrozy i bezchmurne niebo.
 
-Opady roczne wynoszą średnio około sześciuset milimetrów. Najmniej pada w środkowej Polsce, na Kujawach, poniżej pięciuset milimetrów, najwięcej w górach, ponad tysiąc. Najwięcej opadów jest latem. W górach występuje wiatr halny, czyli fen, ciepły i suchy wiatr spadający ze stoków.
+Powietrze arktyczne z północy przynosi wiosną przymrozki, groźne dla sadów. Powietrze zwrotnikowe z południa to upały powyżej trzydziestu stopni. Od tego, która masa akurat napływa, zależy, czy w styczniu mamy plus pięć, czy minus dwadzieścia.
 
-[pytanie: kujawy]
+[pytanie: pm]
 
-Sprawdź się. Gdzie w Polsce spada najmniej opadów i dlaczego?
+Sprawdź się. Jaką pogodę przynosi latem powietrze polarno-morskie?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Na Kujawach i w Wielkopolsce, bo leżą w cieniu opadowym pojezierzy i są nisko położone.
+Ochłodzenie, zachmurzenie i opady deszczu.
 
 [koniec odpowiedzi]
 
-## Okresy klimatyczne
+[pytanie: arktyczne]
 
-Oprócz czterech pór roku klimatolodzy wyróżniają w Polsce sześć: przedwiośnie, wiosnę, lato, jesień, przedzimie i zimę. Okres wegetacyjny, ze średnią dobową temperaturą powyżej pięciu stopni, trwa od około stu osiemdziesięciu dni na północnym wschodzie do ponad dwustu dwudziestu na zachodzie.
+Sprawdź się. Dlaczego masa arktyczna wiosną jest groźna dla rolnictwa?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo przynosi przymrozki, które niszczą kwiaty drzew owocowych i młode rośliny.
+
+[koniec odpowiedzi]
+
+## Zróżnicowanie klimatu
+
+Temperatura zimą spada z zachodu na wschód. Najcieplej jest w styczniu na zachodzie i nad morzem, najzimniej na Suwalszczyźnie, nazywanej polskim biegunem zimna, i w górach. Latem najcieplej jest na południu, w Kotlinie Sandomierskiej i na Nizinie Śląskiej, a najchłodniej nad morzem i w górach.
+
+Amplituda roczna rośnie z zachodu na wschód: w Świnoujściu około siedemnastu stopni, w Suwałkach ponad dwudziestu. To czytelny znak przejścia od klimatu morskiego do kontynentalnego.
+
+Opady wynoszą średnio około sześciuset milimetrów. Najwięcej pada w górach, w Tatrach ponad półtora tysiąca, najmniej na Kujawach i w Wielkopolsce, około pięciuset, bo leżą w cieniu opadowym pojezierzy. Najwięcej opadów jest latem, w lipcu.
+
+[pytanie: suwalki]
+
+Sprawdź się. Dlaczego amplituda roczna temperatury w Polsce rośnie z zachodu na wschód?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo na wschodzie słabnie łagodzący wpływ oceanu, a rośnie wpływ kontynentu, który latem silnie się nagrzewa, a zimą wychładza.
+
+[koniec odpowiedzi]
+
+## Pory roku i wiatry lokalne
+
+W Polsce wyróżnia się nie cztery, ale sześć pór roku: przedwiośnie, wiosnę, lato, przedzimie, zimę i jesień. Okres wegetacyjny, czyli dni ze średnią temperaturą powyżej pięciu stopni, trwa od około dwustu dwudziestu dni na zachodzie do niecałych dwustu na północnym wschodzie i w górach.
+
+Na wybrzeżu wieje bryza, w Tatrach halny, czyli fen, który potrafi łamać lasy i wywołuje bóle głowy u wrażliwych ludzi. W kotlinach górskich zimą tworzą się zastoiska zimnego powietrza i inwersja temperatury: na dnie doliny jest zimniej niż na stokach.
 
 [pytanie: wegetacja]
 
@@ -71,10 +105,26 @@ Na zachodzie i południowym zachodzie, na przykład na Nizinie Śląskiej, ponad
 
 [koniec odpowiedzi]
 
+## Co z tego będzie na maturze
+
+Typowe zadania: porównaj klimat dwóch stacji w Polsce, wyjaśnij różnice temperatur stycznia albo amplitudy, podaj masę powietrza do opisanej pogody, wyjaśnij powstawanie halnego albo inwersji. Przy porównaniu stacji pamiętaj trzy osie: zachód–wschód, czyli wpływ oceanu, północ–południe, czyli szerokość i morze, oraz wysokość nad poziomem morza.
+
+[pytanie: styczen]
+
+Sprawdź się. Dlaczego w styczniu na zachodzie Polski jest cieplej niż na wschodzie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo zachód jest bliżej Atlantyku i silniej napływa tam łagodne powietrze polarno-morskie, a wschód jest pod większym wpływem wychłodzonego kontynentu.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
-Klimat umiarkowany ciepły przejściowy. Powietrze polarnomorskie najczęstsze, polarnokontynentalne, arktyczne, zwrotnikowe. Wiatry zachodnie. Kontynentalizm rośnie ku wschodowi. Opady około sześciuset milimetrów, najmniej na Kujawach. Halny. Sześć okresów klimatycznych, okres wegetacyjny.
+Podsumujmy. Klimat Polski jest przejściowy, a wiatry wieją głównie z zachodu. Najczęściej napływa powietrze polarno-morskie. Zimy są chłodniejsze na wschodzie, amplituda rośnie ze wschodem. Najwięcej pada w górach, najmniej na Kujawach. Mamy sześć pór roku, a halny to nasz fen.
 
-W następnym odcinku wody Polski i Bałtyk.
+W następnym odcinku wody Polski: rzeki, jeziora, Bałtyk i problem z wodą, którego wielu się nie spodziewa.
 
 [muzyka, cicho]

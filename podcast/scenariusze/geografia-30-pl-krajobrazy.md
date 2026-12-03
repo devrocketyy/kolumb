@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 30 · „Ostatni żubr i pierwszy park”
+# IndexLab · Geografia · Odcinek 30 · „Ostatnie żubry i pierwsze parki”
 Temat: Gleby, krajobrazy i ochrona przyrody Polski
 Dział: Środowisko przyrodnicze Polski
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-30-pl-krajobrazy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,72 +9,108 @@ Pytania: podcast/pytania/geografia-30-pl-krajobrazy.json. [pytanie: id] to miejs
 
 [muzyka, cicho, kilka sekund]
 
-Rok tysiąc dziewięćset dziewiętnasty. W Puszczy Białowieskiej kłusownik zabija ostatniego wolno żyjącego żubra. Gatunek przetrwał tylko w ogrodach zoologicznych.
+Tysiąc dziewięćset dziewiętnasty. W Puszczy Białowieskiej kłusownik zabija ostatniego dzikiego żubra. Gatunek wymiera na wolności. Ratunek przychodzi z ogrodów zoologicznych: z kilkudziesięciu ocalałych zwierząt hodowcy odtwarzają stado, a w tysiąc dziewięćset pięćdziesiątym drugim pierwsze żubry wracają do puszczy.
 
 [pauza]
 
-Dziś w Polsce żyje ponad dwa tysiące żubrów, a Białowieski Park Narodowy jest na liście UNESCO. Dziś o krajobrazach i ochronie przyrody.
+Dziś w Polsce żyje ich ponad dwa i pół tysiąca, najwięcej na świecie. To jedna z największych historii sukcesu ochrony przyrody. Dziś o krajobrazach Polski, jej lasach, glebach i o tym, jak ją chronimy.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś gleby, krajobrazy i ochrona przyrody Polski.
+Dzień dobry, tu IndexLab. Dziś gleby i lasy Polski, krajobrazy i formy ochrony przyrody.
 
-## Gleby i lasy Polski
+## Gleby Polski
 
-Najczęstsze w Polsce są gleby bielicowe i rdzawe, powstałe na piaskach polodowcowych, mało żyzne. Gleby brunatne są żyźniejsze. Najlepsze gleby to czarnoziemy na Wyżynie Lubelskiej i Kujawach, mady na Żuławach i w dolinach rzek oraz lessowe gleby na wyżynach. Rędziny powstają na wapieniach.
+Przeważają gleby bielicowe i rdzawe z piasków polodowcowych, mało żyzne. Dużą część zajmują gleby brunatne i płowe, średnio żyzne. Najlepsze, choć zajmują niewielki procent kraju, to czarnoziemy koło Hrubieszowa i na Wyżynie Lubelskiej, czarne ziemie na Kujawach, gleby z lessów na wyżynach i mady w dolinach rzek, na Żuławach.
 
-Lasy zajmują około jednej trzeciej powierzchni Polski. Przeważają bory sosnowe, bo sosna dobrze rośnie na ubogich piaskach.
+Dlatego rolnictwo w Polsce jest zróżnicowane: na piaskach żyto i ziemniaki, na lessach i czarnoziemach pszenica i buraki cukrowe.
 
-[pytanie: gleby]
+[pytanie: lessy]
 
-Sprawdź się. Jakie gleby w Polsce są najżyźniejsze i gdzie występują?
+Sprawdź się. Na jakich glebach w Polsce uprawia się pszenicę i buraki cukrowe?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Czarnoziemy, na przykład na Wyżynie Lubelskiej i Kujawach, oraz mady na Żuławach i w dolinach rzek.
+Na glebach najżyźniejszych, na przykład na czarnoziemach, glebach lessowych i madach.
+
+[koniec odpowiedzi]
+
+## Lasy Polski
+
+Lasy zajmują prawie jedną trzecią powierzchni Polski. Ich udział rośnie dzięki zalesieniom. Ponad połowa to bory sosnowe, bo sosna dobrze rośnie na ubogich piaskach. Najwięcej lasów jest w województwie lubuskim i podkarpackim, najmniej w łódzkim i na Mazowszu.
+
+Wiele naszych lasów to monokultury sosnowe, sadzone równymi rzędami. Są bardziej podatne na szkodniki, pożary i wichury niż lasy mieszane. Dlatego leśnicy coraz częściej sadzą buki, dęby i inne gatunki.
+
+[pytanie: sosna]
+
+Sprawdź się. Dlaczego w polskich lasach przeważa sosna?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo dobrze rośnie na ubogich, piaszczystych glebach polodowcowych, które dominują w Polsce, a w przeszłości sadzono ją masowo.
+
+[koniec odpowiedzi]
+
+## Krajobrazy
+
+Krajobraz naturalny to taki, w którym człowiek prawie nie ingerował. W Polsce zostały go skrawki, na przykład w ścisłym rezerwacie Puszczy Białowieskiej, ostatnim fragmencie niżowego lasu pierwotnego w Europie.
+
+Krajobraz kulturowy powstał w wyniku działalności człowieka: pola, wsie, sady, miasta. Krajobraz zdegradowany to ten, w którym człowiek zniszczył środowisko, jak hałdy i odkrywki w okręgach przemysłowych. Po zakończeniu wydobycia przeprowadza się rekultywację, na przykład zalewając wyrobisko i tworząc jezioro, jak Zalew Kozłowa Góra albo jeziora na Łużycach.
+
+[pytanie: rekultywacja]
+
+Sprawdź się. Co to jest rekultywacja i podaj jej przykład.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To przywracanie wartości użytkowej terenom zniszczonym przez człowieka, na przykład zalesienie hałd albo zalanie wyrobiska i utworzenie jeziora.
 
 [koniec odpowiedzi]
 
 ## Formy ochrony przyrody
 
-Najwyższą formą ochrony jest park narodowy. W Polsce są dwadzieścia trzy, najstarszy to Białowieski, a największy Biebrzański. Inne formy to rezerwaty przyrody, parki krajobrazowe, obszary chronionego krajobrazu, obszary Natura dwa tysiące, pomniki przyrody, użytki ekologiczne i ochrona gatunkowa.
+Najwyższą formą ochrony jest park narodowy. W Polsce są dwadzieścia trzy. Najstarszy jest Białowieski, najmniejszy Ojcowski, a największy Biebrzański, chroniący bagna nad Biebrzą. Parki narodowe mają strefy ochrony ścisłej, gdzie przyroda rozwija się bez ingerencji.
 
-Białowieski Park Narodowy jest na liście światowego dziedzictwa UNESCO. Kilka parków ma status rezerwatów biosfery, na przykład Tatrzański czy Babiogórski.
+Łagodniejsze formy to parki krajobrazowe, gdzie można mieszkać i gospodarować, rezerwaty przyrody, obszary chronionego krajobrazu, pomniki przyrody, na przykład stare dęby, użytki ekologiczne i obszary Natura dwa tysiące, sieć ochrony w całej Unii Europejskiej. Ochroną gatunkową objęte są rośliny i zwierzęta, jak niedźwiedź, wilk, żubr czy szarotka.
 
 [pytanie: park]
 
-Sprawdź się. Który polski park narodowy jest największy, a który najstarszy?
+Sprawdź się. Który polski park narodowy jest największy?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Największy jest Biebrzański, najstarszy Białowieski.
+Biebrzański Park Narodowy.
 
 [koniec odpowiedzi]
 
-## Zagrożenia
+[pytanie: natura]
 
-Środowisko w Polsce zagrażają: smog w zimie, głównie z niskiej emisji, czyli domowych pieców, susza i obniżanie się wód gruntowych, osuszanie mokradeł, zanieczyszczenie rzek, odpady oraz zabudowa terenów cennych przyrodniczo.
-
-[pytanie: smog]
-
-Sprawdź się. Co jest główną przyczyną zimowego smogu w polskich miastach?
+Sprawdź się. Czym jest Natura dwa tysiące?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Niska emisja, czyli spaliny z domowych pieców i kotłów opalanych węglem i śmieciami, a także transport.
+To europejska sieć obszarów chronionych, tworzona przez kraje Unii Europejskiej w celu ochrony cennych siedlisk i gatunków.
 
 [koniec odpowiedzi]
+
+## Co z tego będzie na maturze
+
+Typowe zadania: dopasuj park narodowy do chronionego obiektu, wyjaśnij przewagę lasów mieszanych nad monokulturą, podaj różnicę między parkiem narodowym a krajobrazowym, wskaż sposób rekultywacji. Różnica, o którą pytają najczęściej: w parku krajobrazowym dopuszczona jest działalność gospodarcza, w narodowym jest silnie ograniczona.
 
 ## Na koniec
 
-Gleby bielicowe i rdzawe, brunatne, czarnoziemy, mady, lessowe, rędziny. Lasy około jednej trzeciej, przewaga sosny. Dwadzieścia trzy parki narodowe: Białowieski najstarszy, Biebrzański największy. Rezerwaty, parki krajobrazowe, Natura dwa tysiące. Smog, susza, osuszanie mokradeł.
+Podsumujmy. W Polsce przeważają ubogie gleby z piasków, a najżyźniejsze to czarnoziemy, lessy i mady. Lasy zajmują jedną trzecią kraju, przeważa sosna. Krajobrazy są naturalne, kulturowe albo zdegradowane, a te ostatnie się rekultywuje. Mamy dwadzieścia trzy parki narodowe, najstarszy Białowieski, największy Biebrzański. A żubry wróciły do puszczy.
 
-W następnym odcinku powtórka działu.
+W następnym odcinku powtórka całego działu o przyrodzie Polski.
 
 [muzyka, cicho]

@@ -1,6 +1,6 @@
-# IndexLab · Geografia · Odcinek 31 · „Mapa Polski w głowie”
-Temat: Powtórka działu: Środowisko przyrodnicze Polski
-Dział: Środowisko przyrodnicze Polski (odcinki 27–30)
+# IndexLab · Geografia · Odcinek 31 · „Powtórka: przyroda Polski”
+Temat: Powtórka działu: środowisko przyrodnicze Polski
+Dział: Środowisko przyrodnicze Polski
 Długość: ok. 6 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-31-powtorka-polska-przyroda.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
@@ -9,19 +9,35 @@ Pytania: podcast/pytania/geografia-31-powtorka-polska-przyroda.json. [pytanie: i
 
 [muzyka, cicho, kilka sekund]
 
-Zamknij oczy i wyobraź sobie mapę Polski. Na górze Bałtyk i pojezierza, w środku niziny, na dole wyżyny i góry.
+Powtórka działu o przyrodzie Polski. Przy każdym temacie przypomnienie, potem pytanie. Ten dział to praktycznie pewne punkty na maturze, bo pytania o Polskę pojawiają się w każdym arkuszu. Odpowiadaj na głos, zanim usłyszysz odpowiedź.
 
 [pauza]
 
-Cztery pytania, cztery miejsca na tej mapie.
-
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. To powtórka działu „Środowisko przyrodnicze Polski”.
+Dzień dobry, tu IndexLab. Dziś powtórka działu środowisko przyrodnicze Polski. Sześć tematów, sześć pytań.
 
-## Bełchatów
+## Budowa geologiczna i rzeźba
 
-[pytanie: belchatow]
+Północny wschód Polski to prastara platforma wschodnioeuropejska, Sudety to stare góry zrębowe, Karpaty to młode góry fałdowe orogenezy alpejskiej. Rzeźba układa się w pasy równoleżnikowe, od pobrzeży przez pojezierza, niziny, wyżyny i kotliny po góry. Najwyżej są Rysy, najniżej depresja na Żuławach.
+
+[pytanie: p-pasy]
+
+Sprawdź się. Wymień pasy rzeźby Polski od północy.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pobrzeża, pojezierza, niziny środkowopolskie, wyżyny, kotliny podgórskie i góry.
+
+[koniec odpowiedzi]
+
+## Surowce
+
+Węgiel kamienny ze Śląska i Lubelszczyzny, brunatny odkrywkowo z Bełchatowa, Turowa i Konina, miedź i srebro z okolic Legnicy i Głogowa, sól z Kłodawy i Wieliczki, siarka koło Tarnobrzegu. Kopalnie odkrywkowe tworzą lej depresji, głębinowe szkody górnicze.
+
+[pytanie: p-surowiec]
 
 Sprawdź się. Jaki surowiec wydobywa się w Bełchatowie?
 
@@ -29,56 +45,78 @@ Sprawdź się. Jaki surowiec wydobywa się w Bełchatowie?
 
 [odpowiedź]
 
-Węgiel brunatny, w kopalni odkrywkowej.
+Węgiel brunatny, metodą odkrywkową.
 
 [koniec odpowiedzi]
 
-## Suwalszczyzna
+## Klimat
 
-[pytanie: suwalki]
+Klimat przejściowy, wiatry głównie zachodnie, najczęściej powietrze polarno-morskie. Zimą cieplej na zachodzie, amplituda rośnie ku wschodowi, a Suwalszczyzna to biegun zimna. Średnio sześćset milimetrów opadów, najmniej na Kujawach, najwięcej w Tatrach. Sześć pór roku i halny jako nasz fen.
 
-Sprawdź się. Dlaczego na Suwalszczyźnie zimy są najmroźniejsze na nizinach Polski?
+[pytanie: p-klimat]
+
+Sprawdź się. Gdzie w Polsce amplituda roczna temperatury jest największa i dlaczego?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Bo to północny wschód kraju, gdzie najsilniejsze są wpływy kontynentalne.
+Na północnym wschodzie, na przykład na Suwalszczyźnie, bo najsilniej działa tam wpływ kontynentu, a najsłabiej oceanu.
 
 [koniec odpowiedzi]
 
-## Bałtyk
+## Wody
 
-[pytanie: eutrofizacja]
+Prawie cała Polska w zlewisku Bałtyku, ponad połowa w dorzeczu Wisły, asymetrycznym, z dłuższymi dopływami prawymi. Śniardwy największe, Hańcza najgłębsza. Bałtyk płytki, około siedmiu promili zasolenia, zagrożony eutrofizacją. Zasoby wody mamy małe, bo dużo paruje i szybko odpływa.
 
-Sprawdź się. Czym jest eutrofizacja Bałtyku?
+[pytanie: p-woda]
+
+Sprawdź się. Podaj dwa sposoby zwiększenia retencji wody w Polsce.
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-To przeżyźnienie wody związkami azotu i fosforu, głównie z nawozów, prowadzące do zakwitów sinic i braku tlenu przy dnie.
+Na przykład budowa zbiorników retencyjnych i odtwarzanie mokradeł, a także mała retencja na polach i zatrzymywanie deszczówki w miastach.
 
 [koniec odpowiedzi]
 
-## Białowieża
+## Gleby i lasy
 
-[pytanie: bialowieza]
+Przeważają ubogie gleby bielicowe i rdzawe z piasków. Najżyźniejsze to czarnoziemy, gleby lessowe, czarne ziemie i mady. Lasy zajmują prawie trzydzieści procent kraju, przeważa sosna, a monokultury są bardziej podatne na szkodniki niż lasy mieszane.
 
-Sprawdź się. Który park narodowy jest wpisany na listę UNESCO i z jakiego zwierzęcia słynie?
+[pytanie: p-mady]
+
+Sprawdź się. Gdzie w Polsce występują mady?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Białowieski Park Narodowy, słynący z żubrów.
+W dolinach rzek, na przykład na Żuławach Wiślanych.
+
+[koniec odpowiedzi]
+
+## Ochrona przyrody
+
+Dwadzieścia trzy parki narodowe: najstarszy Białowieski, najmniejszy Ojcowski, największy Biebrzański. Do tego parki krajobrazowe, rezerwaty, pomniki przyrody, użytki ekologiczne i Natura dwa tysiące. Krajobrazy zdegradowane rekultywuje się, na przykład zalesiając hałdy.
+
+[pytanie: p-ochrona]
+
+Sprawdź się. Czym różni się park narodowy od parku krajobrazowego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W parku narodowym ochrona jest najwyższa i działalność gospodarcza silnie ograniczona, a w parku krajobrazowym dopuszcza się zrównoważoną działalność gospodarczą.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Budowa geologiczna i surowce. Pasowy układ rzeźby. Klimat przejściowy i jego zróżnicowanie. Wisła, Odra, jeziora, Bałtyk. Gleby, lasy i ochrona przyrody.
+Rada na maturę: geografia Polski to w dużej mierze wiedza z mapy. Warto mieć w głowie mapę konturową kraju i umieć na niej wskazać krainy, Zagłębia, główne rzeki, jeziora i parki narodowe. Zadania z mapą Polski są krótkie, ale jest ich w arkuszu sporo. Jeśli trafiłeś pięć razy, przyrodę Polski masz opanowaną.
 
-To koniec działu. W następnym odcinku demografia.
+W następnym odcinku zaczynamy geografię społeczną: ludność świata i przemiany demograficzne.
 
 [muzyka, cicho]
