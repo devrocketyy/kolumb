@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 20 · „Kontynenty w ruchu”
-Temat: Budowa Ziemi, tektonika płyt, wulkanizm i trzęsienia ziemi
-Dział: Litosfera i rzeźba
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+# IndexLab · Geografia · Odcinek 20 · „Kontynenty, które pływają”
+Temat: Budowa Ziemi, płyty litosfery, wulkany i trzęsienia ziemi
+Dział: Litosfera
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-20-tektonika.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,59 +9,93 @@ Pytania: podcast/pytania/geografia-20-tektonika.json. [pytanie: id] to miejsce z
 
 [muzyka, cicho, kilka sekund]
 
-Rok tysiąc dziewięćset dwunasty. Niemiecki meteorolog Alfred Wegener zauważa, że wybrzeża Afryki i Ameryki Południowej pasują do siebie jak kawałki puzzli. Po obu stronach Atlantyku znajduje te same skamieniałości. Twierdzi, że kontynenty kiedyś tworzyły jeden ląd, Pangeę, i się rozsunęły.
+Rok tysiąc dziewięćset dwunasty. Niemiecki meteorolog Alfred Wegener ogłasza, że kontynenty kiedyś były jednym lądem i od milionów lat odpływają od siebie. Zauważył, że wybrzeża Afryki i Ameryki Południowej pasują jak puzzle, a po obu stronach Atlantyku są te same skamieniałości i te same skały.
 
 [pauza]
 
-Przez dekady wyśmiewano go, bo nie umiał wyjaśnić, co porusza kontynenty. Odpowiedź przyniosła dopiero teoria tektoniki płyt w latach sześćdziesiątych.
+Geolodzy go wyśmiali. Bo jak kontynent ma się przesuwać? Wegener zginął na Grenlandii, nie doczekawszy się dowodu. Dopiero pięćdziesiąt lat później badania dna oceanów pokazały, że miał rację. Dziś wiemy, że Atlantyk poszerza się o kilka centymetrów rocznie, mniej więcej tyle, ile rosną Twoje paznokcie.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś budowa Ziemi i tektonika płyt.
+Dzień dobry, tu IndexLab. Dziś wnętrze Ziemi, płyty litosfery, wulkany i trzęsienia ziemi.
 
-## Budowa Ziemi
+## Wnętrze Ziemi
 
-Ziemia ma budowę warstwową: skorupa ziemska, płaszcz i jądro, zewnętrzne płynne i wewnętrzne stałe. Skorupa i najwyższa, sztywna część płaszcza tworzą litosferę, podzieloną na płyty. Pod nią leży astenosfera, plastyczna warstwa płaszcza, po której płyty się przesuwają, napędzane prądami konwekcyjnymi.
+Ziemia ma budowę warstwową jak cebula. Na zewnątrz skorupa ziemska: pod oceanami cienka, kilka kilometrów, zbudowana z ciężkiego bazaltu, a pod kontynentami grubsza, do kilkudziesięciu kilometrów, z lżejszego granitu.
 
-Skorupa kontynentalna jest grubsza, nawet do siedemdziesięciu kilometrów pod górami, i lżejsza. Skorupa oceaniczna jest cienka, kilka kilometrów, i cięższa, zbudowana głównie z bazaltu.
+Pod nią płaszcz, gorący i w części plastyczny, sięgający prawie trzech tysięcy kilometrów. W środku jądro z żelaza i niklu: zewnętrzne ciekłe, które wytwarza pole magnetyczne, i wewnętrzne stałe, o temperaturze porównywalnej z powierzchnią Słońca.
+
+Litosfera to skorupa razem z górną, sztywną częścią płaszcza. Pod nią leży plastyczna astenosfera, po której płyty litosfery mogą się przesuwać.
 
 [pytanie: litosfera]
 
-Sprawdź się. Z czego składa się litosfera?
+Sprawdź się. Co wchodzi w skład litosfery?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Ze skorupy ziemskiej i najwyższej, sztywnej części płaszcza.
+Skorupa ziemska i górna, sztywna część płaszcza.
 
 [koniec odpowiedzi]
 
-## Granice płyt
+## Płyty i ich granice
 
-Granice rozbieżne: płyty się oddalają, magma wypływa i tworzy nową skorupę. Tak powstają grzbiety śródoceaniczne, na przykład Grzbiet Śródatlantycki z Islandią, oraz ryfty na lądzie, jak Rów Wschodnioafrykański.
+Litosfera jest pocięta na kilkanaście dużych płyt, które przesuwają się dzięki prądom konwekcyjnym w płaszczu. Na ich granicach dzieje się najwięcej.
 
-Granice zbieżne: płyty się zderzają. Gdy płyta oceaniczna zderza się z kontynentalną, cięższa oceaniczna wsuwa się pod nią, czyli następuje subdukcja. Powstają rowy oceaniczne, jak Rów Mariański, i góry z wulkanami, jak Andy. Gdy zderzają się dwie płyty kontynentalne, wypiętrzają się góry fałdowe, jak Himalaje.
+Granica rozbieżna: płyty się oddalają, w szczelinę wpływa magma i powstaje nowa skorupa. Tak tworzą się grzbiety śródoceaniczne, a Islandia leży dokładnie na Grzbiecie Śródatlantyckim. Na lądzie rozbieżność daje ryfty, jak Rów Wschodnioafrykański.
 
-Granice przesuwcze: płyty przesuwają się obok siebie, jak uskok San Andreas w Kalifornii, co wywołuje trzęsienia ziemi.
+Granica zbieżna: płyty się zderzają. Gdy płyta oceaniczna zderza się z kontynentalną, cięższa oceaniczna wsuwa się pod spód. To subdukcja. Powstają rowy oceaniczne, wulkany i góry, jak Andy. Gdy zderzają się dwie płyty kontynentalne, skorupa się wypiętrza, jak w Himalajach, które rosną do dziś. Granica przesuwcza: płyty ocierają się bokami, jak w uskoku San Andreas w Kalifornii.
 
 [pytanie: subdukcja]
 
-Sprawdź się. Czym jest subdukcja i jakie formy powstają w strefie subdukcji?
+Sprawdź się. Co to jest subdukcja?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-To wsuwanie się cięższej płyty oceanicznej pod inną płytę. Powstają rowy oceaniczne, łuki wulkaniczne i góry, jak Andy.
+Wsuwanie się płyty oceanicznej pod drugą płytę na granicy zbieżnej.
 
 [koniec odpowiedzi]
 
-## Wulkany i trzęsienia ziemi
+[pytanie: rozbiezna]
 
-Większość wulkanów i trzęsień ziemi występuje na granicach płyt, zwłaszcza wokół Pacyfiku, w pacyficznym pierścieniu ognia. Wulkany tarczowe, jak na Hawajach, mają rzadką lawę i łagodne stoki. Stratowulkany, jak Wezuwiusz czy Fudżi, mają lepką lawę i wybuchają gwałtownie.
+Sprawdź się. Jakie formy powstają na granicy rozbieżnej płyt?
 
-Siłę trzęsienia ziemi mierzy się magnitudą, na przykład w skali Richtera. Hipocentrum to ognisko pod ziemią, epicentrum to punkt na powierzchni nad nim. Trzęsienia pod dnem morza mogą wywołać tsunami.
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Grzbiety śródoceaniczne z ryftem, a na lądzie rowy tektoniczne, takie jak Rów Wschodnioafrykański.
+
+[koniec odpowiedzi]
+
+## Wulkany
+
+Wulkany występują głównie na granicach płyt, najwięcej w Pacyficznym Pierścieniu Ognia, który otacza Ocean Spokojny. Ale są też wulkany nad plamami gorąca, w środku płyt, jak Hawaje.
+
+Wulkany tarczowe, jak na Hawajach, mają łagodne stoki i wylewają rzadką, gorącą lawę bazaltową. Erupcje są spokojne. Stratowulkany, jak Wezuwiusz czy Fudżi, mają strome stożki z warstw lawy i popiołu. Ich lawa jest gęsta, zatyka komin, a ciśnienie gazów rozsadza go wybuchem. Tak Wezuwiusz w siedemdziesiątym dziewiątym roku zasypał Pompeje.
+
+[pytanie: wulkany]
+
+Sprawdź się. Czym różnią się erupcje wulkanów tarczowych od stratowulkanów?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wulkany tarczowe wylewają rzadką lawę spokojnie, a stratowulkany mają gęstą lawę i wybuchają gwałtownie, wyrzucając popiół.
+
+[koniec odpowiedzi]
+
+## Trzęsienia ziemi
+
+Trzęsienie ziemi to nagłe uwolnienie energii nagromadzonej w skałach, gdy płyty zaczepiają się o siebie, a potem gwałtownie przeskakują. Miejsce pod ziemią, gdzie to się dzieje, to hipocentrum, a punkt na powierzchni nad nim to epicentrum.
+
+Siłę trzęsienia mierzy się magnitudą. Skala jest logarytmiczna: każdy stopień więcej to mniej więcej trzydzieści dwa razy więcej energii. Trzęsienie o magnitudzie dziewięć w Japonii w dwa tysiące jedenastym roku wywołało tsunami, które zniszczyło elektrownię w Fukushimie.
+
+Skutki zależą nie tylko od siły, ale też od gęstości zaludnienia, jakości budynków i przygotowania ludzi. Dlatego podobne trzęsienie w Japonii zabija dziesiątki osób, a na Haiti dziesiątki tysięcy.
 
 [pytanie: epicentrum]
 
@@ -71,14 +105,30 @@ Sprawdź się. Czym różni się hipocentrum od epicentrum?
 
 [odpowiedź]
 
-Hipocentrum to ognisko trzęsienia ziemi pod powierzchnią, a epicentrum to punkt na powierzchni Ziemi położony dokładnie nad nim.
+Hipocentrum to ognisko trzęsienia pod powierzchnią, a epicentrum to punkt na powierzchni Ziemi położony dokładnie nad nim.
+
+[koniec odpowiedzi]
+
+## Co z tego będzie na maturze
+
+Typowe zadania: rozpoznaj typ granicy płyt na mapie albo przekroju, wyjaśnij powstanie gór, rowu albo wulkanu, porównaj skutki dwóch trzęsień ziemi. Najlepsza odpowiedź na pytanie o skutki zawiera czynniki społeczne: gęstość zaludnienia, jakość budownictwa, system ostrzegania.
+
+[pytanie: skutki]
+
+Sprawdź się. Dlaczego trzęsienie ziemi o podobnej sile powoduje więcej ofiar w kraju biednym niż w bogatym?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo w kraju biednym budynki są słabsze i nie spełniają norm sejsmicznych, brakuje systemów ostrzegania i służb ratunkowych.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Skorupa, płaszcz, jądro. Litosfera na astenosferze. Wegener i Pangea. Granice rozbieżne: grzbiety śródoceaniczne i ryfty. Zbieżne: subdukcja, rowy, Andy, kolizja i Himalaje. Przesuwcze: San Andreas. Pierścień ognia, wulkany tarczowe i stratowulkany. Hipocentrum, epicentrum, magnituda, tsunami.
+Podsumujmy. Litosfera to skorupa z górnym płaszczem, a płyty przesuwają się po astenosferze. Na granicy rozbieżnej powstaje nowe dno, na zbieżnej subdukcja, rowy, wulkany i góry, na przesuwczej trzęsienia. Wulkany tarczowe są spokojne, stratowulkany wybuchowe. A Wegener miał rację, tylko za wcześnie.
 
-W następnym odcinku minerały, skały i dzieje Ziemi.
+W następnym odcinku skały i czas geologiczny, czyli jak z kamienia odczytać historię Ziemi.
 
 [muzyka, cicho]

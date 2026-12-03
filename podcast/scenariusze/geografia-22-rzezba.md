@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 22 · „Rzeźbiarze bez dłuta”
-Temat: Procesy rzeźbotwórcze: wietrzenie, rzeki, lodowce, wiatr, morze, kras
-Dział: Litosfera i rzeźba
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+# IndexLab · Geografia · Odcinek 22 · „Rzeźbiarze krajobrazu”
+Temat: Procesy zewnętrzne: wietrzenie, rzeki, wiatr, morze, kras
+Dział: Litosfera
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-22-rzezba.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,59 +9,89 @@ Pytania: podcast/pytania/geografia-22-rzezba.json. [pytanie: id] to miejsce zatr
 
 [muzyka, cicho, kilka sekund]
 
-Dolina Kościeliska w Tatrach ma kształt litery V. Sąsiednia Dolina Pięciu Stawów Polskich ma kształt litery U. Dlaczego? Pierwszą wyrzeźbił potok, drugą lodowiec.
+Wielki Kanion w Arizonie ma prawie dwa kilometry głębokości. Wyrzeźbiła go rzeka Kolorado, kropla po kropli, ziarnko po ziarnku, przez około pięć, sześć milionów lat. Na jego ścianach widać, warstwa po warstwie, prawie dwa miliardy lat historii Ziemi.
 
 [pauza]
 
-Rzeźbę Ziemi tworzą nie tylko siły z wnętrza planety, ale też woda, lód, wiatr i morze. Dziś o tych rzeźbiarzach.
+Siły wewnętrzne, o których mówiliśmy w odcinku o tektonice, budują góry. Siły zewnętrzne je niszczą i przenoszą. Woda, lód, wiatr, morze i zwykły mróz. Dziś o tych rzeźbiarzach.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś procesy rzeźbotwórcze.
+Dzień dobry, tu IndexLab. Dziś procesy zewnętrzne: wietrzenie, działalność rzek, wiatru i morza oraz zjawiska krasowe.
 
-## Wietrzenie i rzeki
+## Wietrzenie
 
-Wietrzenie to rozpad skał na miejscu. Fizyczne, czyli mechaniczne, na przykład zamróz, gdy woda zamarza w szczelinach i rozsadza skałę. Chemiczne, na przykład rozpuszczanie wapieni. Biologiczne, przez korzenie roślin.
+Wietrzenie to rozpad skał na miejscu, bez przenoszenia. Wietrzenie fizyczne rozkrusza skałę. Najważniejsze jest zamróz: woda wnika w szczeliny, zamarza, zwiększa objętość i rozsadza skałę jak klin. Dlatego w Tatrach pod ścianami leżą piarżyska. Na pustyniach skały pękają od ogromnych dobowych różnic temperatury.
 
-Rzeka w biegu górnym głównie żłobi w głąb, czyli prowadzi erozję wgłębną i tworzy dolinę w kształcie litery V. W biegu dolnym przeważa akumulacja i erozja boczna: powstają meandry, starorzecza i szeroka dolina. Przy ujściu może powstać delta.
+Wietrzenie chemiczne zmienia skład skały. Woda z dwutlenkiem węgla rozpuszcza wapień, tlen powoduje rdzewienie minerałów z żelazem. Jest najsilniejsze tam, gdzie ciepło i wilgotno, czyli w strefie równikowej. Wietrzenie fizyczne przeważa tam, gdzie sucho albo zimno.
 
-[pytanie: dolinaV]
+[pytanie: wietrzenie]
 
-Sprawdź się. Jaki proces tworzy dolinę w kształcie litery V?
-
-[pauza, dłuższa]
-
-[odpowiedź]
-
-Erozja wgłębna rzeki, typowa dla jej górnego biegu.
-
-[koniec odpowiedzi]
-
-## Lodowce
-
-Lodowiec górski tworzy kotły polodowcowe, czyli kary, w których dziś leżą stawy, jak Morskie Oko, oraz doliny U. Lądolód, który w czwartorzędzie pokrywał Polskę, pozostawił moreny, czyli wały z gliny i głazów, równiny sandrowe usypane przez wody wypływające spod lodu, rynny jeziorne, drumliny, ozy i głazy narzutowe przywleczone ze Skandynawii.
-
-[pytanie: morena]
-
-Sprawdź się. Jak powstały moreny czołowe?
+Sprawdź się. Gdzie przeważa wietrzenie chemiczne, a gdzie fizyczne?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Z materiału skalnego, który lądolód lub lodowiec przyniósł i usypał w postaci wału przy swoim czole.
+Chemiczne w klimacie gorącym i wilgotnym, na przykład równikowym, a fizyczne w klimacie suchym albo zimnym, na przykład na pustyniach i w wysokich górach.
 
 [koniec odpowiedzi]
 
-## Wiatr, morze i kras
+## Rzeka rzeźbi
 
-Wiatr działa najsilniej na pustyniach i wybrzeżach: wywiewa, korazja szlifuje skały, a akumulacja tworzy wydmy. Barchany mają kształt półksiężyca. Ruchome wydmy w Polsce są w Słowińskim Parku Narodowym.
+W górnym biegu rzeka ma duży spadek i płynie szybko. Przeważa erozja wgłębna, która tworzy doliny o przekroju litery V, jak przełom Dunajca w Pieninach. Erozja wsteczna przesuwa źródło w górę stoku, a czasem rzeka przechwytuje wody innej.
 
-Morze niszczy wybrzeże wysokie, tworząc klify, i buduje wybrzeże niskie: mierzeje, które odcinają jeziora przybrzeżne, jak Łebsko, i zalewy, jak Wiślany.
+W środkowym i dolnym biegu spadek maleje. Rzeka erodując boczne brzegi, tworzy meandry, czyli zakola. Gdy zakole się odetnie, powstaje starorzecze. Przy ujściu rzeka zwalnia i osadza materiał. Gdy morze nie zdąży go zabrać, tworzy się delta, jak delta Wisły na Żuławach albo Nilu. Gdy pływy i prądy wymywają osady, powstaje lejkowate ujście, estuarium, jak u Tamizy.
 
-Kras powstaje w skałach rozpuszczalnych, głównie wapieniach. Formy krasu powierzchniowego to żłobki, leje krasowe i ostańce, jak Maczugi Herkulesa na Jurze. Krasu podziemnego to jaskinie ze stalaktytami, zwisającymi ze stropu, i stalagmitami, rosnącymi z dna.
+[pytanie: delta]
 
-[pytanie: kras]
+Sprawdź się. Kiedy przy ujściu rzeki powstaje delta?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Gdy rzeka niesie dużo materiału, a morze ma słabe pływy i prądy, więc osady gromadzą się przy ujściu.
+
+[koniec odpowiedzi]
+
+[pytanie: meander]
+
+Sprawdź się. Jak powstaje starorzecze?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Gdy rzeka przetnie szyję meandra i odetnie zakole, które zostaje jako oddzielne jezioro.
+
+[koniec odpowiedzi]
+
+## Wiatr i morze
+
+Wiatr działa najsilniej tam, gdzie nie ma roślinności: na pustyniach i na wybrzeżach. Wywiewa drobny materiał, to deflacja, i szlifuje skały niesionym piaskiem, to korazja, tworząc grzyby skalne. Osadzając piasek, buduje wydmy. Ruchome wydmy w Słowińskim Parku Narodowym przesuwają się nawet o kilka metrów rocznie i zasypują las.
+
+Morze niszczy wybrzeża przez abrazję, tworząc klify, i buduje mierzeje, czyli wały piasku odcinające zatoki. Tak powstała Mierzeja Helska i Mierzeja Wiślana, a za nimi zalewy i jeziora przybrzeżne, jak Łebsko.
+
+[pytanie: mierzeja]
+
+Sprawdź się. Jak powstaje jezioro przybrzeżne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Gdy prądy przybrzeżne usypują mierzeję, która odcina zatokę od morza.
+
+[koniec odpowiedzi]
+
+## Kras
+
+Kras to rozpuszczanie skał przez wodę z dwutlenkiem węgla, głównie wapieni. Na powierzchni powstają leje krasowe, a pod ziemią jaskinie. Woda kapiąca ze stropu jaskini oddaje dwutlenek węgla i wytrąca węglan wapnia. Z sufitu rosną stalaktyty, z podłogi stalagmity, a gdy się połączą, kolumny.
+
+W Polsce kras znajdziesz na Wyżynie Krakowsko-Częstochowskiej, z Jaskinią Wierzchowską i ostańcami, jak Maczuga Herkulesa, oraz w Tatrach Zachodnich, gdzie jest Jaskinia Wielka Śnieżna, najgłębsza w Polsce.
+
+[pytanie: stalaktyt]
 
 Sprawdź się. Czym różni się stalaktyt od stalagmitu?
 
@@ -73,10 +103,26 @@ Stalaktyt zwisa ze stropu jaskini, a stalagmit rośnie od dna w górę.
 
 [koniec odpowiedzi]
 
+## Co z tego będzie na maturze
+
+Typowe zadania: rozpoznaj formę na zdjęciu i podaj proces, który ją utworzył, wyjaśnij, dlaczego w danym klimacie przeważa dany typ wietrzenia, uzupełnij schemat krasowienia. Zawsze nazywaj proces fachowo: erozja wgłębna, akumulacja, abrazja, deflacja. Ogólne słowo niszczenie nie wystarczy do punktu.
+
+[pytanie: proces]
+
+Sprawdź się. Jaki proces tworzy klif?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Abrazja, czyli niszcząca działalność fal morskich.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
-Wietrzenie fizyczne, chemiczne, biologiczne. Rzeka: erozja wgłębna i dolina V, erozja boczna, meandry, delta. Lodowiec: kary, doliny U, moreny, sandry, rynny, głazy narzutowe. Wiatr: wydmy i barchany. Morze: klify, mierzeje, zalewy. Kras: leje, ostańce, jaskinie, stalaktyty i stalagmity.
+Podsumujmy. Wietrzenie fizyczne przeważa w zimnie i na pustyni, chemiczne w cieple i wilgoci. Rzeka w górnym biegu żłobi w głąb, w dolnym meandruje i buduje delty. Wiatr wywiewa i usypuje wydmy, morze tworzy klify i mierzeje. Kras to rozpuszczanie wapieni i jaskinie ze stalaktytami.
 
-W następnym odcinku powtórka działu o litosferze.
+W następnym odcinku powtórka całego działu litosfera.
 
 [muzyka, cicho]
