@@ -1,8 +1,11 @@
 {
   "odcinek": "geografia-07-obrotowy",
   "pytania": [
-    {"id": "skutki", "typ": "abcd", "pytanie": "Skutkiem ruchu obrotowego Ziemi jest:", "odpowiedzi": ["Następstwo dnia i nocy", "Występowanie pór roku", "Zmiana długości dnia w ciągu roku", "Strefy oświetlenia Ziemi"], "poprawna": 0, "wyjasnienie": "Pozostałe to skutki ruchu obiegowego."},
-    {"id": "czas", "typ": "abcd", "pytanie": "Różnica długości 8° oznacza różnicę czasu słonecznego:", "odpowiedzi": ["32 minuty", "8 minut", "2 godziny", "15 minut"], "poprawna": 0, "wyjasnienie": "1° = 4 minuty."},
-    {"id": "strefa", "typ": "abcd", "pytanie": "Czas środkowoeuropejski liczy się według południka:", "odpowiedzi": ["15°E", "0°", "30°E", "21°E"], "poprawna": 0, "wyjasnienie": "Przechodzi blisko Zgorzelca i Stargardu."}
+    {"id": "kierunek", "typ": "abcd", "pytanie": "Ziemia obraca się wokół osi:", "odpowiedzi": ["Z zachodu na wschód", "Ze wschodu na zachód", "Z północy na południe", "Raz w jedną, raz w drugą stronę"], "poprawna": 0, "wyjasnienie": "Dlatego Słońce wschodzi na wschodzie."},
+    {"id": "stopien", "typ": "abcd", "pytanie": "Obrót Ziemi o 1° trwa:", "odpowiedzi": ["4 minuty", "15 minut", "1 minutę", "24 minuty"], "poprawna": 0, "wyjasnienie": "1440 min : 360°."},
+    {"id": "sloneczny", "typ": "abcd", "pytanie": "W Warszawie (21°E) jest 12:00 czasu słonecznego. W Poznaniu (17°E) jest:", "odpowiedzi": ["11:44", "12:16", "11:56", "12:04"], "poprawna": 0, "wyjasnienie": "4° · 4 min = 16 min, na zachód odejmujemy."},
+    {"id": "strefa", "typ": "abcd", "pytanie": "Czas strefowy w Polsce zimą jest liczony według południka:", "odpowiedzi": ["15°E", "0°", "21°E", "30°E"], "poprawna": 0, "wyjasnienie": "UTC+1."},
+    {"id": "coriolis", "typ": "abcd", "pytanie": "Na półkuli północnej siła Coriolisa odchyla poruszające się ciała:", "odpowiedzi": ["W prawo", "W lewo", "Ku górze", "Nie odchyla"], "poprawna": 0, "wyjasnienie": "Na południowej — w lewo."},
+    {"id": "dlugosc", "typ": "abcd", "pytanie": "W Greenwich 12:00, w punkcie X 9:00 czasu słonecznego. Punkt X leży na:", "odpowiedzi": ["45°W", "45°E", "30°W", "90°W"], "poprawna": 0, "wyjasnienie": "3 h · 15° = 45°, wcześniej — zachód."}
   ]
 }

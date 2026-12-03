@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 7 · „Południe w Szczecinie i w Lublinie”
-Temat: Ruch obrotowy i jego skutki, czas słoneczny i strefowy
+# IndexLab · Geografia · Odcinek 7 · „Karuzela, która kręci się z prędkością samolotu”
+Temat: Ruch obrotowy Ziemi, czas słoneczny i strefowy
 Dział: Ziemia we Wszechświecie
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-07-obrotowy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,57 +9,75 @@ Pytania: podcast/pytania/geografia-07-obrotowy.json. [pytanie: id] to miejsce za
 
 [muzyka, cicho, kilka sekund]
 
-Ten sam dzień, ta sama godzina na zegarku: dwunasta. W Lublinie Słońce już przeszło przez najwyższy punkt na niebie, a w Szczecinie jeszcze do niego nie dotarło. Różnica czasu słonecznego między tymi miastami to ponad dwadzieścia minut.
+Siedzisz teraz spokojnie. Ale jeśli słuchasz tego w Polsce, to razem z całym miastem pędzisz na wschód z prędkością około tysiąca kilometrów na godzinę. Szybciej niż samolot pasażerski. Na równiku byłoby to ponad tysiąc sześćset kilometrów na godzinę.
 
 [pauza]
 
-Dlaczego zegarki pokazują to samo, a Słońce się nie zgadza? Odpowiedź daje ruch obrotowy Ziemi i różnica między czasem słonecznym a strefowym.
+Nic nie czujesz, bo ruch jest jednostajny, a wszystko wokół pędzi razem z Tobą. Ale ten ruch decyduje o tym, że masz dzień i noc, że zegarek w Londynie pokazuje inną godzinę niż w Warszawie, a huragany kręcą się w określoną stronę.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś ruch obrotowy Ziemi i rachuba czasu.
+Dzień dobry, tu IndexLab. Dziś ruch obrotowy Ziemi i jego konsekwencje, w tym obliczenia czasu, które co roku pojawiają się na maturze.
 
-## Ruch obrotowy
+## Jak kręci się Ziemia
 
-Ziemia obraca się wokół własnej osi z zachodu na wschód, czyli przeciwnie do ruchu wskazówek zegara, gdy patrzymy znad bieguna północnego. Pełny obrót względem Słońca trwa dobę, czyli dwadzieścia cztery godziny.
+Ziemia obraca się wokół własnej osi z zachodu na wschód, czyli patrząc znad bieguna północnego, przeciwnie do ruchu wskazówek zegara. Pełny obrót względem Słońca trwa dobę, czyli dwadzieścia cztery godziny.
 
-Skutki ruchu obrotowego: następstwo dnia i nocy, pozorny ruch Słońca i gwiazd ze wschodu na zachód, różnice czasu słonecznego między południkami, spłaszczenie Ziemi przy biegunach i odchylanie kierunku poruszających się ciał, czyli siła Coriolisa: na półkuli północnej w prawo, na południowej w lewo.
+Skoro trzysta sześćdziesiąt stopni zajmuje dwadzieścia cztery godziny, to w ciągu godziny Ziemia obraca się o piętnaście stopni, a jeden stopień zajmuje cztery minuty. Te dwie liczby to klucz do wszystkich zadań z czasem.
 
-[pytanie: skutki]
+Ponieważ Ziemia obraca się na wschód, Słońce pozornie wędruje po niebie ze wschodu na zachód. Na wschodzie Polski, w Przemyślu, Słońce wschodzi więc wcześniej niż w Szczecinie, o mniej więcej pół godziny.
 
-Sprawdź się. Podaj dwa skutki ruchu obrotowego Ziemi.
+[pytanie: kierunek]
+
+Sprawdź się. W którą stronę obraca się Ziemia?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Na przykład: następstwo dnia i nocy, pozorny ruch Słońca na niebie, różnice czasu między południkami, odchylanie wiatrów i prądów przez siłę Coriolisa, spłaszczenie Ziemi.
+Z zachodu na wschód, patrząc znad bieguna północnego przeciwnie do ruchu wskazówek zegara.
+
+[koniec odpowiedzi]
+
+[pytanie: stopien]
+
+Sprawdź się. Ile minut zajmuje obrót Ziemi o jeden stopień?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Cztery minuty. Dwadzieścia cztery godziny razy sześćdziesiąt minut podzielone przez trzysta sześćdziesiąt.
 
 [koniec odpowiedzi]
 
 ## Czas słoneczny
 
-Czas słoneczny zależy od długości geograficznej. Ziemia obraca się o trzysta sześćdziesiąt stopni w dwadzieścia cztery godziny, czyli o piętnaście stopni na godzinę i jeden stopień na cztery minuty.
+Czas słoneczny, inaczej miejscowy, zależy od położenia Słońca. Południe słoneczne jest wtedy, gdy Słońce stoi najwyżej na niebie. Wszystkie miejsca na tym samym południku mają ten sam czas słoneczny.
 
-Zasada: na wschodzie jest później. Jeśli punkt leży dziesięć stopni na wschód od innego, czas słoneczny jest tam o czterdzieści minut późniejszy.
+Liczymy. W Warszawie, na dwudziestym pierwszym stopniu długości wschodniej, jest południe słoneczne. Która godzina jest w Poznaniu, na siedemnastym stopniu? Różnica to cztery stopnie, czyli szesnaście minut. Poznań leży na zachód, więc ma wcześniej: jedenasta czterdzieści cztery.
 
-[pytanie: czas]
+Zasada: na wschód dodajesz czas, na zachód odejmujesz. Wschód ma zawsze później, bo Słońce dociera tam wcześniej.
 
-Sprawdź się. Punkt A leży na piętnastym, a punkt B na dwudziestym trzecim południku długości wschodniej. O ile różni się w nich czas słoneczny?
+[pytanie: sloneczny]
+
+Sprawdź się. W Warszawie, na dwudziestym pierwszym stopniu długości wschodniej, jest dwunasta czasu słonecznego. Która jest godzina czasu słonecznego w Poznaniu, na siedemnastym stopniu?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-O trzydzieści dwie minuty, bo różnica długości to osiem stopni, a osiem razy cztery minuty to trzydzieści dwie minuty. W punkcie B, położonym bardziej na wschód, jest później.
+Jedenasta czterdzieści cztery. Cztery stopnie różnicy to szesnaście minut, a Poznań leży na zachód, więc odejmujemy.
 
 [koniec odpowiedzi]
 
-## Czas strefowy i urzędowy
+## Strefy czasowe i linia zmiany daty
 
-Żeby nie mieć innej godziny w każdej miejscowości, wprowadzono czas strefowy. Ziemię podzielono na dwadzieścia cztery strefy, każda szeroka na mniej więcej piętnaście stopni. Polska leży w strefie czasu środkowoeuropejskiego, liczonego według południka piętnastego stopnia długości wschodniej. Latem obowiązuje czas letni, o godzinę późniejszy.
+Gdyby każde miasto miało własny czas słoneczny, rozkład jazdy pociągów byłby koszmarem. Dlatego wprowadzono strefy czasowe, każda szerokości mniej więcej piętnastu stopni. W całej strefie obowiązuje ten sam czas strefowy, czas jej południka środkowego.
 
-Linia zmiany daty biegnie w przybliżeniu wzdłuż południka stu osiemdziesięciu stopni. Przekraczając ją ze wschodu na zachód, dodajemy dobę, a z zachodu na wschód odejmujemy.
+Polska leży w strefie czasu środkowoeuropejskiego, liczonego według piętnastego południka wschodniego. To jedna godzina więcej niż w Greenwich. Latem przechodzimy na czas letni, czyli dwie godziny więcej.
+
+Jest jeszcze linia zmiany daty, biegnąca mniej więcej wzdłuż sto osiemdziesiątego południka przez Pacyfik. Płynąc na zachód, przeskakujesz dzień do przodu. Płynąc na wschód, przeżywasz ten sam dzień dwa razy. Tak dowiedziała się załoga Magellana, która po powrocie odkryła, że w dzienniku brakuje jej jednego dnia.
 
 [pytanie: strefa]
 
@@ -69,14 +87,50 @@ Sprawdź się. Według którego południka liczony jest czas środkowoeuropejski
 
 [odpowiedź]
 
-Według południka piętnastego stopnia długości wschodniej.
+Według piętnastego południka długości wschodniej.
+
+[koniec odpowiedzi]
+
+## Inne skutki ruchu obrotowego
+
+Ruch obrotowy daje następstwo dnia i nocy oraz spłaszczenie Ziemi przy biegunach. Ale ma też skutek, który zaskakuje: siłę Coriolisa. Ciała poruszające się na półkuli północnej są odchylane w prawo, a na półkuli południowej w lewo.
+
+Dlatego niże baryczne na naszej półkuli kręcą się przeciwnie do ruchu wskazówek zegara, a prądy morskie i pasaty skręcają. A woda w wannie? Mit. Wanna jest za mała, decyduje jej kształt.
+
+[pytanie: coriolis]
+
+Sprawdź się. W którą stronę siła Coriolisa odchyla ciała na półkuli północnej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W prawo, a na półkuli południowej w lewo.
+
+[koniec odpowiedzi]
+
+## Co z tego będzie na maturze
+
+Typowe zadania: oblicz czas słoneczny w innym miejscu, oblicz długość geograficzną z różnicy czasu, przelicz czas strefowy, wyjaśnij skutek ruchu obrotowego. Najczęstszy błąd to pomylenie kierunku: dodajesz na wschód, odejmujesz na zachód.
+
+Zadanie odwrotne: w Greenwich jest dwunasta, a w punkcie X dziewiąta czasu słonecznego. Trzy godziny wcześniej, więc punkt leży na zachód, czterdzieści pięć stopni długości zachodniej.
+
+[pytanie: dlugosc]
+
+Sprawdź się. W Greenwich jest dwunasta czasu słonecznego, a w punkcie X dziewiąta. Na jakiej długości geograficznej leży punkt X?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na czterdziestym piątym stopniu długości zachodniej. Trzy godziny razy piętnaście stopni, a wcześniejsza godzina oznacza zachód.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Ruch obrotowy z zachodu na wschód, doba. Skutki: dzień i noc, pozorny ruch Słońca, różnice czasu, siła Coriolisa, spłaszczenie Ziemi. Piętnaście stopni na godzinę, cztery minuty na stopień, na wschodzie później. Czas strefowy, czas środkowoeuropejski według piętnastego południka, czas letni, linia zmiany daty.
+Podsumujmy. Ziemia obraca się z zachodu na wschód, piętnaście stopni na godzinę, stopień na cztery minuty. Na wschód dodajesz czas, na zachód odejmujesz. Polska ma czas piętnastego południka wschodniego. Siła Coriolisa odchyla w prawo na północy, w lewo na południu.
 
-W następnym odcinku ruch obiegowy i pory roku.
+W następnym odcinku ruch obiegowy, czyli dlaczego mamy pory roku, i to wcale nie przez odległość od Słońca.
 
 [muzyka, cicho]

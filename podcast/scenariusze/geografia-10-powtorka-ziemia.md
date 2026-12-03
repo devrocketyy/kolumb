@@ -1,6 +1,6 @@
-# IndexLab · Geografia · Odcinek 10 · „Rok jednego gnomonu”
+# IndexLab · Geografia · Odcinek 10 · „Powtórka: Ziemia we Wszechświecie”
 Temat: Powtórka działu: Ziemia we Wszechświecie
-Dział: Ziemia we Wszechświecie (odcinki 7–9)
+Dział: Ziemia we Wszechświecie
 Długość: ok. 6 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-10-powtorka-ziemia.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
@@ -9,76 +9,114 @@ Pytania: podcast/pytania/geografia-10-powtorka-ziemia.json. [pytanie: id] to mie
 
 [muzyka, cicho, kilka sekund]
 
-Gnomon to zwykły pionowy pręt wbity w ziemię. Starożytni obserwowali jego cień przez cały rok. Z długości cienia odczytywali porę roku, z jego kierunku stronę świata, a z chwili najkrótszego cienia południe.
+Powtórka w tempie. Przy każdym temacie krótkie przypomnienie, a potem pytanie. Najlepiej odpowiadaj na głos i z kartką pod ręką, bo dwa pytania wymagają liczenia.
 
 [pauza]
 
-Postawmy taki pręt w Polsce i powtórzmy cały dział.
-
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. To powtórka działu „Ziemia we Wszechświecie”.
+Dzień dobry, tu IndexLab. Dziś powtórka działu Ziemia we Wszechświecie. Sześć pytań.
 
-## Południe
+## Ruch obrotowy
 
-[pytanie: poludnie]
+Ziemia obraca się z zachodu na wschód, piętnaście stopni na godzinę, jeden stopień na cztery minuty. Skutki: dzień i noc, spłaszczenie Ziemi, siła Coriolisa, różnice czasu.
 
-Sprawdź się. W którym momencie dnia cień gnomonu jest najkrótszy i w którą stronę wskazuje?
+[pytanie: p-skutek]
 
-[pauza, dłuższa]
-
-[odpowiedź]
-
-W południe słoneczne, gdy Słońce góruje. W Polsce cień wskazuje wtedy północ.
-
-[koniec odpowiedzi]
-
-## Pory roku
-
-[pytanie: cien]
-
-Sprawdź się. W którym dniu roku południowy cień gnomonu w Polsce jest najkrótszy i dlaczego?
+Sprawdź się. Podaj dwa skutki ruchu obrotowego Ziemi.
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Dwudziestego drugiego czerwca, bo w dniu przesilenia letniego Słońce góruje najwyżej nad horyzontem.
+Na przykład następstwo dnia i nocy oraz odchylanie ciał przez siłę Coriolisa. Inne skutki to spłaszczenie Ziemi i różnice czasu słonecznego.
 
 [koniec odpowiedzi]
 
 ## Czas
 
-[pytanie: czas]
+Na wschód dodajesz czas, na zachód odejmujesz. Polska ma czas piętnastego południka wschodniego, zimą UTC plus jeden.
 
-Sprawdź się. Gnomon w Lublinie, na dwudziestym drugim stopniu długości wschodniej, a drugi w Szczecinie, na czternastym i pół. O ile wcześniej wypada południe słoneczne w Lublinie?
+[pytanie: p-czas]
+
+Sprawdź się. W Krakowie, na dwudziestym stopniu długości wschodniej, jest dwunasta czasu słonecznego. Która godzina jest w Lwowie, na dwudziestym czwartym stopniu?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-O trzydzieści minut, bo różnica długości to siedem i pół stopnia, a jeden stopień to cztery minuty.
+Dwunasta szesnaście. Cztery stopnie na wschód to szesnaście minut później.
 
 [koniec odpowiedzi]
 
-## Obliczenia
+## Ruch obiegowy
 
-[pytanie: wysokosc]
+Rok trwa trzysta sześćdziesiąt pięć i ćwierć doby. Oś nachylona pod kątem sześćdziesięciu sześciu i pół stopnia do orbity. Pory roku wynikają z nachylenia osi, nie z odległości od Słońca.
 
-Sprawdź się. Jak wysoko góruje Słońce dwudziestego drugiego grudnia na pięćdziesiątym czwartym stopniu szerokości północnej?
+[pytanie: p-peryhelium]
+
+Sprawdź się. W którym miesiącu Ziemia jest najbliżej Słońca?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Dwanaście stopni i trzydzieści cztery minuty: dziewięćdziesiąt minus pięćdziesiąt cztery minus dwadzieścia trzy stopnie i dwadzieścia sześć minut.
+W styczniu, w peryhelium. Mimo to na półkuli północnej jest wtedy zima.
+
+[koniec odpowiedzi]
+
+## Zenit i wysokość Słońca
+
+Równonoce: zenit nad równikiem. Przesilenie letnie: nad zwrotnikiem Raka. Przesilenie zimowe: nad zwrotnikiem Koziorożca. Wysokość Słońca w równonoc to dziewięćdziesiąt minus szerokość, w przesilenia plus albo minus dwadzieścia trzy i pół.
+
+[pytanie: p-wysokosc]
+
+Sprawdź się. Jaka jest wysokość Słońca w południe dwudziestego drugiego czerwca na pięćdziesiątym stopniu szerokości północnej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sześćdziesiąt trzy i pół stopnia. Dziewięćdziesiąt minus pięćdziesiąt plus dwadzieścia trzy i pół.
+
+[koniec odpowiedzi]
+
+## Dzień i noc polarna
+
+Za kołem podbiegunowym latem danej półkuli Słońce nie zachodzi, zimą nie wschodzi. Na biegunie dzień i noc polarne trwają po pół roku.
+
+[pytanie: p-polarny]
+
+Sprawdź się. Co dwudziestego drugiego grudnia dzieje się za kołem podbiegunowym południowym?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Trwa dzień polarny, bo na półkuli południowej jest wtedy lato.
+
+[koniec odpowiedzi]
+
+## Słońce i Księżyc
+
+Słońce świeci dzięki syntezie termojądrowej. Pływy wywołuje głównie Księżyc, najwyższe przy nowiu i pełni. Zaćmienie Słońca tylko w nowiu, Księżyca tylko w pełni.
+
+[pytanie: p-plywy]
+
+Sprawdź się. Dlaczego przy nowiu i pełni pływy są najwyższe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo Słońce, Ziemia i Księżyc są wtedy w jednej linii i siły przyciągania Słońca i Księżyca się sumują.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Ruch obrotowy: doba, czas słoneczny, cztery minuty na stopień, czas strefowy. Ruch obiegowy: rok, nachylenie osi, równonoce i przesilenia, strefy oświetlenia. Wzory na wysokość Słońca i zadania odwrotne.
+Dwie rady na maturę. Przy zadaniach z czasem zawsze narysuj sobie strzałkę: wschód plus, zachód minus. Przy wysokości Słońca najpierw zapisz wzór dla danego dnia, a dopiero potem podstawiaj liczby, i sprawdź, na której półkuli leży miejsce. Jeśli tutaj trafiłeś przynajmniej pięć razy, jesteś gotowy na zadania astronomiczne z arkusza. Jeśli nie, wróć do odcinka o ruchu obrotowym albo obiegowym.
 
-To koniec działu. W następnym odcinku atmosfera: budowa, temperatura i bilans cieplny.
+W następnym odcinku nowy dział: atmosfera. Zaczniemy od jej budowy i od tego, dlaczego w górach jest zimniej, choć bliżej Słońca.
 
 [muzyka, cicho]

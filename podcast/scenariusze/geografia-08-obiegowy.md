@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 8 · „Dlaczego latem jest ciepło?”
-Temat: Ruch obiegowy, pory roku, strefy oświetlenia
+# IndexLab · Geografia · Odcinek 8 · „Dlaczego w styczniu jesteśmy bliżej Słońca”
+Temat: Ruch obiegowy, pory roku, równonoc i przesilenie
 Dział: Ziemia we Wszechświecie
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-08-obiegowy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,39 +9,57 @@ Pytania: podcast/pytania/geografia-08-obiegowy.json. [pytanie: id] to miejsce za
 
 [muzyka, cicho, kilka sekund]
 
-Wiele osób myśli, że latem jest ciepło, bo Ziemia jest wtedy bliżej Słońca. To błąd. Najbliżej Słońca Ziemia jest na początku stycznia, w środku polskiej zimy.
+Zagadka na start. Kiedy Ziemia jest najbliżej Słońca? Większość ludzi strzela: latem. A to nieprawda. Peryhelium, czyli najbliższy punkt orbity, Ziemia mija na początku stycznia. W lipcu jest najdalej.
 
 [pauza]
 
-Prawdziwa przyczyna pór roku to nachylenie osi Ziemi. Dziś o ruchu obiegowym i jego skutkach.
+Skoro w styczniu jesteśmy bliżej Słońca, a jest mróz, to pory roku nie biorą się z odległości. Biorą się z czegoś innego. Z pochylenia osi Ziemi. I to właśnie dzisiaj rozłożymy na części.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś ruch obiegowy Ziemi.
+Dzień dobry, tu IndexLab. Dziś ruch obiegowy, pory roku, równonoce i przesilenia.
 
-## Ruch obiegowy
+## Orbita i nachylona oś
 
-Ziemia obiega Słońce po orbicie w kształcie elipsy w ciągu roku, czyli około trzystu sześćdziesięciu pięciu i ćwierć doby. Dlatego co cztery lata mamy rok przestępny. Oś Ziemi jest nachylona do płaszczyzny orbity pod kątem sześćdziesięciu sześciu stopni i trzydziestu trzech minut, czyli odchylona od pionu o dwadzieścia trzy stopnie i dwadzieścia siedem minut, i zachowuje stały kierunek w przestrzeni.
+Ziemia obiega Słońce w ciągu około trzystu sześćdziesięciu pięciu i ćwierć doby. Ta ćwiartka sumuje się co cztery lata w jeden dzień, dlatego mamy rok przestępny z dwudziestym dziewiątym lutego.
 
-Peryhelium, czyli najbliżej Słońca, Ziemia jest na początku stycznia. Aphelium, czyli najdalej, na początku lipca.
+Oś Ziemi jest nachylona do płaszczyzny orbity pod kątem sześćdziesięciu sześciu i pół stopnia, czyli odchylona od pionu o dwadzieścia trzy i pół stopnia. I co najważniejsze, przez cały rok wskazuje ten sam kierunek, w stronę Gwiazdy Polarnej. Dlatego raz do Słońca bardziej nachylona jest półkula północna, a pół roku później południowa.
 
-[pytanie: perihelium]
+[pytanie: kat]
 
-Sprawdź się. Kiedy Ziemia jest najbliżej Słońca?
+Sprawdź się. Pod jakim kątem oś Ziemi jest nachylona do płaszczyzny orbity?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Na początku stycznia. To peryhelium. Mimo to na półkuli północnej jest wtedy zima, bo pory roku wynikają z nachylenia osi.
+Pod kątem sześćdziesięciu sześciu stopni i trzydziestu czterech minut, czyli w przybliżeniu sześćdziesięciu sześciu i pół stopnia.
 
 [koniec odpowiedzi]
 
-## Pory roku
+[pytanie: pory]
 
-Ze względu na nachylenie osi zmienia się wysokość Słońca i długość dnia. Najważniejsze daty: dwudziestego pierwszego marca i dwudziestego trzeciego września są równonoce. Słońce góruje w zenicie nad równikiem, a dzień trwa wszędzie dwanaście godzin. Dwudziestego drugiego czerwca jest przesilenie letnie: Słońce w zenicie nad zwrotnikiem Raka, najdłuższy dzień na półkuli północnej. Dwudziestego drugiego grudnia przesilenie zimowe: Słońce w zenicie nad zwrotnikiem Koziorożca, najkrótszy dzień na półkuli północnej.
+Sprawdź się. Co jest główną przyczyną występowania pór roku?
 
-[pytanie: przesilenie]
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nachylenie osi Ziemi i jej stały kierunek w czasie ruchu obiegowego, a nie zmiana odległości od Słońca.
+
+[koniec odpowiedzi]
+
+## Cztery ważne daty
+
+Dwudziestego pierwszego marca równonoc wiosenna. Słońce w południe stoi w zenicie nad równikiem, dzień i noc na całej Ziemi trwają po dwanaście godzin.
+
+Dwudziestego drugiego czerwca przesilenie letnie. Słońce góruje w zenicie nad zwrotnikiem Raka. U nas najdłuższy dzień w roku, w Gdańsku ponad siedemnaście godzin. Za kołem podbiegunowym północnym Słońce w ogóle nie zachodzi, to dzień polarny.
+
+Dwudziestego trzeciego września równonoc jesienna, znów zenit nad równikiem. I dwudziestego drugiego grudnia przesilenie zimowe: zenit nad zwrotnikiem Koziorożca, u nas najkrótszy dzień, a za kołem podbiegunowym noc polarna.
+
+Zwrotniki leżą na dwudziestu trzech i pół stopnia, a koła podbiegunowe na sześćdziesięciu sześciu i pół. Te liczby wynikają wprost z nachylenia osi.
+
+[pytanie: zenit-czerwiec]
 
 Sprawdź się. Nad którym równoleżnikiem Słońce góruje w zenicie dwudziestego drugiego czerwca?
 
@@ -49,30 +67,50 @@ Sprawdź się. Nad którym równoleżnikiem Słońce góruje w zenicie dwudziest
 
 [odpowiedź]
 
-Nad zwrotnikiem Raka, około dwudziestu trzech stopni i dwudziestu sześciu minut szerokości północnej.
+Nad zwrotnikiem Raka, czyli na dwudziestym trzecim i pół stopnia szerokości północnej.
 
 [koniec odpowiedzi]
 
-## Strefy oświetlenia
+[pytanie: dzien-polarny]
 
-Zwrotniki i koła podbiegunowe wyznaczają strefy oświetlenia. Strefa międzyzwrotnikowa: Słońce co najmniej raz w roku góruje w zenicie. Strefy umiarkowane: Słońce nigdy nie góruje w zenicie, ale codziennie wschodzi i zachodzi. Strefy podbiegunowe, za kołami podbiegunowymi na około sześćdziesięciu sześciu stopniach i trzydziestu trzech minutach: występują dzień polarny i noc polarna.
-
-[pytanie: strefy]
-
-Sprawdź się. W której strefie oświetlenia występuje dzień polarny?
+Sprawdź się. Co to jest dzień polarny i gdzie występuje?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-W strefach podbiegunowych, czyli za kołami podbiegunowymi.
+To okres, gdy Słońce przez całą dobę nie zachodzi. Występuje między kołem podbiegunowym a biegunem w lecie danej półkuli.
 
 [koniec odpowiedzi]
 
+## Wysokość Słońca w południe
+
+Najważniejsze obliczenie z tego działu. W dniu równonocy wysokość Słońca w południe to dziewięćdziesiąt stopni minus szerokość geograficzna. W Warszawie, na pięćdziesiątym drugim stopniu: trzydzieści osiem stopni.
+
+W dniu przesilenia letniego na półkuli północnej dodajesz dwadzieścia trzy i pół. Warszawa: sześćdziesiąt jeden i pół stopnia. W dniu przesilenia zimowego odejmujesz: czternaście i pół stopnia. Dlatego w grudniu cienie są tak długie, a zimą w Polsce Słońce ledwo wychyla się nad horyzont.
+
+[pytanie: wysokosc]
+
+Sprawdź się. Jaka jest wysokość Słońca w południe w dniu równonocy na pięćdziesiątym stopniu szerokości północnej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Czterdzieści stopni. Dziewięćdziesiąt minus pięćdziesiąt.
+
+[koniec odpowiedzi]
+
+## Co z tego będzie na maturze
+
+Typowe zadania: oblicz wysokość Słońca w południe w danym dniu, wskaż, gdzie Słońce jest w zenicie, porównaj długość dnia w dwóch miastach, wyjaśnij przyczynę pór roku albo dnia polarnego.
+
+Pułapka: półkula południowa. Tam w czerwcu jest zima. Dwudziestego drugiego czerwca w Sydney Słońce stoi nisko, dzień jest krótki, a święta Bożego Narodzenia Australijczycy spędzają na plaży.
+
 ## Na koniec
 
-Ruch obiegowy: rok, orbita eliptyczna, rok przestępny. Nachylenie osi i jej stały kierunek. Peryhelium w styczniu. Równonoce dwudziestego pierwszego marca i dwudziestego trzeciego września, przesilenia dwudziestego drugiego czerwca i dwudziestego drugiego grudnia. Strefy oświetlenia: międzyzwrotnikowa, umiarkowane, podbiegunowe.
+Podsumujmy. Rok trwa trzysta sześćdziesiąt pięć i ćwierć doby. Pory roku tworzy nachylenie osi, nie odległość. Równonoce: zenit nad równikiem. Przesilenia: zenit nad zwrotnikami. Wysokość Słońca w równonoc to dziewięćdziesiąt minus szerokość, w przesilenia plus albo minus dwadzieścia trzy i pół.
 
-W następnym odcinku obliczenia wysokości Słońca i długości dnia.
+W następnym odcinku Słońce, Układ Słoneczny i to, jak gwiazda przy kawie wpływa na naszą planetę.
 
 [muzyka, cicho]

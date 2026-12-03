@@ -1,8 +1,10 @@
 {
   "odcinek": "geografia-08-obiegowy",
   "pytania": [
-    {"id": "perihelium", "typ": "abcd", "pytanie": "Ziemia jest najbliżej Słońca (peryhelium) na początku:", "odpowiedzi": ["Stycznia", "Lipca", "Marca", "Września"], "poprawna": 0, "wyjasnienie": "Pory roku wynikają z nachylenia osi."},
-    {"id": "przesilenie", "typ": "abcd", "pytanie": "22 czerwca Słońce góruje w zenicie nad:", "odpowiedzi": ["Zwrotnikiem Raka", "Równikiem", "Zwrotnikiem Koziorożca", "Kołem podbiegunowym"], "poprawna": 0, "wyjasnienie": "22 grudnia — nad zwrotnikiem Koziorożca."},
-    {"id": "strefy", "typ": "abcd", "pytanie": "Słońce co najmniej raz w roku góruje w zenicie w strefie:", "odpowiedzi": ["Międzyzwrotnikowej", "Umiarkowanej", "Podbiegunowej", "Żadnej"], "poprawna": 0, "wyjasnienie": "Między zwrotnikami."}
+    {"id": "kat", "typ": "abcd", "pytanie": "Oś Ziemi jest nachylona do płaszczyzny orbity pod kątem około:", "odpowiedzi": ["66,5°", "23,5°", "90°", "45°"], "poprawna": 0, "wyjasnienie": "Od pionu odchylona o 23,5°."},
+    {"id": "pory", "typ": "abcd", "pytanie": "Główną przyczyną pór roku jest:", "odpowiedzi": ["Nachylenie osi Ziemi przy jej stałym kierunku", "Zmiana odległości Ziemi od Słońca", "Ruch obrotowy Ziemi", "Aktywność Słońca"], "poprawna": 0, "wyjasnienie": "W peryhelium (styczeń) na północy jest zima."},
+    {"id": "zenit-czerwiec", "typ": "abcd", "pytanie": "W dniu przesilenia letniego (22 VI) Słońce góruje w zenicie nad:", "odpowiedzi": ["Zwrotnikiem Raka", "Równikiem", "Zwrotnikiem Koziorożca", "Kołem podbiegunowym"], "poprawna": 0, "wyjasnienie": "23°26′N."},
+    {"id": "dzien-polarny", "typ": "abcd", "pytanie": "Dzień polarny występuje na obszarach:", "odpowiedzi": ["Między kołem podbiegunowym a biegunem", "Między zwrotnikami", "Tylko na równiku", "W Polsce w czerwcu"], "poprawna": 0, "wyjasnienie": "Na biegunie trwa pół roku."},
+    {"id": "wysokosc", "typ": "abcd", "pytanie": "Wysokość Słońca w południe 21 III na 50°N wynosi:", "odpowiedzi": ["40°", "50°", "63,5°", "16,5°"], "poprawna": 0, "wyjasnienie": "h = 90° − φ."}
   ]
 }

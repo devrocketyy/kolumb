@@ -1,9 +1,11 @@
 {
   "odcinek": "geografia-10-powtorka-ziemia",
   "pytania": [
-    {"id": "poludnie", "typ": "abcd", "pytanie": "W Polsce w południe słoneczne cień gnomonu wskazuje:", "odpowiedzi": ["Północ", "Południe", "Wschód", "Zachód"], "poprawna": 0, "wyjasnienie": "Słońce góruje po stronie południowej."},
-    {"id": "cien", "typ": "abcd", "pytanie": "Najkrótszy cień w południe w Polsce jest:", "odpowiedzi": ["22 czerwca", "22 grudnia", "21 marca", "23 września"], "poprawna": 0, "wyjasnienie": "Najwyższe górowanie Słońca."},
-    {"id": "czas", "typ": "abcd", "pytanie": "Różnica długości 7,5° to różnica czasu słonecznego:", "odpowiedzi": ["30 minut", "7,5 minuty", "1 godzina", "15 minut"], "poprawna": 0, "wyjasnienie": "1° = 4 minuty, na wschodzie wcześniej."},
-    {"id": "wysokosc", "typ": "abcd", "pytanie": "22 grudnia na 54°N Słońce góruje na wysokości:", "odpowiedzi": ["12°34′", "36°", "59°26′", "23°26′"], "poprawna": 0, "wyjasnienie": "h = 90° − φ − 23°26′."}
+    {"id": "p-skutek", "typ": "abcd", "pytanie": "Skutkiem ruchu obrotowego Ziemi jest:", "odpowiedzi": ["Następstwo dnia i nocy", "Występowanie pór roku", "Zmiana wysokości Słońca w ciągu roku", "Dzień polarny"], "poprawna": 0, "wyjasnienie": "Pory roku to skutek ruchu obiegowego."},
+    {"id": "p-czas", "typ": "abcd", "pytanie": "W Krakowie (20°E) jest 12:00 czasu słonecznego. We Lwowie (24°E) jest:", "odpowiedzi": ["12:16", "11:44", "12:04", "13:00"], "poprawna": 0, "wyjasnienie": "Na wschód dodajemy 4° · 4 min."},
+    {"id": "p-peryhelium", "typ": "abcd", "pytanie": "Ziemia znajduje się w peryhelium na początku:", "odpowiedzi": ["Stycznia", "Lipca", "Marca", "Września"], "poprawna": 0, "wyjasnienie": "Odległość nie decyduje o porach roku."},
+    {"id": "p-wysokosc", "typ": "abcd", "pytanie": "Wysokość Słońca w południe 22 VI na 50°N wynosi około:", "odpowiedzi": ["63,5°", "40°", "16,5°", "73,5°"], "poprawna": 0, "wyjasnienie": "90° − 50° + 23,5°."},
+    {"id": "p-polarny", "typ": "abcd", "pytanie": "22 grudnia za kołem podbiegunowym południowym występuje:", "odpowiedzi": ["Dzień polarny", "Noc polarna", "Równonoc", "Zenit Słońca"], "poprawna": 0, "wyjasnienie": "Na półkuli południowej to przesilenie letnie."},
+    {"id": "p-plywy", "typ": "abcd", "pytanie": "Pływy kwadraturowe (najniższe) występują w czasie:", "odpowiedzi": ["Kwadr Księżyca", "Nowiu", "Pełni", "Zaćmienia Słońca"], "poprawna": 0, "wyjasnienie": "Słońce i Księżyc pod kątem prostym."}
   ]
 }
