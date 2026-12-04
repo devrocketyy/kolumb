@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 49 · „Morze, które zniknęło”
+# IndexLab · Geografia · Odcinek 49 · „Najbardziej zanieczyszczone miasta Europy”
 Temat: Zagrożenia środowiska i zrównoważony rozwój
 Dział: Człowiek a środowisko
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-49-srodowisko.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,74 +9,120 @@ Pytania: podcast/pytania/geografia-49-srodowisko.json. [pytanie: id] to miejsce 
 
 [muzyka, cicho, kilka sekund]
 
-Jezioro Aralskie w Azji Środkowej było kiedyś czwartym co do wielkości jeziorem świata. W latach sześćdziesiątych zaczęto rozbierać wodę z zasilających je rzek, Amu-darii i Syr-darii, by nawadniać pola bawełny. Jezioro skurczyło się do kilku osobnych zbiorników, a statki zostały na piasku.
+Styczeń, bezwietrzny mróz. Nad Krakowem, Rybnikiem czy Nowym Sączem wisi szara mgła, przez którą ledwo widać słońce. Aplikacja pokazuje stężenie pyłów kilka razy wyższe od normy. Przez lata polskie miasta były w czołówce najbardziej zanieczyszczonych w Unii Europejskiej. Smog co roku przyczyniał się do dziesiątek tysięcy przedwczesnych zgonów.
 
 [pauza]
 
-To jedna z największych katastrof ekologicznych spowodowanych przez człowieka. Dziś o zagrożeniach środowiska.
+A przecież to nie wina fabryk, tylko domowych pieców, w których palono węglem, śmieciami i czym popadnie. Kraków zakazał palenia węglem i powietrze w ciągu kilku lat wyraźnie się poprawiło. Dziś o zagrożeniach środowiska i o tym, że da się z nimi wygrać.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś zagrożenia środowiska i zrównoważony rozwój.
+Dzień dobry, tu IndexLab. Dziś zanieczyszczenie powietrza, wody i gleby, zmiany klimatu i idea zrównoważonego rozwoju.
 
-## Globalne problemy
+## Powietrze
 
-Zmiany klimatu, wynikające głównie ze spalania paliw kopalnych i wzrostu ilości gazów cieplarnianych, powodują wzrost temperatury, topnienie lodowców, podnoszenie się poziomu morza i częstsze ekstremalne zjawiska pogodowe.
+Najgroźniejsze zanieczyszczenia powietrza to pyły zawieszone, tlenki siarki i azotu oraz tlenek węgla. Smog typu londyńskiego, jak w Polsce, powstaje zimą przy spalaniu węgla w bezwietrzną pogodę i przy inwersji temperatury, gdy zimne powietrze zalega w kotlinach. Kraków leży w dolinie Wisły, więc jest na to szczególnie narażony. Smog typu kalifornijskiego, fotochemiczny, powstaje latem w słoneczne dni ze spalin samochodowych, jak w Los Angeles.
 
-Inne problemy to wylesianie, zwłaszcza Amazonii pod pastwiska i plantacje soi, pustynnienie, na przykład w strefie Sahelu, spadek bioróżnorodności, zanieczyszczenie oceanów plastikiem, kwaśne deszcze i dziura ozonowa, która dzięki protokołowi montrealskiemu powoli się zmniejsza.
+Tlenki siarki i azotu łączą się z wodą i dają kwaśne deszcze. W latach osiemdziesiątych zniszczyły lasy w Sudetach, w tak zwanym Czarnym Trójkącie na pograniczu Polski, Czech i Niemiec. Dziś, dzięki filtrom w elektrowniach, lasy odrastają.
 
-[pytanie: sahel]
+[pytanie: smog]
 
-Sprawdź się. Czym jest pustynnienie i gdzie występuje szczególnie silnie?
+Sprawdź się. W jakich warunkach powstaje smog typu londyńskiego?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-To przekształcanie się terenów półsuchych w pustynię przez susze i działalność człowieka, na przykład nadmierny wypas i wycinanie drzew. Szczególnie w strefie Sahelu.
+Zimą, przy spalaniu węgla i innych paliw stałych, w bezwietrzną pogodę i przy inwersji temperatury.
 
 [koniec odpowiedzi]
 
-## Problemy lokalne
+[pytanie: kwasne]
 
-W Polsce i Europie ważne problemy to smog z niskiej emisji, susze i spadek poziomu wód gruntowych, eutrofizacja Bałtyku, osuszanie mokradeł, odpady i zanieczyszczenie rzek, czego przykładem była katastrofa na Odrze w dwa tysiące dwudziestym drugim roku, gdy masowo wymarły ryby.
-
-Wydobycie surowców zmienia krajobraz: powstają leje depresji, osiadanie terenu i hałdy. Tereny po kopalniach odkrywkowych można zrekultywować, na przykład tworząc jeziora i lasy.
-
-[pytanie: rekultywacja]
-
-Sprawdź się. Na czym polega rekultywacja terenów pogórniczych?
+Sprawdź się. Jakie związki są główną przyczyną kwaśnych deszczy?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Na przywracaniu im wartości przyrodniczej lub użytkowej, na przykład przez zalesianie, tworzenie jezior w wyrobiskach albo terenów rekreacyjnych.
+Tlenki siarki i tlenki azotu, które w atmosferze łączą się z wodą, tworząc kwasy.
+
+[koniec odpowiedzi]
+
+## Klimat i ozon
+
+Człowiek wzmacnia naturalny efekt cieplarniany, spalając węgiel, ropę i gaz, wycinając lasy i hodując bydło, które wytwarza metan. Średnia temperatura Ziemi wzrosła już o ponad półtora stopnia w porównaniu z epoką przedprzemysłową. Skutki: topnienie lodowców, podnoszenie się poziomu morza, częstsze susze, fale upałów i gwałtowne ulewy.
+
+Inna historia ma szczęśliwe zakończenie: dziura ozonowa. Freony z lodówek i aerozoli niszczyły ozon nad Antarktydą. W tysiąc dziewięćset osiemdziesiątym siódmym podpisano protokół montrealski, który ich zakazał, i warstwa ozonowa powoli się odbudowuje. To dowód, że wspólne działanie państw działa.
+
+[pytanie: ozon]
+
+Sprawdź się. Co spowodowało powstanie dziury ozonowej i jak ją ograniczono?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Freony używane w lodówkach i aerozolach. Ograniczono ją protokołem montrealskim, który zakazał ich produkcji.
+
+[koniec odpowiedzi]
+
+## Woda, gleba i bioróżnorodność
+
+Wody zanieczyszczają ścieki, nawozy z pól i przemysł. Nadmiar azotu i fosforu prowadzi do eutrofizacji, jak w Bałtyku. W dwa tysiące dwudziestym drugim roku w Odrze doszło do masowego śnięcia ryb, gdy zasolone ścieki z kopalń spotkały się z upałem i niskim stanem wody, co pozwoliło zakwitnąć toksycznym glonom.
+
+Gleby niszczy erozja, zakwaszenie, zasolenie, zanieczyszczenie metalami ciężkimi i zabudowa. Ginie też bioróżnorodność: wycinka lasów równikowych, przełowienie oceanów, gatunki inwazyjne, jak barszcz Sosnowskiego w Polsce. Dlatego tworzy się obszary chronione i banki nasion.
+
+[pytanie: odra]
+
+Sprawdź się. Co było przyczyną katastrofy ekologicznej na Odrze w dwa tysiące dwudziestym drugim roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Połączenie zasolonych ścieków, wysokiej temperatury i niskiego stanu wody, które spowodowało zakwit toksycznych złotych alg i masowe śnięcie ryb.
 
 [koniec odpowiedzi]
 
 ## Zrównoważony rozwój
 
-Zrównoważony rozwój to taki rozwój, który zaspokaja potrzeby obecnego pokolenia, nie odbierając szans przyszłym pokoleniom. Ważne porozumienia to porozumienie paryskie z dwa tysiące piętnastego roku o ograniczeniu ocieplenia oraz Cele Zrównoważonego Rozwoju ONZ.
+Zrównoważony rozwój to taki rozwój, który zaspokaja potrzeby dzisiejszych ludzi, nie odbierając szans przyszłym pokoleniom. Łączy trzy filary: gospodarkę, społeczeństwo i środowisko.
 
-W praktyce to oszczędzanie energii i wody, odnawialne źródła energii, recykling, gospodarka obiegu zamkniętego, transport publiczny, ochrona przyrody i odpowiedzialna konsumpcja.
+Konkretne działania to odnawialna energia, transport publiczny i rowerowy, oszczędzanie wody, recykling i gospodarka obiegu zamkniętego, w której odpady stają się surowcem. Na poziomie świata działa porozumienie paryskie o ograniczaniu emisji, a w Unii Europejski Zielony Ład, który zakłada neutralność klimatyczną do dwa tysiące pięćdziesiątego roku.
 
-[pytanie: zrownowazony]
+[pytanie: obieg]
 
-Sprawdź się. Czym jest zrównoważony rozwój?
+Sprawdź się. Na czym polega gospodarka obiegu zamkniętego?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-To rozwój, który zaspokaja potrzeby obecnego pokolenia bez ograniczania możliwości zaspokojenia potrzeb przyszłych pokoleń.
+Na tym, żeby produkty i surowce jak najdłużej pozostawały w użyciu, były naprawiane i ponownie przetwarzane, a odpady stawały się surowcem dla nowej produkcji.
+
+[koniec odpowiedzi]
+
+## Co z tego będzie na maturze
+
+Typowe zadania: wyjaśnij powstawanie smogu w Krakowie, podaj skutki zmian klimatu dla Polski, zaproponuj działania ograniczające zanieczyszczenie, oceń skutki katastrofy ekologicznej. Przy propozycjach rozwiązań bądź konkretny: wymiana pieców na pompy ciepła, termomodernizacja budynków, strefy czystego transportu, a nie ogólne dbajmy o środowisko.
+
+[pytanie: pompa]
+
+Sprawdź się. Zaproponuj dwa konkretne działania, które ograniczą smog w mieście.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład wymiana pieców węglowych na pompy ciepła albo ogrzewanie sieciowe i termomodernizacja budynków, a także strefy czystego transportu.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Zmiany klimatu, wylesianie Amazonii, pustynnienie Sahelu, utrata bioróżnorodności, plastik w oceanach, dziura ozonowa i protokół montrealski. Jezioro Aralskie. W Polsce smog, susze, katastrofa na Odrze, skutki górnictwa i rekultywacja. Zrównoważony rozwój i porozumienie paryskie.
+Podsumujmy. Smog londyński to zima i piece węglowe, kalifornijski to lato i spaliny. Kwaśne deszcze zniszczyły kiedyś Sudety, ale filtry pomogły. Ocieplenie wynika ze spalania paliw kopalnych i wycinki lasów, a protokół montrealski uratował warstwę ozonową. Zrównoważony rozwój łączy gospodarkę, społeczeństwo i środowisko. A przykład Krakowa pokazuje, że czystsze powietrze jest możliwe.
 
-W następnym odcinku powtórka działu.
+W następnym odcinku krótka powtórka działu człowiek a środowisko.
 
 [muzyka, cicho]

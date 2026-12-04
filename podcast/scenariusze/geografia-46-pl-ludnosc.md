@@ -1,7 +1,7 @@
 # IndexLab · Geografia · Odcinek 46 · „Polska, która się kurczy”
 Temat: Ludność i osadnictwo Polski
 Dział: Społeczeństwo i gospodarka Polski
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-46-pl-ludnosc.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,74 +9,120 @@ Pytania: podcast/pytania/geografia-46-pl-ludnosc.json. [pytanie: id] to miejsce 
 
 [muzyka, cicho, kilka sekund]
 
-W latach osiemdziesiątych w Polsce rodziło się ponad sześćset tysięcy dzieci rocznie. Dziś rodzi się ich mniej niż połowa tej liczby. Pod Warszawą i Krakowem powstają nowe osiedla, a w małych miastach wschodniej Polski zamyka się szkoły.
+W tysiąc dziewięćset osiemdziesiątym trzecim roku w Polsce urodziło się prawie siedemset dwadzieścia tysięcy dzieci. W dwa tysiące dwudziestym piątym niespełna dwieście pięćdziesiąt tysięcy, prawie trzy razy mniej. Szkoły, które kiedyś uczyły na dwie zmiany, dziś się zamyka albo łączy.
 
 [pauza]
 
-Dziś o ludności i osadnictwie Polski.
+Ta liczba to jedna z najważniejszych informacji o przyszłości Polski. Wpływa na emerytury, rynek pracy, służbę zdrowia i to, kto za dwadzieścia lat będzie pracował w fabrykach i szpitalach. Dziś o ludności i miastach naszego kraju.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś ludność i osadnictwo Polski.
+Dzień dobry, tu IndexLab. Dziś liczba i rozmieszczenie ludności Polski, jej struktura, migracje i osadnictwo.
 
-## Liczba i rozmieszczenie ludności
+## Liczba i przyrost
 
-Polska liczy około trzydziestu siedmiu milionów mieszkańców i ta liczba spada. Średnia gęstość zaludnienia to około stu dwudziestu osób na kilometr kwadratowy. Najgęściej zaludnione jest województwo śląskie, najrzadziej podlaskie i warmińsko-mazurskie. Najwięcej mieszkańców ma województwo mazowieckie.
+Polska ma około trzydziestu siedmiu i pół miliona mieszkańców i ta liczba spada. Od kilku lat zgonów jest więcej niż urodzeń, więc przyrost naturalny jest ujemny. Współczynnik dzietności to około jednej i dwóch dziesiątych, daleko poniżej dwóch i jednej dziesiątej potrzebnych do zastępowalności pokoleń.
 
-Przyrost naturalny w Polsce jest ujemny od kilku lat, a dzietność wynosi około jednej i dwóch dziesiątych. Społeczeństwo szybko się starzeje: rośnie odsetek osób powyżej sześćdziesięciu pięciu lat, co obciąża system emerytalny i ochronę zdrowia.
+W historii Polski widać kolejne wyże i niże. Powojenny wyż demograficzny lat pięćdziesiątych, jego echo na przełomie lat siedemdziesiątych i osiemdziesiątych, a potem długi spadek po tysiąc dziewięćset osiemdziesiątym dziewiątym, gdy młodzi zaczęli później zakładać rodziny, a część wyjechała za granicę.
 
-[pytanie: slaskie]
+[pytanie: ujemny]
 
-Sprawdź się. Które województwo jest najgęściej zaludnione, a które ma najwięcej mieszkańców?
+Sprawdź się. Dlaczego przyrost naturalny w Polsce jest ujemny?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Najgęściej zaludnione jest śląskie, a najwięcej mieszkańców ma mazowieckie.
+Bo rodzi się coraz mniej dzieci, współczynnik dzietności to około jednej i dwóch dziesiątych, a liczba zgonów w starzejącym się społeczeństwie rośnie.
 
 [koniec odpowiedzi]
 
-## Migracje
+[pytanie: wyz]
 
-Po wejściu Polski do Unii Europejskiej w dwa tysiące czwartym roku nastąpiła duża emigracja zarobkowa, głównie do Wielkiej Brytanii, Niemiec, Irlandii i Holandii. W ostatnich latach Polska stała się także krajem imigracji: przyjeżdżają głównie Ukraińcy, a także Białorusini i osoby z Azji.
-
-Migracje wewnętrzne kierują się do dużych miast i ich stref podmiejskich, zwłaszcza wokół Warszawy, Krakowa, Wrocławia, Poznania i Gdańska. Wyludniają się obszary wiejskie wschodniej Polski i małe miasta.
-
-[pytanie: migracje]
-
-Sprawdź się. Jak zmieniły się migracje zagraniczne Polski po dwa tysiące czwartym roku i w ostatnich latach?
+Sprawdź się. Kiedy w Polsce był największy powojenny wyż demograficzny?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Po wejściu do Unii nastąpiła duża emigracja zarobkowa na Zachód. W ostatnich latach Polska stała się też krajem imigracji, głównie z Ukrainy.
+W latach pięćdziesiątych dwudziestego wieku, a jego echo na przełomie lat siedemdziesiątych i osiemdziesiątych.
+
+[koniec odpowiedzi]
+
+## Rozmieszczenie ludności
+
+Średnia gęstość zaludnienia w Polsce to około stu dwudziestu osób na kilometr kwadratowy. Najgęściej zaludnione jest województwo śląskie, ponad trzysta pięćdziesiąt osób, dzięki konurbacji górnośląskiej, potem małopolskie. Najrzadziej podlaskie i warmińsko-mazurskie, około sześćdziesięciu osób.
+
+Ludność skupia się na południu, gdzie od wieków był przemysł i żyzne gleby, i wokół dużych miast. Pusto jest na pojezierzach, w dużych kompleksach leśnych i na terenach słabych gleb. Ściana wschodnia, czyli wschodnie województwa, ma najmniejszą gęstość i najszybciej się wyludnia.
+
+[pytanie: gestosc-pl]
+
+Sprawdź się. Dlaczego województwo śląskie ma największą gęstość zaludnienia?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo jest tam konurbacja górnośląska, która rozwinęła się dzięki złożom węgla i przemysłowi ciężkiemu, przyciągając ludzi do pracy.
+
+[koniec odpowiedzi]
+
+## Struktura i migracje
+
+Polska się starzeje. Osoby po sześćdziesięciu pięciu latach to już około dwudziestu procent ludności, a za kilkanaście lat będzie to co czwarty mieszkaniec. Kobiet jest więcej niż mężczyzn, bo żyją średnio ponad siedem lat dłużej.
+
+Po wejściu do Unii w dwa tysiące czwartym roku ponad dwa miliony Polaków wyjechało do pracy na Zachód. Dziś emigracja słabnie, a Polska przyjmuje imigrantów, przede wszystkim z Ukrainy, gdzie po dwa tysiące dwudziestym drugim roku przyjechały miliony uchodźców, a także z Białorusi, Gruzji, Indii czy Filipin. Wewnątrz kraju ludzie przenoszą się z małych miast i wsi do Warszawy, Krakowa, Wrocławia, Gdańska i Poznania.
+
+[pytanie: imigracja-pl]
+
+Sprawdź się. Z jakiego kraju pochodzi najwięcej imigrantów w Polsce?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Z Ukrainy.
 
 [koniec odpowiedzi]
 
 ## Osadnictwo
 
-Wskaźnik urbanizacji w Polsce wynosi około sześćdziesięciu procent, czyli mniej niż w Europie Zachodniej. Największe miasto to Warszawa, z niespełna dwoma milionami mieszkańców. Największą konurbacją jest konurbacja górnośląska.
+Wskaźnik urbanizacji w Polsce to około sześćdziesięciu procent i od lat lekko spada przez suburbanizację, czyli wyprowadzanie się na przedmieścia. Najbardziej zurbanizowane jest województwo śląskie, najmniej podkarpackie i świętokrzyskie, gdzie większość ludzi mieszka na wsi.
 
-Typowe procesy to suburbanizacja, czyli rozlewanie się zabudowy wokół dużych miast, depopulacja małych miast i wsi oraz rewitalizacja zaniedbanych dzielnic i terenów poprzemysłowych, na przykład w Łodzi.
+Największe miasta to Warszawa, Kraków, Wrocław, Łódź, Poznań i Gdańsk. Warszawa, Kraków i Wrocław rosną, Łódź i miasta Śląska tracą mieszkańców. Wiele średnich miast, które do tysiąc dziewięćset dziewięćdziesiątego ósmego były wojewódzkimi, się wyludnia. Wieś się zmienia: coraz mniej ludzi utrzymuje się z rolnictwa, a wsie wokół metropolii zamieniają się w osiedla domów jednorodzinnych.
 
-[pytanie: suburbia]
+[pytanie: urbanizacja-pl]
 
-Sprawdź się. Na czym polega suburbanizacja w Polsce i gdzie zachodzi najsilniej?
+Sprawdź się. Które województwo w Polsce ma najwyższy wskaźnik urbanizacji?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Na przenoszeniu się mieszkańców z dużych miast do strefy podmiejskiej. Najsilniej wokół Warszawy, Krakowa, Wrocławia, Poznania i Trójmiasta.
+Śląskie.
+
+[koniec odpowiedzi]
+
+## Co z tego będzie na maturze
+
+Typowe zadania: odczytaj z piramidy wieku Polski wyże i niże, wyjaśnij przyczyny spadku liczby urodzeń, porównaj gęstość zaludnienia województw, podaj skutki starzenia się, wyjaśnij przyczyny suburbanizacji wokół dużych miast. Pamiętaj o skutkach dla gospodarki: brak rąk do pracy, rosnące wydatki na emerytury i zdrowie, ale też rozwój usług dla seniorów.
+
+[pytanie: skutki-pl]
+
+Sprawdź się. Podaj dwa skutki starzenia się ludności Polski dla gospodarki.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład niedobór pracowników i wzrost wydatków na emerytury oraz opiekę zdrowotną.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Około trzydziestu siedmiu milionów mieszkańców i spadek liczby ludności. Śląskie najgęściej zaludnione, mazowieckie najludniejsze, podlaskie najrzadziej zaludnione. Ujemny przyrost i starzenie się. Emigracja po dwa tysiące czwartym roku i imigracja z Ukrainy. Urbanizacja około sześćdziesięciu procent, suburbanizacja i rewitalizacja.
+Podsumujmy. Polska ma około trzydziestu siedmiu i pół miliona mieszkańców, ujemny przyrost i dzietność około jednej i dwóch dziesiątych. Najgęściej jest na Śląsku, najrzadziej na Podlasiu. Społeczeństwo się starzeje, a z kraju emigracji stajemy się krajem imigracji. Wskaźnik urbanizacji spada przez suburbanizację, a duże metropolie rosną kosztem mniejszych miast.
 
-W następnym odcinku gospodarka Polski.
+W następnym odcinku gospodarka Polski: rolnictwo, przemysł, energetyka i usługi.
 
 [muzyka, cicho]
