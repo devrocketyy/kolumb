@@ -4,7 +4,7 @@
 //
 // Jak działa: zapis do tabeli ebook_zapisy (migracja 012) → link do PDF z prywatnego folderu Storage „ebook”
 // (ważny EBOOK_LINK_DNI dni, przy pobraniu plik ma ładną nazwę) → mail przez Resend w stylu IndexLab.
-// Limity: ten sam adres najwyżej raz na 24 h (kolejne prośby kończą się „ok” bez wysyłki),
+// Limity: ten sam adres najwyżej jeden udany mail na 24 h (kolejne prośby kończą się „ok” bez wysyłki),
 // z jednego adresu IP najwyżej 5 zapisów na godzinę.
 //
 // Sekrety (Supabase → Edge Functions → Secrets):
@@ -61,7 +61,7 @@ Deno.serve(async (req) => {
       const { count } = await admin.from('ebook_zapisy').select('id', { count: 'exact', head: true }).eq('ip_hash', ipHash).gte('created_at', godzina);
       if ((count ?? 0) >= 5) return json(origin, { error: 'Za dużo prób. Spróbuj ponownie za godzinę.' }, 429);
     }
-    const { count: ostatnie } = await admin.from('ebook_zapisy').select('id', { count: 'exact', head: true }).eq('email', email).gte('created_at', doba);
+    const { count: ostatnie } = await admin.from('ebook_zapisy').select('id', { count: 'exact', head: true }).eq('email', email).eq('wyslano', true).gte('created_at', doba);
 
     const { error: blad } = await admin.from('ebook_zapisy').insert({ email, zgoda_info: zgoda, ip_hash: ipHash, wyslano: false });
     if (blad) throw blad;
