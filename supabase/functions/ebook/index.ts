@@ -4,6 +4,9 @@
 //
 // Jak działa: zapis do tabeli ebook_zapisy (migracja 012) → link do PDF z prywatnego folderu Storage „ebook”
 // (ważny EBOOK_LINK_DNI dni, przy pobraniu plik ma ładną nazwę) → mail przez Resend w stylu IndexLab.
+// Newsletter (migracja 013): gdy ktoś zaznaczy niezaznaczone pole zgody, zapisujemy wersję zgody, datę i skrót IP,
+// a w mailu z e-bookiem jest przycisk „Potwierdzam zapis” (podwójne potwierdzenie — funkcja „newsletter”).
+// Na listę wysyłkową trafia dopiero po kliknięciu. E-book dostaje każdy, ze zgodą czy bez.
 // Limity: ten sam adres najwyżej jeden udany mail na 24 h (kolejne prośby kończą się „ok” bez wysyłki),
 // z jednego adresu IP najwyżej 5 zapisów na godzinę.
 //
@@ -23,6 +26,8 @@ const env = (k: string, d = '') => Deno.env.get(k) ?? d;
 const admin = createClient(env('SUPABASE_URL'), env('SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false } });
 const ORIGINS = env('EBOOK_ORIGINS', 'https://indexlab.pl,https://www.indexlab.pl').split(',').map((s) => s.trim()).filter(Boolean);
 const NAZWA_POBRANIA = 'IndexLab – Najlepsze olimpiady 2026-2027.pdf';
+const ZGODA_WERSJA = 'v1'; // treść: tabela newsletter_zgody (migracja 013) i pole zgody na stronie — zmieniasz treść = nowa wersja
+const NEWSLETTER_URL = `${env('SUPABASE_URL')}/functions/v1/newsletter`;
 
 const cors = (origin: string | null) => ({
   'Access-Control-Allow-Origin': origin && ORIGINS.includes(origin) ? origin : ORIGINS[0] ?? '*',
@@ -65,6 +70,22 @@ Deno.serve(async (req) => {
 
     const { error: blad } = await admin.from('ebook_zapisy').insert({ email, zgoda_info: zgoda, ip_hash: ipHash, wyslano: false });
     if (blad) throw blad;
+
+    // Zgoda na newsletter: zapis (lub ponowny zapis po wypisaniu) — potwierdzenie dopiero kliknięciem w mailu.
+    let potwierdz: string | null = null;
+    if (zgoda) {
+      const { data: byl } = await admin.from('newsletter').select('token, potwierdzono_at, wypisano_at').eq('email', email).maybeSingle();
+      if (!byl) {
+        const { data: nowy, error: e1 } = await admin.from('newsletter')
+          .insert({ email, zrodlo: 'ebook', zgoda_wersja: ZGODA_WERSJA, zgoda_ip_hash: ipHash }).select('token').single();
+        if (e1) throw e1;
+        potwierdz = nowy.token;
+      } else if (byl.wypisano_at || !byl.potwierdzono_at) {
+        await admin.from('newsletter').update({ zgoda_wersja: ZGODA_WERSJA, zgoda_at: new Date().toISOString(), zgoda_ip_hash: ipHash,
+          potwierdzono_at: null, wypisano_at: null }).eq('email', email);
+        potwierdz = byl.token;
+      }
+    }
     if ((ostatnie ?? 0) > 0) return json(origin, { ok: true }); // już wysłany w ciągu doby — nie spamujemy skrzynki
 
     const dni = Math.max(1, Number(env('EBOOK_LINK_DNI', '7')) || 7);
@@ -80,8 +101,8 @@ Deno.serve(async (req) => {
         to: [email],
         reply_to: env('EBOOK_REPLY_TO', 'kontakt.indexlab@gmail.com'),
         subject: 'Twój e-book: Najlepsze olimpiady 2026/2027 📘',
-        html: html(link.signedUrl, dni),
-        text: tekst(link.signedUrl, dni),
+        html: html(link.signedUrl, dni, potwierdz),
+        text: tekst(link.signedUrl, dni, potwierdz),
       }),
     });
     if (!r.ok) throw new Error(`Resend ${r.status}: ${await r.text()}`);
@@ -95,13 +116,17 @@ Deno.serve(async (req) => {
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
-function tekst(url: string, dni: number) {
+const linkPotwierdz = (t: string) => `${NEWSLETTER_URL}?a=potwierdz&t=${t}`;
+
+function tekst(url: string, dni: number, potwierdz: string | null) {
   return `Cześć!
 
 Dzięki, że pobierasz e-book „Najlepsze olimpiady 2026/2027”.
 Pobierz PDF (link działa ${dni} dni): ${url}
 
-W środku: 20 olimpiad i konkursów, które otwierają drzwi na studia, uprawnienia na 31 uczelniach, ocena trudności i linki do oficjalnych stron.
+${potwierdz ? `Zaznaczyłeś(-aś) chęć dostawania newslettera IndexLab. Potwierdź zapis (bez tego nic nie wyślemy): ${linkPotwierdz(potwierdz)}
+
+` : ''}W środku: 20 olimpiad i konkursów, które otwierają drzwi na studia, uprawnienia na 31 uczelniach, ocena trudności i linki do oficjalnych stron.
 
 Przygotowujesz się do matury rozszerzonej? Wypróbuj aplikację IndexLab za darmo: https://app.indexlab.pl/
 
@@ -109,7 +134,7 @@ Zespół IndexLab
 Masz pytanie? Odpisz na tę wiadomość.`;
 }
 
-function html(url: string, dni: number) {
+function html(url: string, dni: number, potwierdz: string | null) {
   const u = esc(url);
   const pkt = (ikona: string, tlo: string, tytul: string, opis: string) => `
         <tr><td style="padding:16px 36px 0;">
@@ -162,6 +187,17 @@ function html(url: string, dni: number) {
           </tr></table>
         </td></tr>
 
+        ${potwierdz ? `
+        <tr><td style="padding:26px 36px 0;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td style="border:1.5px solid #111111;border-radius:18px;padding:20px 22px;font-family:Arial,Helvetica,sans-serif;">
+              <div style="font-size:15px;font-weight:700;color:#111111;line-height:21px;">Potwierdź zapis na newsletter ✉️</div>
+              <div style="font-size:14px;color:#5D5F5C;line-height:21px;padding-top:6px;">Zaznaczyłeś(-aś), że chcesz dostawać od nas informacje o&nbsp;nowych kursach, materiałach i&nbsp;olimpiadach (ok.&nbsp;2&nbsp;maile w&nbsp;miesiącu). Bez kliknięcia poniżej nic nie wyślemy.</div>
+              <div style="padding-top:14px;"><a href="${esc(linkPotwierdz(potwierdz))}" target="_blank" style="display:inline-block;padding:11px 18px;background:#111111;color:#FFFFFF;border-radius:12px;font-size:14px;font-weight:700;text-decoration:none;">Potwierdzam zapis</a></div>
+              <div style="font-size:12px;color:#8A8D8A;line-height:18px;padding-top:10px;">Nie chcesz newslettera? Nie klikaj — e-book i&nbsp;tak jest Twój.</div>
+            </td>
+          </tr></table>
+        </td></tr>` : ''}
         <tr><td style="padding:34px 36px 0;"><div style="height:1px;background:#ECEDEA;font-size:0;line-height:0;">&nbsp;</div></td></tr>
         <tr><td style="padding:26px 36px 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#8A8D8A;">Co znajdziesz w środku</td></tr>
         ${pkt('🎓', '#E3F0E7', 'Uprawnienia na 31 uczelniach', 'Gdzie tytuł laureata lub finalisty daje maksymalne punkty albo wstęp bez rekrutacji.')}
