@@ -132,12 +132,4 @@ Status: ✅ scenariusz gotowy · ⬜ do napisania.
 
 **50. Powtórka działu: Człowiek a środowisko** `czlowiek` ✅
 
-## Dział: Jak zdobywać punkty na maturze
-
-**51. Czytanie poleceń i formułowanie odpowiedzi** `g-polecenia` ✅
-
-**52. Wykresy, tabele, kartodiagramy i kartogramy** `g-dane` ✅
-
-**53. Obliczenia geograficzne: wskaźniki, gęstość, przyrost, zmiany procentowe** `g-obliczenia` ✅
-
-**54. Powtórka działu: Jak zdobywać punkty na maturze** `umiejetnosci` ✅
+_Dział „Jak zdobywać punkty na maturze” (dawne odcinki 51–54) usunięty: polecenia, dane i obliczenia są omówione w rozdziałach „Co z tego będzie na maturze” odcinków tematycznych._

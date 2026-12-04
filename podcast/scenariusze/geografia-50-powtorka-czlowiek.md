@@ -117,6 +117,6 @@ Na przykład wymiana starych pieców węglowych na pompy ciepła lub ogrzewanie 
 
 Rada na maturę: zadania o środowisku często mają dwie części, przyczynę i rozwiązanie. Przy przyczynie wskaż źródło i mechanizm, na przykład piece węglowe, bezwietrzna pogoda, inwersja. Przy rozwiązaniu zaproponuj coś konkretnego i wykonalnego. Ogólnik w stylu dbajmy o przyrodę nie dostanie punktu. Jeśli trafiłeś pięć razy, ten dział masz opanowany.
 
-W następnym odcinku zaczynamy ostatni dział: umiejętności maturalne. Na start: jak czytać polecenia, żeby nie tracić punktów.
+To był ostatni odcinek kursu geografii. Przeszliśmy razem od skali mapy po zrównoważony rozwój. Wracaj do powtórek przed sprawdzianami i przed maturą, a w aplikacji czekają na Ciebie fiszki i zadania z prawdziwych arkuszy. Powodzenia na maturze.
 
 [muzyka, cicho]
