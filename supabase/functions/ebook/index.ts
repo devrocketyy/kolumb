@@ -9,7 +9,7 @@
 //
 // Sekrety (Supabase → Edge Functions → Secrets):
 //   RESEND_API_KEY   — klucz Resend z uprawnieniem „Sending access” (wymagany; nigdy w kodzie ani na czacie),
-//   EBOOK_FROM       — nadawca, domyślnie „IndexLab <ebook@indexlab.pl>” (domena musi być zweryfikowana w Resend),
+//   EBOOK_FROM       — nadawca, domyślnie „IndexLab <ebook@mail.indexlab.pl>” (domena mail.indexlab.pl jest zweryfikowana w Resend),
 //   EBOOK_REPLY_TO   — adres do odpowiedzi, domyślnie kontakt.indexlab@gmail.com,
 //   EBOOK_PLIK       — ścieżka pliku w folderze „ebook”, domyślnie ebook.pdf,
 //   EBOOK_LINK_DNI   — ważność linku w dniach, domyślnie 7,
@@ -76,7 +76,7 @@ Deno.serve(async (req) => {
       method: 'POST',
       headers: { Authorization: `Bearer ${env('RESEND_API_KEY')}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        from: env('EBOOK_FROM', 'IndexLab <ebook@indexlab.pl>'),
+        from: env('EBOOK_FROM', 'IndexLab <ebook@mail.indexlab.pl>'),
         to: [email],
         reply_to: env('EBOOK_REPLY_TO', 'kontakt.indexlab@gmail.com'),
         subject: 'Twój e-book: Najlepsze olimpiady 2026/2027 📘',

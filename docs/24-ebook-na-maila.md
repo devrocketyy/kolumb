@@ -31,16 +31,14 @@ Aby podmienić e-book, wgraj nowy plik pod tą samą nazwą `ebook.pdf`, z opcj�
 Supabase → **SQL Editor** → **New query** → wklej całą zawartość `supabase/migrations/012_ebook.sql` → **Run** → „Success”.
 
 ### 3. Klucz Resend (nie wklejaj go na czat)
-1. resend.com → **API Keys** → **Create API Key** → nazwa `ebook`, uprawnienie **Sending access**, domena `indexlab.pl` → **Add**. Skopiuj klucz `re_…`.
+1. resend.com → **API Keys** → **Create API Key** → nazwa `ebook`, uprawnienie **Sending access**, domena `mail.indexlab.pl` → **Add**. Skopiuj klucz `re_…`.
 2. Supabase → **Edge Functions** → **Secrets** → **Add new secret**:
 
    | Name | Value |
    |---|---|
    | `RESEND_API_KEY` | klucz `re_…` |
 
-3. Sprawdź w Resend → **Domains**, która domena jest zweryfikowana:
-   - jeśli `indexlab.pl`, nic więcej nie robisz;
-   - jeśli np. `mail.indexlab.pl`, dodaj sekret `EBOOK_FROM` = `IndexLab <ebook@mail.indexlab.pl>`.
+3. Nadawca to `IndexLab <ebook@mail.indexlab.pl>` (domena `mail.indexlab.pl` jest zweryfikowana w Resend), więc nie trzeba dodawać sekretu `EBOOK_FROM`.
 
 ### 4. Wdrożenie funkcji
 Supabase → **Edge Functions** → **Deploy a new function** → **Via Editor**:
