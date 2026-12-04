@@ -1,4 +1,4 @@
-# IndexLab · Geografia · Odcinek 45 · „Świat w czterech zdjęciach”
+# IndexLab · Geografia · Odcinek 45 · „Powtórka: świat współczesny”
 Temat: Powtórka działu: Świat współczesny
 Dział: Świat współczesny (odcinki 43–44)
 Długość: ok. 6 minut, jeden narrator, spokojnie.
@@ -9,76 +9,114 @@ Pytania: podcast/pytania/geografia-45-powtorka-swiat.json. [pytanie: id] to miej
 
 [muzyka, cicho, kilka sekund]
 
-Cztery zdjęcia: flaga Unii Europejskiej, granica w Kaszmirze, ulica w Oslo i rynek w Ndżamenie, stolicy Czadu.
+Powtórka działu świat współczesny. Przy każdym temacie krótkie przypomnienie, a potem pytanie. Ten dział często łączy się z aktualnymi wydarzeniami, więc warto śledzić wiadomości ze świata. Odpowiadaj na głos, zanim usłyszysz odpowiedź.
 
 [pauza]
 
-Do każdego zdjęcia jedno pytanie.
-
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. To powtórka działu „Świat współczesny”.
+Dzień dobry, tu IndexLab. Dziś powtórka działu świat współczesny. Sześć tematów, sześć pytań.
 
-## Flaga UE
+## Mapa polityczna
 
-[pytanie: uepow]
+Na świecie jest około dwustu państw, w ONZ sto dziewięćdziesiąt trzy. Największa Rosja, najmniejszy Watykan. Granice są naturalne, wzdłuż rzek i gór, albo geometryczne, jak w Afryce. Monarchie konstytucyjne, jak Wielka Brytania, i absolutne, jak Arabia Saudyjska.
 
-Sprawdź się. Jakie cztery swobody obowiązują na jednolitym rynku Unii Europejskiej?
+[pytanie: p-afryka]
+
+Sprawdź się. Skąd w Afryce tyle prostych granic?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Swobodny przepływ towarów, usług, kapitału i osób.
+Wyznaczyły je europejskie mocarstwa kolonialne, między innymi na konferencji berlińskiej, rysując je na mapie bez uwzględnienia zasięgu ludów.
 
 [koniec odpowiedzi]
 
-## Kaszmir
+## Dekolonizacja i nowe państwa
 
-[pytanie: konflikt]
+Po drugiej wojnie światowej kolonie zdobywały niepodległość. Tysiąc dziewięćset sześćdziesiąty to rok Afryki, gdy niepodległość ogłosiło siedemnaście państw. Kolejne państwa powstały po rozpadzie Związku Radzieckiego i Jugosławii. Niektóre, jak Kosowo czy Tajwan, mają sporny status.
 
-Sprawdź się. Wymień trzy częste przyczyny konfliktów zbrojnych.
+[pytanie: p-rok]
+
+Sprawdź się. Dlaczego tysiąc dziewięćset sześćdziesiąty nazywa się rokiem Afryki?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Na przykład spory o terytorium, różnice etniczne lub religijne oraz walka o surowce lub wodę.
+Bo w tym roku niepodległość uzyskało siedemnaście państw afrykańskich.
 
 [koniec odpowiedzi]
 
-## Oslo
+## Integracja
 
-[pytanie: norwegia]
+ONZ dba o pokój, w Radzie Bezpieczeństwa pięciu stałych członków ma weto. Unia Europejska to dwadzieścia siedem państw i wspólny rynek, Polska od dwa tysiące czwartego. NATO to sojusz wojskowy, Polska od tysiąc dziewięćset dziewięćdziesiątego dziewiątego. Do tego ASEAN, Mercosur, Unia Afrykańska i OPEC.
 
-Sprawdź się. Dlaczego Norwegia ma jeden z najwyższych wskaźników HDI?
+[pytanie: p-ue]
+
+Sprawdź się. Na czym polega wspólny rynek Unii Europejskiej?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Bo jej mieszkańcy żyją długo, są dobrze wykształceni i mają bardzo wysokie dochody.
+Na swobodnym przepływie towarów, usług, kapitału i ludzi między państwami członkowskimi.
 
 [koniec odpowiedzi]
 
-## Ndżamena
+## Konflikty
 
-[pytanie: czad]
+Przyczyny konfliktów są polityczne, etniczne, religijne i gospodarcze, często naraz. Przykłady: wojna w Ukrainie, konflikt izraelsko-palestyński, wojna w Sudanie, Kaszmir. Skutki to ofiary, zniszczenia i rekordowa liczba ponad stu milionów przymusowo przesiedlonych.
 
-Sprawdź się. Podaj trzy przyczyny niskiego poziomu rozwoju krajów takich jak Czad.
+[pytanie: p-konflikt]
+
+Sprawdź się. Podaj trzy rodzaje przyczyn konfliktów zbrojnych.
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Na przykład konflikty, korupcja, słaba edukacja, uzależnienie od jednego surowca, susze i szybki przyrost ludności.
+Na przykład spory terytorialne, różnice etniczne lub religijne oraz walka o surowce, na przykład ropę albo wodę.
+
+[koniec odpowiedzi]
+
+## Mierniki rozwoju
+
+PKB na mieszkańca mierzy zamożność, ale nie pokazuje nierówności ani jakości życia. HDI łączy długość życia, wykształcenie i dochód, w skali od zera do jednego. Najwyżej Szwajcaria i Norwegia, najniżej kraje Sahelu. Polska ma bardzo wysoki poziom rozwoju. Współczynnik Giniego mierzy nierówności dochodów.
+
+[pytanie: p-hdi]
+
+Sprawdź się. Dlaczego kraj o wysokim PKB może mieć stosunkowo niskie HDI?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo bogactwo, na przykład z ropy, może być nierówno rozdzielone, a długość życia i poziom wykształcenia większości mieszkańców pozostają niskie.
+
+[koniec odpowiedzi]
+
+## Podział świata i globalizacja
+
+Globalna Północ i Południe, wschodzące gospodarki, jak Chiny i Indie, i azjatyckie tygrysy, które wyszły z biedy dzięki edukacji i eksportowi. Globalizacja daje tańsze towary i szybki przepływ technologii, ale też przenoszenie miejsc pracy, wyzysk i kruche łańcuchy dostaw.
+
+[pytanie: p-tygrys]
+
+Sprawdź się. Co łączy Koreę Południową, Tajwan, Singapur i Hongkong?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To azjatyckie tygrysy, kraje, które w ciągu kilkudziesięciu lat przeszły od biedy do wysokiego poziomu rozwoju dzięki eksportowi, edukacji i technologiom.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Państwa świata i ich ustroje. Integracja: UE, ASEAN, NATO, BRICS. Konflikty i ich skutki. PKB, HDI, Globalna Północ i Południe. Globalizacja i jej skutki.
+Rada na maturę: w tym dziale warto mieć kilka konkretnych przykładów w zanadrzu. Konflikt, który znasz z nazwy i przyczyn. Kraj, który szybko się rozwinął, i kraj, który utknął w biedzie. Organizacja, do której należy Polska, i jej główne zasady. Egzaminatorzy cenią konkret, a nie ogólniki w stylu wojny są złe. Jeśli trafiłeś pięć razy, ten dział masz opanowany.
 
-To koniec działu. W następnym odcinku ludność i osadnictwo Polski.
+W następnym odcinku wracamy do Polski: ludność i osadnictwo naszego kraju.
 
 [muzyka, cicho]

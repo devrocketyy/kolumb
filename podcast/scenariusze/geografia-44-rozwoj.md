@@ -1,7 +1,7 @@
-# IndexLab · Geografia · Odcinek 44 · „Norwegia i Czad”
+# IndexLab · Geografia · Odcinek 44 · „Bogaci, biedni i szczęśliwi”
 Temat: Globalizacja, poziom rozwoju i jakość życia
 Dział: Świat współczesny
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut, jeden narrator, spokojnie.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/geografia-44-rozwoj.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -9,25 +9,57 @@ Pytania: podcast/pytania/geografia-44-rozwoj.json. [pytanie: id] to miejsce zatr
 
 [muzyka, cicho, kilka sekund]
 
-Dziecko urodzone w Norwegii może spodziewać się, że przeżyje ponad osiemdziesiąt lat, skończy studia i będzie zarabiać kilkadziesiąt razy więcej niż jego rówieśnik z Czadu, gdzie średnia długość życia jest o ponad dwadzieścia lat krótsza.
+Dziecko urodzone dziś w Japonii przeżyje średnio około osiemdziesięciu pięciu lat. Dziecko urodzone w Czadzie niewiele ponad pięćdziesiąt. Ta sama planeta, ten sam rok, a różnica trzydziestu lat życia.
 
 [pauza]
 
-Jak mierzyć takie różnice i skąd się biorą? O tym dziś.
+Ale świat się zmienia szybciej, niż myślisz. W tysiąc dziewięćset siedemdziesiątym roku blisko połowa ludzkości żyła w skrajnym ubóstwie. Dziś to mniej niż jedna dziesiąta. Korea Południowa w latach sześćdziesiątych była biedniejsza od Ghany, a dziś produkuje telefony i samochody na cały świat. Dziś o tym, jak mierzyć rozwój i co go napędza.
 
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. Dziś globalizacja, poziom rozwoju i jakość życia.
+Dzień dobry, tu IndexLab. Dziś mierniki rozwoju, podział świata na bogatych i biednych oraz globalizacja.
 
-## Mierniki rozwoju
+## PKB i jego słabości
 
-PKB, czyli produkt krajowy brutto, to wartość wszystkich towarów i usług wytworzonych w kraju w ciągu roku. Żeby porównywać kraje, liczy się PKB na mieszkańca, często według parytetu siły nabywczej, który uwzględnia różnice cen.
+Najczęściej używany miernik to produkt krajowy brutto, czyli wartość wszystkich dóbr i usług wytworzonych w kraju w ciągu roku. Żeby porównać kraje, liczy się PKB na mieszkańca, często według parytetu siły nabywczej, czyli uwzględniając, ile za te pieniądze można kupić w danym kraju.
 
-Sam dochód nie mówi wszystkiego. Dlatego ONZ stosuje wskaźnik rozwoju społecznego, HDI. Łączy on trzy elementy: długość życia, wykształcenie i dochód. Najwyższe HDI mają Szwajcaria, Norwegia i Islandia, najniższe kraje Afryki Subsaharyjskiej, na przykład Somalia, Sudan Południowy, Czad czy Niger.
+Najwyższy PKB na mieszkańca mają małe, bogate kraje: Luksemburg, Irlandia, Singapur, Szwajcaria, Katar. Najniższy kraje Afryki Subsaharyjskiej, jak Burundi czy Republika Środkowoafrykańska.
+
+PKB ma jednak słabości. Nie mówi, jak bogactwo jest podzielone. Nie liczy pracy w domu ani szarej strefy. Nie mówi nic o zdrowiu, wykształceniu i środowisku. Kraj może mieć wysoki PKB dzięki ropie, a jednocześnie biedną większość mieszkańców.
+
+[pytanie: pkb]
+
+Sprawdź się. Dlaczego do porównań między krajami używa się PKB na mieszkańca, a nie całkowitego PKB?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo całkowity PKB zależy od liczby ludności, a PKB na mieszkańca pokazuje przeciętny poziom zamożności.
+
+[koniec odpowiedzi]
+
+[pytanie: slabosci]
+
+Sprawdź się. Podaj dwie słabości PKB jako miernika rozwoju.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład nie pokazuje rozkładu dochodów w społeczeństwie i nie uwzględnia stanu środowiska ani jakości życia.
+
+[koniec odpowiedzi]
+
+## HDI i jakość życia
+
+Dlatego ONZ stworzyła wskaźnik rozwoju społecznego, HDI. Łączy trzy elementy: długość życia, czyli zdrowie, poziom wykształcenia i dochód. Przyjmuje wartości od zera do jednego. Najwyżej są Szwajcaria, Norwegia i Islandia, z wartością powyżej dziewięćdziesięciu pięciu setnych. Polska ma około dziewięćdziesięciu jednej setnej, czyli bardzo wysoki poziom rozwoju. Najniżej są kraje Sahelu, jak Niger, Czad i Somalia.
+
+Inne wskaźniki to umieralność niemowląt, która mówi wiele o opiece zdrowotnej, wskaźnik analfabetyzmu, dostęp do czystej wody i współczynnik Giniego, który mierzy nierówności dochodów. Najbardziej nierówne społeczeństwa ma Republika Południowej Afryki, a najbardziej równe kraje skandynawskie.
 
 [pytanie: hdi]
 
-Sprawdź się. Z jakich trzech elementów składa się wskaźnik HDI?
+Sprawdź się. Z jakich trzech składników składa się wskaźnik HDI?
 
 [pauza, dłuższa]
 
@@ -37,46 +69,64 @@ Z długości życia, poziomu wykształcenia i dochodu na mieszkańca.
 
 [koniec odpowiedzi]
 
-## Podział świata
+[pytanie: gini]
 
-Świat dzieli się umownie na Globalną Północ, czyli kraje bogate, i Globalne Południe, czyli kraje rozwijające się. Granica nie biegnie dokładnie wzdłuż równika: Australia i Nowa Zelandia należą do Północy.
-
-Wśród krajów rozwijających się są gospodarki wschodzące, jak Chiny, Indie czy Brazylia, które szybko się bogacą, oraz kraje najsłabiej rozwinięte, głównie w Afryce. Przyczyny zacofania to między innymi kolonialna przeszłość, konflikty, korupcja, słaba edukacja, uzależnienie od eksportu jednego surowca i szybki przyrost ludności.
-
-[pytanie: poludnie]
-
-Sprawdź się. Dlaczego Australia należy do Globalnej Północy, choć leży na półkuli południowej?
+Sprawdź się. Co mierzy współczynnik Giniego?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Bo podział na Północ i Południe dotyczy poziomu rozwoju, a nie położenia. Australia jest krajem wysoko rozwiniętym i bogatym.
+Nierówności w rozkładzie dochodów w społeczeństwie.
+
+[koniec odpowiedzi]
+
+## Podział świata
+
+Dawniej mówiło się o krajach pierwszego, drugiego i trzeciego świata. Dziś częściej o globalnej Północy, czyli krajach bogatych, i globalnym Południu, choć Australia leży na południu, a jest bogata. Granica między nimi jest coraz bardziej rozmyta.
+
+Kraje szybko się rozwijające nazywamy wschodzącymi gospodarkami, jak Chiny, Indie, Brazylia, Indonezja. Azjatyckie tygrysy, czyli Korea Południowa, Tajwan, Singapur i Hongkong, przeskoczyły z biedy do bogactwa w jedno pokolenie dzięki edukacji, eksportowi i inwestycjom w technologie.
+
+Przyczyny zacofania wielu krajów to dziedzictwo kolonializmu, konflikty, korupcja i słabe państwo, zadłużenie, uzależnienie od eksportu jednego surowca, choroby i niski poziom wykształcenia. Pomoc rozwojowa i mikrokredyty pomagają, ale najważniejsze są stabilne instytucje i edukacja.
+
+[pytanie: tygrysy]
+
+Sprawdź się. Które kraje nazywa się azjatyckimi tygrysami i co pomogło im w rozwoju?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Korea Południowa, Tajwan, Singapur i Hongkong. Pomogły im inwestycje w edukację, nastawienie na eksport i nowoczesne technologie.
 
 [koniec odpowiedzi]
 
 ## Globalizacja
 
-Globalizacja to rosnące powiązania między krajami: handel, przepływy kapitału, informacji, ludzi i kultury. Napędzają ją korporacje transnarodowe, internet i tani transport.
+Globalizacja to coraz silniejsze powiązania między krajami: w handlu, finansach, kulturze, technologii i migracjach. Napędzają ją tani transport, internet, korporacje ponadnarodowe i liberalizacja handlu.
 
-Zalety to dostęp do towarów, technologii i rynków. Wady to uzależnienie od innych krajów, przenoszenie fabryk, ujednolicanie kultury, czyli macdonaldyzacja, i rosnące nierówności. Pandemia i przerwane łańcuchy dostaw pokazały, jak bardzo kraje od siebie zależą.
+Plusy to tańsze towary, dostęp do technologii, szybszy rozwój krajów biednych, wymiana kultur. Minusy to przenoszenie miejsc pracy, wyzysk w fabrykach, ujednolicenie kultury, czyli makdonaldyzacja, i podatność na kryzysy, które szybko się rozlewają. Pandemia i blokada Kanału Sueskiego pokazały, jak kruche są globalne łańcuchy dostaw.
+
+## Co z tego będzie na maturze
+
+Typowe zadania: porównaj kraje na podstawie wskaźników, wyjaśnij, dlaczego kraj o wysokim PKB ma niskie HDI albo odwrotnie, podaj przyczyny zacofania, oceń skutki globalizacji. Najczęstszy przykład: bogate w ropę kraje Zatoki Perskiej mają wysoki PKB, ale nie zawsze odpowiednio wysoki poziom wykształcenia czy równości, a Kuba ma niski PKB, ale względnie dobrą edukację i ochronę zdrowia.
 
 [pytanie: globalizacja]
 
-Sprawdź się. Podaj jedną pozytywną i jedną negatywną konsekwencję globalizacji.
+Sprawdź się. Podaj jeden pozytywny i jeden negatywny skutek globalizacji.
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Pozytywna: łatwiejszy dostęp do towarów, technologii i rynków. Negatywna: uzależnienie od innych krajów, ujednolicanie kultury albo przenoszenie miejsc pracy.
+Pozytywny: na przykład tańsze towary i szybszy dostęp do technologii. Negatywny: na przykład przenoszenie miejsc pracy do krajów o niskich płacach albo ujednolicenie kultury.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-PKB i PKB na mieszkańca, parytet siły nabywczej. HDI: zdrowie, edukacja, dochód. Globalna Północ i Południe, gospodarki wschodzące, przyczyny zacofania. Globalizacja, korporacje transnarodowe, zalety i wady.
+Podsumujmy. PKB na mieszkańca mierzy zamożność, ale nie mówi o zdrowiu, edukacji i nierównościach. HDI łączy życie, wykształcenie i dochód. Współczynnik Giniego mierzy nierówności. Azjatyckie tygrysy pokazały, że z biedy da się wyjść w jedno pokolenie. A globalizacja daje tańsze towary i szybszy rozwój, ale też nowe zależności i ryzyka.
 
-W następnym odcinku powtórka działu.
+W następnym odcinku powtórka działu świat współczesny.
 
 [muzyka, cicho]
