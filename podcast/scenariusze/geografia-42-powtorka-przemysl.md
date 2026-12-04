@@ -1,4 +1,4 @@
-# IndexLab · Geografia · Odcinek 42 · „Droga jednego smartfona”
+# IndexLab · Geografia · Odcinek 42 · „Powtórka: przemysł, energia, usługi”
 Temat: Powtórka działu: Przemysł, energia i usługi
 Dział: Przemysł, energia i usługi (odcinki 39–41)
 Długość: ok. 6 minut, jeden narrator, spokojnie.
@@ -9,76 +9,114 @@ Pytania: podcast/pytania/geografia-42-powtorka-przemysl.json. [pytanie: id] to m
 
 [muzyka, cicho, kilka sekund]
 
-Prześledźmy drogę jednego smartfona: od kopalni litu, przez fabrykę chipów i montownię, statek z kontenerami, aż po sklep i Twoją kieszeń.
+Powtórka działu o przemyśle, energii i usługach. Przy każdym temacie krótkie przypomnienie, a potem pytanie. Dwa pytania wymagają liczenia, więc miej pod ręką kartkę. Odpowiadaj na głos, zanim usłyszysz odpowiedź.
 
 [pauza]
 
-Każdy etap to pytanie z działu.
-
 [muzyka, krótko]
 
-Dzień dobry, tu IndexLab. To powtórka działu „Przemysł, energia i usługi”.
+Dzień dobry, tu IndexLab. Dziś powtórka działu przemysł, energia i usługi. Sześć tematów, sześć pytań.
 
-## Kopalnia
+## Surowce
 
-[pytanie: lit]
+Surowce dzielimy na energetyczne, metaliczne, chemiczne i skalne. Ropa: Wenezuela, Arabia Saudyjska, Iran, Kanada. Gaz: Rosja, Iran, Katar. Kobalt z Konga, lit z Australii i Chile. Wskaźnik wystarczalności to zasoby podzielone przez roczne wydobycie.
 
-Sprawdź się. Do czego potrzebny jest lit i gdzie się go wydobywa?
+[pytanie: p-wystarcz]
+
+Sprawdź się. Zasoby wynoszą dwa miliardy ton, a roczne wydobycie pięćdziesiąt milionów ton. Na ile lat wystarczą?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Do baterii, na przykład w telefonach i samochodach elektrycznych. Wydobywa się go między innymi w Australii i w Chile.
+Na czterdzieści lat. Dwa tysiące milionów podzielone przez pięćdziesiąt.
 
 [koniec odpowiedzi]
 
-## Fabryka chipów
+## Źródła energii
 
-[pytanie: chipy]
+Paliwa kopalne dają większość energii, ale emitują dwutlenek węgla. Atom jest stabilny i bezemisyjny, ale drogi i budzi obawy. Odnawialne: woda w Norwegii, geotermia w Islandii, wiatr w Danii. Ich wadą jest niestabilność. Polska odchodzi od węgla, ma gazoport w Świnoujściu i Baltic Pipe, buduje farmy wiatrowe na Bałtyku i pierwszą elektrownię jądrową.
 
-Sprawdź się. Dlaczego fabryki chipów nie stoją przy złożach surowców?
+[pytanie: p-energia]
+
+Sprawdź się. Podaj jedną zaletę i jedną wadę energetyki jądrowej.
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Bo w przemyśle zaawansowanych technologii najważniejsza jest wykwalifikowana kadra, badania i kapitał, a nie bliskość surowców.
+Zaleta: brak emisji dwutlenku węgla i stabilna produkcja. Wada: wysokie koszty budowy albo problem z odpadami radioaktywnymi.
 
 [koniec odpowiedzi]
 
-## Montownia
+## Lokalizacja przemysłu
 
-[pytanie: delokalizacja]
+Dawniej przemysł szedł za surowcami i energią, dziś za siłą roboczą, rynkiem, transportem i wiedzą. Cukrownie przy uprawach, huty aluminium przy taniej energii, montownie przy taniej pracy, high-tech przy uczelniach.
 
-Sprawdź się. Dlaczego wiele telefonów składa się w Azji?
+[pytanie: p-lokalizacja]
+
+Sprawdź się. Dlaczego zakłady przemysłu zaawansowanych technologii lokalizuje się przy uczelniach?
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Bo firmy przeniosły tam montaż, czyli dokonały delokalizacji, ze względu na tańszą siłę roboczą i rozbudowane zaplecze fabryk.
+Bo potrzebują wysoko wykwalifikowanych pracowników i dostępu do badań naukowych.
 
 [koniec odpowiedzi]
 
-## Statek
+## Przemiany przemysłu
 
-[pytanie: kontener]
+Kraje bogate przechodzą deindustrializację, a stare okręgi, jak Zagłębie Ruhry, się restrukturyzują. Rośnie high-tech w technopoliach, jak Dolina Krzemowa. Chiny są fabryką świata, a produkcja przenosi się też do Wietnamu, Indii i Bangladeszu. Polska przyciągnęła kapitał zagraniczny dzięki strefom ekonomicznym i położeniu przy Niemczech.
 
-Sprawdź się. Jaki wynalazek najbardziej obniżył koszty przewozu towarów morzem?
+[pytanie: p-restrukturyzacja]
+
+Sprawdź się. Podaj dwa skutki restrukturyzacji starego okręgu przemysłowego.
 
 [pauza, dłuższa]
 
 [odpowiedź]
 
-Kontener, czyli ujednolicona skrzynia, którą łatwo przeładować ze statku na pociąg czy ciężarówkę.
+Na przykład zamknięcie kopalń i hut oraz wzrost bezrobocia, a potem rozwój nowych gałęzi, usług i rewitalizacja terenów poprzemysłowych.
+
+[koniec odpowiedzi]
+
+## Transport i łączność
+
+Statki przewożą około dziewięćdziesięciu procent towarów świata, a wąskie gardła to kanały Sueski i Panamski oraz cieśniny Ormuz i Malakka. Samolot jest najszybszy i najdroższy, kolej ekologiczna, samochód elastyczny. Internet płynie podmorskimi kablami, a outsourcing przenosi usługi do Indii i Polski.
+
+[pytanie: p-transport]
+
+Sprawdź się. Jaki rodzaj transportu wybrać do przewozu świeżych kwiatów z Kenii do Europy i dlaczego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Lotniczy, bo kwiaty szybko więdną, a są lekkie i drogie, więc szybkość jest ważniejsza niż koszt.
+
+[koniec odpowiedzi]
+
+## Turystyka i handel
+
+Najwięcej turystów odwiedza Francję i Hiszpanię. Turystyka daje dochody, ale nadmierna niszczy miejsca, jak w Barcelonie i Wenecji. Bilans handlowy to eksport minus import. Kraje biedne często eksportują surowce, których ceny się wahają, a bogate towary przetworzone i usługi.
+
+[pytanie: p-bilans]
+
+Sprawdź się. Dlaczego oparcie eksportu na jednym surowcu jest ryzykowne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo ceny surowców mocno się wahają, więc spadek ceny na rynkach światowych oznacza duży spadek dochodów całego kraju.
 
 [koniec odpowiedzi]
 
 ## Na koniec
 
-Paliwa kopalne i surowce krytyczne, rodzaje elektrowni, transformacja energetyczna. Czynniki lokalizacji przemysłu, technopolie, restrukturyzacja i delokalizacja. Transport, łączność, turystyka i handel.
+Rada na maturę: w tym dziale najwięcej punktów daje łączenie faktów z przyczynami. Nie wystarczy napisać, że Norwegia ma elektrownie wodne. Trzeba dodać, że ma góry, duże spadki rzek i obfite opady. Nie wystarczy napisać, że fabryka przeniosła się do Wietnamu. Trzeba dodać, że płace są tam niższe. Zawsze zadaj sobie pytanie: dlaczego właśnie tam? Jeśli trafiłeś pięć razy, ten dział masz opanowany.
 
-To koniec działu. W następnym odcinku podział polityczny świata.
+W następnym odcinku zaczynamy dział o świecie: mapa polityczna, granice i konflikty.
 
 [muzyka, cicho]

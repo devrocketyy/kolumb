@@ -9,7 +9,7 @@ Pytania: podcast/pytania/geografia-36-rolnictwo.json. [pytanie: id] to miejsce z
 
 [muzyka, cicho, kilka sekund]
 
-Holandia to kraj mniejszy od województwa mazowieckiego, z pochmurnym niebem i ziemią częściowo poniżej poziomu morza. A jednak jest drugim eksporterem żywności na świecie, zaraz po Stanach Zjednoczonych. Pomidory rosną tam w szklarniach oświetlanych lampami, bez gleby, z wodą liczoną co do kropli.
+Holandia to kraj mniejszy od województwa mazowieckiego, z pochmurnym niebem i ziemią częściowo poniżej poziomu morza. A jednak pod względem wartości eksportu produktów rolno-spożywczych jest druga na świecie, zaraz po Stanach Zjednoczonych. Sprzedaje drogie towary: kwiaty, warzywa ze szklarni, sery i nasiona, a przez port w Rotterdamie przechodzi też mnóstwo żywności z innych krajów, którą Holendrzy przetwarzają i sprzedają dalej. Pomidory rosną tam w szklarniach oświetlanych lampami, bez gleby, z wodą liczoną co do kropli.
 
 [pauza]
 
