@@ -111,6 +111,18 @@ Bo oferowała wykwalifikowaną i tańszą siłę roboczą, ulgi w specjalnych st
 
 Typowe zadania: wskaż czynniki lokalizacji konkretnego zakładu, wyjaśnij przenoszenie produkcji do Azji, podaj skutki restrukturyzacji okręgu przemysłowego, scharakteryzuj technopolię. W odpowiedzi o lokalizacji zawsze odnoś się do konkretu: przy cukrowni surowiec, przy hucie aluminium energia, przy montowni tania praca, przy laboratorium uczelnia.
 
+[pytanie: lok-zadanie]
+
+Sprawdź się. Firma chce zbudować montownię elektroniki. Jakie czynniki lokalizacji będą dla niej najważniejsze?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przede wszystkim dostępność taniej i odpowiednio wykwalifikowanej siły roboczej, dobre połączenia transportowe, bliskość rynku zbytu i ulgi podatkowe.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
 Podsumujmy. Dawniej przemysł szedł za surowcami, dziś za pracą, rynkiem i wiedzą. Kraje bogate przechodzą deindustrializację i rozwijają high-tech w technopoliach, jak Dolina Krzemowa. Chiny są fabryką świata, ale produkcja ucieka dalej, do Wietnamu i Bangladeszu. Polska przyciągnęła zagraniczny kapitał i jest dziś ważnym producentem samochodów, mebli i baterii.

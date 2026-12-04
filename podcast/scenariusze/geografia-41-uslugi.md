@@ -109,6 +109,18 @@ Ujemny, minus pięćdziesiąt miliardów dolarów, czyli deficyt.
 
 Typowe zadania: oblicz bilans handlowy, porównaj strukturę eksportu kraju bogatego i biednego, wybierz rodzaj transportu dla danego towaru i uzasadnij, oceń wpływ turystyki na region. Przy wyborze transportu kieruj się trzema pytaniami: jak ciężki jest towar, jak szybko musi dotrzeć i jak daleko. Ropa idzie rurociągiem albo tankowcem, świeże kwiaty samolotem, węgiel koleją.
 
+[pytanie: ropa-transport]
+
+Sprawdź się. Jakim transportem najlepiej przesyłać ropę naftową na lądzie na duże odległości?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rurociągiem, bo to najtańszy i ciągły sposób przesyłania cieczy i gazów.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
 Podsumujmy. Statki przewożą dziewięćdziesiąt procent towarów świata, a kanały i cieśniny to wąskie gardła handlu. Samolot jest najszybszy, kolej najbardziej ekologiczna. Internet płynie kablami po dnie oceanów i umożliwia outsourcing. Turystyka daje dochody, ale potrafi zniszczyć miejsce, które kochają turyści. A bilans handlowy to eksport minus import.
