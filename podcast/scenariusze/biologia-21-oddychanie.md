@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 21 · „Zapach gorzkich migdałów”
 Temat: Oddychanie komórkowe
 Dział: Metabolizm
-Długość: ok. 7 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 640 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-21-oddychanie.json
 Uwaga dla lektora: „Krebsa” — KREP-sa. „acetylo-CoA” — a-ce-ty-lo ko-A.
 
@@ -80,6 +80,40 @@ Sprawdź się. Dlaczego czerwone krwinki człowieka przeprowadzają tylko glikol
 [odpowiedź]
 
 Bo nie mają mitochondriów, a pozostałe etapy oddychania zachodzą w mitochondriach.
+
+[koniec odpowiedzi]
+
+## Nie tylko glukoza
+
+Glukoza to nie jedyne paliwo. Tłuszcze są rozkładane na glicerol i kwasy tłuszczowe. Kwasy tłuszczowe w mitochondriach są cięte na dwuwęglowe kawałki, które stają się acetylo-CoA i wchodzą do cyklu Krebsa. Dlatego gram tłuszczu daje ponad dwa razy więcej energii niż gram cukru. Białka są rozkładane na aminokwasy, które po usunięciu grupy aminowej też trafiają do cyklu Krebsa. Grupa aminowa zamienia się w amoniak, a u człowieka w wątrobie w mocznik.
+
+[wolniej] Cykl Krebsa to rondo, do którego wjeżdżają cukry, tłuszcze i białka.
+
+[pytanie: tluszcze]
+
+Sprawdź się. Do którego etapu oddychania trafiają produkty rozkładu kwasów tłuszczowych?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do cyklu Krebsa, w postaci acetylo-CoA.
+
+[koniec odpowiedzi]
+
+## Oddychanie a spalanie
+
+Oddychanie i spalanie mają to samo równanie i tę samą ilość energii. Różnica: spalanie uwalnia całą energię naraz jako ciepło i światło. Oddychanie uwalnia ją po kawałku, w wielu reakcjach katalizowanych przez enzymy, i część zatrzymuje w ATP. Reszta, ponad połowa, ucieka jako ciepło. To ciepło utrzymuje stałą temperaturę ptaków i ssaków.
+
+[pytanie: cieplo]
+
+Sprawdź się. Co dzieje się z energią z glukozy, która nie została zmagazynowana w ATP?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rozprasza się jako ciepło. U ptaków i ssaków pomaga utrzymać stałą temperaturę ciała.
 
 [koniec odpowiedzi]
 

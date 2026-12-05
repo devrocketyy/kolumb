@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 18 · „Kostka masła i twoja masa ciała”
 Temat: Metabolizm, ATP i przenośniki elektronów
 Dział: Metabolizm
-Długość: ok. 7 minut (format 2.0), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 760 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-18-atp.json
 Uwaga dla lektora: „NAD plus” i „NADP plus” czytamy jak zapisano: nad plus, en-a-de-pe plus. „FAD” — fad.
 
@@ -88,6 +88,40 @@ Sprawdź się. Związek oddaje wodór, a przyjmuje go NAD plus. Co zostało utle
 [odpowiedź]
 
 Związek, który oddał wodór, został utleniony. NAD plus został zredukowany do NADH.
+
+[koniec odpowiedzi]
+
+## Dlaczego akurat ATP
+
+Energia z rozkładu glukozy nie może być zużyta od razu w miejscu, gdzie powstaje. Komórka potrzebuje nośnika, który zabierze ją tam, gdzie trwa praca. ATP nadaje się do tego idealnie: wiązania między resztami fosforanowymi są wysokoenergetyczne, łatwo je zerwać i łatwo odtworzyć. Energia uwalnia się małymi porcjami, akurat takimi, jakich potrzebuje jedna reakcja.
+
+[wolniej] ATP nie magazynuje energii na długo. Do tego służą glikogen, skrobia i tłuszcze.
+
+Reakcje, które wymagają energii, komórka sprzęga z rozkładem ATP. Reakcja sama by nie zaszła, ale razem z hydrolizą ATP bilans się zgadza. Tak pracuje pompa sodowo-potasowa, tak kurczy się miozyna.
+
+[pytanie: magazyn]
+
+Sprawdź się. Dlaczego ATP nie jest dobrym magazynem energii na dłuższy czas?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo jest nietrwałe i szybko ulega hydrolizie. Komórka ma go mało i ciągle go odtwarza. Energię na zapas magazynuje w glikogenie, skrobi i tłuszczach.
+
+[koniec odpowiedzi]
+
+Jeszcze jedno rozróżnienie, które pojawia się w zadaniach. Organizmy, które same wytwarzają związki organiczne z nieorganicznych, to samożywne, czyli autotrofy. Większość robi to w fotosyntezie, a niektóre bakterie w chemosyntezie, z energii utleniania związków nieorganicznych. Organizmy, które pobierają gotowe związki organiczne, to cudzożywne, czyli heterotrofy.
+
+[pytanie: chemosynteza]
+
+Sprawdź się. Skąd bakterie chemosyntetyzujące biorą energię do budowy związków organicznych?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Z utleniania prostych związków nieorganicznych, na przykład amoniaku albo siarkowodoru. Nie korzystają ze światła.
 
 [koniec odpowiedzi]
 

@@ -1,9 +1,90 @@
 {
   "odcinek": "biologia-21-oddychanie",
   "pytania": [
-    {"id": "etapy", "typ": "laczenie", "polecenie": "Połącz etap oddychania z miejscem.", "pary": [["Glikoliza", "cytoplazma"], ["Cykl Krebsa", "macierz mitochondrium"], ["Łańcuch oddechowy", "wewnętrzna błona mitochondrium"]], "wyjasnienie": "Reakcja pomostowa też zachodzi w macierzy."},
-    {"id": "rola-tlenu", "typ": "abcd", "pytanie": "Jaka jest rola tlenu w oddychaniu komórkowym?", "odpowiedzi": ["Jest ostatecznym akceptorem elektronów w łańcuchu oddechowym", "Rozkłada glukozę w glikolizie", "Jest źródłem dwutlenku węgla", "Przenosi protony przez syntazę ATP"], "poprawna": 0, "wyjasnienie": "Tlen przyjmuje elektrony i protony, tworząc wodę."},
-    {"id": "krwinki", "typ": "abcd", "pytanie": "Dlaczego erytrocyty człowieka uzyskują ATP tylko z glikolizy?", "odpowiedzi": ["Nie mają mitochondriów", "Nie mają hemoglobiny", "Nie pobierają glukozy", "Mają za dużo tlenu"], "poprawna": 0, "wyjasnienie": "Pozostałe etapy oddychania zachodzą w mitochondriach."},
-    {"id": "woda-co2", "typ": "abcd", "pytanie": "W co zamienia się tlen, którym oddychasz?", "odpowiedzi": ["W wodę", "W dwutlenek węgla", "W glukozę", "W ATP"], "poprawna": 0, "wyjasnienie": "Dwutlenek węgla pochodzi z węgla glukozy, a tlen trafia do wody."}
+    {
+      "id": "etapy",
+      "typ": "laczenie",
+      "polecenie": "Połącz etap oddychania z miejscem.",
+      "pary": [
+        [
+          "Glikoliza",
+          "cytoplazma"
+        ],
+        [
+          "Cykl Krebsa",
+          "macierz mitochondrium"
+        ],
+        [
+          "Łańcuch oddechowy",
+          "wewnętrzna błona mitochondrium"
+        ]
+      ],
+      "wyjasnienie": "Reakcja pomostowa też zachodzi w macierzy."
+    },
+    {
+      "id": "rola-tlenu",
+      "typ": "abcd",
+      "pytanie": "Jaka jest rola tlenu w oddychaniu komórkowym?",
+      "odpowiedzi": [
+        "Jest ostatecznym akceptorem elektronów w łańcuchu oddechowym",
+        "Rozkłada glukozę w glikolizie",
+        "Jest źródłem dwutlenku węgla",
+        "Przenosi protony przez syntazę ATP"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Tlen przyjmuje elektrony i protony, tworząc wodę."
+    },
+    {
+      "id": "krwinki",
+      "typ": "abcd",
+      "pytanie": "Dlaczego erytrocyty człowieka uzyskują ATP tylko z glikolizy?",
+      "odpowiedzi": [
+        "Nie mają mitochondriów",
+        "Nie mają hemoglobiny",
+        "Nie pobierają glukozy",
+        "Mają za dużo tlenu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pozostałe etapy oddychania zachodzą w mitochondriach."
+    },
+    {
+      "id": "tluszcze",
+      "typ": "abcd",
+      "pytanie": "Produkty rozkładu kwasów tłuszczowych włączają się do oddychania jako:",
+      "odpowiedzi": [
+        "acetylo-CoA wchodzący do cyklu Krebsa",
+        "glukoza wchodząca do glikolizy",
+        "mleczan",
+        "tlen w łańcuchu oddechowym"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Beta-oksydacja tnie kwasy tłuszczowe na fragmenty dwuwęglowe, które jako acetylo-CoA trafiają do cyklu Krebsa."
+    },
+    {
+      "id": "cieplo",
+      "typ": "abcd",
+      "pytanie": "Energia z utleniania glukozy niezmagazynowana w ATP:",
+      "odpowiedzi": [
+        "rozprasza się jako ciepło",
+        "jest magazynowana w tlenie",
+        "wraca do chloroplastów",
+        "jest zużywana do syntezy wody"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wydajność oddychania to ok. 40%, reszta energii jest uwalniana jako ciepło."
+    },
+    {
+      "id": "woda-co2",
+      "typ": "abcd",
+      "pytanie": "W co zamienia się tlen, którym oddychasz?",
+      "odpowiedzi": [
+        "W wodę",
+        "W dwutlenek węgla",
+        "W glukozę",
+        "W ATP"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Dwutlenek węgla pochodzi z węgla glukozy, a tlen trafia do wody."
+    }
   ]
 }

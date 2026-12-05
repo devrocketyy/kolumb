@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 23 · Powtórka działu „Sprinter i liść”
 Dział: Metabolizm (odcinki 18–22)
-Długość: ok. 6 minut (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 360 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-23-powtorka-metabolizm.json
 
 ---
@@ -102,6 +102,36 @@ Sprawdź się. Co dzieje się z mleczanem po biegu?
 [odpowiedź]
 
 Krew zanosi go do wątroby, gdzie zamienia się w glukozę. To cykl Corich.
+
+[koniec odpowiedzi]
+
+## Wieczór
+
+Słońce zachodzi. Sprinter je kolację, a liść przestaje dostawać światło.
+
+[pytanie: noc]
+
+Sprawdź się. Czy liść w nocy oddycha?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Tak. Oddychanie komórkowe w mitochondriach zachodzi przez całą dobę. W nocy nie zachodzi tylko fotosynteza.
+
+[koniec odpowiedzi]
+
+Organizm sprintera odbudowuje zapasy. Nadmiar glukozy z kolacji wątroba i mięśnie zamieniają w glikogen.
+
+[pytanie: glikogen]
+
+Sprawdź się. Synteza glikogenu po kolacji to anabolizm czy katabolizm? Skąd bierze energię?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Anabolizm. Energię dostarcza ATP z oddychania komórkowego.
 
 [koniec odpowiedzi]
 

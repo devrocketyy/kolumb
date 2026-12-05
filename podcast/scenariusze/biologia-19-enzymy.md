@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 19 · „Czterdzieści dwa stopnie”
 Temat: Enzymy
 Dział: Metabolizm
-Długość: ok. 7 minut (format 2.0), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 740 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-19-enzymy.json
 
 ---
@@ -83,6 +83,44 @@ Sprawdź się. Do enzymu dodano inhibitor, a potem dziesięć razy więcej subst
 [odpowiedź]
 
 Kompetycyjny, bo nadmiar substratu wyparł go z centrum aktywnego.
+
+[koniec odpowiedzi]
+
+## Jak to sprawdzić w doświadczeniu
+
+Najczęstsze zadanie z enzymów to zaplanowanie doświadczenia. Weźmy katalazę z surowego ziemniaka. Rozkłada wodę utlenioną na wodę i tlen, a tlen widać jako pianę.
+
+Próba badawcza: plaster surowego ziemniaka i woda utleniona. Próba kontrolna: plaster ziemniaka ugotowanego. Gotowanie denaturuje katalazę, więc piany nie ma. Różnią się tylko jedną zmienną, temperaturą obróbki, a wszystko inne jest takie samo: wielkość plastra, objętość i stężenie wody utlenionej.
+
+[wolniej] Jedna zmienna niezależna, reszta stała. Bez tego wynik nic nie znaczy.
+
+Hipoteza musi być zdaniem, które da się sprawdzić, na przykład: „Wysoka temperatura obniża aktywność katalazy”. Pytanie badawcze to to samo, ale jako pytanie.
+
+[pytanie: proba-kontrolna]
+
+Sprawdź się. W doświadczeniu z katalazą jedna próba zawiera surowy ziemniak, druga ugotowany. Która jest próbą kontrolną i dlaczego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Próba z ugotowanym ziemniakiem. Katalaza uległa w niej denaturacji, więc pokazuje, co się dzieje bez aktywnego enzymu.
+
+[koniec odpowiedzi]
+
+## Nazwy enzymów
+
+Większość enzymów ma nazwę zakończoną na „aza”, utworzoną od substratu albo od reakcji. Amylaza rozkłada amylozę, czyli skrobię. Lipaza rozkłada lipidy. Proteazy rozkładają białka. Dehydrogenazy odbierają wodór, a polimerazy budują polimery, na przykład DNA. Wyjątki to stare nazwy, jak pepsyna czy trypsyna.
+
+[pytanie: nazwy]
+
+Sprawdź się. Połącz enzym z substratem: amylaza, lipaza, pepsyna, katalaza.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Amylaza rozkłada skrobię. Lipaza tłuszcze. Pepsyna białka. Katalaza nadtlenek wodoru, czyli wodę utlenioną.
 
 [koniec odpowiedzi]
 

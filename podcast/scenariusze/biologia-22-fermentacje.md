@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 22 · „Prawda o zakwasach”
 Temat: Fermentacje i przemiany glukozy w wątrobie
 Dział: Metabolizm
-Długość: ok. 7 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 650 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-22-fermentacje.json
 Uwaga dla lektora: „Corich” — KO-rich.
 
@@ -86,6 +86,40 @@ Mózg potrzebuje glukozy cały czas. Dostarcza jej wątroba, na dwa sposoby.
 Glikogenoliza to rozkład glikogenu do glukozy. Szybko, ale zapas starcza na mniej więcej dobę. Mięśnie też mają glikogen, ale zużywają go tylko na własne potrzeby.
 
 Glukoneogeneza to synteza nowej glukozy ze związków, które nie są cukrami: z mleczanu, glicerolu i niektórych aminokwasów. Oba procesy uruchamia glukagon.
+
+## Doświadczenie z balonikiem
+
+Do butelki wlewa się ciepłą wodę z cukrem i drożdżami, a na szyjkę zakłada balonik. Po kilkudziesięciu minutach balonik się nadmuchuje. Gaz to dwutlenek węgla. Można to potwierdzić wodą wapienną, która mętnieje. Próba kontrolna to butelka bez cukru albo z drożdżami zabitymi wrzątkiem. Tam balonik zostaje pusty.
+
+Drożdże są ciekawe, bo są względnymi beztlenowcami. Przy dostępie tlenu oddychają tlenowo i szybko się mnożą. Bez tlenu przechodzą na fermentację. Piekarz i piwowar wykorzystują obie strategie.
+
+[pytanie: woda-wapienna]
+
+Sprawdź się. Jak potwierdzić, że gaz w baloniku nad drożdżami to dwutlenek węgla?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przepuścić go przez wodę wapienną. Dwutlenek węgla powoduje jej zmętnienie.
+
+[koniec odpowiedzi]
+
+## Kto oddycha bez tlenu
+
+Organizmy dzielimy według stosunku do tlenu. Bezwzględne tlenowce, jak człowiek, bez tlenu giną. Względne beztlenowce, jak drożdże i wiele bakterii, radzą sobie w obu warunkach. Bezwzględne beztlenowce, na przykład laseczki tężca, giną w obecności tlenu. Dlatego tężec grozi przy głębokich, zabrudzonych ranach, do których tlen nie dociera.
+
+[pytanie: beztlenowce]
+
+Sprawdź się. Dlaczego tężcem łatwiej zarazić się przez głęboką ranę kłutą niż przez otarcie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo laseczki tężca są bezwzględnymi beztlenowcami. W głębokiej ranie nie ma tlenu, więc mogą się namnażać.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 
