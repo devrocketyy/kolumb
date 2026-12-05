@@ -79,7 +79,7 @@ Migracja to przemieszczanie się ludzi ze zmianą miejsca zamieszkania. Emigracj
 
 Przyczyny często dzieli się na czynniki wypychające, jak bieda, wojna czy prześladowania, i przyciągające, jak praca, bezpieczeństwo, wyższe płace. Uchodźca to osoba, która opuściła kraj z powodu uzasadnionej obawy przed prześladowaniem, a jej status określa konwencja genewska z tysiąc dziewięćset pięćdziesiątego pierwszego roku.
 
-Polska przez długi czas była krajem emigracji. Po dwa tysiące czwartym roku wiele osób wyjechało do Wielkiej Brytanii i Irlandii. Obecnie Polska coraz bardziej staje się krajem imigracji, zwłaszcza z Ukrainy.
+Polska przez długi czas była krajem emigracji. Po dwa tysiące czwartym roku wiele osób wyjechało do Wielkiej Brytanii i Irlandii. W dwudziestym pierwszym wieku Polska z kraju emigracji stała się także krajem imigracji.
 
 ## Patriotyzm i jego wypaczenia
 

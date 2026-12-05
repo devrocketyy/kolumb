@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-11-obyw-organizacje",
   "pytania": [
-    {"id": "sektory", "typ": "abcd", "pytanie": "Trzeci sektor tworzą:", "odpowiedzi": ["Organizacje pozarządowe", "Firmy prywatne", "Organy władzy publicznej", "Spółki skarbu państwa"], "poprawna": 0, "wyjasnienie": "Nie działają dla zysku i nie są władzą."},
-    {"id": "fundacja", "typ": "abcd", "pytanie": "Fundacja, w odróżnieniu od stowarzyszenia:", "odpowiedzi": ["Opiera się na majątku i nie ma członków", "Musi mieć co najmniej 7 członków", "Działa dla zysku", "Jest organem państwa"], "poprawna": 0, "wyjasnienie": "Stowarzyszenie opiera się na członkach."},
-    {"id": "zwiazki", "typ": "abcd", "pytanie": "Związek zawodowy przede wszystkim:", "odpowiedzi": ["Broni praw i interesów pracowników", "Reprezentuje pracodawców", "Nadzoruje wykonywanie zawodu lekarza", "Stanowi prawo pracy"], "poprawna": 0, "wyjasnienie": "Może organizować strajki."}
+    {
+      "id": "sektory",
+      "typ": "abcd",
+      "pytanie": "Trzeci sektor tworzą:",
+      "odpowiedzi": [
+        "Organizacje pozarządowe",
+        "Firmy prywatne",
+        "Organy władzy publicznej",
+        "Spółki skarbu państwa"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Nie działają dla zysku i nie są władzą."
+    },
+    {
+      "id": "fundacja",
+      "typ": "abcd",
+      "pytanie": "Fundacja, w odróżnieniu od stowarzyszenia:",
+      "odpowiedzi": [
+        "Opiera się na majątku i nie ma członków",
+        "Musi mieć co najmniej 7 członków",
+        "Działa dla zysku",
+        "Jest organem państwa"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Stowarzyszenie opiera się na członkach."
+    },
+    {
+      "id": "zwiazki",
+      "typ": "abcd",
+      "pytanie": "Związek zawodowy przede wszystkim:",
+      "odpowiedzi": [
+        "Broni praw i interesów pracowników",
+        "Reprezentuje pracodawców",
+        "Nadzoruje wykonywanie zawodu lekarza",
+        "Stanowi prawo pracy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Może organizować strajki."
+    },
+    {
+      "id": "kto-zaklada",
+      "typ": "abcd",
+      "pytanie": "Stowarzyszenie rejestrowe może założyć co najmniej:",
+      "odpowiedzi": [
+        "7 osób",
+        "3 osoby",
+        "1 osoba",
+        "15 osób"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Stowarzyszenie zwykłe: 3 osoby."
+    },
+    {
+      "id": "fundacja-testament",
+      "typ": "abcd",
+      "pytanie": "Fundację można ustanowić:",
+      "odpowiedzi": [
+        "w akcie notarialnym lub w testamencie",
+        "tylko uchwałą rady gminy",
+        "wyłącznie ustawą",
+        "tylko przez co najmniej 7 osób"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Fundacja opiera się na majątku."
+    },
+    {
+      "id": "samorzad-zaw",
+      "typ": "abcd",
+      "pytanie": "Przynależność do samorządu zawodowego lekarzy jest:",
+      "odpowiedzi": [
+        "obowiązkowa dla wykonujących zawód",
+        "dobrowolna jak do związku zawodowego",
+        "zakazana dla lekarzy publicznej służby zdrowia",
+        "zależna od decyzji pracodawcy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Zawody zaufania publicznego."
+    }
   ]
 }

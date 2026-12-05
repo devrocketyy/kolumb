@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-10-obyw-spoleczenstwo",
   "pytania": [
-    {"id": "cechy", "typ": "abcd", "pytanie": "Cechą społeczeństwa obywatelskiego jest:", "odpowiedzi": ["Zdolność obywateli do samoorganizacji", "Kontrola wszystkich organizacji przez państwo", "Bierność obywateli", "Brak zaufania społecznego"], "poprawna": 0, "wyjasnienie": "Także aktywność i kontrola władzy."},
-    {"id": "inicjatywa", "typ": "abcd", "pytanie": "Obywatelska inicjatywa ustawodawcza w Polsce wymaga podpisów:", "odpowiedzi": ["100 tys. obywateli", "500 tys. obywateli", "50 tys. obywateli", "15 posłów"], "poprawna": 0, "wyjasnienie": "500 tys. — wniosek o referendum."},
-    {"id": "proznia", "typ": "abcd", "pytanie": "Pojęcie próżni socjologicznej wprowadził:", "odpowiedzi": ["Stefan Nowak", "Robert Putnam", "Florian Znaniecki", "Piotr Sztompka"], "poprawna": 0, "wyjasnienie": "Brak więzi z grupami pośrednimi."}
+    {
+      "id": "cechy",
+      "typ": "abcd",
+      "pytanie": "Cechą społeczeństwa obywatelskiego jest:",
+      "odpowiedzi": [
+        "Zdolność obywateli do samoorganizacji",
+        "Kontrola wszystkich organizacji przez państwo",
+        "Bierność obywateli",
+        "Brak zaufania społecznego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Także aktywność i kontrola władzy."
+    },
+    {
+      "id": "inicjatywa",
+      "typ": "abcd",
+      "pytanie": "Obywatelska inicjatywa ustawodawcza w Polsce wymaga podpisów:",
+      "odpowiedzi": [
+        "100 tys. obywateli",
+        "500 tys. obywateli",
+        "50 tys. obywateli",
+        "15 posłów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "500 tys. — wniosek o referendum."
+    },
+    {
+      "id": "proznia",
+      "typ": "abcd",
+      "pytanie": "Pojęcie próżni socjologicznej wprowadził:",
+      "odpowiedzi": [
+        "Stefan Nowak",
+        "Robert Putnam",
+        "Florian Znaniecki",
+        "Piotr Sztompka"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Brak więzi z grupami pośrednimi."
+    },
+    {
+      "id": "petycja",
+      "typ": "abcd",
+      "pytanie": "Petycję do organu władzy publicznej może złożyć:",
+      "odpowiedzi": [
+        "każdy, także w interesie osoby trzeciej",
+        "tylko obywatel polski pełnoletni",
+        "wyłącznie organizacja pozarządowa",
+        "tylko radny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Prawo petycji jest powszechne."
+    },
+    {
+      "id": "nieposluszenstwo",
+      "typ": "abcd",
+      "pytanie": "Cechą nieposłuszeństwa obywatelskiego jest:",
+      "odpowiedzi": [
+        "jawność i rezygnacja z przemocy",
+        "ukrywanie sprawców",
+        "użycie siły",
+        "dążenie do obalenia ustroju"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Uczestnicy akceptują karę."
+    },
+    {
+      "id": "budzet-obyw",
+      "typ": "abcd",
+      "pytanie": "Budżet obywatelski polega na tym, że:",
+      "odpowiedzi": [
+        "mieszkańcy decydują o przeznaczeniu części budżetu gminy",
+        "obywatele płacą dodatkowy podatek",
+        "rząd ustala wydatki gminy",
+        "radni głosują bez udziału mieszkańców"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Forma partycypacji lokalnej."
+    }
   ]
 }

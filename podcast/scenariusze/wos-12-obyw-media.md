@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 12 · „Wojna światów”
 Temat: Media i opinia publiczna
 Dział: Społeczeństwo obywatelskie i partycypacja
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 610 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-12-obyw-media.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,50 @@ Sprawdź się. Co to jest bańka informacyjna?
 [odpowiedź]
 
 Sytuacja, w której algorytmy mediów społecznościowych pokazują użytkownikowi głównie treści zgodne z jego poglądami, przez co rzadko styka się z innymi opiniami.
+
+[koniec odpowiedzi]
+
+## Rodzaje mediów i dziennikarz
+
+Media dzielimy na tradycyjne, czyli prasę, radio i telewizję, oraz nowe, czyli internet i media społecznościowe. W nowych mediach każdy może być nadawcą, co daje wolność, ale ułatwia też szerzenie fałszywych informacji, czyli fake newsów. Dziennikarz ma prawo do tajemnicy dziennikarskiej, czyli może nie ujawniać swojego informatora. Ma też obowiązek rzetelności. Osoba, o której napisano nieprawdę, może żądać sprostowania.
+
+[pytanie: tajemnica]
+
+Sprawdź się. Na czym polega tajemnica dziennikarska?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Dziennikarz ma prawo nie ujawniać danych osoby, która udzieliła mu informacji.
+
+[koniec odpowiedzi]
+
+[pytanie: sprostowanie]
+
+Sprawdź się. Co może zrobić osoba, o której gazeta opublikowała nieprawdziwe informacje?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Może żądać opublikowania sprostowania, a w razie naruszenia dóbr osobistych także iść do sądu.
+
+[koniec odpowiedzi]
+
+## Jak rozpoznać manipulację
+
+Przy każdej informacji warto zadać trzy pytania. Kto jest autorem i czy ma interes w tej sprawie? Czy fakt potwierdzają inne, niezależne źródła? Czy język nie jest nacechowany emocjami, a zdjęcie nie pochodzi z innej sytuacji? Wiadomość, która mocno wzbudza oburzenie i każe ją natychmiast udostępnić, jest szczególnie podejrzana.
+
+[pytanie: fake]
+
+Sprawdź się. Podaj dwa sposoby sprawdzenia, czy informacja w internecie jest prawdziwa.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład: sprawdzić autora i źródło, porównać z kilkoma niezależnymi mediami, sprawdzić datę i pochodzenie zdjęcia.
 
 [koniec odpowiedzi]
 

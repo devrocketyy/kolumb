@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-12-obyw-media",
   "pytania": [
-    {"id": "czwarta", "typ": "abcd", "pytanie": "Media nazywa się czwartą władzą, ponieważ:", "odpowiedzi": ["Kontrolują trzy władze państwowe", "Stanowią prawo", "Wydają wyroki", "Są częścią rządu"], "poprawna": 0, "wyjasnienie": "Np. afera Watergate."},
-    {"id": "krrit", "typ": "abcd", "pytanie": "Koncesje na nadawanie programów w Polsce przyznaje:", "odpowiedzi": ["KRRiT", "Rzecznik Praw Obywatelskich", "UOKiK", "Ministerstwo Kultury"], "poprawna": 0, "wyjasnienie": "Organ konstytucyjny."},
-    {"id": "banka", "typ": "abcd", "pytanie": "Bańka informacyjna to sytuacja, gdy:", "odpowiedzi": ["Algorytmy pokazują treści zgodne z naszymi poglądami", "Media publiczne nadają reklamy", "Rząd wprowadza cenzurę", "Gazety upadają"], "poprawna": 0, "wyjasnienie": "Utrudnia kontakt z innymi opiniami."}
+    {
+      "id": "czwarta",
+      "typ": "abcd",
+      "pytanie": "Media nazywa się czwartą władzą, ponieważ:",
+      "odpowiedzi": [
+        "Kontrolują trzy władze państwowe",
+        "Stanowią prawo",
+        "Wydają wyroki",
+        "Są częścią rządu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. afera Watergate."
+    },
+    {
+      "id": "krrit",
+      "typ": "abcd",
+      "pytanie": "Koncesje na nadawanie programów w Polsce przyznaje:",
+      "odpowiedzi": [
+        "KRRiT",
+        "Rzecznik Praw Obywatelskich",
+        "UOKiK",
+        "Ministerstwo Kultury"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Organ konstytucyjny."
+    },
+    {
+      "id": "banka",
+      "typ": "abcd",
+      "pytanie": "Bańka informacyjna to sytuacja, gdy:",
+      "odpowiedzi": [
+        "Algorytmy pokazują treści zgodne z naszymi poglądami",
+        "Media publiczne nadają reklamy",
+        "Rząd wprowadza cenzurę",
+        "Gazety upadają"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Utrudnia kontakt z innymi opiniami."
+    },
+    {
+      "id": "tajemnica",
+      "typ": "abcd",
+      "pytanie": "Tajemnica dziennikarska oznacza prawo do:",
+      "odpowiedzi": [
+        "nieujawniania informatora",
+        "publikowania bez sprostowań",
+        "cenzury prewencyjnej",
+        "pominięcia prawa prasowego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ochrona źródła informacji."
+    },
+    {
+      "id": "sprostowanie",
+      "typ": "abcd",
+      "pytanie": "Osoba, o której opublikowano nieprawdziwe informacje, może żądać:",
+      "odpowiedzi": [
+        "sprostowania",
+        "cenzury całego wydania",
+        "zamknięcia redakcji",
+        "koncesji"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Prawo prasowe przewiduje sprostowanie."
+    },
+    {
+      "id": "fake",
+      "typ": "abcd",
+      "pytanie": "Weryfikacja informacji w kilku niezależnych źródłach to:",
+      "odpowiedzi": [
+        "fact-checking",
+        "bańka informacyjna",
+        "propaganda",
+        "clickbait"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Sprawdzanie faktów."
+    }
   ]
 }

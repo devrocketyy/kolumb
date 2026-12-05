@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 10 · „Ławka w parku”
 Temat: Społeczeństwo obywatelskie i formy partycypacji
 Dział: Społeczeństwo obywatelskie i partycypacja
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 640 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-10-obyw-spoleczenstwo.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -78,6 +78,52 @@ Brakiem silnych więzi i identyfikacji z grupami pośrednimi między rodziną a 
 ## Kapitał społeczny
 
 Kapitał społeczny to zasoby wynikające z sieci relacji międzyludzkich, zaufania i wspólnych norm. Robert Putnam pokazywał, że regiony Włoch z gęstą siecią stowarzyszeń mają lepiej działające władze lokalne. Wysoki kapitał społeczny ułatwia współpracę i sprzyja demokracji oraz gospodarce.
+
+## Zgromadzenia i petycje
+
+Konstytucja zapewnia wolność pokojowych zgromadzeń. Zgromadzenie zgłasza się wcześniej organowi gminy, a ten może je zakazać tylko w ściśle określonych przypadkach, na przykład gdy zagraża życiu lub zdrowiu. Petycję może złożyć każdy: osoba, grupa albo organizacja, do każdego organu władzy, w interesie publicznym, własnym lub cudzym. Organ musi ją rozpatrzyć. Skarga dotyczy złej pracy urzędu, a wniosek proponuje usprawnienie.
+
+[pytanie: petycja]
+
+Sprawdź się. Kto może złożyć petycję do organu władzy publicznej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Każdy: osoba fizyczna, osoba prawna lub grupa osób, w interesie publicznym, własnym albo osoby trzeciej.
+
+[koniec odpowiedzi]
+
+## Nieposłuszeństwo obywatelskie
+
+Czasem obywatele łamią prawo celowo, żeby zaprotestować przeciw niesprawiedliwej ustawie. Nieposłuszeństwo obywatelskie jest jawne, pokojowe, a jego uczestnicy godzą się ponieść karę. Tym różni się od zwykłego przestępstwa. Klasyczne przykłady to marsz solny Gandhiego i protesty Martina Luthera Kinga.
+
+[wolniej] Jawnie, bez przemocy i z gotowością poniesienia kary.
+
+[pytanie: nieposluszenstwo]
+
+Sprawdź się. Podaj dwie cechy nieposłuszeństwa obywatelskiego.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład: jest jawne, pokojowe, motywowane sprzeciwem wobec niesprawiedliwego prawa, a uczestnicy akceptują karę.
+
+[koniec odpowiedzi]
+
+[pytanie: budzet-obyw]
+
+Sprawdź się. Czym jest budżet obywatelski?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Częścią budżetu gminy, o której przeznaczeniu decydują mieszkańcy, zgłaszając projekty i głosując na nie.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

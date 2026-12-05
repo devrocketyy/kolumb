@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 11 · „Orkiestra, która gra raz w roku”
 Temat: Organizacje pozarządowe, związki i trzeci sektor
 Dział: Społeczeństwo obywatelskie i partycypacja
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 630 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-11-obyw-organizacje.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -41,7 +41,7 @@ Trzeci sektor to organizacje pozarządowe, które nie są częścią władzy pub
 
 Fundacja opiera się na majątku przeznaczonym przez fundatora na określony cel. Nie ma członków. Fundację może założyć nawet jedna osoba albo firma. Kieruje nią zarząd, który realizuje cel wskazany w statucie.
 
-Organizacje, które mają status organizacji pożytku publicznego, mogą otrzymywać półtora procent podatku dochodowego, który przekazują im podatnicy.
+Organizacje, które mają status organizacji pożytku publicznego, mogą otrzymywać część podatku dochodowego, który przekazują im podatnicy.
 
 [pytanie: fundacja]
 
@@ -77,9 +77,53 @@ Obrona praw i interesów pracowników, w tym w sprawach płac, warunków pracy i
 
 Wolontariusz to osoba, która dobrowolnie i bez wynagrodzenia wykonuje świadczenia na rzecz organizacji lub instytucji. Wolontariat daje doświadczenie, kontakty i satysfakcję, a dla społeczeństwa jest ogromną wartością.
 
+## Jak założyć organizację
+
+Stowarzyszenie rejestrowe zakłada co najmniej siedem osób. Uchwalają statut, wybierają komitet założycielski i składają wniosek do Krajowego Rejestru Sądowego. Po wpisie stowarzyszenie ma osobowość prawną. Stowarzyszenie zwykłe może założyć trzy osoby, ale nie ma osobowości prawnej i ma ograniczone możliwości. Fundację może założyć jedna osoba, nawet cudzoziemiec, aktem notarialnym albo w testamencie.
+
+[pytanie: kto-zaklada]
+
+Sprawdź się. Ile osób potrzeba do założenia stowarzyszenia rejestrowego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Co najmniej siedem.
+
+[koniec odpowiedzi]
+
+[pytanie: fundacja-testament]
+
+Sprawdź się. Czy fundację można ustanowić w testamencie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Tak. Fundator może złożyć oświadczenie o ustanowieniu fundacji w akcie notarialnym albo w testamencie.
+
+[koniec odpowiedzi]
+
+## Samorządy zawodowe
+
+Niektóre zawody zaufania publicznego mają samorząd zawodowy, do którego trzeba należeć, żeby wykonywać zawód. Należą tu lekarze, adwokaci, radcowie prawni, notariusze, architekci. Samorząd czuwa nad należytym wykonywaniem zawodu, prowadzi postępowania dyscyplinarne i może odebrać prawo wykonywania zawodu. To nie jest dobrowolna organizacja jak związek zawodowy.
+
+[pytanie: samorzad-zaw]
+
+Sprawdź się. Czym samorząd zawodowy różni się od związku zawodowego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do samorządu zawodowego przynależność jest obowiązkowa i czuwa on nad należytym wykonywaniem zawodu. Związek zawodowy jest dobrowolny i broni interesów pracowników.
+
+[koniec odpowiedzi]
+
 ## Na koniec
 
-Trzy sektory: państwo, rynek, organizacje pozarządowe. Stowarzyszenie oparte na członkach i fundacja oparta na majątku. Organizacje pożytku publicznego i półtora procent podatku. Związki zawodowe, Rada Dialogu Społecznego, samorządy zawodowe. Wolontariat.
+Trzy sektory: państwo, rynek, organizacje pozarządowe. Stowarzyszenie oparte na członkach i fundacja oparta na majątku. Organizacje pożytku publicznego i odpis części podatku. Związki zawodowe, Rada Dialogu Społecznego, samorządy zawodowe. Wolontariat.
 
 W następnym odcinku media i opinia publiczna.
 

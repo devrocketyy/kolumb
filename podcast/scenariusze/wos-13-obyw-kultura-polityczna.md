@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 13 · „Dlaczego nie idziesz na wybory?”
 Temat: Kultura polityczna i społeczność lokalna
 Dział: Społeczeństwo obywatelskie i partycypacja
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 590 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-13-obyw-kultura-polityczna.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -70,6 +70,50 @@ Sprawdź się. Podaj dwie formy udziału mieszkańców w życiu gminy.
 [odpowiedź]
 
 Na przykład: wybory radnych i wójta, referendum lokalne, budżet obywatelski, konsultacje społeczne, zebranie wiejskie, młodzieżowa rada gminy.
+
+[koniec odpowiedzi]
+
+## Zaufanie i legitymizacja
+
+Kultura polityczna wiąże się z zaufaniem do instytucji. Gdy obywatele ufają sądom, parlamentowi i urzędom, łatwiej je akceptują i chętniej płacą podatki. Uznanie władzy za prawowitą to legitymizacja. Max Weber opisał trzy jej typy: tradycyjną, opartą na zwyczaju, jak monarchia dziedziczna; charyzmatyczną, opartą na wyjątkowych cechach przywódcy; i legalną, opartą na prawie i procedurach, typową dla demokracji.
+
+[pytanie: weber]
+
+Sprawdź się. Wymień trzy typy legitymizacji władzy według Maxa Webera.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Tradycyjna, charyzmatyczna i legalna, czyli legalno-racjonalna.
+
+[koniec odpowiedzi]
+
+[pytanie: legalna]
+
+Sprawdź się. Na czym opiera się legitymizacja władzy w państwie demokratycznym?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na prawie i procedurach, na przykład na wolnych wyborach. To legitymizacja legalna.
+
+[koniec odpowiedzi]
+
+## Partycypacja wyborcza
+
+Frekwencja wyborcza zależy od wielu czynników. Wyżej jest zwykle w wyborach prezydenckich niż samorządowych, a najniżej często w wyborach do Parlamentu Europejskiego. Częściej głosują osoby lepiej wykształcone, starsze i mieszkańcy miast. Niską frekwencję tłumaczy się apatią, alienacją, poczuciem braku wpływu albo brakiem atrakcyjnej oferty.
+
+[pytanie: frekwencja-kto]
+
+Sprawdź się. Podaj dwie cechy osób, które statystycznie częściej biorą udział w wyborach.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład lepsze wykształcenie, starszy wiek, mieszkanie w mieście.
 
 [koniec odpowiedzi]
 

@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 14 · Powtórka działu „Rok jednej inicjatywy”
 Temat: Powtórka działu: Społeczeństwo obywatelskie i partycypacja
 Dział: Społeczeństwo obywatelskie i partycypacja (odcinki 10–13)
-Długość: ok. 5 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 320 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-14-powtorka-obywatel.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,46 @@ Czwarte pytanie. Część mieszkańców mówi: „i tak nic nie zmienicie”. Ja
 [odpowiedź]
 
 Apatię lub alienację polityczną, czyli brak zainteresowania i poczucie braku wpływu. W typologii Almonda i Verby bliską kulturze podporządkowania lub zaściankowej.
+
+[koniec odpowiedzi]
+
+## Protest
+
+Gmina planuje wyciąć część parku pod parking. Licealiści zbierają podpisy i składają pismo do burmistrza, a potem organizują pokojowy protest przed urzędem. O sprawie pisze lokalna gazeta, a internetowy wpis z nieprawdziwym zdjęciem zaczyna krążyć po sieci.
+
+[pytanie: pismo-burmistrz]
+
+Sprawdź się. Licealiści składają do burmistrza pismo w interesie publicznym. Jak nazywa się taka forma?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Petycja.
+
+[koniec odpowiedzi]
+
+[pytanie: zgromadzenie-powt]
+
+Sprawdź się. Co muszą zrobić, żeby legalnie zorganizować protest przed urzędem?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zgłosić zgromadzenie organowi gminy z odpowiednim wyprzedzeniem.
+
+[koniec odpowiedzi]
+
+[pytanie: fake-powt]
+
+Sprawdź się. Jak sprawdzić, czy zdjęcie krążące w sieci nie jest fałszywe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sprawdzić źródło i datę zdjęcia, porównać informację z kilkoma niezależnymi mediami.
 
 [koniec odpowiedzi]
 
