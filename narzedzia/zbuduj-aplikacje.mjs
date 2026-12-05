@@ -47,6 +47,15 @@ edytuj('manifest.webmanifest', (m) => {
   return JSON.stringify(j, null, 2) + '\n';
 });
 
+// Ekran „Wkrótce” w aplikacji kursowej: true = ukryta (jak matura), false = widoczna dla wszystkich (bez klucza).
+// Wyszukiwarki i tak jej nie indeksują (nagłówek noindex niżej).
+const KURSY_UKRYTE = false;
+edytuj('js/config.js', (c) => {
+  const out = c.replace(/(export const PRYWATNE = \{\s*wlaczone: )(true|false)/, `$1${KURSY_UKRYTE}`);
+  if (!/export const PRYWATNE = \{\s*wlaczone: (true|false)/.test(out)) throw new Error('Nie znaleziono PRYWATNE w js/config.js');
+  return out;
+});
+
 let wersja = process.env.COMMIT_REF || '';
 try { wersja ||= execSync('git rev-parse HEAD', { cwd: ROOT }).toString().trim(); } catch { /* bez gita */ }
 edytuj('sw.js', (s) => s.replace("'indexlab-__BUILD__'", `'indexlab-kursy-${(wersja || String(Date.now())).slice(0, 8)}'`).replace("  'css/nowy.css',", "  'css/nowy.css',\n  'css/kursy.css',").replace("  'przedmioty/index.json',\n", ''));
