@@ -1,10 +1,96 @@
 {
   "odcinek": "wos-20-powtorka-polityka",
   "pytania": [
-    {"id": "panstwo", "typ": "abcd", "pytanie": "Wybory w demokracji są przejawem zasady:", "odpowiedzi": ["Suwerenności narodu", "Legalizmu sądowego", "Pomocniczości", "Decentralizacji"], "poprawna": 0, "wyjasnienie": "Naród sprawuje władzę przez przedstawicieli."},
-    {"id": "ideologie", "typ": "abcd", "pytanie": "Program obniżki podatków i prywatyzacji kojarzy się z:", "odpowiedzi": ["Neoliberalizmem", "Socjaldemokracją", "Komunizmem", "Anarchizmem"], "poprawna": 0, "wyjasnienie": "Ograniczenie roli państwa w gospodarce."},
-    {"id": "koalicja", "typ": "abcd", "pytanie": "Rządom koalicyjnym sprzyja system wyborczy:", "odpowiedzi": ["Proporcjonalny", "Większościowy względny", "Kolegium elektorów", "Jednomandatowy"], "poprawna": 0, "wyjasnienie": "Prowadzi do wielopartyjności."},
-    {"id": "dhondt", "typ": "abcd", "pytanie": "Metoda D'Hondta sprzyja:", "odpowiedzi": ["Większym ugrupowaniom", "Małym partiom", "Kandydatom niezależnym", "Wszystkim po równo"], "poprawna": 0, "wyjasnienie": "Stosowana w wyborach do Sejmu."},
-    {"id": "demokracja", "typ": "abcd", "pytanie": "Wybory w reżimie autorytarnym są zwykle:", "odpowiedzi": ["Fasadowe, z ograniczoną opozycją", "Całkowicie wolne", "Proporcjonalne i uczciwe", "Nieobecne z definicji"], "poprawna": 0, "wyjasnienie": "Wynik jest w praktyce przesądzony."}
+    {
+      "id": "panstwo",
+      "typ": "abcd",
+      "pytanie": "Wybory w demokracji są przejawem zasady:",
+      "odpowiedzi": [
+        "Suwerenności narodu",
+        "Legalizmu sądowego",
+        "Pomocniczości",
+        "Decentralizacji"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Naród sprawuje władzę przez przedstawicieli."
+    },
+    {
+      "id": "ideologie",
+      "typ": "abcd",
+      "pytanie": "Program obniżki podatków i prywatyzacji kojarzy się z:",
+      "odpowiedzi": [
+        "Neoliberalizmem",
+        "Socjaldemokracją",
+        "Komunizmem",
+        "Anarchizmem"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ograniczenie roli państwa w gospodarce."
+    },
+    {
+      "id": "koalicja",
+      "typ": "abcd",
+      "pytanie": "Rządom koalicyjnym sprzyja system wyborczy:",
+      "odpowiedzi": [
+        "Proporcjonalny",
+        "Większościowy względny",
+        "Kolegium elektorów",
+        "Jednomandatowy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Prowadzi do wielopartyjności."
+    },
+    {
+      "id": "dhondt",
+      "typ": "abcd",
+      "pytanie": "Metoda D'Hondta sprzyja:",
+      "odpowiedzi": [
+        "Większym ugrupowaniom",
+        "Małym partiom",
+        "Kandydatom niezależnym",
+        "Wszystkim po równo"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Stosowana w wyborach do Sejmu."
+    },
+    {
+      "id": "demokracja",
+      "typ": "abcd",
+      "pytanie": "Wybory w reżimie autorytarnym są zwykle:",
+      "odpowiedzi": [
+        "Fasadowe, z ograniczoną opozycją",
+        "Całkowicie wolne",
+        "Proporcjonalne i uczciwe",
+        "Nieobecne z definicji"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wynik jest w praktyce przesądzony."
+    },
+    {
+      "id": "prog-powt",
+      "typ": "abcd",
+      "pytanie": "Próg wyborczy dla koalicji w wyborach do Sejmu wynosi:",
+      "odpowiedzi": [
+        "8%",
+        "5%",
+        "3%",
+        "10%"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Dla partii 5%."
+    },
+    {
+      "id": "populizm-powt",
+      "typ": "abcd",
+      "pytanie": "Styl polityki przeciwstawiający lud elitom to:",
+      "odpowiedzi": [
+        "populizm",
+        "liberalizm",
+        "konserwatyzm",
+        "federalizm"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Proste odpowiedzi na złożone problemy."
+    }
   ]
 }

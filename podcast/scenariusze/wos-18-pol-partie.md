@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 18 · „Dwie partie czy dwadzieścia?”
 Temat: Partie i systemy partyjne
 Dział: Państwo, ideologie i rywalizacja o władzę
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 680 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-18-pol-partie.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -74,6 +74,50 @@ Sprawdź się. Jaki system partyjny istnieje w Stanach Zjednoczonych?
 [odpowiedź]
 
 System dwupartyjny: o władzę rywalizują głównie Partia Demokratyczna i Partia Republikańska.
+
+[koniec odpowiedzi]
+
+## Finansowanie partii
+
+Partie w Polsce nie mogą prowadzić działalności gospodarczej, a darowizny mogą otrzymywać tylko od obywateli polskich mieszkających w kraju, w ograniczonej wysokości. Nie mogą przyjmować pieniędzy od firm ani od zagranicy. Środki przechowuje się wyłącznie na rachunkach bankowych, a partia co roku składa sprawozdanie finansowe do Państwowej Komisji Wyborczej. Celem jest jawność i ochrona przed kupowaniem wpływów.
+
+[pytanie: darowizny]
+
+Sprawdź się. Od kogo partia polityczna w Polsce może przyjmować darowizny?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Tylko od obywateli polskich mających miejsce zamieszkania w Polsce, w ograniczonej wysokości. Nie od firm i nie z zagranicy.
+
+[koniec odpowiedzi]
+
+[pytanie: sprawozdanie]
+
+Sprawdź się. Któremu organowi partie składają roczne sprawozdania finansowe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Państwowej Komisji Wyborczej.
+
+[koniec odpowiedzi]
+
+## Partie a grupy interesu
+
+Obok partii działają grupy interesu, na przykład związki zawodowe, organizacje rolników czy przedsiębiorców. Nie chcą przejąć władzy, tylko wpływać na decyzje w swojej sprawie. Jawne zabieganie o korzystne decyzje to lobbing. W Polsce lobbing zawodowy jest uregulowany ustawą i prowadzi się rejestr lobbystów.
+
+[pytanie: lobbing]
+
+Sprawdź się. Czym jest lobbing?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Działaniem na rzecz wpływania na decyzje organów władzy publicznej w interesie określonej grupy.
 
 [koniec odpowiedzi]
 

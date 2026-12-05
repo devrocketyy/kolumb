@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 15 · „Państwo na wyspie”
 Temat: Państwo i władza
 Dział: Państwo, ideologie i rywalizacja o władzę
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 760 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-15-pol-panstwo.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -94,6 +94,34 @@ Sprawdź się. Jaki typ legitymizacji władzy według Webera dominuje we współ
 [odpowiedź]
 
 Legitymizacja legalna, czyli racjonalno-legalna: władza jest uznawana, bo została wyłoniona zgodnie z prawem, na przykład w wyborach.
+
+[koniec odpowiedzi]
+
+## Państwo prawa i państwo opiekuńcze
+
+Współczesne państwa opisuje się też przez to, jak działają. Państwo prawa to takie, w którym władza działa na podstawie i w granicach prawa, a obywatel może się bronić przed nią w niezależnym sądzie. Państwo opiekuńcze bierze na siebie dużą odpowiedzialność za dobrobyt obywateli: emerytury, ochronę zdrowia, zasiłki. Państwo minimum, nazywane nocnym stróżem, ogranicza się do zapewnienia bezpieczeństwa i porządku.
+
+[pytanie: panstwo-prawa]
+
+Sprawdź się. Na czym polega zasada państwa prawa?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Organy władzy działają na podstawie i w granicach prawa, a obywatele mogą bronić swoich praw przed niezależnym sądem.
+
+[koniec odpowiedzi]
+
+[pytanie: nocny-stroz]
+
+Sprawdź się. Jak nazywa się koncepcja państwa ograniczonego do zapewnienia bezpieczeństwa i porządku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Państwo minimum, czyli nocny stróż.
 
 [koniec odpowiedzi]
 

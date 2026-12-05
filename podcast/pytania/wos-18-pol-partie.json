@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-18-pol-partie",
   "pytania": [
-    {"id": "partia", "typ": "abcd", "pytanie": "Partię polityczną od grupy interesu odróżnia:", "odpowiedzi": ["Dążenie do zdobycia władzy", "Posiadanie członków", "Działanie dla zysku", "Wpływanie na opinię publiczną"], "poprawna": 0, "wyjasnienie": "Grupa interesu tylko wpływa na decyzje."},
-    {"id": "rejestracja", "typ": "abcd", "pytanie": "Zgodność celów partii z Konstytucją RP bada:", "odpowiedzi": ["Trybunał Konstytucyjny", "Sąd Najwyższy", "PKW", "Rzecznik Praw Obywatelskich"], "poprawna": 0, "wyjasnienie": "Partie rejestruje Sąd Okręgowy w Warszawie."},
-    {"id": "systemy", "typ": "abcd", "pytanie": "System dwupartyjny występuje w:", "odpowiedzi": ["USA", "Polsce", "Niemczech", "Holandii"], "poprawna": 0, "wyjasnienie": "Demokraci i republikanie."}
+    {
+      "id": "partia",
+      "typ": "abcd",
+      "pytanie": "Partię polityczną od grupy interesu odróżnia:",
+      "odpowiedzi": [
+        "Dążenie do zdobycia władzy",
+        "Posiadanie członków",
+        "Działanie dla zysku",
+        "Wpływanie na opinię publiczną"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Grupa interesu tylko wpływa na decyzje."
+    },
+    {
+      "id": "rejestracja",
+      "typ": "abcd",
+      "pytanie": "Zgodność celów partii z Konstytucją RP bada:",
+      "odpowiedzi": [
+        "Trybunał Konstytucyjny",
+        "Sąd Najwyższy",
+        "PKW",
+        "Rzecznik Praw Obywatelskich"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Partie rejestruje Sąd Okręgowy w Warszawie."
+    },
+    {
+      "id": "systemy",
+      "typ": "abcd",
+      "pytanie": "System dwupartyjny występuje w:",
+      "odpowiedzi": [
+        "USA",
+        "Polsce",
+        "Niemczech",
+        "Holandii"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Demokraci i republikanie."
+    },
+    {
+      "id": "darowizny",
+      "typ": "abcd",
+      "pytanie": "Partia polityczna w Polsce może przyjąć darowiznę od:",
+      "odpowiedzi": [
+        "obywatela polskiego mieszkającego w Polsce",
+        "spółki akcyjnej",
+        "zagranicznej fundacji",
+        "gminy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ograniczenia mają zapobiegać kupowaniu wpływów."
+    },
+    {
+      "id": "sprawozdanie",
+      "typ": "abcd",
+      "pytanie": "Sprawozdania finansowe partii politycznych przyjmuje:",
+      "odpowiedzi": [
+        "Państwowa Komisja Wyborcza",
+        "Najwyższa Izba Kontroli",
+        "Trybunał Konstytucyjny",
+        "Prezydent RP"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "PKW kontroluje finanse partii."
+    },
+    {
+      "id": "lobbing",
+      "typ": "abcd",
+      "pytanie": "Lobbing to:",
+      "odpowiedzi": [
+        "wpływanie na decyzje władzy w interesie określonej grupy",
+        "wystawianie kandydatów w wyborach",
+        "kontrola konstytucyjności ustaw",
+        "tworzenie rządu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Grupy interesu nie dążą do władzy."
+    }
   ]
 }

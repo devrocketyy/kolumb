@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 19 · „Więcej głosów, mniej mandatów”
 Temat: Wybory i systemy wyborcze
 Dział: Państwo, ideologie i rywalizacja o władzę
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 590 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-19-pol-wybory.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -88,6 +88,34 @@ Sprawdź się. Jakie są progi wyborcze w wyborach do Sejmu?
 [odpowiedź]
 
 Pięć procent dla komitetów partii i wyborców oraz osiem procent dla koalicji. Komitety mniejszości narodowych są zwolnione z progu.
+
+[koniec odpowiedzi]
+
+## Referendum
+
+Obok wyborów jest referendum, czyli głosowanie obywateli w konkretnej sprawie. Referendum ogólnokrajowe zarządza Sejm bezwzględną większością głosów albo prezydent za zgodą Senatu. Jego wynik jest wiążący, jeśli wzięła w nim udział ponad połowa uprawnionych. Jest też referendum lokalne, na przykład w sprawie odwołania wójta.
+
+[pytanie: referendum-waznosc]
+
+Sprawdź się. Kiedy wynik referendum ogólnokrajowego w Polsce jest wiążący?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Gdy wzięła w nim udział ponad połowa uprawnionych do głosowania.
+
+[koniec odpowiedzi]
+
+[pytanie: zarzadza]
+
+Sprawdź się. Kto może zarządzić referendum ogólnokrajowe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sejm bezwzględną większością głosów albo Prezydent za zgodą Senatu.
 
 [koniec odpowiedzi]
 

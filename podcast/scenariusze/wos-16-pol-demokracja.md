@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 16 · „Skorupy z Aten i krzyżyk na karcie”
 Temat: Demokracja i reżimy niedemokratyczne
 Dział: Państwo, ideologie i rywalizacja o władzę
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-16-pol-demokracja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -82,6 +82,38 @@ Autorytaryzm ogranicza wolności polityczne i pluralizm, ale nie narzuca obowią
 ## Między nimi
 
 Istnieją też reżimy hybrydowe, które mają formalne instytucje demokratyczne, na przykład wybory, ale w praktyce władza ogranicza opozycję, kontroluje media i sądy. Używa się też pojęcia demokracji nieliberalnej albo fasadowej.
+
+## Cechy totalitaryzmu
+
+Politolodzy wskazują cechy, po których rozpoznaje się totalitaryzm: jedna masowa partia z wodzem, obowiązkowa ideologia, terror policji politycznej, monopol na media i propagandę, centralne sterowanie gospodarką. Przykłady to Związek Radziecki pod rządami Stalina i hitlerowskie Niemcy. Autorytaryzm pozwala na pewną swobodę prywatną, o ile ktoś nie angażuje się w politykę.
+
+[pytanie: totalitaryzm-cechy]
+
+Sprawdź się. Podaj trzy cechy państwa totalitarnego.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład: jedna masowa partia z wodzem, obowiązkowa ideologia, terror policji politycznej, monopol na media, centralne sterowanie gospodarką.
+
+[koniec odpowiedzi]
+
+## Demokracja liberalna
+
+Współczesne demokracje zachodnie to demokracje liberalne. Łączą rządy większości wyłonionej w wyborach z ochroną praw jednostki, niezależnymi sądami i wolnymi mediami. Wybory to warunek konieczny, ale nie wystarczający.
+
+[pytanie: liberalna]
+
+Sprawdź się. Dlaczego same wybory nie wystarczą, żeby państwo było demokracją liberalną?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo potrzebne są też ochrona praw jednostki i mniejszości, niezależne sądy, wolne media i pluralizm.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 17 · „Lewo i prawo”
 Temat: Myśl polityczna i ideologie
 Dział: Państwo, ideologie i rywalizacja o władzę
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 680 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-17-pol-ideologie.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -82,6 +82,50 @@ Chrześcijańska demokracja, czyli chadecja.
 ## Lewica i prawica dziś
 
 W gospodarce lewica częściej popiera interwencjonizm państwa, wysokie podatki i świadczenia, prawica wolny rynek i niskie podatki. W sferze światopoglądowej lewica jest częściej liberalna obyczajowo i laicka, prawica konserwatywna i przywiązana do religii. Ale wiele partii łączy te elementy w różny sposób.
+
+## Ideologie nowej polityki
+
+Pod koniec dwudziestego wieku pojawiły się nowe nurty. Ekologizm, czyli ideologia zielonych, stawia w centrum ochronę środowiska i zrównoważony rozwój. Feminizm walczy o równouprawnienie kobiet. Populizm nie jest pełną ideologią, ale stylem polityki: przeciwstawia uczciwy lud skorumpowanym elitom i proponuje proste rozwiązania złożonych problemów. Może łączyć się z programami lewicowymi i prawicowymi.
+
+[pytanie: populizm]
+
+Sprawdź się. Na czym polega populizm?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przeciwstawianiu ludu elitom i proponowaniu prostych rozwiązań złożonych problemów, często z odwołaniem do emocji.
+
+[koniec odpowiedzi]
+
+[pytanie: ekologizm]
+
+Sprawdź się. Jaka ideologia stawia w centrum ochronę środowiska i zrównoważony rozwój?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Ekologizm, czyli ideologia zielonych.
+
+[koniec odpowiedzi]
+
+## Myśliciele i hasła
+
+Na maturze często trzeba przypisać cytat do ideologii. Wolność jednostki i niewidzialna ręka rynku to liberalizm, Adam Smith i John Locke. Szacunek dla tradycji i ostrożność wobec rewolucji to konserwatyzm i Edmund Burke. Walka klas i własność wspólna to socjalizm i Karol Marks. Pomocniczość i godność osoby ludzkiej to chadecja.
+
+[pytanie: smith]
+
+Sprawdź się. Z jaką ideologią wiąże się Adam Smith i jego „niewidzialna ręka rynku”?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Z liberalizmem, zwłaszcza gospodarczym.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

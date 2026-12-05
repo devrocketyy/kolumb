@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 20 · Powtórka działu „Wieczór wyborczy”
 Temat: Powtórka działu: Państwo, ideologie i rywalizacja o władzę
 Dział: Państwo, ideologie i rywalizacja o władzę (odcinki 15–19)
-Długość: ok. 5 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 340 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-20-powtorka-polityka.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,34 @@ Piąte pytanie. Czym różni się demokracja od reżimu autorytarnego, w którym
 [odpowiedź]
 
 W demokracji wybory są wolne i uczciwe, istnieje prawdziwy pluralizm, niezależne media i sądy, a opozycja może wygrać. W reżimie autorytarnym wybory są fasadowe: opozycja jest ograniczana, media kontrolowane, a wynik w praktyce przesądzony.
+
+[koniec odpowiedzi]
+
+## Dzień po wyborach
+
+Następnego dnia jedna z partii, która nie przekroczyła progu, ogłasza, że będzie walczyć dalej. Inna od razu zaczyna rozmowy o koalicji. W studiu telewizyjnym politolog mówi o populizmie w kampanii.
+
+[pytanie: prog-powt]
+
+Sprawdź się. Jaki próg wyborczy obowiązuje komitet partii w wyborach do Sejmu, a jaki koalicję?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pięć procent dla partii, osiem procent dla koalicji.
+
+[koniec odpowiedzi]
+
+[pytanie: populizm-powt]
+
+Sprawdź się. Kampania obiecuje proste rozwiązania i atakuje elity. Jak nazywa się taki styl polityki?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Populizm.
 
 [koniec odpowiedzi]
 
