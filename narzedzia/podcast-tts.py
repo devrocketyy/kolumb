@@ -102,8 +102,9 @@ def mow(tekst, glos, tempo, plik):
     open(plik, 'wb').write(base64.b64decode(dane['audioContent']))
 
 
+GEMINI_TEMPO = 1.12  # przyspieszenie bez zmiany wysokości głosu (ffmpeg atempo)
 STYL = ('Przeczytaj po polsku jak ciepły, swobodny nauczyciel nagrywający podcast dla licealistów: naturalnie, '
-        'z zaangażowaniem, w spokojnym tempie. Czytaj dokładnie podany tekst, niczego nie dodawaj ani nie pomijaj')
+        'z zaangażowaniem, w żwawym tempie typowym dla podcastu, bez przeciągania słów. Czytaj dokładnie podany tekst, niczego nie dodawaj ani nie pomijaj')
 
 
 def mow_gemini(tekst, glos, tempo, plik, model='gemini-2.5-pro-preview-tts'):
@@ -125,7 +126,7 @@ def mow_gemini(tekst, glos, tempo, plik, model='gemini-2.5-pro-preview-tts'):
             if proba == 3: raise
             print(f'\n  ponawiam ({e})'); time.sleep(10 * (proba + 1))
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-',
-                    '-c:a', 'pcm_s16le', plik], input=pcm, check=True)
+                    '-af', f'atempo={GEMINI_TEMPO}', '-c:a', 'pcm_s16le', plik], input=pcm, check=True)
 
 
 def scal(kroki, limit=1800):
