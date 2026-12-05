@@ -54,6 +54,19 @@
       "wyjasnienie": "tRNA ma antykodon i przyłączony aminokwas; mRNA niesie informację, rRNA buduje rybosom."
     },
     {
+      "id": "kierunek",
+      "typ": "abcd",
+      "pytanie": "Proces syntezy mRNA na matrycy DNA to:",
+      "odpowiedzi": [
+        "transkrypcja",
+        "translacja",
+        "replikacja",
+        "denaturacja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Transkrypcja: DNA → RNA. Translacja: mRNA → białko."
+    },
+    {
       "id": "dna-rna",
       "typ": "laczenie",
       "polecenie": "Połącz cechę z kwasem nukleinowym.",

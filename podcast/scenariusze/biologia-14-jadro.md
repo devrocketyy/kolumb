@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 14 · „Fabryka w trzustce”
 Temat: Jądro i system błon wewnętrznych
 Dział: Komórka
-Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 770 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-14-jadro.json
 Uwaga dla lektora: „Golgiego” czytamy: GOL-dżie-go.
 
@@ -112,6 +112,24 @@ Lizosomów, bo zawierają enzymy trawiące pochłonięte bakterie.
 Po co eukariontom osobny przedział na DNA? Otoczka jądrowa oddziela odczytywanie genów od produkcji białek. W jądrze powstaje pre-mRNA, które jest jeszcze obrabiane: wycina się z niego introny. Dopiero gotowe mRNA wychodzi przez pory do rybosomów. U bakterii nie ma takiej kontroli: rybosomy zaczynają tłumaczyć mRNA, zanim jego synteza się skończy.
 
 Większość komórek ma jedno jądro, ale są wyjątki. Erytrocyty ssaków tracą jądro podczas dojrzewania, a włókna mięśni szkieletowych mają ich wiele.
+
+## Gładka i szorstka
+
+Siateczka śródplazmatyczna występuje w dwóch odmianach. Szorstka ma na powierzchni rybosomy i produkuje białka na eksport oraz białka błonowe. Dużo jej w komórkach trzustki, które wydzielają enzymy trawienne, i w komórkach plazmatycznych, które wytwarzają przeciwciała. Gładka nie ma rybosomów. Syntetyzuje lipidy i hormony steroidowe, a w wątrobie unieszkodliwia leki i alkohol. U osób regularnie pijących alkohol siateczki gładkiej w hepatocytach przybywa. W mięśniach gładka siateczka magazynuje jony wapnia, potrzebne do skurczu.
+
+[wolniej] Szorstka: białka. Gładka: lipidy i odtruwanie.
+
+[pytanie: gladka]
+
+Sprawdź się. W komórkach jąder produkujących testosteron jest bardzo dużo jednej odmiany siateczki. Której i dlaczego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Gładkiej, bo testosteron jest hormonem steroidowym, czyli lipidem, a lipidy syntetyzuje siateczka gładka.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

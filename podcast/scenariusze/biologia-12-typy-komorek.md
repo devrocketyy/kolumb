@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 12 · „Kupiec z Delft”
 Temat: Typy komórek i obserwacje mikroskopowe
 Dział: Komórka
-Długość: ok. 7 minut (format 2.0, ok. 720 słów), jeden narrator.
+Długość: ok. 8 minut (format 2.0, ok. 820 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-12-typy-komorek.json
 Uwaga dla lektora: „van Leeuwenhoek” czytamy: wan LEW-en-huk.
 
@@ -118,6 +118,22 @@ Mikrokosmki zwiększają powierzchnię błony, a więc powierzchnię wchłaniani
 ## Jak przygotować preparat
 
 Na maturze pojawia się też praca z mikroskopem. Preparat ze skórki cebuli robi się tak: cienki, jednowarstwowy kawałek kładzie się w kropli wody na szkiełku i przykrywa szkiełkiem nakrywkowym, opuszczając je pod kątem, żeby nie powstały pęcherzyki powietrza. Jądra lepiej widać po zabarwieniu jodyną albo błękitem metylenowym. Obserwację zaczyna się zawsze od najmniejszego powiększenia.
+
+## Wirus to nie komórka
+
+Wirusy często pojawiają się w tym samym zadaniu co bakterie, więc trzeba je odróżnić. Wirus nie ma cytoplazmy, rybosomów ani własnego metabolizmu. To kwas nukleinowy, DNA albo RNA, zamknięty w białkowym kapsydzie. Poza komórką jest martwą cząstką. Namnaża się tylko w komórce gospodarza, używając jej rybosomów i enzymów. Dlatego antybiotyki, które uderzają w bakteryjne rybosomy i ścianę, na wirusy nie działają.
+
+[pytanie: wirus]
+
+Sprawdź się. Dlaczego antybiotyki nie działają na wirusy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo wirusy nie mają własnych rybosomów, ściany komórkowej ani metabolizmu, w które celują antybiotyki. Korzystają z maszynerii komórki gospodarza.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

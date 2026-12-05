@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 10 · „Zdjęcie numer pięćdziesiąt jeden”
 Temat: Kwasy nukleinowe
 Dział: Biochemia
-Długość: ok. 7 minut (format 2.0, ok. 780 słów), jeden narrator.
+Długość: ok. 8 minut (format 2.0, ok. 860 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-10-kwasy-nukleinowe.json
 Uwaga dla lektora: „Rosalind Franklin” — RO-za-lind FREN-klin. „Chargaff” — SZAR-gaf. „pięć prim” i „trzy prim” czytamy tak, jak zapisano.
 
@@ -118,6 +118,22 @@ Transportujący RNA, czyli tRNA. Ma antykodon i przyłączony aminokwas.
 ## Gdzie jest DNA
 
 U eukariontów prawie całe DNA siedzi w jądrze, nawinięte na histony. Ale małe, koliste cząsteczki DNA mają też mitochondria i chloroplasty, pozostałość po dawnych bakteriach. U prokariontów DNA leży w cytoplazmie, w obszarze zwanym nukleoidem, a obok mogą być plazmidy, małe koliste cząsteczki z dodatkowymi genami, na przykład oporności na antybiotyki.
+
+## DNA a białko
+
+Po co to wszystko? Kolejność nukleotydów w DNA zapisuje kolejność aminokwasów w białkach. Trzy kolejne nukleotydy, czyli kodon, oznaczają jeden aminokwas. Najpierw z DNA przepisywany jest mRNA, to transkrypcja. Potem rybosom odczytuje mRNA i składa białko, to translacja. Szczegóły będą w dziale o genetyce molekularnej, ale już teraz zapamiętaj kierunek: DNA, RNA, białko.
+
+[pytanie: kierunek]
+
+Sprawdź się. Jak nazywa się przepisanie informacji z DNA na mRNA, a jak jej odczytanie na rybosomie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przepisanie to transkrypcja, a odczytanie i synteza białka to translacja.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 15 · „Połknięta i niestrawiona”
 Temat: Mitochondria, plastydy i teoria endosymbiozy
 Dział: Komórka
-Długość: ok. 6 minut (format 2.0, ok. 620 słów), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 710 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-15-mitochondria.json
 Uwaga dla lektora: „Lynn Margulis” — lin mar-GU-lis.
 
@@ -106,6 +106,26 @@ Bo na świetle jej leukoplasty przekształcają się w chloroplasty i wytwarzaj�
 Te dwie organelle łatwo pomylić, a matura lubi je porównywać. Obie mają dwie błony, własne koliste DNA i rybosomy podobne do bakteryjnych. Obie wytwarzają ATP. Ale mitochondrium robi to, rozkładając związki organiczne w oddychaniu i zużywając tlen. Chloroplast wykorzystuje energię światła i tlen wydziela. Mitochondria mają prawie wszystkie komórki eukariotyczne, także roślinne. Chloroplasty mają tylko komórki fotosyntezujące.
 
 [wolniej] Typowy błąd: rośliny nie oddychają. Oddychają, dzień i noc, w mitochondriach.
+
+## Rybosomy, centriole i reszta
+
+Na koniec organelle bez błony. Rybosomy zbudowane są z rRNA i białek. Są wolne w cytoplazmie, przyczepione do siateczki szorstkiej, a mniejsze, bakteryjnego typu, siedzą w mitochondriach i chloroplastach. Centriole, para cylindrów z mikrotubul, organizują wrzeciono podziałowe w komórkach zwierzęcych. Rośliny okrytonasienne centrioli nie mają, a wrzeciono i tak powstaje.
+
+[wolniej] Organelle dwubłonowe: jądro, mitochondrium, plastyd. Jednobłonowe: siateczka, aparat Golgiego, lizosomy, wakuola. Bez błony: rybosomy i centriole.
+
+Ten podział lubi pojawiać się w tabelach do uzupełnienia.
+
+[pytanie: blony-organelli]
+
+Sprawdź się. Podaj trzy struktury komórki eukariotycznej otoczone dwiema błonami.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Jądro komórkowe, mitochondrium i plastyd, na przykład chloroplast.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

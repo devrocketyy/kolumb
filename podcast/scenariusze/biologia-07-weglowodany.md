@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 7 · „Ziemniak i koszulka”
 Temat: Węglowodany
 Dział: Biochemia
-Długość: ok. 9 minut (format 2.0), jeden narrator.
+Długość: ok. 8 minut (format 2.0, ok. 810 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-07-weglowodany.json
 Uwaga dla lektora: „Trommera” czytamy: TROM-mera. „Lugola” — lu-GO-la.
 
@@ -104,6 +104,22 @@ Sprawdź się. Skrobia: alfa czy beta? Spirala czy prosty drut? A celuloza?
 [odpowiedź]
 
 Skrobia to alfa, spirala i magazyn. Celuloza to beta, prosty drut i rusztowanie.
+
+[koniec odpowiedzi]
+
+## Cukry, które nie są paliwem
+
+Węglowodany kojarzą się z energią, ale część z nich pełni inne role. Ryboza i deoksyryboza są budulcem RNA i DNA. Chityna buduje pancerze owadów i ściany komórkowe grzybów. Cukry przyczepione do białek i lipidów na powierzchni błony tworzą glikokaliks, po którym komórki rozpoznają się nawzajem. Grupy krwi układu AB0 to właśnie różnice w takich łańcuchach cukrowych na erytrocytach.
+
+[pytanie: nie-paliwo]
+
+Sprawdź się. Podaj przykład węglowodanu, który pełni funkcję budulcową, a nie energetyczną.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład celuloza w ścianie komórkowej roślin, chityna w pancerzu owadów albo deoksyryboza w DNA.
 
 [koniec odpowiedzi]
 

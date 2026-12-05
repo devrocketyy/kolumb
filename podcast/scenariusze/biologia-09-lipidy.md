@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 9 · „Co jest w garbie wielbłąda”
 Temat: Lipidy
 Dział: Biochemia
-Długość: ok. 7 minut (format 2.0, ok. 750 słów), jeden narrator.
+Długość: ok. 8 minut (format 2.0, ok. 860 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-09-lipidy.json
 
 ---
@@ -113,6 +113,22 @@ Emulguje tłuszcze, czyli rozbija duże krople na drobne. Zwiększa to powierzch
 ## Cholesterol: wróg czy budulec?
 
 Cholesterol ma złą sławę, a jest niezbędny. Organizm sam go wytwarza, głównie w wątrobie. We krwi cholesterol nie pływa luzem, bo nie rozpuszcza się w wodzie. Wożą go lipoproteiny, czyli kulki z białek i lipidów. LDL dostarcza cholesterol do tkanek i jego nadmiar odkłada się w ścianach tętnic, tworząc blaszki miażdżycowe. HDL zabiera nadmiar z tkanek z powrotem do wątroby. Dlatego LDL nazywa się potocznie złym, a HDL dobrym cholesterolem, choć cholesterol w obu jest ten sam.
+
+## Ile energii w gramie
+
+Gram tłuszczu daje około trzydziestu ośmiu kilodżuli, gram cukru albo białka około siedemnastu. Tłuszcz jest też magazynowany bez wody, a glikogen wiąże jej dużo. Dlatego zwierzęta, które muszą nosić zapasy ze sobą, jak ptaki wędrowne czy niedźwiedzie przed snem zimowym, gromadzą tłuszcz. Rośliny, które się nie przemieszczają, magazynują głównie skrobię, ale nasiona, które muszą być lekkie, często są oleiste: słonecznik, rzepak, len.
+
+[pytanie: nasiona]
+
+Sprawdź się. Dlaczego wiele nasion gromadzi oleje, a nie skrobię?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo tłuszcz daje ponad dwa razy więcej energii z grama niż cukier, więc nasiona mogą być małe i lekkie, a mimo to mieć duży zapas energii.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

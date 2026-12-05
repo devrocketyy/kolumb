@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 13 · „Ogórek i krwinka”
 Temat: Błony i transport
 Dział: Komórka
-Długość: ok. 7 minut (format 2.0, ok. 720 słów), jeden narrator.
+Długość: ok. 8 minut (format 2.0, ok. 830 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-13-blony.json
 
 ---
@@ -115,6 +115,22 @@ Sprawdź się. Jak nazywa się pobieranie bakterii przez makrofaga i czy wymaga 
 [odpowiedź]
 
 To fagocytoza, rodzaj endocytozy. Wymaga energii z ATP.
+
+[koniec odpowiedzi]
+
+## Kanały i nośniki
+
+Jony i cząsteczki polarne, jak glukoza, nie przejdą przez dwuwarstwę lipidową same. Pomagają im białka. Kanały to tunele, przez które np. jony potasu przepływają zgodnie z gradientem. Akwaporyny to kanały dla wody, dzięki nim osmoza jest szybka. Nośniki wiążą cząsteczkę i zmieniają kształt, przenosząc ją na drugą stronę. Jeśli ruch jest zgodny z gradientem, to dyfuzja ułatwiona i nie kosztuje energii. Jeśli pod prąd, to transport aktywny i potrzebne jest ATP.
+
+[pytanie: dyfuzja-ulatwiona]
+
+Sprawdź się. Glukoza wchodzi do komórki przez białko nośnikowe, zgodnie z gradientem stężeń. Jak nazywa się ten transport i czy zużywa ATP?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To dyfuzja ułatwiona. Nie zużywa ATP, bo zachodzi zgodnie z gradientem stężeń.
 
 [koniec odpowiedzi]
 

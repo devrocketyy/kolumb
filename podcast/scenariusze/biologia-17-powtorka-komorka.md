@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 17 · Powtórka działu „Podróż cząsteczki glukozy”
 Dział: Komórka (odcinki 12–16)
-Długość: ok. 5 minut (format 2.0, ok. 420 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 500 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-17-powtorka-komorka.json
 
 ---
@@ -140,6 +140,22 @@ Sprawdź się. Dlaczego większość komórek jest bardzo mała?
 [odpowiedź]
 
 Bo przy małych rozmiarach stosunek powierzchni do objętości jest duży i wymiana substancji przez błonę nadąża za potrzebami komórki.
+
+[koniec odpowiedzi]
+
+## Spacer przez komórkę
+
+Zrób jeszcze jeden spacer, tym razem przez komórkę trzustki wytwarzającą enzym. Gen jest w jądrze. Przez por wychodzi mRNA. Na rybosomach siateczki szorstkiej powstaje łańcuch białka i trafia do jej wnętrza. Pęcherzyk przenosi je do aparatu Golgiego, gdzie białko jest obrabiane i pakowane. Kolejny pęcherzyk łączy się z błoną i wylewa enzym na zewnątrz. Energii na cały ten transport dostarczają mitochondria.
+
+[pytanie: egzocytoza]
+
+Sprawdź się. Jak nazywa się wydzielanie enzymu z komórki przez połączenie pęcherzyka z błoną komórkową?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Egzocytoza.
 
 [koniec odpowiedzi]
 

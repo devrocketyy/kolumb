@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 23 · Powtórka działu „Sprinter i liść”
 Dział: Metabolizm (odcinki 18–22)
-Długość: ok. 5 minut (format 2.0, ok. 360 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 460 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-23-powtorka-metabolizm.json
 
 ---
@@ -104,6 +104,24 @@ Sprawdź się. Co dzieje się z mleczanem po biegu?
 Krew zanosi go do wątroby, gdzie zamienia się w glukozę. To cykl Corich.
 
 [koniec odpowiedzi]
+
+## Ciepło po biegu
+
+Po biegu sprinterowi jest gorąco, choć już stoi. Ponad połowa energii z rozkładu glukozy nie trafiła do ATP, tylko rozproszyła się jako ciepło. Skóra się zaczerwienia, bo naczynia się rozszerzają i oddają ciepło, a pot paruje.
+
+[pytanie: cieplo-bieg]
+
+Sprawdź się. Dlaczego intensywny wysiłek podnosi temperaturę ciała?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo oddychanie komórkowe zamienia w ATP tylko część energii z glukozy. Reszta uwalnia się jako ciepło, a w czasie wysiłku oddychanie bardzo przyspiesza.
+
+[koniec odpowiedzi]
+
+W tym czasie liść na klonie wciąż pracuje. Wieczorem światła ubywa, aż w pewnym momencie tyle samo dwutlenku węgla liść pochłania w fotosyntezie, ile wydziela w oddychaniu. To punkt kompensacyjny.
 
 ## Wieczór
 

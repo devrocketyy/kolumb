@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 16 · „Balon w kartonowym pudełku”
 Temat: Ściana komórkowa, wakuola i cytoszkielet
 Dział: Komórka
-Długość: ok. 7 minut (format 2.0, ok. 680 słów), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 770 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-16-sciana.json
 
 ---
@@ -113,6 +113,22 @@ Plazmodesmy.
 ## Wakuola w liczbach
 
 W dojrzałej komórce roślinnej wakuola może zajmować nawet dziewięćdziesiąt procent objętości. Komórka rośnie więc tanio: zamiast budować nową cytoplazmę, wciąga wodę do wakuoli. W soku komórkowym są cukry, sole, kwasy organiczne, barwniki antocyjany, które barwią płatki i buraki, a czasem substancje trujące, chroniące przed zjedzeniem.
+
+## Ściana pierwotna i wtórna
+
+Młoda komórka roślinna ma cienką, elastyczną ścianę pierwotną, która rośnie razem z nią. Gdy komórka przestaje rosnąć, od wewnątrz odkłada ścianę wtórną: grubszą i sztywniejszą. Ścianę mogą przesycać dodatkowe substancje. Lignina drewnieje ścianę i daje twardość drewnu. Suberyna, czyli korkowina, uszczelnia ją przed wodą, jak w korku dębu. Kutyna i woski pokrywają skórkę liści i chronią przed wysychaniem.
+
+[pytanie: suberyna]
+
+Sprawdź się. Która substancja odkładana w ścianie komórkowej czyni ją nieprzepuszczalną dla wody, jak w korku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Suberyna, czyli korkowina.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 
