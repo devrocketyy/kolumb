@@ -2,7 +2,8 @@
 (()=>{
 const K=window.KALK, $=s=>document.querySelector(s);
 const NAZWA=Object.fromEntries(K.przedmioty);
-let wyn={};try{wyn=JSON.parse(localStorage.getItem('ixl-kalk')||'{}')}catch(e){}
+const KOL={bio:'var(--bio)',chem:'var(--che)',his:'var(--his)',wos:'var(--wos)',geo:'var(--geo)',mat:'#3b5bdb',pol:'#c2255c',ang:'#e8590c',obcy2:'#f08c00',fiz:'#1971c2',inf:'#5f3dc4',filoz:'#868e96',lac:'#a0522d'};
+let FILTR='all',wyn={};try{wyn=JSON.parse(localStorage.getItem('ixl-kalk')||'{}')}catch(e){}
 const num=v=>{const x=parseFloat(v);return isFinite(x)?Math.max(0,Math.min(100,x)):null};
 
 function wartosc(t,p){let mP=.6;if(p.includes('~')){[p,mP]=p.split('~');mP=+mP;t='PRx'}
@@ -45,26 +46,34 @@ function analiza(k,u,pkt,pusty){
     wer=`<div class="wer ${kl}"><b>${d>=0?'+':''}${fmt(Math.round(d*100)/100)} pkt</b> względem progu z ${ost[0]} r. <span>${txt}</span></div>`}
   const kand=pr.some(x=>x[2]);
   return `<div class="an"><h4>Progi z ostatnich lat</h4>${wer}
-  <p class="leg"><span class="l1"></span>próg w danym roku${pusty?'':'<span class="l2"></span>Twój wynik: '+fmt(pkt)}</p><svg viewBox="0 0 ${W} ${H}" class="wyk" role="img" aria-label="Progi punktowe ${pr.map(x=>x[0]+': '+x[1]).join(', ')}">${ticks}<polyline points="${pts}"/>${kropki}${ja}</svg>
+  <p class="leg"><span class="l1"></span>próg w danym roku${pusty?'':'<span class="l2"></span>Twój wynik: '+fmt(pkt)}</p><svg viewBox="0 0 ${W} ${H}" class="wyk" role="img" aria-label="Progi punktowe ${pr.map(x=>x[0]+': '+x[1]).join(', ')}">${ticks}<polygon class="ar" points="${X(0)},${Y(lo)} ${pts} ${X(pr.length-1)},${Y(lo)}"/><polyline points="${pts}"/>${kropki}${ja}</svg>
   <table class="tp"><tr><th>Rekrutacja</th><th>Próg</th>${kand?'<th>Kandydaci</th><th>Miejsca</th><th>Na 1 miejsce</th>':''}</tr>
   ${pr.slice().reverse().map(x=>`<tr><td>${x[0]}/${String(x[0]+1).slice(2)}</td><td><b>${fmt(x[1])}</b></td>${kand?`<td>${x[2]?x[2].toLocaleString('pl-PL'):'—'}</td><td>${x[3]??'—'}</td><td>${x[2]&&x[3]?fmt(Math.round(x[2]/x[3]*10)/10):'—'}</td>`:''}</tr>`).join('')}</table>
   <p class="src">Średni próg: ${fmt(Math.round(sr*100)/100)} pkt. Próg = wynik ostatniej osoby przyjętej${u.id==='uw'?' w I turze':''} (stacjonarne), ${u.progiZrodlo?`<a href="${u.progiZrodlo}" target="_blank" rel="noopener">zestawienie uczelni</a>`:''}. ${k.progiUwaga||''} Zasady liczenia punktów w starszych latach mogły się różnić, a próg w kolejnym roku może być wyższy.</p></div>`}
+
+function stan(k,pkt){if(!k.progi)return '';const ys=k.progi.map(x=>x[1]),pw=ys.filter(v=>pkt>=v).length;return pw===ys.length?'ok':pw===0?'bad':'mid'}
+function podium(pusty){const ol=$('#top');ol.innerHTML='';$('#topPusty').hidden=!pusty;if(pusty)return;
+  const all=[];K.uczelnie.forEach(u=>u.kierunki.forEach(k=>{if(!k.progi)return;const r=licz(k);if(r.brak)return;const ost=k.progi[k.progi.length-1];all.push({u,k,d:r.pkt-ost[1],rel:(r.pkt-ost[1])/(k.max||u.max),st:stan(k,r.pkt)})}));
+  all.sort((a,b)=>b.rel-a.rel).slice(0,3).forEach((x,i)=>{const li=document.createElement('li');
+    li.innerHTML=`<span class="nr">${i+1}</span><span class="kn">${x.k.n}<small>${x.u.nazwa}</small></span><span class="kw ${x.st}">${x.d>=0?'+':''}${fmt(Math.round(x.d*10)/10)}<small>pkt do progu</small></span>`;ol.append(li)});
+  if(!all.length){$('#topPusty').hidden=false;$('#topPusty').textContent='Uzupełnij wyniki z przedmiotów wymaganych na kierunkach z progami (np. biologia i chemia rozszerzona).'}}
 
 const fmt=x=>x.toLocaleString('pl-PL',{maximumFractionDigits:2});
 const TRYB={PRx:'',P:'podst.',R:'rozsz.',PR:'P×0,6 lub R',PR1:'P lub R',PWR:'max(P; P+1,5R; 2,5R)'};
 
 function render(){
-  const f=$('#filtr').value, lista=$('#wyniki');lista.innerHTML='';
+  const f=FILTR, lista=$('#wyniki');lista.innerHTML='';
   const wiersze=[];
   K.uczelnie.forEach(u=>{if(f!=='all'&&f!==u.id)return;u.kierunki.forEach(k=>{wiersze.push({u,k,r:licz(k)})})});
   const pusty=!Object.values(wyn).some(v=>v!=null);
   if($('#sort').value==='pct')wiersze.sort((a,b)=>b.r.pkt/(b.k.max||b.u.max)-a.r.pkt/(a.k.max||a.u.max));
+  podium(pusty);
   wiersze.forEach(({u,k,r})=>{
     const MX=k.max||u.max, pct=r.pkt/MX*100, el=document.createElement('details');el.className='kier';
     const ok=k.prog!=null?(r.pkt>=k.prog):null;
-    el.innerHTML=`<summary><span class="u">${u.skrot}</span><span class="n">${k.n}</span>
+    el.innerHTML=`<summary><span class="u">${u.skrot}</span><span class="n">${k.n}<small>${u.nazwa}</small></span>
       <span class="pk"><b>${pusty?'—':fmt(r.pkt)}</b><small>/ ${MX}</small></span>
-      <span class="bar"><i style="width:${pusty?0:pct}%"></i>${k.progi?`<em class="pp" style="left:${k.progi[k.progi.length-1][1]/MX*100}%" title="próg ${k.progi[k.progi.length-1][0]}"></em>`:''}${k.prog!=null?`<em style="left:${k.prog/MX*100}%" title="minimum z uchwały"></em>`:''}</span></summary>
+      <span class="bar"><i class="${stan(k,r.pkt)}" style="width:${pusty?0:pct}%"></i>${k.progi?`<em class="pp" style="left:${k.progi[k.progi.length-1][1]/MX*100}%" title="próg ${k.progi[k.progi.length-1][0]}"></em>`:''}${k.prog!=null?`<em style="left:${k.prog/MX*100}%" title="minimum z uchwały"></em>`:''}</span></summary>
       <div class="det">
         <table>${r.wyb.map(x=>`<tr><td>${x.p?NAZWA[x.p]:'<span class="mut">brak wyniku — '+x.s.p.map(p=>NAZWA[p]).join(', ')+'</span>'}</td><td class="mut">${x.m?'P×'+String(x.m).replace('.',',')+' lub R':TRYB[x.s.t]}</td><td>× ${fmt(x.s.w)}${k.suma==='procent'?'%':''}</td><td><b>${fmt(Math.round(x.v*100)/100)}</b></td></tr>`).join('')}</table>
         ${k.prog!=null?`<p class="${ok?'ok':'bad'}">${ok?'✓':'✗'} Minimum z uchwały: ${k.prog} pkt${ok?' — spełnione':''}. To nie jest próg przyjęcia z listy rankingowej.</p>`:''}
@@ -79,16 +88,21 @@ function render(){
 // pola wyników
 const box=$('#pola');
 K.przedmioty.forEach(([id,n])=>{const r=document.createElement('div');r.className='pole';
-  r.innerHTML=`<span>${n}</span>${['P','R'].map(l=>`<label><span class="sr">${n} ${l==='P'?'podstawowy':'rozszerzony'}</span><input inputmode="decimal" placeholder="${l}" data-k="${id+l}" value="${wyn[id+l]??''}" aria-label="${n} ${l==='P'?'poziom podstawowy':'poziom rozszerzony'} %"></label>`).join('')}`;
+  r.style.setProperty('--c',KOL[id]);r.innerHTML=`<span class="pn"><i></i>${n}</span>${['P','R'].map(l=>`<label><span class="sr">${n} ${l==='P'?'podstawowy':'rozszerzony'}</span><input inputmode="decimal" placeholder="${l}" data-k="${id+l}" value="${wyn[id+l]??''}" aria-label="${n} ${l==='P'?'poziom podstawowy':'poziom rozszerzony'} %"></label>`).join('')}`;
   box.append(r)});
 box.addEventListener('input',e=>{const k=e.target.dataset.k;if(!k)return;const v=num(e.target.value.replace(',','.'));
   if(v==null)delete wyn[k];else wyn[k]=v;try{localStorage.setItem('ixl-kalk',JSON.stringify(wyn))}catch(e){}render()});
 $('#wyczysc').onclick=()=>{wyn={};box.querySelectorAll('input').forEach(i=>i.value='');try{localStorage.removeItem('ixl-kalk')}catch(e){}render()};
-$('#przyklad').onclick=()=>{wyn={polP:78,matP:92,matR:74,angP:96,angR:88,bioR:81,chemR:76,fizR:62,infR:70,wosR:68,hisR:64};
+$('#przyklad').onclick=()=>{setTimeout(()=>$('#top').scrollIntoView({behavior:'smooth',block:'center'}),50);wyn={polP:78,matP:92,matR:74,angP:96,angR:88,bioR:81,chemR:76,fizR:62,infR:70,wosR:68,hisR:64};
   box.querySelectorAll('input').forEach(i=>i.value=wyn[i.dataset.k]??'');render()};
-const sel=$('#filtr');K.uczelnie.forEach(u=>sel.add(new Option(u.nazwa,u.id)));
-sel.onchange=render;$('#sort').onchange=render;
+const ch=$('#chipy');[['all','Wszystkie'],...K.uczelnie.map(u=>[u.id,u.skrot])].forEach(([id,n])=>{const b=document.createElement('button');b.type='button';b.role='tab';b.textContent=n;b.dataset.id=id;b.setAttribute('aria-selected',id===FILTR);if(id!=='all')b.title=K.uczelnie.find(u=>u.id===id).nazwa;ch.append(b)});
+ch.onclick=e=>{const b=e.target.closest('button');if(!b)return;FILTR=b.dataset.id;ch.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));render()};$('#sort').onchange=render;
 $('#stan').textContent=K.stan;$('#ile').textContent=K.uczelnie.reduce((a,u)=>a+u.kierunki.length,0);
-$('#wkr').textContent=K.wkrotce.join(', ');
+$('#wkr').textContent=K.wkrotce.join(', ');$('#ileU').textContent=K.uczelnie.length;
+const nav=$('#nav'),mob=$('#mob');addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>8),{passive:true});
+$('#menu').onclick=()=>{mob.classList.add('on');$('#menu').setAttribute('aria-expanded','true')};
+$('#zamknij').onclick=()=>{mob.classList.remove('on');$('#menu').setAttribute('aria-expanded','false')};
+mob.addEventListener('click',e=>{if(e.target.closest('a'))mob.classList.remove('on')});
+const rk=$('#rok');if(rk)rk.textContent=new Date().getFullYear();
 render();
 })();
