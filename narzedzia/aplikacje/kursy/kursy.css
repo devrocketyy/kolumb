@@ -13,3 +13,36 @@ button.dzial-row .dzial-name { display: flex; flex-direction: column; font-weigh
 button.dzial-row .dzial-name small { font-weight: 400; }
 button.dzial-row svg { width: 20px; height: 20px; flex: none; }
 .core-head .eyebrow { color: #A9BCE8; }
+
+/* ---- Wyraźna odrębność od aplikacji maturalnej: granatowe paski, karty i tło ---- */
+:root { --kurs-navy: #1B2F5E; --kurs-navy-2: #2A4A8C; --kurs-tlo: #EEF2FA; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --kurs-navy: #14254A; --kurs-navy-2: #22407A; --kurs-tlo: #0C1222; } }
+:root[data-theme="dark"] { --kurs-navy: #14254A; --kurs-navy-2: #22407A; --kurs-tlo: #0C1222; }
+body, .loading { background: var(--kurs-tlo); }
+:root { --bg: var(--kurs-tlo); }
+
+/* górny pasek: granat + napis KURSY */
+.topbar { background: var(--kurs-navy) !important; border-bottom: 0 !important; color: #fff; }
+.topbar .subj-btn, .topbar .top-stats, .topbar .top-stats * { color: #fff !important; }
+.topbar .subj-btn::after { content: "KURSY"; margin-left: 4px; padding: 3px 7px; border-radius: 6px; background: #fff; color: var(--kurs-navy); font-size: .66rem; font-weight: 800; letter-spacing: .08em; }
+
+/* dolny pasek: granat, białe ikony */
+.tabbar { background: var(--kurs-navy) !important; border-top: 0 !important; }
+.tabbar a, .tabbar a:not(.active) { color: rgba(255, 255, 255, .62) !important; }
+.tabbar a.active { color: #fff !important; }
+.tabbar a.active::before { background: #fff !important; }
+
+/* duże karty (postęp, nauka) i ekran logowania: granatowy gradient zamiast czerni */
+.core-card, .nauka-hero { background: linear-gradient(145deg, var(--kurs-navy) 0%, var(--kurs-navy-2) 100%) !important; color: #fff !important; }
+.core-card .eyebrow, .nauka-hero .eyebrow { color: #C9D6F2 !important; }
+.nauka-hero .hero-main { background: #fff; color: var(--kurs-navy); }
+.nauka-hero .hero-sec { background: rgba(255, 255, 255, .16); color: #fff; }
+.nauka-hero .core-bar i { background: #fff; }
+.auth { --a-ink: var(--kurs-navy); }
+.auth-hero .auth-logo::after { content: "KURSY OLIMPIJSKIE"; display: block; margin-top: 8px; font-size: .72rem; font-weight: 800; letter-spacing: .14em; color: #C9D6F2; }
+.wkrotce .auth-logo::after, .gate-brand::after { content: "KURSY OLIMPIJSKIE"; display: block; margin-top: 6px; font-size: .72rem; font-weight: 800; letter-spacing: .14em; color: var(--kurs-navy-2); text-align: center; }
+.loading .splash-star, .loading .splash-logo { color: var(--kurs-navy); }
+.loading .splash-bar i { background: var(--kurs-navy); }
+.topbar .course-pill-icon, .wyglad-nowy[data-przedmiot="owopc"] .topbar .course-pill-icon { background: #fff !important; color: var(--kurs-navy) !important; }
+.topbar .subj-btn-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 46vw; }
+.topbar .subj-icon-mini { background: #fff !important; color: #1B2F5E !important; }
