@@ -96,3 +96,17 @@
 .kinfo h3{font-size:22px;margin-bottom:10px}
 .kinfo p{color:var(--mut)}
 .kinfo .wkr{margin-top:24px;font-size:14px}
+.pole{grid-template-columns:1fr 64px 64px 28px}
+.usun{width:28px;height:28px;border-radius:50%;border:0;background:none;color:var(--mut);cursor:pointer;font-size:13px;display:grid;place-items:center}
+button.usun:hover{background:var(--card);color:var(--bad)}
+.pole{animation:wjazd .25s both}
+#dodajW{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.dt{font-size:13px;font-weight:600;color:var(--mut);margin-bottom:10px}
+.dodaj{display:flex;flex-wrap:wrap;gap:8px}
+.dodaj button{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 13px;border-radius:999px;border:1.5px dashed var(--line);background:var(--card);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer;transition:all .18s}
+.dodaj button::before{content:"+";font-weight:700;color:var(--mut)}
+.dodaj button i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.dodaj button:hover{border-style:solid;border-color:var(--c);background:color-mix(in srgb,var(--c) 8%,var(--card));transform:translateY(-1px)}
+.bar i.sz{background:var(--line)}
+.kier.niep{opacity:.62}.kier.niep[open]{opacity:1}
+.kier .pk em.nie{display:block;font:500 12px Inter,sans-serif;color:var(--mut);font-style:normal}
