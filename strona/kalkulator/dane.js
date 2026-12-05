@@ -58,7 +58,109 @@ window.KALK = {
       {n:'Kognitywistyka', progi:[[2022,67.13],[2023,70.92],[2024,67.2],[2025,65.35],[2026,67.94]], suma:'procent', rozne:true, prog:50, s:236, sk:[
         {w:20,t:'PR',p:['pol']},{w:35,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:15,t:'R',p:['bio','chem','filoz','fiz','inf','mat']},{w:15,t:'R',p:['bio','chem','filoz','fiz','inf']}]},
       {n:'Matematyka', progi:[[2022,84.8],[2023,86.1],[2024,79.79],[2025,80.35],[2026,86.11]], suma:'procent', rozne:false, prog:55, s:321, sk:[
-        {w:5,t:'PR',p:['pol']},{w:65,t:'R',p:['mat']},{w:10,t:'PR',p:['ang','obcy2']},{w:20,t:'R',p:['pol','mat','ang','obcy2','bio','chem','fiz','inf','his','wos','geo','filoz','lac','biz','hsz','hmu','gre']}]}
+        {w:5,t:'PR',p:['pol']},{w:65,t:'R',p:['mat']},{w:10,t:'PR',p:['ang','obcy2']},{w:20,t:'R',p:['pol','mat','ang','obcy2','bio','chem','fiz','inf','his','wos','geo','filoz','lac','biz','hsz','hmu','gre']}]},
+      {n:'Andragogika – trener kompetencji przyszłości', progi:[[2026, 53.2]], suma:'procent', rozne:true, prog:50, s:35, sk:[
+        {w:40,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:30,t:'PR',p:['ang','obcy2']},{w:15,t:'R',p:['hsz','wos','fiz','mat','inf','bio','chem','his','filoz','pol','obcy2']}]},
+      {n:'Archeologia', progi:[[2022, 50.7], [2023, 53.5], [2024, 50.93], [2025, 53.42], [2026, 62.82]], suma:'procent', rozne:true, prog:50, s:47, sk:[
+        {w:20,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:15,t:'PR',p:['ang','obcy2']},{w:50,t:'R',p:['hsz','lac','gre','geo','his','filoz']}]},
+      {n:'Architektura przestrzeni informacyjnych', progi:[[2022, 68.976], [2023, 67.36], [2024, 55.96], [2025, 55.466], [2026, 61.34]], suma:'procent', rozne:true, prog:50, s:50, sk:[
+        {w:30,t:'PR',p:['pol']},{w:20,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},{w:30,t:'R',p:['hsz','hmu','wos','lac','fiz','inf','bio','chem','geo','his','filoz']}]},
+      {n:'Astronomia', progi:[[2022, 64.31], [2023, 70.7], [2024, 71.8], [2025, 66.11], [2026, 75.91]], suma:'procent', rozne:true, prog:65, s:62, sk:[
+        {w:5,t:'PR',p:['pol'],wolny:true},{w:45,t:'R',p:['mat'],wolny:true},{w:5,t:'PR',p:['ang','obcy2']},{w:40,t:'R',p:['fiz','mat','inf','chem']},{w:5,t:'R',p:['fiz'],wolny:true}]},
+      {n:'Bioinformatyka i biologia systemów', progi:[[2022, 82.59], [2023, 80.42], [2024, 77.23], [2025, 67.84], [2026, 79.15]], suma:'procent', rozne:true, prog:55, s:75, sk:[
+        {w:5,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:10,t:'PR',p:['ang','obcy2']},{w:35,t:'R',p:['fiz','mat','inf','bio','chem']},{w:35,t:'R',p:['mat'],wolny:true}]},
+      {n:'Chemia medyczna', progi:[[2022, 58.68], [2023, 61.72], [2024, 50.94], [2025, 59.74], [2026, 61.02]], suma:'procent', rozne:true, prog:50, s:93, sk:[
+        {w:10,t:'PR',p:['pol']},{w:40,t:'PR',p:['mat']},{w:10,t:'PR',p:['ang','obcy2']},{w:40,t:'R',p:['fiz','inf','bio','chem']}]},
+      {n:'Chemiczna analiza instrumentalna', progi:[[2022, 50.1], [2023, 51.48], [2024, 53.74], [2025, 51.56], [2026, 51.64]], suma:'procent', rozne:true, prog:50, s:96, sk:[
+        {w:10,t:'PR',p:['pol'],wolny:true},{w:20,t:'PR',p:['mat'],wolny:true},{w:30,t:'PR',p:['ang','obcy2']},{w:40,t:'R',p:['fiz','mat','inf','bio','chem']}]},
+      {n:'Edukacja alternatywna z animacją społeczno-kulturalną', progi:[[2024, 52.36], [2025, 53.199], [2026, 51.01]], suma:'procent', rozne:true, prog:50, s:106, sk:[
+        {w:40,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:30,t:'PR',p:['ang','obcy2']},{w:15,t:'R',p:['hsz','wos','fiz','mat','inf','bio','chem','geo','his','filoz','pol','obcy2']}]},
+      {n:'Etnologia i antropologia kulturowa', progi:[[2022, 60.72], [2023, 63.77], [2024, 59.77], [2025, 75.7], [2026, 77.28]], suma:'procent', rozne:true, prog:50, s:120, sk:[
+        {w:30,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:25,t:'PR',p:['ang','obcy2']},{w:30,t:'R',p:['biz','hsz','hmu','wos','fiz','mat','inf','bio','chem','geo','his','filoz','pol','obcy2']}]},
+      {n:'Europeistyka', progi:[[2022, 57.66], [2023, 59.31], [2024, 57.26], [2025, 57.11], [2026, 63.2]], suma:'procent', rozne:true, prog:50, s:128, sk:[
+        {w:25,t:'PR',p:['pol']},{w:20,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},{w:35,t:'R',p:['biz','wos','lac','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Filologia białoruska z językiem angielskim', progi:[[2022, 51.75], [2023, 50.09], [2024, 55.02], [2025, 50.71], [2026, 51.79]], suma:'procent', rozne:true, prog:50, s:143, sk:[
+        {w:35,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:50,t:'R',p:['ang','obcy2']}]},
+      {n:'Filologia klasyczna i studia śródziemnomorskie', progi:[[2022, 51.12], [2023, 52.56], [2024, 51.15], [2025, 50.16], [2026, 52.97]], suma:'procent', rozne:true, prog:50, s:147, sk:[
+        {w:30,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:40,t:'R',p:['ang','obcy2']},{w:15,t:'PR',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Filologia polska', progi:[[2022, 50.34], [2023, 50.06], [2024, 50.01], [2025, 50.22], [2026, 50.61]], suma:'procent', rozne:true, prog:50, s:151, sk:[
+        {w:65,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:10,t:'PR',p:['ang','obcy2']},{w:10,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','pol','obcy2']}]},
+      {n:'Filologia rosyjska', progi:[[2022, 51.68], [2023, 51.08], [2024, 50.4], [2025, 50.08], [2026, 50.0]], suma:'procent', rozne:true, prog:50, s:160, sk:[
+        {w:40,t:'PR',p:['pol']},{w:20,t:'PR',p:['mat']},{w:40,t:'R',p:['ang','obcy2']}]},
+      {n:'Filologia włoska', progi:[[2022, 77.0], [2023, 74.1], [2024, 71.64], [2025, 71.88], [2026, 71.29]], suma:'procent', rozne:true, prog:50, s:163, sk:[
+        {w:40,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:45,t:'R',p:['ang','obcy2']}]},
+      {n:'Filozofia', progi:[[2022, 55.14], [2023, 60.3], [2024, 63.1], [2025, 63.16], [2026, 66.72]], suma:'procent', rozne:true, prog:30, s:166, sk:[
+        {w:30,t:'PR',p:['pol']},{w:30,t:'PR',p:['mat']},{w:10,t:'PR',p:['ang','obcy2']},{w:30,t:'R',p:['hsz','hmu','wos','lac','fiz','inf','bio','chem','geo','his','filoz']}]},
+      {n:'Geografia', progi:[[2022, 50.45], [2023, 50.13], [2024, 50.09], [2025, 50.63], [2026, 57.0]], suma:'procent', rozne:true, prog:50, s:181, sk:[
+        {w:15,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:40,t:'R',p:['wos','fiz','inf','bio','chem','geo','his']},{w:15,t:'PR',p:['geo'],wolny:true}]},
+      {n:'Geoinformatyka i geofizyka w geoinżynierii', progi:[[2023, 63.76], [2024, 68.81], [2025, 68.7], [2026, 74.08]], suma:'procent', rozne:true, prog:50, s:184, sk:[
+        {w:5,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:20,t:'PR',p:['ang','obcy2']},{w:60,t:'R',p:['biz','fiz','mat','inf','bio','chem','geo']}]},
+      {n:'Geologia poszukiwawcza', progi:[[2022, 50.33], [2023, 50.39], [2024, 51.76], [2025, 55.02], [2026, 66.87]], suma:'procent', rozne:true, prog:50, s:188, sk:[
+        {w:5,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:20,t:'PR',p:['ang','obcy2']},{w:60,t:'R',p:['biz','fiz','mat','inf','bio','chem','geo']}]},
+      {n:'Gospodarka przestrzenna', progi:[[2022, 54.16], [2023, 59.1], [2024, 50.1], [2025, 55.05], [2026, 64.43]], suma:'procent', rozne:true, prog:50, s:198, sk:[
+        {w:15,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:40,t:'R',p:['wos','inf','geo','his']},{w:15,t:'PR',p:['wos','geo']}]},
+      {n:'Historia i kultura Żydów', progi:[[2022, 51.03], [2023, 53.1], [2024, 50.52], [2025, 51.51], [2026, 51.23]], suma:'procent', rozne:true, prog:50, s:209, sk:[
+        {w:25,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:30,t:'PR',p:['ang','obcy2']},{w:30,t:'R',p:['hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz']}]},
+      {n:'Historia sztuki', progi:[[2022, 69.28], [2023, 71.1], [2024, 70.05], [2025, 73.83], [2026, 74.1]], suma:'procent', rozne:true, prog:60, s:212, sk:[
+        {w:25,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:15,t:'PR',p:['ang','obcy2']},{w:45,t:'R',p:['hsz','hmu','wos','lac','gre','geo','his','filoz']}]},
+      {n:'Hungarystyka', progi:[[2022, 54.15], [2023, 50.74], [2024, 55.64], [2025, 50.94], [2026, 51.66]], suma:'procent', rozne:true, prog:50, s:217, sk:[
+        {w:35,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:50,t:'R',p:['ang','obcy2']}]},
+      {n:'Iberystyka: hispanistyka', progi:[[2022, 78.5], [2023, 75.75], [2024, 74.3], [2025, 74.07], [2026, 74.3]], suma:'procent', rozne:true, prog:50, s:220, sk:[
+        {w:40,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:45,t:'R',p:['ang','obcy2']}]},
+      {n:'Kulturoznawstwo Europy Środkowo-Wschodniej', progi:[[2022, 59.04], [2023, 53.4], [2024, 50.29], [2025, 52.55], [2026, 67.02]], suma:'procent', rozne:true, prog:50, s:245, sk:[
+        {w:5,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:75,t:'R',p:['ang','obcy2']},{w:5,t:'PR',p:['hsz','hmu','wos','lac','fiz','inf','bio','chem','geo','his']}]},
+      {n:'Kulturoznawstwo – wiedza o kulturze', progi:[[2025, 56.76]], suma:'procent', rozne:true, prog:50, s:249, sk:[
+        {w:40,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:15,t:'PR',p:['ang','obcy2']},{w:30,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Kultury Azji i Afryki – afrykanistyka', progi:[[2026, 61.9]], suma:'procent', rozne:true, prog:50, s:253, sk:[
+        {w:20,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:50,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Kultury Azji i Afryki – egiptologia', suma:'procent', rozne:true, prog:50, s:260, sk:[
+        {w:20,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:50,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Kultury Azji i Afryki – hebraistyka', progi:[[2026, 54.18]], suma:'procent', rozne:true, prog:50, s:263, sk:[
+        {w:20,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:50,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Kultury Azji i Afryki – iranistyka', suma:'procent', rozne:true, prog:50, s:266, progiUwaga:'Na tym kierunku może być też dodatkowy etap (egzamin lub rozmowa) — sprawdź uchwałę.', sk:[
+        {w:20,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:50,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Kultury Azji i Afryki – kultura Wschodu Starożytnego', suma:'procent', rozne:true, prog:50, s:283, progiUwaga:'Na tym kierunku może być też dodatkowy etap (egzamin lub rozmowa) — sprawdź uchwałę.', sk:[
+        {w:20,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:50,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Kultury Azji i Afryki – mongolistyka i tybetologia', suma:'procent', rozne:true, prog:50, s:287, progiUwaga:'Na tym kierunku może być też dodatkowy etap (egzamin lub rozmowa) — sprawdź uchwałę.', sk:[
+        {w:20,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:50,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Kultury Azji i Afryki – turkologia', suma:'procent', rozne:true, prog:50, s:297, progiUwaga:'Na tym kierunku może być też dodatkowy etap (egzamin lub rozmowa) — sprawdź uchwałę.', sk:[
+        {w:20,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:50,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Laboratorium praktyk tekstowych', progi:[[2025, 51.89], [2026, 55.14]], suma:'procent', rozne:true, prog:50, s:300, sk:[
+        {w:40,t:'R',p:['pol']},{w:15,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},{w:25,t:'PR',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','pol','obcy2']}]},
+      {n:'Lingwistyka stosowana', progi:[[2022, 70.81], [2023, 68.13], [2024, 56.58], [2025, 56.36], [2026, 62.82]], suma:'procent', rozne:true, prog:50, s:305, sk:[
+        {w:10,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:40,t:'R',p:['ang','obcy2']},{w:35,t:'PR',p:['ang','obcy2']}]},
+      {n:'Logopedia ogólna i kliniczna', progi:[[2022, 56.475], [2023, 68.67], [2024, 66.93], [2025, 64.51], [2026, 80.165]], suma:'procent', rozne:true, prog:50, s:316, sk:[
+        {w:60,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:15,t:'PR',p:['ang','obcy2']},{w:10,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Międzykulturowe studia filologiczne', progi:[[2023, 71.88], [2024, 65.8], [2025, 66.31], [2026, 64.34]], suma:'procent', rozne:true, prog:55, s:327, sk:[
+        {w:30,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:30,t:'R',p:['ang','obcy2']},{w:25,t:'PR',p:['ang','obcy2']}]},
+      {n:'Muzykologia', progi:[[2022, 54.15], [2023, 66.63], [2024, 71.73], [2025, 67.2], [2026, 68.55]], suma:'procent', rozne:true, prog:50, s:332, sk:[
+        {w:25,t:'PR',p:['pol'],wolny:true},{w:25,t:'PR',p:['mat'],wolny:true},{w:20,t:'PR',p:['ang','obcy2']},{w:20,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','mat','inf','bio','chem','geo','his','filoz','pol','obcy2']},{w:10,t:'R',p:['hmu'],wolny:true}]},
+      {n:'Nauczanie fizyki', progi:[[2022, 50.23], [2023, 56.65], [2024, 52.1], [2025, 59.0], [2026, 67.05]], suma:'procent', rozne:true, prog:50, s:340, sk:[
+        {w:5,t:'PR',p:['pol'],wolny:true},{w:45,t:'R',p:['mat'],wolny:true},{w:5,t:'PR',p:['ang','obcy2']},{w:40,t:'R',p:['fiz','mat','inf','chem']},{w:5,t:'R',p:['fiz'],wolny:true}]},
+      {n:'Ochrona przyrody', progi:[[2025, 50.58], [2026, 54.5]], suma:'procent', rozne:true, prog:50, s:345, sk:[
+        {w:10,t:'PR',p:['pol'],wolny:true},{w:20,t:'PR',p:['mat'],wolny:true},{w:10,t:'PR',p:['ang','obcy2']},{w:30,t:'R',p:['wos','bio','geo']},{w:30,t:'PR',p:['wos','mat','bio','chem','geo','his','filoz']}]},
+      {n:'Optometria i optyka okularowa', progi:[[2025, 51.37], [2026, 57.81]], suma:'procent', rozne:true, prog:50, s:349, sk:[
+        {w:5,t:'PR',p:['pol'],wolny:true},{w:35,t:'PR',p:['mat'],wolny:true},{w:5,t:'PR',p:['ang','obcy2']},{w:55,t:'R',p:['fiz','mat','inf','bio','chem']}]},
+      {n:'Organizowanie rynku pracy', progi:[[2022, 51.26], [2023, 52.02], [2024, 50.01], [2025, 50.52], [2026, 51.54]], suma:'procent', rozne:true, prog:50, s:352, sk:[
+        {w:25,t:'PR',p:['pol']},{w:20,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},{w:35,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Pedagogika specjalna', progi:[[2023, 51.36], [2024, 50.19], [2025, 50.13], [2026, 75.0]], suma:'procent', rozne:true, prog:50, s:372, sk:[
+        {w:40,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:30,t:'PR',p:['ang','obcy2']},{w:15,t:'R',p:['hsz','wos','fiz','mat','inf','bio','chem','geo','his','filoz','pol','obcy2']}]},
+      {n:'Politologia', progi:[[2022, 54.01], [2023, 54.91], [2024, 58.3], [2025, 64.58], [2026, 65.654]], suma:'procent', rozne:true, prog:50, s:376, sk:[
+        {w:25,t:'PR',p:['pol']},{w:20,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},{w:35,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Resocjalizacja i penitencjarystyka', progi:[[2025, 50.19], [2026, 54.78]], suma:'procent', rozne:true, prog:50, s:392, sk:[
+        {w:25,t:'PR',p:['pol'],wolny:true},{w:15,t:'PR',p:['mat'],wolny:true},{w:30,t:'PR',p:['ang','obcy2']},{w:30,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','mat','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Slawistyka', progi:[[2022, 52.92], [2023, 51.0], [2024, 52.24], [2025, 51.33], [2026, 52.88]], suma:'procent', rozne:true, prog:50, s:413, sk:[
+        {w:30,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:30,t:'PR',p:['ang','obcy2']},{w:25,t:'R',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Socjologia', progi:[[2022, 61.95], [2023, 61.89], [2024, 63.108], [2025, 60.65], [2026, 66.008]], suma:'procent', rozne:true, prog:50, s:424, sk:[
+        {w:30,t:'PR',p:['pol']},{w:30,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},{w:20,t:'R',p:['biz','hsz','hmu','wos','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Socjologia stosowana i antropologia społeczna', progi:[[2022, 65.34], [2023, 61.16], [2024, 57.67], [2025, 58.77], [2026, 66.21]], suma:'procent', rozne:true, prog:50, s:427, sk:[
+        {w:30,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:25,t:'PR',p:['ang','obcy2']},{w:30,t:'R',p:['biz','hsz','hmu','wos','inf','bio','geo','his','filoz','obcy2']}]},
+      {n:'Studia nowogreckie', progi:[[2025, 51.93], [2026, 56.04]], suma:'procent', rozne:true, prog:16, s:439, sk:[
+        {w:50,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:25,t:'R',p:['obcy2']},{w:10,t:'PR',p:['biz','hsz','hmu','wos','lac','gre','fiz','inf','bio','chem','geo','his','filoz','obcy2']}]},
+      {n:'Studia wschodnie', progi:[[2022, 51.75], [2023, 50.67], [2024, 50.31], [2025, 50.4], [2026, 59.76]], suma:'procent', rozne:true, prog:50, s:443, sk:[
+        {w:25,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:30,t:'R',p:['ang','obcy2']},{w:30,t:'PR',p:['hsz','hmu','wos','geo','his','filoz']}]},
+      {n:'Zarządzanie', progi:[[2022, 71.3], [2023, 72.5], [2024, 70.02], [2025, 72.5], [2026, 74.5]], suma:'procent', rozne:true, prog:50, s:464, sk:[
+        {w:10,t:'PR',p:['pol']},{w:40,t:'PR',p:['mat']},{w:30,t:'PR',p:['ang','obcy2']},{w:20,t:'R',p:['wos','fiz','mat','inf','bio','chem','geo','his','filoz','obcy2']}]}
     ]},
   { id:'uj', nazwa:'Uniwersytet Jagielloński', skrot:'UJ',
     zrodlo:'https://bip.uj.edu.pl/documents/1384597/161027656/zal5uchw62.pdf',
