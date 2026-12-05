@@ -46,3 +46,9 @@ body, .loading { background: var(--kurs-tlo); }
 .topbar .course-pill-icon, .wyglad-nowy[data-przedmiot="owopc"] .topbar .course-pill-icon { background: #fff !important; color: var(--kurs-navy) !important; }
 .topbar .subj-btn-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 46vw; }
 .topbar .subj-icon-mini { background: #fff !important; color: #1B2F5E !important; }
+/* czytelność: wszystkie napisy na granatowych kartach jasne (także w trybie ciemnym) */
+.core-card, .core-card *:not(svg):not(path):not(i), .nauka-hero h2, .nauka-hero .eyebrow { color: #FFFFFF !important; }
+.core-card .eyebrow, .nauka-hero .eyebrow, .core-card small, .core-card .muted { color: #D6E0F7 !important; }
+.core-card .core-link svg { color: #fff; }
+.core-bar, .nauka-hero .core-bar { background: rgba(255, 255, 255, .22) !important; }
+.eyebrow { color: var(--accent-text); }
