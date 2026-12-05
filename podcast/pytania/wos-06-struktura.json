@@ -1,9 +1,83 @@
 {
   "odcinek": "wos-06-struktura",
   "pytania": [
-    {"id": "dobra", "typ": "abcd", "pytanie": "Max Weber wskazywał, że pozycja społeczna zależy od:", "odpowiedzi": ["Bogactwa, władzy i prestiżu", "Wyłącznie własności środków produkcji", "Wyłącznie urodzenia", "Wyłącznie wykształcenia"], "poprawna": 0, "wyjasnienie": "Marks akcentował własność środków produkcji."},
-    {"id": "ruchliwosc", "typ": "abcd", "pytanie": "Córka rolnika zostaje lekarką. To ruchliwość:", "odpowiedzi": ["Pionowa międzypokoleniowa", "Pozioma wewnątrzpokoleniowa", "Pionowa w dół", "Pozioma międzypokoleniowa"], "poprawna": 0, "wyjasnienie": "Awans w porównaniu z rodzicami."},
-    {"id": "ubostwo", "typ": "abcd", "pytanie": "Brak środków na zaspokojenie podstawowych potrzeb biologicznych to ubóstwo:", "odpowiedzi": ["Absolutne", "Relatywne", "Subiektywne", "Strukturalne"], "poprawna": 0, "wyjasnienie": "Relatywne — w porównaniu z przeciętną."},
-    {"id": "bezrobocie", "typ": "abcd", "pytanie": "Bezrobocie wynikające z niedopasowania kwalifikacji do rynku to bezrobocie:", "odpowiedzi": ["Strukturalne", "Frykcyjne", "Sezonowe", "Koniunkturalne"], "poprawna": 0, "wyjasnienie": "Frykcyjne jest krótkie, przy zmianie pracy."}
+    {
+      "id": "dobra",
+      "typ": "abcd",
+      "pytanie": "Max Weber wskazywał, że pozycja społeczna zależy od:",
+      "odpowiedzi": [
+        "Bogactwa, władzy i prestiżu",
+        "Wyłącznie własności środków produkcji",
+        "Wyłącznie urodzenia",
+        "Wyłącznie wykształcenia"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Marks akcentował własność środków produkcji."
+    },
+    {
+      "id": "ruchliwosc",
+      "typ": "abcd",
+      "pytanie": "Córka rolnika zostaje lekarką. To ruchliwość:",
+      "odpowiedzi": [
+        "Pionowa międzypokoleniowa",
+        "Pozioma wewnątrzpokoleniowa",
+        "Pionowa w dół",
+        "Pozioma międzypokoleniowa"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Awans w porównaniu z rodzicami."
+    },
+    {
+      "id": "ubostwo",
+      "typ": "abcd",
+      "pytanie": "Brak środków na zaspokojenie podstawowych potrzeb biologicznych to ubóstwo:",
+      "odpowiedzi": [
+        "Absolutne",
+        "Relatywne",
+        "Subiektywne",
+        "Strukturalne"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Relatywne — w porównaniu z przeciętną."
+    },
+    {
+      "id": "bezrobocie",
+      "typ": "abcd",
+      "pytanie": "Bezrobocie wynikające z niedopasowania kwalifikacji do rynku to bezrobocie:",
+      "odpowiedzi": [
+        "Strukturalne",
+        "Frykcyjne",
+        "Sezonowe",
+        "Koniunkturalne"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Frykcyjne jest krótkie, przy zmianie pracy."
+    },
+    {
+      "id": "wykluczenie",
+      "typ": "abcd",
+      "pytanie": "Brak możliwości pełnego udziału w życiu społecznym to:",
+      "odpowiedzi": [
+        "wykluczenie społeczne",
+        "ruchliwość pionowa",
+        "socjalizacja",
+        "konformizm"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Dotyka np. długotrwale bezrobotnych."
+    },
+    {
+      "id": "pomocniczosc-spol",
+      "typ": "abcd",
+      "pytanie": "Zasada pomocniczości oznacza, że:",
+      "odpowiedzi": [
+        "państwo wspiera, gdy jednostka i wspólnota same nie podołają",
+        "państwo przejmuje wszystkie zadania obywateli",
+        "pomoc otrzymują tylko przedsiębiorstwa",
+        "samorząd nie może pomagać mieszkańcom"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pierwszeństwo mają niższe szczeble."
+    }
   ]
 }

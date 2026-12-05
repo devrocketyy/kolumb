@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-01-socjalizacja",
   "pytania": [
-    {"id": "antycypacyjna", "typ": "abcd", "pytanie": "Przygotowywanie się do roli, którą dopiero się obejmie, to socjalizacja:", "odpowiedzi": ["Antycypacyjna", "Pierwotna", "Odwrócona", "Resocjalizacja"], "poprawna": 0, "wyjasnienie": "Np. student zachowujący się jak lekarz."},
-    {"id": "goffman", "typ": "abcd", "pytanie": "Autorem pojęcia instytucji totalnej jest:", "odpowiedzi": ["Erving Goffman", "Max Weber", "Émile Durkheim", "Florian Znaniecki"], "poprawna": 0, "wyjasnienie": "Np. więzienie, wojsko, szpital psychiatryczny."},
-    {"id": "szkola", "typ": "abcd", "pytanie": "Szkoła jest agendą socjalizacji:", "odpowiedzi": ["Wtórnej", "Pierwotnej", "Antycypacyjnej", "Odwróconej"], "poprawna": 0, "wyjasnienie": "Pierwotna dokonuje się głównie w rodzinie."}
+    {
+      "id": "pierwotna",
+      "typ": "abcd",
+      "pytanie": "Socjalizacja pierwotna zachodzi przede wszystkim w:",
+      "odpowiedzi": [
+        "rodzinie",
+        "zakładzie pracy",
+        "partii politycznej",
+        "organizacji pozarządowej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To pierwszy etap socjalizacji, w dzieciństwie."
+    },
+    {
+      "id": "agendy",
+      "typ": "abcd",
+      "pytanie": "Agendą socjalizacji wtórnej jest przede wszystkim:",
+      "odpowiedzi": [
+        "szkoła",
+        "rodzina w okresie niemowlęctwa",
+        "kod genetyczny",
+        "instynkt"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Socjalizacja wtórna zachodzi poza rodziną."
+    },
+    {
+      "id": "resocjalizacja",
+      "typ": "abcd",
+      "pytanie": "Resocjalizacja to:",
+      "odpowiedzi": [
+        "zmiana wzorów zachowań osób, które przyswoiły normy aspołeczne",
+        "pierwsza socjalizacja dziecka",
+        "nauka języka obcego",
+        "awans społeczny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. w zakładzie poprawczym."
+    },
+    {
+      "id": "antycypacyjna",
+      "typ": "abcd",
+      "pytanie": "Przygotowywanie się do roli, którą dopiero się obejmie, to socjalizacja:",
+      "odpowiedzi": [
+        "Antycypacyjna",
+        "Pierwotna",
+        "Odwrócona",
+        "Resocjalizacja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. student zachowujący się jak lekarz."
+    },
+    {
+      "id": "goffman",
+      "typ": "abcd",
+      "pytanie": "Autorem pojęcia instytucji totalnej jest:",
+      "odpowiedzi": [
+        "Erving Goffman",
+        "Max Weber",
+        "Émile Durkheim",
+        "Florian Znaniecki"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. więzienie, wojsko, szpital psychiatryczny."
+    },
+    {
+      "id": "szkola",
+      "typ": "abcd",
+      "pytanie": "Szkoła jest agendą socjalizacji:",
+      "odpowiedzi": [
+        "Wtórnej",
+        "Pierwotnej",
+        "Antycypacyjnej",
+        "Odwróconej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pierwotna dokonuje się głównie w rodzinie."
+    }
   ]
 }

@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 5 · „Dziwni Nacirema”
 Temat: Kultura i różnorodność kulturowa
 Dział: Człowiek i społeczeństwo
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 710 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-05-kultura.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,38 @@ Sprawdź się. Czym różni się subkultura od kontrkultury?
 [odpowiedź]
 
 Subkultura ma własny styl i normy, ale funkcjonuje w ramach kultury dominującej. Kontrkultura odrzuca podstawowe wartości kultury dominującej i chce ją zastąpić inną.
+
+[koniec odpowiedzi]
+
+## Jak kultury się zmieniają
+
+Kultury nie są zamknięte. Dyfuzja kulturowa to przenikanie elementów z jednej kultury do drugiej, jak pizza czy jazz w Polsce. Akulturacja to zmiany, które zachodzą przy długim kontakcie dwóch kultur. Asymilacja to pełne wtopienie się grupy w kulturę dominującą, z utratą własnej odrębności. Integracja to udział w życiu nowego społeczeństwa z zachowaniem własnej tożsamości.
+
+[pytanie: asymilacja]
+
+Sprawdź się. Czym różni się asymilacja od integracji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W asymilacji grupa traci własną tożsamość i wtapia się w kulturę dominującą. W integracji uczestniczy w życiu społeczeństwa, zachowując tożsamość.
+
+[koniec odpowiedzi]
+
+## Globalizacja kultury
+
+Dzięki mediom i handlowi te same filmy, piosenki i marki są dostępne na całym świecie. Krytycy mówią o macdonaldyzacji, czyli ujednoliceniu kultury według zachodnich wzorów. Odpowiedzią bywa glokalizacja: globalne produkty dostosowuje się do lokalnych gustów, a lokalne tradycje przeżywają odrodzenie.
+
+[pytanie: glokalizacja]
+
+Sprawdź się. Czym jest glokalizacja?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Dostosowaniem globalnych produktów i idei do lokalnych warunków i kultur.
 
 [koniec odpowiedzi]
 

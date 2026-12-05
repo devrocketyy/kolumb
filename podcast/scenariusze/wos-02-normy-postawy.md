@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 2 · „Dlaczego stoisz w kolejce?”
 Temat: Wartości, normy, postawy i kontrola społeczna
 Dział: Człowiek i społeczeństwo
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 8 minut (format 2.0, ok. 820 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-02-normy-postawy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -100,6 +100,40 @@ Sprawdź się. Wymień trzy składniki postawy.
 [odpowiedź]
 
 Składnik poznawczy, czyli wiedza i przekonania, emocjonalny, czyli uczucia, oraz behawioralny, czyli zachowanie.
+
+[koniec odpowiedzi]
+
+## Typy przystosowania według Mertona
+
+Socjolog Robert Merton zauważył, że ludzie różnie reagują na cele i środki, które wskazuje społeczeństwo. Konformista akceptuje i cele, i środki. Innowator chce sukcesu, ale osiąga go niedozwolonymi metodami, na przykład oszustwem. Rytualista trzyma się reguł, choć zapomniał, po co są. Wycofany odrzuca i cele, i środki. Buntownik odrzuca oba, ale proponuje nowe.
+
+[wolniej] Dewiacja nie zawsze jest zła. Buntownicy czasem zmieniali normy na lepsze.
+
+[pytanie: merton]
+
+Sprawdź się. Uczeń chce mieć dobre oceny, ale ściąga na sprawdzianach. Jaki to typ przystosowania według Mertona?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Innowacja: akceptuje cel, czyli dobre oceny, ale wybiera niedozwolony środek.
+
+[koniec odpowiedzi]
+
+## Anomia
+
+Gdy normy przestają obowiązywać albo są sprzeczne, mówimy o anomii, czyli stanie bezładu normatywnego. Pojawia się w czasie gwałtownych zmian, na przykład wojen czy przemian ustrojowych. Ludzie nie wiedzą, czego się od nich oczekuje, rośnie przestępczość i poczucie zagubienia.
+
+[pytanie: anomia]
+
+Sprawdź się. Jak nazywa się stan, w którym normy społeczne przestają być przestrzegane lub są ze sobą sprzeczne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Anomia.
 
 [koniec odpowiedzi]
 

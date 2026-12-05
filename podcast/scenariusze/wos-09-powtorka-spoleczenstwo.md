@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 9 · Powtórka działu „Jeden dzień Oli”
 Temat: Powtórka działu: Człowiek i społeczeństwo
 Dział: Człowiek i społeczeństwo (odcinki 1–8)
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 450 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-09-powtorka-spoleczenstwo.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -82,6 +82,34 @@ Piąte pytanie. Ankieta, którą Ola wypełniła, trafiła tylko do uczniów jed
 [odpowiedź]
 
 Nie, bo próba nie jest reprezentatywna. Nie odzwierciedla młodzieży z małych miejscowości, innych typów szkół i regionów.
+
+[koniec odpowiedzi]
+
+## Noc: wiadomości
+
+Przed snem przeglądasz wiadomości. W jednym artykule ktoś pisze o ludziach innej kultury z pogardą, jakby jego kultura była jedyną właściwą miarą. W drugim jest wywiad z rodziną, która przyjechała do Polski i stara się zachować własne zwyczaje, a jednocześnie pracuje i uczy się polskiego.
+
+[pytanie: etnocentryzm-powt]
+
+Sprawdź się. Jak nazywa się postawa oceniania innych kultur wyłącznie miarą własnej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Etnocentryzm.
+
+[koniec odpowiedzi]
+
+[pytanie: integracja-powt]
+
+Sprawdź się. Rodzina zachowuje swoje zwyczaje, a jednocześnie uczestniczy w życiu nowego kraju. Jaki to model?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Integracja, bo zachowuje tożsamość, uczestnicząc w życiu społeczeństwa. W asymilacji tożsamość zanika.
 
 [koniec odpowiedzi]
 

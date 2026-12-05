@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 6 · „Drabina, po której się wspinamy”
 Temat: Struktura społeczna i problemy społeczne
 Dział: Człowiek i społeczeństwo
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 650 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-06-struktura.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -94,6 +94,34 @@ I jeszcze. Jak nazywa się bezrobocie wynikające z niedopasowania kwalifikacji 
 [odpowiedź]
 
 Bezrobocie strukturalne.
+
+[koniec odpowiedzi]
+
+## Wykluczenie i polityka społeczna
+
+Ubóstwo często idzie w parze z wykluczeniem społecznym, czyli brakiem możliwości pełnego udziału w życiu społeczeństwa: w edukacji, pracy, kulturze, polityce. Grozi ono osobom długotrwale bezrobotnym, niepełnosprawnym, bezdomnym, starszym. Państwo przeciwdziała temu przez politykę społeczną: zasiłki, pomoc społeczną, mieszkania socjalne, aktywizację zawodową. Zasada pomocniczości mówi, że państwo pomaga, gdy człowiek i jego najbliższe środowisko sami nie podołają.
+
+[pytanie: wykluczenie]
+
+Sprawdź się. Czym jest wykluczenie społeczne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Brakiem możliwości pełnego uczestnictwa w życiu społecznym, na przykład w pracy, edukacji czy kulturze.
+
+[koniec odpowiedzi]
+
+[pytanie: pomocniczosc-spol]
+
+Sprawdź się. Na czym polega zasada pomocniczości w polityce społecznej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Państwo pomaga dopiero wtedy, gdy człowiek, rodzina i lokalna wspólnota nie mogą same rozwiązać problemu.
 
 [koniec odpowiedzi]
 

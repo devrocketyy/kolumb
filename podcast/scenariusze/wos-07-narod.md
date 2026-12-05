@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 7 · „Kim jesteś?”
 Temat: Naród, mniejszości i migracje
 Dział: Człowiek i społeczeństwo
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 680 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-07-narod.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -80,6 +80,46 @@ Migracja to przemieszczanie się ludzi ze zmianą miejsca zamieszkania. Emigracj
 Przyczyny często dzieli się na czynniki wypychające, jak bieda, wojna czy prześladowania, i przyciągające, jak praca, bezpieczeństwo, wyższe płace. Uchodźca to osoba, która opuściła kraj z powodu uzasadnionej obawy przed prześladowaniem, a jej status określa konwencja genewska z tysiąc dziewięćset pięćdziesiątego pierwszego roku.
 
 Polska przez długi czas była krajem emigracji. Po dwa tysiące czwartym roku wiele osób wyjechało do Wielkiej Brytanii i Irlandii. Obecnie Polska coraz bardziej staje się krajem imigracji, zwłaszcza z Ukrainy.
+
+## Patriotyzm i jego wypaczenia
+
+Patriotyzm to miłość do ojczyzny połączona z szacunkiem dla innych narodów. Nacjonalizm stawia interes własnego narodu ponad innymi, a w skrajnej postaci prowadzi do szowinizmu, czyli pogardy i wrogości wobec innych narodów. Kosmopolityzm to postawa, w której człowiek czuje się obywatelem świata i przywiązanie do narodu ma dla niego małe znaczenie. Na maturze trzeba umieć przypisać postawę do opisu lub cytatu.
+
+[pytanie: szowinizm]
+
+Sprawdź się. Jak nazywa się postawa pogardy i wrogości wobec innych narodów połączona z przekonaniem o wyższości własnego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Szowinizm.
+
+[koniec odpowiedzi]
+
+[pytanie: uchodzca]
+
+Sprawdź się. Kim jest uchodźca w rozumieniu konwencji genewskiej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Osobą, która przebywa poza krajem pochodzenia z powodu uzasadnionej obawy przed prześladowaniem, na przykład ze względu na rasę, religię, narodowość lub poglądy polityczne.
+
+[koniec odpowiedzi]
+
+[pytanie: czynniki-migracji]
+
+Sprawdź się. Podaj po jednym przykładzie czynnika wypychającego i przyciągającego w migracjach.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wypychający: na przykład wojna, bieda, prześladowania. Przyciągający: na przykład praca, wyższe zarobki, bezpieczeństwo.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

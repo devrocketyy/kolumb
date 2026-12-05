@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 3 · „Ilu ludzi zmieści się w twojej grupie?”
 Temat: Grupy społeczne, role i interakcje
 Dział: Człowiek i społeczeństwo
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 680 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-03-grupy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -84,6 +84,34 @@ Interakcja to wzajemne oddziaływanie ludzi na siebie. Socjolog Erving Goffman p
 ## Przywództwo
 
 W grupach pojawiają się przywódcy. Klasyczny podział stylów kierowania: autokratyczny, czyli lider decyduje sam. Demokratyczny, czyli decyzje wspólnie. Liberalny, czyli lider zostawia grupie swobodę.
+
+## Gdy grupa myśli za nas
+
+Spójna grupa ma też ciemną stronę. Myślenie grupowe to sytuacja, w której członkowie tak bardzo chcą zgody, że przestają krytycznie oceniać decyzje i tłumią wątpliwości. Prowadzi to do złych decyzji, także w polityce. Inne zjawisko to efekt widza: im więcej osób obserwuje wypadek, tym mniejsza szansa, że ktoś pomoże, bo każdy liczy na innych.
+
+[pytanie: groupthink]
+
+Sprawdź się. Jak nazywa się zjawisko, w którym dążenie grupy do zgody tłumi krytyczne myślenie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Myślenie grupowe.
+
+[koniec odpowiedzi]
+
+[pytanie: widz]
+
+Sprawdź się. Dlaczego w tłumie ludzie rzadziej pomagają ofierze wypadku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo działa efekt widza, czyli rozproszenie odpowiedzialności. Każdy zakłada, że pomoże ktoś inny.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

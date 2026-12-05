@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 8 · „Sondaż, który się pomylił”
 Temat: Badania społeczne i analiza danych
 Dział: Człowiek i społeczeństwo
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 630 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-08-badania.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,46 @@ O dziesięć punktów procentowych, czyli o dwadzieścia pięć procent względe
 ## Kto bada?
 
 W Polsce dane zbiera Główny Urząd Statystyczny, który prowadzi też spisy powszechne. Sondaże opinii publicznej prowadzą między innymi CBOS, czyli Centrum Badania Opinii Społecznej, oraz prywatne pracownie. Exit poll to badanie wyborców wychodzących z lokali wyborczych w dniu wyborów.
+
+## Metody i techniki
+
+Najczęstsze metody badań społecznych to sondaż, czyli ankieta lub wywiad na dużej próbie, obserwacja i analiza dokumentów. W obserwacji uczestniczącej badacz staje się członkiem grupy, żeby poznać ją od środka. W wywiadzie swobodnym rozmowa toczy się bez sztywnej listy pytań, a w kwestionariuszowym pytania są ustalone wcześniej. Analizując wyniki, trzeba pamiętać, że pytanie sformułowane sugestywnie może zniekształcić odpowiedzi.
+
+[pytanie: uczestniczaca]
+
+Sprawdź się. Na czym polega obserwacja uczestnicząca?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Badacz staje się członkiem badanej grupy i obserwuje ją od wewnątrz.
+
+[koniec odpowiedzi]
+
+[pytanie: sugestywne]
+
+Sprawdź się. Dlaczego pytania w ankiecie nie powinny być sugestywne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo podsuwają odpowiedź i zniekształcają wyniki badania.
+
+[koniec odpowiedzi]
+
+[pytanie: reprezentatywna]
+
+Sprawdź się. Kiedy próba badawcza jest reprezentatywna?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Gdy jej struktura, na przykład pod względem wieku, płci i miejsca zamieszkania, odpowiada strukturze całej badanej populacji.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

@@ -1,9 +1,83 @@
 {
   "odcinek": "wos-02-normy-postawy",
   "pytania": [
-    {"id": "normy", "typ": "abcd", "pytanie": "Norma zabezpieczona przymusem państwowym to norma:", "odpowiedzi": ["Prawna", "Obyczajowa", "Moralna", "Religijna"], "poprawna": 0, "wyjasnienie": "Ustanawia ją państwo."},
-    {"id": "sankcje", "typ": "abcd", "pytanie": "Przykładem nieformalnej sankcji negatywnej jest:", "odpowiedzi": ["Wyśmianie przez znajomych", "Mandat", "Wyrok sądu", "Nagana dyrektora wpisana do akt"], "poprawna": 0, "wyjasnienie": "Sankcje formalne stosują instytucje."},
-    {"id": "asch", "typ": "abcd", "pytanie": "Eksperyment Ascha dotyczył:", "odpowiedzi": ["Konformizmu", "Posłuszeństwa wobec autorytetu", "Socjalizacji pierwotnej", "Dyskryminacji"], "poprawna": 0, "wyjasnienie": "Presja grupy a ocena długości odcinków."},
-    {"id": "postawa", "typ": "abcd", "pytanie": "Składnikiem postawy NIE jest składnik:", "odpowiedzi": ["Prawny", "Poznawczy", "Emocjonalny", "Behawioralny"], "poprawna": 0, "wyjasnienie": "Postawa ma trzy składniki."}
+    {
+      "id": "normy",
+      "typ": "abcd",
+      "pytanie": "Norma zabezpieczona przymusem państwowym to norma:",
+      "odpowiedzi": [
+        "Prawna",
+        "Obyczajowa",
+        "Moralna",
+        "Religijna"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ustanawia ją państwo."
+    },
+    {
+      "id": "sankcje",
+      "typ": "abcd",
+      "pytanie": "Przykładem nieformalnej sankcji negatywnej jest:",
+      "odpowiedzi": [
+        "Wyśmianie przez znajomych",
+        "Mandat",
+        "Wyrok sądu",
+        "Nagana dyrektora wpisana do akt"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Sankcje formalne stosują instytucje."
+    },
+    {
+      "id": "asch",
+      "typ": "abcd",
+      "pytanie": "Eksperyment Ascha dotyczył:",
+      "odpowiedzi": [
+        "Konformizmu",
+        "Posłuszeństwa wobec autorytetu",
+        "Socjalizacji pierwotnej",
+        "Dyskryminacji"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Presja grupy a ocena długości odcinków."
+    },
+    {
+      "id": "postawa",
+      "typ": "abcd",
+      "pytanie": "Składnikiem postawy NIE jest składnik:",
+      "odpowiedzi": [
+        "Prawny",
+        "Poznawczy",
+        "Emocjonalny",
+        "Behawioralny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Postawa ma trzy składniki."
+    },
+    {
+      "id": "merton",
+      "typ": "abcd",
+      "pytanie": "Osoba akceptująca cele społeczne, ale osiągająca je niedozwolonymi środkami to według Mertona:",
+      "odpowiedzi": [
+        "innowator",
+        "konformista",
+        "rytualista",
+        "wycofany"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Innowacja: cel tak, środki nie."
+    },
+    {
+      "id": "anomia",
+      "typ": "abcd",
+      "pytanie": "Stan bezładu normatywnego w społeczeństwie to:",
+      "odpowiedzi": [
+        "anomia",
+        "konformizm",
+        "socjalizacja",
+        "stratyfikacja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pojęcie Durkheima, rozwinięte przez Mertona."
+    }
   ]
 }

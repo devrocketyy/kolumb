@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-07-narod",
   "pytania": [
-    {"id": "koncepcje", "typ": "abcd", "pytanie": "W obywatelskiej koncepcji narodu decyduje:", "odpowiedzi": ["Obywatelstwo państwa", "Pochodzenie etniczne", "Wyznanie", "Język ojczysty"], "poprawna": 0, "wyjasnienie": "Typowa dla Francji i USA."},
-    {"id": "mniejszosci", "typ": "abcd", "pytanie": "Mniejszością etniczną w Polsce są:", "odpowiedzi": ["Romowie", "Niemcy", "Litwini", "Ukraińcy"], "poprawna": 0, "wyjasnienie": "Także Karaimi, Łemkowie, Tatarzy."},
-    {"id": "prog", "typ": "abcd", "pytanie": "Komitety mniejszości narodowych w wyborach do Sejmu:", "odpowiedzi": ["Są zwolnione z progu 5%", "Muszą przekroczyć próg 8%", "Nie mogą startować", "Mają gwarantowane 10 mandatów"], "poprawna": 0, "wyjasnienie": "Korzysta z tego mniejszość niemiecka."}
+    {
+      "id": "koncepcje",
+      "typ": "abcd",
+      "pytanie": "W obywatelskiej koncepcji narodu decyduje:",
+      "odpowiedzi": [
+        "Obywatelstwo państwa",
+        "Pochodzenie etniczne",
+        "Wyznanie",
+        "Język ojczysty"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Typowa dla Francji i USA."
+    },
+    {
+      "id": "mniejszosci",
+      "typ": "abcd",
+      "pytanie": "Mniejszością etniczną w Polsce są:",
+      "odpowiedzi": [
+        "Romowie",
+        "Niemcy",
+        "Litwini",
+        "Ukraińcy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Także Karaimi, Łemkowie, Tatarzy."
+    },
+    {
+      "id": "prog",
+      "typ": "abcd",
+      "pytanie": "Komitety mniejszości narodowych w wyborach do Sejmu:",
+      "odpowiedzi": [
+        "Są zwolnione z progu 5%",
+        "Muszą przekroczyć próg 8%",
+        "Nie mogą startować",
+        "Mają gwarantowane 10 mandatów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Korzysta z tego mniejszość niemiecka."
+    },
+    {
+      "id": "szowinizm",
+      "typ": "abcd",
+      "pytanie": "Przekonanie o wyższości własnego narodu połączone z wrogością wobec innych to:",
+      "odpowiedzi": [
+        "szowinizm",
+        "patriotyzm",
+        "kosmopolityzm",
+        "regionalizm"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Skrajna postać nacjonalizmu."
+    },
+    {
+      "id": "uchodzca",
+      "typ": "abcd",
+      "pytanie": "Status uchodźcy określa:",
+      "odpowiedzi": [
+        "konwencja genewska z 1951 r.",
+        "traktat z Maastricht",
+        "Karta Narodów Zjednoczonych",
+        "konstytucja RP"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Konwencja dotycząca statusu uchodźców."
+    },
+    {
+      "id": "czynniki-migracji",
+      "typ": "abcd",
+      "pytanie": "Czynnikiem przyciągającym w migracjach jest:",
+      "odpowiedzi": [
+        "możliwość znalezienia lepiej płatnej pracy",
+        "wojna w kraju pochodzenia",
+        "prześladowania polityczne",
+        "klęska żywiołowa"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Czynniki przyciągające działają w kraju docelowym."
+    }
   ]
 }

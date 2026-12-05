@@ -1,9 +1,83 @@
 {
   "odcinek": "wos-05-kultura",
   "pytania": [
-    {"id": "kultura", "typ": "abcd", "pytanie": "Elementem kultury symbolicznej jest:", "odpowiedzi": ["Język", "Budynek", "Narzędzie", "Samochód"], "poprawna": 0, "wyjasnienie": "Materialna to przedmioty."},
-    {"id": "etnocentryzm", "typ": "abcd", "pytanie": "Rozumienie innej kultury w jej własnym kontekście to:", "odpowiedzi": ["Relatywizm kulturowy", "Etnocentryzm", "Ksenofobia", "Asymilacja"], "poprawna": 0, "wyjasnienie": "Bez oceniania miarą własnej kultury."},
-    {"id": "subkultura", "typ": "abcd", "pytanie": "Ruch odrzucający podstawowe wartości kultury dominującej to:", "odpowiedzi": ["Kontrkultura", "Subkultura", "Kultura masowa", "Kultura ludowa"], "poprawna": 0, "wyjasnienie": "Np. hippisi."},
-    {"id": "podsumowanie", "typ": "abcd", "pytanie": "Przekonanie o wyższości własnej kultury to:", "odpowiedzi": ["Etnocentryzm", "Tolerancja", "Integracja", "Multikulturalizm"], "poprawna": 0, "wyjasnienie": "Przykład: czytelnicy tekstu o Nacirema."}
+    {
+      "id": "kultura",
+      "typ": "abcd",
+      "pytanie": "Elementem kultury symbolicznej jest:",
+      "odpowiedzi": [
+        "Język",
+        "Budynek",
+        "Narzędzie",
+        "Samochód"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Materialna to przedmioty."
+    },
+    {
+      "id": "etnocentryzm",
+      "typ": "abcd",
+      "pytanie": "Rozumienie innej kultury w jej własnym kontekście to:",
+      "odpowiedzi": [
+        "Relatywizm kulturowy",
+        "Etnocentryzm",
+        "Ksenofobia",
+        "Asymilacja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Bez oceniania miarą własnej kultury."
+    },
+    {
+      "id": "subkultura",
+      "typ": "abcd",
+      "pytanie": "Ruch odrzucający podstawowe wartości kultury dominującej to:",
+      "odpowiedzi": [
+        "Kontrkultura",
+        "Subkultura",
+        "Kultura masowa",
+        "Kultura ludowa"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. hippisi."
+    },
+    {
+      "id": "asymilacja",
+      "typ": "abcd",
+      "pytanie": "Całkowite przyjęcie kultury dominującej z utratą własnej tożsamości to:",
+      "odpowiedzi": [
+        "asymilacja",
+        "integracja",
+        "dyfuzja",
+        "kontrkultura"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "W integracji tożsamość jest zachowana."
+    },
+    {
+      "id": "glokalizacja",
+      "typ": "abcd",
+      "pytanie": "Dostosowanie globalnego produktu do lokalnych gustów to:",
+      "odpowiedzi": [
+        "glokalizacja",
+        "etnocentryzm",
+        "akulturacja przymusowa",
+        "relatywizm"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Global + lokal."
+    },
+    {
+      "id": "podsumowanie",
+      "typ": "abcd",
+      "pytanie": "Przekonanie o wyższości własnej kultury to:",
+      "odpowiedzi": [
+        "Etnocentryzm",
+        "Tolerancja",
+        "Integracja",
+        "Multikulturalizm"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Przykład: czytelnicy tekstu o Nacirema."
+    }
   ]
 }

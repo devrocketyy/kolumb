@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 1 · „Kto cię wychował?”
 Temat: Człowiek jako istota społeczna i socjalizacja
 Dział: Człowiek i społeczeństwo
-Długość: ok. 14–15 minut (ok. 1 870 słów), jeden narrator, spokojnie.
+Długość: ok. 18 minut (format 2.0, ok. 1900 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-01-socjalizacja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -124,6 +124,46 @@ Cooley jest też autorem pojęcia **grupy pierwotnej**: małej, bliskiej grupy, 
 Drugie pojęcie to **socjalizacja antycypacyjna**. Słowo „antycypacja” znaczy „przewidywanie”. Chodzi o sytuację, w której człowiek uczy się norm i zachowań grupy, do której dopiero chce należeć. Licealista, który marzy o medycynie, czyta o pracy lekarzy, ogląda ich na nagraniach, zaczyna myśleć jak oni, zanim w ogóle zda maturę. Przyszły żołnierz zaczyna żyć według wojskowego rytmu, zanim trafi do jednostki. To też jest socjalizacja. Tylko że skierowana w przyszłość.
 
 ---
+
+## Szybki przegląd
+
+Zanim przejdziemy do matury, trzy krótkie pytania sprawdzające całość.
+
+[pytanie: pierwotna]
+
+Sprawdź się. Czym różni się socjalizacja pierwotna od wtórnej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pierwotna zachodzi w dzieciństwie, głównie w rodzinie, i kształtuje podstawy osobowości. Wtórna trwa przez całe życie i zachodzi w szkole, grupie rówieśniczej, pracy.
+
+[koniec odpowiedzi]
+
+[pytanie: agendy]
+
+Sprawdź się. Wymień trzy agendy, czyli środowiska socjalizacji.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład rodzina, szkoła, grupa rówieśnicza, media, Kościół lub inna wspólnota religijna, zakład pracy.
+
+[koniec odpowiedzi]
+
+[pytanie: resocjalizacja]
+
+Sprawdź się. Czym jest resocjalizacja?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To proces zmiany wzorów zachowań osoby, która przyswoiła normy sprzeczne z normami społeczeństwa, na przykład w zakładzie poprawczym.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

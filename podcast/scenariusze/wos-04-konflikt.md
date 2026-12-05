@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 4 · „Pomarańcza”
 Temat: Konflikt społeczny i jego rozwiązywanie
 Dział: Człowiek i społeczeństwo
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 640 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-04-konflikt.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -74,6 +74,34 @@ Sprawdź się. Czym różni się mediacja od arbitrażu?
 [odpowiedź]
 
 W mediacji neutralny mediator tylko pomaga stronom porozumieć się, a decyzję podejmują same strony. W arbitrażu arbiter wydaje rozstrzygnięcie wiążące dla stron.
+
+[koniec odpowiedzi]
+
+## Kompromis czy konsensus
+
+W rozwiązywaniu sporów łatwo pomylić dwa słowa. Kompromis to wzajemne ustępstwa: każda strona rezygnuje z części żądań i obie są trochę niezadowolone. Konsensus to porozumienie, które akceptują wszyscy, często wypracowane w długiej rozmowie. Arbitraż różni się od mediacji tym, że arbiter wydaje rozstrzygnięcie wiążące strony, a mediator tylko pomaga im samym dojść do porozumienia.
+
+[pytanie: kompromis]
+
+Sprawdź się. Czym różni się kompromis od konsensusu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Kompromis to wzajemne ustępstwa obu stron. Konsensus to porozumienie akceptowane przez wszystkich uczestników.
+
+[koniec odpowiedzi]
+
+[pytanie: arbitraz]
+
+Sprawdź się. Czym arbitraż różni się od mediacji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Arbiter wydaje rozstrzygnięcie wiążące strony, a mediator tylko pomaga stronom samodzielnie osiągnąć porozumienie.
 
 [koniec odpowiedzi]
 
