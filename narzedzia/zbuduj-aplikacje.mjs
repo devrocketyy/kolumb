@@ -49,7 +49,7 @@ edytuj('manifest.webmanifest', (m) => {
 
 // Ekran „Wkrótce” w aplikacji kursowej: true = ukryta (jak matura), false = widoczna dla wszystkich (bez klucza).
 // Wyszukiwarki i tak jej nie indeksują (nagłówek noindex niżej).
-const KURSY_UKRYTE = false;
+const KURSY_UKRYTE = true;
 edytuj('js/config.js', (c) => {
   const out = c.replace(/(export const PRYWATNE = \{\s*wlaczone: )(true|false)/, `$1${KURSY_UKRYTE}`);
   if (!/export const PRYWATNE = \{\s*wlaczone: (true|false)/.test(out)) throw new Error('Nie znaleziono PRYWATNE w js/config.js');
