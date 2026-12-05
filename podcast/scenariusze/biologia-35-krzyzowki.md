@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 35 · „Mnich i groch”
 Temat: Prawa Mendla i krzyżówki
 Dział: Genetyka klasyczna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 630 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-35-krzyzowki.json
 Uwaga dla lektora: „Punnetta” — PA-net-ta. Genotypy czytamy słownie, jak w tekście („duże A, małe a”).
 
@@ -80,6 +80,40 @@ Sprawdź się. Po co wykonuje się krzyżówkę testową?
 [odpowiedź]
 
 Żeby ustalić, czy osobnik z cechą dominującą jest homozygotą, czy heterozygotą. Krzyżuje się go z homozygotą recesywną.
+
+[koniec odpowiedzi]
+
+## Dlaczego groch
+
+Mendel miał szczęście i rozum. Groch rośnie szybko, ma wiele potomstwa i łatwo go zapylać ręcznie albo pozwolić mu się samozapylić. Mendel wybrał cechy, które występują w dwóch wyraźnych wersjach, bez stanów pośrednich, i zaczynał od czystych linii, czyli homozygot. Liczył tysiące nasion, więc przypadkowe odchylenia się znosiły. Dziś wiemy też, że geny, które badał, leżały na różnych chromosomach albo daleko od siebie, więc dziedziczyły się niezależnie.
+
+[wolniej] Duże liczby, czyste linie, wyraźne cechy. Bez tego nie byłoby praw Mendla.
+
+[pytanie: duze-liczby]
+
+Sprawdź się. Dlaczego Mendel badał tysiące nasion, a nie kilka?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo stosunki takie jak trzy do jednego są prawdopodobieństwem. Przy małej liczbie potomków wyniki mogą się mocno różnić od oczekiwanych, przy dużej zbliżają się do nich.
+
+[koniec odpowiedzi]
+
+## Prawdopodobieństwo bez szachownicy
+
+Szachownica jest bezpieczna, ale przy dwóch genach ma szesnaście pól. Szybciej mnożyć prawdopodobieństwa. Jaka jest szansa, że dziecko dwóch podwójnych heterozygot, Aa Bb, będzie aa bb? Szansa na aa to jedna czwarta, na bb też jedna czwarta. Geny są niezależne, więc mnożymy: jedna szesnasta.
+
+[pytanie: mnozenie]
+
+Sprawdź się. Jakie jest prawdopodobieństwo, że potomek krzyżówki Aa Bb razy Aa Bb będzie miał oba fenotypy recesywne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Jedna szesnasta. Jedna czwarta szansy na aa razy jedna czwarta szansy na bb.
 
 [koniec odpowiedzi]
 

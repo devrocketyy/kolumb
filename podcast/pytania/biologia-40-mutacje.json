@@ -1,5 +1,94 @@
-{"odcinek": "biologia-40-mutacje", "pytania": [
- {"id": "delecja", "typ": "abcd", "pytanie": "Dlaczego delecja jednego nukleotydu jest zwykle groźniejsza niż substytucja?", "odpowiedzi": ["Przesuwa ramkę odczytu i zmienia wszystkie kolejne kodony", "Usuwa cały gen", "Zawsze tworzy kodon stop", "Zmienia liczbę chromosomów"], "poprawna": 0, "wyjasnienie": "Kod jest bezprzecinkowy, więc brak jednej litery zmienia odczyt dalszej części."},
- {"id": "rodzaje", "typ": "laczenie", "polecenie": "Połącz przykład z rodzajem mutacji.", "pary": [["Zamiana jednego nukleotydu", "genowa (substytucja)"], ["Odwrócenie fragmentu chromosomu", "chromosomowa (inwersja)"], ["Trisomia 21", "genomowa (aneuploidia)"], ["Zwielokrotnienie zestawów chromosomów", "genomowa (poliploidia)"]], "wyjasnienie": "Genowe dotyczą genu, chromosomowe struktury chromosomu, genomowe liczby chromosomów."},
- {"id": "cicha", "typ": "abcd", "pytanie": "Dlaczego niektóre substytucje nie zmieniają białka?", "odpowiedzi": ["Kod jest zdegenerowany — nowy kodon może kodować ten sam aminokwas", "Kod jest uniwersalny", "Rybosom naprawia błąd", "Substytucja nigdy nie zmienia kodonu"], "poprawna": 0, "wyjasnienie": "To mutacja cicha."}
-]}
+{
+  "odcinek": "biologia-40-mutacje",
+  "pytania": [
+    {
+      "id": "delecja",
+      "typ": "abcd",
+      "pytanie": "Dlaczego delecja jednego nukleotydu jest zwykle groźniejsza niż substytucja?",
+      "odpowiedzi": [
+        "Przesuwa ramkę odczytu i zmienia wszystkie kolejne kodony",
+        "Usuwa cały gen",
+        "Zawsze tworzy kodon stop",
+        "Zmienia liczbę chromosomów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Kod jest bezprzecinkowy, więc brak jednej litery zmienia odczyt dalszej części."
+    },
+    {
+      "id": "rodzaje",
+      "typ": "laczenie",
+      "polecenie": "Połącz przykład z rodzajem mutacji.",
+      "pary": [
+        [
+          "Zamiana jednego nukleotydu",
+          "genowa (substytucja)"
+        ],
+        [
+          "Odwrócenie fragmentu chromosomu",
+          "chromosomowa (inwersja)"
+        ],
+        [
+          "Trisomia 21",
+          "genomowa (aneuploidia)"
+        ],
+        [
+          "Zwielokrotnienie zestawów chromosomów",
+          "genomowa (poliploidia)"
+        ]
+      ],
+      "wyjasnienie": "Genowe dotyczą genu, chromosomowe struktury chromosomu, genomowe liczby chromosomów."
+    },
+    {
+      "id": "rekombinacja",
+      "typ": "abcd",
+      "pytanie": "Źródłem zmienności rekombinacyjnej NIE jest:",
+      "odpowiedzi": [
+        "mutacja punktowa",
+        "crossing-over",
+        "niezależna segregacja chromosomów",
+        "losowe łączenie się gamet"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Mutacje to osobne źródło zmienności, tworzące nowe allele."
+    },
+    {
+      "id": "somatyczna",
+      "typ": "abcd",
+      "pytanie": "Mutacja somatyczna:",
+      "odpowiedzi": [
+        "nie jest dziedziczona przez potomstwo",
+        "zawsze jest dziedziczona",
+        "występuje tylko w gametach",
+        "zawsze zmienia liczbę chromosomów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Do potomstwa trafiają tylko mutacje w linii płciowej."
+    },
+    {
+      "id": "poliploidia",
+      "typ": "abcd",
+      "pytanie": "Pszenica zwyczajna mająca sześć zestawów chromosomów jest przykładem:",
+      "odpowiedzi": [
+        "poliploidii",
+        "aneuploidii",
+        "translokacji",
+        "mutacji cichej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Poliploidia to zwielokrotnienie całych genomów."
+    },
+    {
+      "id": "cicha",
+      "typ": "abcd",
+      "pytanie": "Dlaczego niektóre substytucje nie zmieniają białka?",
+      "odpowiedzi": [
+        "Kod jest zdegenerowany — nowy kodon może kodować ten sam aminokwas",
+        "Kod jest uniwersalny",
+        "Rybosom naprawia błąd",
+        "Substytucja nigdy nie zmienia kodonu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To mutacja cicha."
+    }
+  ]
+}

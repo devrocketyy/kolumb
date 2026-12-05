@@ -1,5 +1,83 @@
-{"odcinek": "biologia-37-sprzezenia", "pytania": [
- {"id": "rekombinanty", "typ": "abcd", "pytanie": "Które klasy potomstwa to rekombinanty w krzyżówce genów sprzężonych?", "odpowiedzi": ["Dwie najmniej liczne", "Dwie najliczniejsze", "Wszystkie po równo", "Tylko homozygoty"], "poprawna": 0, "wyjasnienie": "Rekombinanty powstają tylko po crossing-over, więc jest ich mniej."},
- {"id": "odleglosc", "typ": "abcd", "pytanie": "Na 400 potomków 40 to rekombinanty. Jaka jest odległość między genami?", "odpowiedzi": ["10 cM", "40 cM", "4 cM", "25 cM"], "poprawna": 0, "wyjasnienie": "40 / 400 = 10%, a 1% rekombinacji = 1 cM."},
- {"id": "kolejnosc", "typ": "abcd", "pytanie": "A–B: 12 cM, B–C: 5 cM, A–C: 17 cM. Jaka jest kolejność genów?", "odpowiedzi": ["A – B – C", "B – A – C", "A – C – B", "Nie da się ustalić"], "poprawna": 0, "wyjasnienie": "12 + 5 = 17, więc B leży między A i C."}
-]}
+{
+  "odcinek": "biologia-37-sprzezenia",
+  "pytania": [
+    {
+      "id": "rekombinanty",
+      "typ": "abcd",
+      "pytanie": "Które klasy potomstwa to rekombinanty w krzyżówce genów sprzężonych?",
+      "odpowiedzi": [
+        "Dwie najmniej liczne",
+        "Dwie najliczniejsze",
+        "Wszystkie po równo",
+        "Tylko homozygoty"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Rekombinanty powstają tylko po crossing-over, więc jest ich mniej."
+    },
+    {
+      "id": "odleglosc",
+      "typ": "abcd",
+      "pytanie": "Na 400 potomków 40 to rekombinanty. Jaka jest odległość między genami?",
+      "odpowiedzi": [
+        "10 cM",
+        "40 cM",
+        "4 cM",
+        "25 cM"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "40 / 400 = 10%, a 1% rekombinacji = 1 cM."
+    },
+    {
+      "id": "drosophila",
+      "typ": "abcd",
+      "pytanie": "Muszka owocowa jest organizmem modelowym genetyki m.in. dlatego, że:",
+      "odpowiedzi": [
+        "ma krótki czas pokolenia i liczne potomstwo",
+        "ma bardzo dużo chromosomów",
+        "rozmnaża się wyłącznie bezpłciowo",
+        "nie ulega mutacjom"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Krótkie pokolenie i 4 pary chromosomów ułatwiają badania."
+    },
+    {
+      "id": "cztery-rowne",
+      "typ": "abcd",
+      "pytanie": "W krzyżówce testowej AaBb × aabb uzyskano cztery klasy po 25%. Geny A i B:",
+      "odpowiedzi": [
+        "dziedziczą się niezależnie",
+        "są całkowicie sprzężone",
+        "leżą 10 cM od siebie",
+        "są sprzężone z płcią"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Równe klasy = niezależna segregacja."
+    },
+    {
+      "id": "cm-oblicz",
+      "typ": "abcd",
+      "pytanie": "400 potomków, w tym 40 rekombinantów. Odległość między genami wynosi:",
+      "odpowiedzi": [
+        "10 cM",
+        "40 cM",
+        "4 cM",
+        "25 cM"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "40/400 × 100% = 10% = 10 cM."
+    },
+    {
+      "id": "kolejnosc",
+      "typ": "abcd",
+      "pytanie": "A–B: 12 cM, B–C: 5 cM, A–C: 17 cM. Jaka jest kolejność genów?",
+      "odpowiedzi": [
+        "A – B – C",
+        "B – A – C",
+        "A – C – B",
+        "Nie da się ustalić"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "12 + 5 = 17, więc B leży między A i C."
+    }
+  ]
+}

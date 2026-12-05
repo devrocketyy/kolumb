@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 40 · „Mutacja, która chroni”
 Temat: Zmienność i mutacje
 Dział: Genetyka klasyczna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 650 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-40-mutacje.json
 
 ---
@@ -61,6 +61,56 @@ Sprawdź się. Zespół Downa to mutacja genowa, chromosomowa czy genomowa?
 [odpowiedź]
 
 Genomowa, bo zmienia się liczba chromosomów. To aneuploidia, trisomia chromosomu dwudziestego pierwszego.
+
+[koniec odpowiedzi]
+
+## Zmienność rekombinacyjna
+
+Nawet bez mutacji każde dziecko jest nowym zestawem genów. Składają się na to trzy mechanizmy: crossing-over w mejozie, niezależna segregacja chromosomów i losowe spotkanie gamet przy zapłodnieniu. Nie powstają nowe allele, ale powstają nowe kombinacje. Mutacje dają surowy materiał, a rekombinacja tasuje go w każdym pokoleniu.
+
+[pytanie: rekombinacja]
+
+Sprawdź się. Podaj trzy źródła zmienności rekombinacyjnej.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Crossing-over, niezależna segregacja chromosomów w mejozie i losowe łączenie się gamet przy zapłodnieniu.
+
+[koniec odpowiedzi]
+
+## Somatyczna czy w gametach
+
+Mutacja w komórce skóry albo płuca dotyczy tylko tej komórki i jej potomnych. Może dać nowotwór, ale nie przejdzie na dzieci. Mutacja w komórce, z której powstają gamety, może trafić do potomstwa i wtedy będzie w każdej jego komórce. Dla ewolucji liczą się więc tylko mutacje w komórkach linii płciowej.
+
+[wolniej] Mutacja somatyczna zostaje w tobie. Mutacja w gametach idzie dalej.
+
+Wracając do wioski z malarią: dzieci z jednym allelem anemii sierpowatej przeżywają częściej, więc ten allel utrzymuje się w populacji, choć w dwóch kopiach jest groźny.
+
+[pytanie: somatyczna]
+
+Sprawdź się. Czy mutacja w komórce wątroby może być przekazana potomstwu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie. To mutacja somatyczna, a do potomstwa trafiają tylko mutacje w komórkach, z których powstają gamety.
+
+[koniec odpowiedzi]
+
+Mutacje genomowe obejmują też zwielokrotnienie całych zestawów chromosomów, czyli poliploidię. U zwierząt zwykle jest śmiertelna, ale u roślin częsta i korzystna. Pszenica zwyczajna ma sześć zestawów chromosomów, a poliploidalne odmiany truskawek mają większe owoce.
+
+[pytanie: poliploidia]
+
+Sprawdź się. Jak nazywa się zwielokrotnienie całego zestawu chromosomów i u jakich organizmów często się zdarza?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To poliploidia. Często występuje u roślin, na przykład u pszenicy i truskawek.
 
 [koniec odpowiedzi]
 

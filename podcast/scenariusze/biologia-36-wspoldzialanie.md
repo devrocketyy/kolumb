@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 36 · „Labradory w trzech kolorach”
 Temat: Dominacja niezupełna, kodominacja, allele wielokrotne, współdziałanie genów
 Dział: Genetyka klasyczna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 670 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-36-wspoldzialanie.json
 Uwaga dla lektora: allele grup krwi czytamy: „i A”, „i B”, „małe i”.
 
@@ -60,6 +60,52 @@ Sprawdź się. Dlaczego labrador z genotypem małe e małe e jest żółty, nawe
 [odpowiedź]
 
 Bo dwa allele małe e blokują odkładanie barwnika w sierści. Gen E przykrywa działanie genu B.
+
+[koniec odpowiedzi]
+
+## Allele wielokrotne i letalne
+
+Grupy krwi pokazują, że gen może mieć więcej niż dwa allele w populacji, choć każdy człowiek ma najwyżej dwa. Takich genów jest wiele. Są też allele letalne, czyli śmiertelne. U myszy allel żółtej sierści w dwóch kopiach zabija zarodek. Dlatego dwie żółte myszy dają potomstwo żółte i szare w stosunku dwa do jednego, a nie trzy do jednego. Brakująca ćwiartka to homozygoty, które się nie urodziły.
+
+[pytanie: letalny]
+
+Sprawdź się. Dwie żółte myszy dają potomstwo żółte i szare w stosunku dwa do jednego. Jak to wyjaśnić?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Allel żółtej sierści w układzie homozygotycznym jest letalny. Homozygoty giną jako zarodki, więc zostają heterozygoty, żółte, i homozygoty recesywne, szare.
+
+[koniec odpowiedzi]
+
+## Cechy ilościowe
+
+Wzrost, kolor skóry czy masa ciała nie występują w dwóch wersjach, tylko w płynnym zakresie. Decyduje o nich wiele genów naraz, a każdy dodaje trochę do efektu. To dziedziczenie wielogenowe, czyli poligeniczne. Do tego dochodzi środowisko: odżywianie, słońce, ruch. Dlatego rozkład takich cech w populacji ma kształt dzwonu: najwięcej osób jest pośrodku, mało na krańcach.
+
+[pytanie: poligeny]
+
+Sprawdź się. Dlaczego wzrost człowieka ma rozkład ciągły, a nie dwie wyraźne klasy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo zależy od wielu genów o sumującym się działaniu, a do tego od czynników środowiska.
+
+[koniec odpowiedzi]
+
+Jedna szybka zasada przy grupach krwi: osoba z grupą AB ma genotyp i A i B i nie ma allelu recesywnego. To pozwala w zadaniach wykluczać ojcostwo albo pomyłki w szpitalu.
+
+[pytanie: ab-zero]
+
+Sprawdź się. Czy rodzic z grupą AB może mieć dziecko z grupą zero? Uzasadnij.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie. Rodzic AB nie ma allelu małe i, więc zawsze przekaże dziecku i A albo i B.
 
 [koniec odpowiedzi]
 

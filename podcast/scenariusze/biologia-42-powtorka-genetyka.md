@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 42 · Powtórka działu „Jedna rodzina”
 Dział: Genetyka klasyczna (odcinki 35–41)
-Długość: ok. 5 minut (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 370 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-42-powtorka-genetyka.json
 
 ---
@@ -88,6 +88,36 @@ Sprawdź się. Jaki to typ dziedziczenia i jaka była szansa, że dziecko tych r
 [odpowiedź]
 
 Autosomalny recesywny. Rodzice są heterozygotami, więc szansa na chore dziecko wynosi dwadzieścia pięć procent.
+
+[koniec odpowiedzi]
+
+## Wnuki
+
+Najmłodsza wnuczka ma grupę krwi AB. Jej rodzice mają grupy A i B. Starszy wnuk jest bardzo wysoki, wyższy od obojga rodziców.
+
+[pytanie: wysoki-wnuk]
+
+Sprawdź się. Jak to możliwe, że syn jest wyższy od obojga rodziców?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wzrost to cecha wielogenowa. Syn mógł odziedziczyć więcej alleli zwiększających wzrost od obojga rodziców, a do tego wpływa środowisko, na przykład odżywianie.
+
+[koniec odpowiedzi]
+
+Na koniec dziadek wspomina, że jego rodzice byli kuzynami.
+
+[pytanie: kuzyni]
+
+Sprawdź się. Dlaczego w rodzinach, gdzie pobierają się kuzyni, częściej występują choroby recesywne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo kuzyni częściej są nosicielami tego samego allelu recesywnego, więc dziecko może dostać go od obojga rodziców.
 
 [koniec odpowiedzi]
 

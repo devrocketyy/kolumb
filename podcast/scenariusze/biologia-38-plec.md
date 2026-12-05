@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 38 · „Różowa pelargonia Daltona”
 Temat: Dziedziczenie płci i cech sprzężonych z płcią
 Dział: Genetyka klasyczna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 620 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-38-plec.json
 Uwaga dla lektora: zapis alleli czytamy słownie: „iks duże D”, „iks małe d”.
 
@@ -72,6 +72,52 @@ Tak samo dziedziczy się hemofilia, czyli słabe krzepnięcie krwi.
 ## Geny mitochondrialne
 
 Geny w DNA mitochondrialnym dziedziczymy wyłącznie po matce, bo mitochondria zarodka pochodzą z komórki jajowej. To dziedziczenie nie podlega prawom Mendla.
+
+## Cechy sprzężone z Y i ograniczone płcią
+
+Na chromosomie Y leży niewiele genów, ale jeden jest kluczowy: gen SRY, który uruchamia rozwój jąder. Cechy, których geny leżą tylko na Y, przechodzą z ojca na wszystkich synów i nigdy na córki. Inaczej jest z cechami ograniczonymi płcią: geny leżą na autosomach, ale ujawniają się u jednej płci, na przykład geny wpływające na mleczność krów działają tylko u samic.
+
+[pytanie: y]
+
+Sprawdź się. Komu ojciec przekazuje cechę, której gen leży wyłącznie na chromosomie Y?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wszystkim synom i żadnej córce.
+
+[koniec odpowiedzi]
+
+## Płeć u innych zwierząt
+
+Układ XX i XY nie jest jedyny. U ptaków i motyli jest odwrotnie: samiec ma dwa takie same chromosomy płci, ZZ, a samica dwa różne, ZW. O płci decyduje więc matka. U pszczół samce rozwijają się z niezapłodnionych jaj i są haploidalne. U wielu żółwi i krokodyli płeć zależy od temperatury, w jakiej rozwijają się jaja.
+
+[pytanie: ptaki]
+
+Sprawdź się. Który z rodziców decyduje o płci potomstwa u ptaków i dlaczego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Samica, bo ma dwa różne chromosomy płci, Z i W, i wytwarza dwa rodzaje komórek jajowych. Samiec ZZ daje tylko plemniki z Z.
+
+[koniec odpowiedzi]
+
+Odwróćmy krzyżówkę. Tym razem chory jest ojciec, a matka ma oba allele prawidłowe.
+
+[pytanie: ojciec-daltonista]
+
+Sprawdź się. Ojciec jest daltonistą, matka ma dwa prawidłowe allele. Jakie jest prawdopodobieństwo, że córka będzie nosicielką?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sto procent. Każda córka dostaje od ojca jego jedyny chromosom X z allelem daltonizmu, a od matki X z allelem prawidłowym.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

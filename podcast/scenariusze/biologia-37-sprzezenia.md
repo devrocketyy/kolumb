@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 37 · „Pokój much”
 Temat: Geny sprzężone i mapy genetyczne
 Dział: Genetyka klasyczna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 620 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-37-sprzezenia.json
 Uwaga dla lektora: „Sturtevant” — STER-te-want. „centymorgan” — cen-ty-MOR-gan.
 
@@ -64,6 +64,56 @@ Dziesięć procent, czyli dziesięć centymorganów.
 Znając odległości między parami genów, ustalisz ich kolejność. Jeśli od A do B jest dwanaście centymorganów, od B do C pięć, a od A do C siedemnaście, to B leży pośrodku.
 
 Częstość rekombinacji nie przekracza pięćdziesięciu procent. Bardzo odległe geny na jednym chromosomie zachowują się, jakby były niesprzężone.
+
+## Dlaczego muszka owocowa
+
+Morgan wybrał muszkę owocową z tych samych powodów co Mendel groch. Jest mała, tania w hodowli, pokolenie trwa około dwóch tygodni, a samica składa setki jaj. Ma tylko cztery pary chromosomów i łatwo rozpoznawalne mutacje: białe oczy, skrócone skrzydła, ciemne ciało. Do dziś to jeden z najważniejszych organizmów modelowych genetyki.
+
+[wolniej] Organizm modelowy: szybkie pokolenia, dużo potomstwa, mało chromosomów.
+
+[pytanie: drosophila]
+
+Sprawdź się. Podaj dwie cechy muszki owocowej, które czynią z niej dobry organizm do badań genetycznych.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład krótki czas pokolenia, liczne potomstwo, mała liczba chromosomów, łatwa hodowla.
+
+[koniec odpowiedzi]
+
+## Jak rozpoznać rekombinanty
+
+Weźmy krzyżówkę testową podwójnej heterozygoty z homozygotą recesywną. Jeśli geny są niezależne, potomstwo tworzy cztery klasy po równo, po dwadzieścia pięć procent. Jeśli są całkowicie sprzężone, powstają tylko dwie klasy, takie jak rodzice. Jeśli są sprzężone niecałkowicie, są cztery klasy, ale dwie duże, rodzicielskie, i dwie małe, rekombinanty. Sam rozkład liczb mówi więc, z jakim przypadkiem masz do czynienia.
+
+[pytanie: cztery-rowne]
+
+Sprawdź się. Krzyżówka testowa dała cztery klasy fenotypowe w równych proporcjach. Co to mówi o genach?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Że dziedziczą się niezależnie: leżą na różnych chromosomach albo bardzo daleko od siebie na jednym.
+
+[koniec odpowiedzi]
+
+Pamiętaj: crossing-over zachodzi w każdej mejozie, ale między konkretnymi dwoma genami tylko czasem. Im dalej od siebie, tym częściej.
+
+Jeszcze jedno obliczenie, bo na maturze punkt wymaga wyniku i jednostki. Liczba rekombinantów dzielona przez liczbę wszystkich potomków, razy sto procent. Wynik w procentach to odległość w centymorganach.
+
+[pytanie: cm-oblicz]
+
+Sprawdź się. W krzyżówce testowej było czterysta potomków, w tym czterdzieści rekombinantów. Jaka jest odległość między genami?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Dziesięć centymorganów, bo czterdzieści podzielić przez czterysta to dziesięć procent.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

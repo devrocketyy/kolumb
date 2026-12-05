@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 39 · „Carewicz w Spale”
 Temat: Analiza rodowodów
 Dział: Genetyka klasyczna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-39-rodowody.json
 Uwaga dla lektora: „carewicz” — ca-RE-wicz.
 
@@ -76,6 +76,40 @@ Sprawdź się. Zdrowe dziecko dwóch heterozygot. Jakie jest prawdopodobieństwo
 [odpowiedź]
 
 Dwie trzecie, bo wśród zdrowych potomków jedna część to homozygoty, a dwie to heterozygoty.
+
+[koniec odpowiedzi]
+
+## Bliźnięta i badania rodzin
+
+Rodowody to nie jedyne narzędzie. Bliźnięta jednojajowe mają te same geny, dwujajowe połowę wspólnych, jak zwykłe rodzeństwo. Jeśli cecha częściej występuje u obojga bliźniąt jednojajowych niż dwujajowych, ma silny składnik genetyczny. Jeśli jednojajowe różnią się w tej cesze, to różnicę zrobiło środowisko.
+
+[pytanie: blizneta]
+
+Sprawdź się. Bliźnięta jednojajowe różnią się masą ciała o dziesięć kilogramów. Co jest przyczyną tej różnicy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Środowisko, na przykład dieta i aktywność, bo bliźnięta jednojajowe mają identyczny genotyp.
+
+[koniec odpowiedzi]
+
+## Pokrewieństwo
+
+W rodowodach podwójna linia między partnerami oznacza małżeństwo krewnych, na przykład kuzynów. Krewni mają część wspólnych alleli, także tych rzadkich, recesywnych. Dlatego w ich dzieciach częściej spotykają się dwa allele choroby. Z tego powodu wiele chorób autosomalnych recesywnych jest częstszych w małych, zamkniętych społecznościach.
+
+[wolniej] Pokrewieństwo nie tworzy mutacji. Zwiększa szansę, że dwie kopie tej samej spotkają się w jednym dziecku.
+
+[pytanie: krewni]
+
+Sprawdź się. Dlaczego w małżeństwach krewnych częściej rodzą się dzieci z chorobami autosomalnymi recesywnymi?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo krewni częściej są nosicielami tego samego rzadkiego allelu, więc rośnie szansa, że dziecko dostanie go od obojga rodziców.
 
 [koniec odpowiedzi]
 

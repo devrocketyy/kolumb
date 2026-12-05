@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 41 · „Kropla krwi z pięty”
 Temat: Choroby genetyczne i mutageny
 Dział: Genetyka klasyczna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 600 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-41-choroby-genetyczne.json
 Uwaga dla lektora: „fenyloketonuria” — fe-ny-lo-ke-to-NU-ria. „mukowiscydoza” — mu-ko-wi-scy-DO-za. „Huntingtona” — HAN-ting-to-na.
 
@@ -66,6 +66,54 @@ Choroba Huntingtona. Fenyloketonuria i mukowiscydoza są recesywne.
 Część mutacji to błędy replikacji, ale wiele wywołują mutageny.
 
 Fizyczne: promieniowanie ultrafioletowe, które łączy sąsiednie tyminy w DNA, i promieniowanie jonizujące, na przykład rentgenowskie. Chemiczne: związki z dymu papierosowego, benzen, azbest, aflatoksyny z pleśni. Biologiczne: niektóre wirusy, na przykład wirus brodawczaka ludzkiego, który może wywołać raka szyjki macicy.
+
+## Badania i poradnictwo
+
+Choroby genetyczne wykrywa się na kilku etapach. Przed ciążą para z obciążonym wywiadem może iść do poradni genetycznej, gdzie lekarz na podstawie rodowodu i badań oceni ryzyko. W czasie ciąży wykonuje się badania prenatalne: USG, badania krwi matki, a w razie potrzeby pobranie płynu owodniowego, czyli amniopunkcję, do badania kariotypu. Po porodzie są badania przesiewowe noworodków, jak ta kropla krwi z pięty.
+
+[pytanie: amniopunkcja]
+
+Sprawdź się. Do czego służy amniopunkcja?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do pobrania płynu owodniowego z komórkami płodu i zbadania ich kariotypu albo DNA, na przykład w kierunku zespołu Downa.
+
+[koniec odpowiedzi]
+
+## Mutageny chemiczne i biologiczne
+
+Do mutagenów fizycznych dochodzą chemiczne: benzopiren z dymu tytoniowego i przypalonego mięsa, azbest, niektóre barwniki i aflatoksyny z pleśni na orzechach. Mutagenami biologicznymi są niektóre wirusy, na przykład wirus brodawczaka ludzkiego, HPV, który może prowadzić do raka szyjki macicy. Przed nim chroni szczepionka.
+
+[wolniej] Fizyczne, chemiczne, biologiczne. Po jednym przykładzie z każdej grupy.
+
+[pytanie: mutageny]
+
+Sprawdź się. Podaj po jednym przykładzie mutagenu fizycznego, chemicznego i biologicznego.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Fizyczny: promieniowanie UV albo rentgenowskie. Chemiczny: benzopiren z dymu tytoniowego. Biologiczny: wirus HPV.
+
+[koniec odpowiedzi]
+
+Ciekawostka choroby Huntingtona: allel jest dominujący i ciężki, a mimo to nie znika z populacji.
+
+[pytanie: huntington-wiek]
+
+Sprawdź się. Dlaczego allel choroby Huntingtona, choć dominujący i ciężki, wciąż przechodzi na kolejne pokolenia?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo objawy pojawiają się zwykle po trzydziestce lub czterdziestce, często po tym, jak chory ma już dzieci i przekazał im allel.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

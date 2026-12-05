@@ -1,5 +1,94 @@
-{"odcinek": "biologia-41-choroby-genetyczne", "pytania": [
- {"id": "mukowiscydoza", "typ": "abcd", "pytanie": "Dlaczego w mukowiscydozie śluz jest gęsty?", "odpowiedzi": ["Białko kanałowe nie przepuszcza jonów chlorkowych, więc za nimi nie wypływa woda", "Organizm produkuje za dużo śluzu z powodu infekcji", "Brakuje enzymu rozkładającego fenyloalaninę", "Śluz zawiera za mało białek"], "poprawna": 0, "wyjasnienie": "Łańcuch: gen → białko kanałowe → jony Cl⁻ → woda → gęsty śluz."},
- {"id": "typy", "typ": "laczenie", "polecenie": "Połącz chorobę z typem dziedziczenia.", "pary": [["Fenyloketonuria", "autosomalny recesywny"], ["Choroba Huntingtona", "autosomalny dominujący"], ["Hemofilia", "recesywny sprzężony z X"], ["Mukowiscydoza", "autosomalny recesywny"]], "wyjasnienie": "W chorobie Huntingtona wystarczy jeden zmutowany allel."},
- {"id": "fenyloketonuria", "typ": "abcd", "pytanie": "Dlaczego chorzy na fenyloketonurię unikają aspartamu?", "odpowiedzi": ["Zawiera fenyloalaninę, której nie potrafią przekształcić", "Zawiera tyrozynę", "Uszkadza enzymy trzustki", "Jest mutagenem"], "poprawna": 0, "wyjasnienie": "Nagromadzona fenyloalanina uszkadza rozwijający się mózg."}
-]}
+{
+  "odcinek": "biologia-41-choroby-genetyczne",
+  "pytania": [
+    {
+      "id": "mukowiscydoza",
+      "typ": "abcd",
+      "pytanie": "Dlaczego w mukowiscydozie śluz jest gęsty?",
+      "odpowiedzi": [
+        "Białko kanałowe nie przepuszcza jonów chlorkowych, więc za nimi nie wypływa woda",
+        "Organizm produkuje za dużo śluzu z powodu infekcji",
+        "Brakuje enzymu rozkładającego fenyloalaninę",
+        "Śluz zawiera za mało białek"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Łańcuch: gen → białko kanałowe → jony Cl⁻ → woda → gęsty śluz."
+    },
+    {
+      "id": "typy",
+      "typ": "laczenie",
+      "polecenie": "Połącz chorobę z typem dziedziczenia.",
+      "pary": [
+        [
+          "Fenyloketonuria",
+          "autosomalny recesywny"
+        ],
+        [
+          "Choroba Huntingtona",
+          "autosomalny dominujący"
+        ],
+        [
+          "Hemofilia",
+          "recesywny sprzężony z X"
+        ],
+        [
+          "Mukowiscydoza",
+          "autosomalny recesywny"
+        ]
+      ],
+      "wyjasnienie": "W chorobie Huntingtona wystarczy jeden zmutowany allel."
+    },
+    {
+      "id": "amniopunkcja",
+      "typ": "abcd",
+      "pytanie": "Amniopunkcja to:",
+      "odpowiedzi": [
+        "pobranie płynu owodniowego do badań genetycznych płodu",
+        "badanie krwi z pięty noworodka",
+        "USG serca płodu",
+        "leczenie fenyloketonurii dietą"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Komórki płodu z płynu owodniowego służą do analizy kariotypu."
+    },
+    {
+      "id": "mutageny",
+      "typ": "abcd",
+      "pytanie": "Przykładem mutagenu biologicznego jest:",
+      "odpowiedzi": [
+        "wirus HPV",
+        "promieniowanie UV",
+        "benzopiren",
+        "azbest"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Mutageny biologiczne to m.in. niektóre wirusy onkogenne."
+    },
+    {
+      "id": "huntington-wiek",
+      "typ": "abcd",
+      "pytanie": "Allel choroby Huntingtona utrzymuje się w populacji, ponieważ:",
+      "odpowiedzi": [
+        "objawy ujawniają się zwykle po okresie rozrodu",
+        "jest recesywny",
+        "leży na chromosomie Y",
+        "chroni przed malarią"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Chory często ma już dzieci, gdy pojawiają się objawy."
+    },
+    {
+      "id": "fenyloketonuria",
+      "typ": "abcd",
+      "pytanie": "Dlaczego chorzy na fenyloketonurię unikają aspartamu?",
+      "odpowiedzi": [
+        "Zawiera fenyloalaninę, której nie potrafią przekształcić",
+        "Zawiera tyrozynę",
+        "Uszkadza enzymy trzustki",
+        "Jest mutagenem"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Nagromadzona fenyloalanina uszkadza rozwijający się mózg."
+    }
+  ]
+}
