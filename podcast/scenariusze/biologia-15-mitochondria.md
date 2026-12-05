@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 15 · „Połknięta i niestrawiona”
 Temat: Mitochondria, plastydy i teoria endosymbiozy
 Dział: Komórka
-Długość: ok. 7 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 620 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-15-mitochondria.json
 Uwaga dla lektora: „Lynn Margulis” — lin mar-GU-lis.
 
@@ -80,6 +80,32 @@ Na przykład: własne koliste DNA, rybosomy typu bakteryjnego, podwójna błona,
 ## Ciekawostka na genetykę
 
 Plemnik wnosi do komórki jajowej praktycznie tylko jądro. Mitochondria zarodka pochodzą od matki. Dlatego DNA mitochondrialne dziedziczymy tylko po matce.
+
+## Gdzie mitochondriów jest najwięcej
+
+Liczba mitochondriów zależy od zapotrzebowania na energię. Najwięcej mają komórki mięśnia sercowego, które pracują bez przerwy, komórki wątroby i nerek. Plemnik ma mitochondria owinięte wokół nasady witki, bo to ona porusza komórką. Dojrzały erytrocyt ssaka nie ma ich wcale, więc nie zużywa tlenu, który przenosi.
+
+## Plastydy zmieniają role
+
+Plastydy potrafią się przekształcać. Zielony pomidor ma chloroplasty. Gdy dojrzewa, chlorofil się rozkłada, a chloroplasty zamieniają się w chromoplasty z czerwonymi karotenoidami. Bulwa ziemniaka ma leukoplasty, a dokładniej amyloplasty, które magazynują skrobię. Wystawiona na światło bulwa zielenieje, bo leukoplasty zamieniają się w chloroplasty.
+
+[pytanie: ziemniak]
+
+Sprawdź się. Dlaczego bulwa ziemniaka leżąca na świetle robi się zielona?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo na świetle jej leukoplasty przekształcają się w chloroplasty i wytwarzają chlorofil.
+
+[koniec odpowiedzi]
+
+## Mitochondrium i chloroplast obok siebie
+
+Te dwie organelle łatwo pomylić, a matura lubi je porównywać. Obie mają dwie błony, własne koliste DNA i rybosomy podobne do bakteryjnych. Obie wytwarzają ATP. Ale mitochondrium robi to, rozkładając związki organiczne w oddychaniu i zużywając tlen. Chloroplast wykorzystuje energię światła i tlen wydziela. Mitochondria mają prawie wszystkie komórki eukariotyczne, także roślinne. Chloroplasty mają tylko komórki fotosyntezujące.
+
+[wolniej] Typowy błąd: rośliny nie oddychają. Oddychają, dzień i noc, w mitochondriach.
 
 ## Co z tego będzie na maturze
 

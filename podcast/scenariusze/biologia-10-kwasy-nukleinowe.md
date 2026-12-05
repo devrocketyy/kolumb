@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 10 · „Zdjęcie numer pięćdziesiąt jeden”
 Temat: Kwasy nukleinowe
 Dział: Biochemia
-Długość: ok. 8 minut (format 2.0), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 780 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-10-kwasy-nukleinowe.json
 Uwaga dla lektora: „Rosalind Franklin” — RO-za-lind FREN-klin. „Chargaff” — SZAR-gaf. „pięć prim” i „trzy prim” czytamy tak, jak zapisano.
 
@@ -90,6 +90,34 @@ Sprawdź się. W próbce kwasu nukleinowego znaleziono uracyl. Co to za kwas?
 RNA, bo uracyl występuje tylko w RNA.
 
 [koniec odpowiedzi]
+
+## Dwie nici w przeciwnych kierunkach
+
+Nukleotydy w jednej nici łączą się wiązaniami fosfodiestrowymi: reszta fosforanowa jednego nukleotydu z cukrem następnego. Tak powstaje szkielet cukrowo-fosforanowy, a zasady wystają do środka.
+
+Każda nić ma kierunek. Jeden koniec nazywamy pięć prim, drugi trzy prim, od numerów atomów węgla w cukrze. W helisie DNA nici biegną w przeciwnych kierunkach. Są antyrównoległe. Jak dwa pasy ruchu na jednej jezdni.
+
+[wolniej] Na maturze zapisując nić komplementarną, odwróć kierunek: naprzeciw końca pięć prim jest koniec trzy prim.
+
+## Trzy rodzaje RNA
+
+RNA w komórce pracuje w trzech rolach. Matrycowy, czyli mRNA, przenosi przepis z jądra do rybosomu. Transportujący, czyli tRNA, przynosi aminokwasy i ma antykodon. Rybosomalny, czyli rRNA, razem z białkami buduje rybosom. W odcinkach o ekspresji genów zobaczysz je wszystkie przy pracy.
+
+[pytanie: rodzaje-rna]
+
+Sprawdź się. Który rodzaj RNA przynosi aminokwasy do rybosomu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Transportujący RNA, czyli tRNA. Ma antykodon i przyłączony aminokwas.
+
+[koniec odpowiedzi]
+
+## Gdzie jest DNA
+
+U eukariontów prawie całe DNA siedzi w jądrze, nawinięte na histony. Ale małe, koliste cząsteczki DNA mają też mitochondria i chloroplasty, pozostałość po dawnych bakteriach. U prokariontów DNA leży w cytoplazmie, w obszarze zwanym nukleoidem, a obok mogą być plazmidy, małe koliste cząsteczki z dodatkowymi genami, na przykład oporności na antybiotyki.
 
 ## Co z tego będzie na maturze
 

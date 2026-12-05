@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 11 · Powtórka działu „Śniadanie pod mikroskopem”
 Dział: Biochemia (odcinki 6–10)
-Długość: ok. 8 minut (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-11-powtorka-biochemia.json
 
 ---
@@ -120,6 +120,54 @@ Sprawdź się. Ile procent cytozyny jest w tym DNA?
 [odpowiedź]
 
 Dwadzieścia. Adenina i tymina to razem sześćdziesiąt, zostaje czterdzieści na guaninę i cytozynę, po dwadzieścia.
+
+[koniec odpowiedzi]
+
+## Ser
+
+Na kanapkę trafia jeszcze plaster sera. Ser powstaje, gdy do mleka doda się podpuszczkę albo bakterie, które je zakwaszają. Białko mleka, kazeina, wytrąca się i tworzy skrzep.
+
+[pytanie: ser]
+
+Sprawdź się. Co dzieje się z białkiem mleka, gdy mleko kwaśnieje?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Kwas powoduje denaturację kazeiny. Białko traci kształt i wytrąca się, tworząc skrzep.
+
+[koniec odpowiedzi]
+
+## Kawałek ryby
+
+Na obiad będzie jeszcze ryba, tłusta, z morza. Lekarze ją polecają, a smalec odradzają.
+
+[pytanie: ryba]
+
+Sprawdź się. Czym różnią się kwasy tłuszczowe w tłuszczu ryb i w smalcu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W rybach przeważają nienasycone kwasy tłuszczowe z wiązaniami podwójnymi, dlatego ich tłuszcz jest płynny. W smalcu więcej jest nasyconych, z samymi wiązaniami pojedynczymi.
+
+[koniec odpowiedzi]
+
+## Okruszek DNA
+
+Każda kanapka zawiera też DNA: z pszenicy, z krowy, z pomidora.
+
+[pytanie: dna-kanapka]
+
+Sprawdź się. Jeśli w DNA pomidora jest dwadzieścia procent adeniny, ile jest cytozyny?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Trzydzieści procent. Tymina też ma dwadzieścia, więc na guaninę i cytozynę zostaje sześćdziesiąt procent, po trzydzieści na każdą.
 
 [koniec odpowiedzi]
 

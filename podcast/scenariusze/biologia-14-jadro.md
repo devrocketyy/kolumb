@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 14 · „Fabryka w trzustce”
 Temat: Jądro i system błon wewnętrznych
 Dział: Komórka
-Długość: ok. 7 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-14-jadro.json
 Uwaga dla lektora: „Golgiego” czytamy: GOL-dżie-go.
 
@@ -84,6 +84,34 @@ Sprawdź się. Ułóż drogę enzymu wydzielniczego.
 Jądro, gdzie powstaje mRNA. Rybosom na siateczce szorstkiej. Wnętrze siateczki. Pęcherzyk transportowy. Aparat Golgiego. Pęcherzyk wydzielniczy. Egzocytoza.
 
 [koniec odpowiedzi]
+
+## Wewnątrz jądra
+
+W jądrze widać pod mikroskopem ciemniejszą plamkę. To jąderko. Tu powstaje rybosomalny RNA i składane są podjednostki rybosomów, które potem wychodzą przez pory do cytoplazmy. Komórki, które produkują dużo białka, mają duże jąderka.
+
+DNA w jądrze nie jest luźne. Nawinięte jest na białka histony, jak nić na szpulki, i tworzy chromatynę. Część jest luźno upakowana. To euchromatyna, w której geny są aktywne. Część jest mocno zbita. To heterochromatyna, z genami wyciszonymi. Przed podziałem chromatyna kondensuje się w chromosomy.
+
+## Sprzątanie
+
+Komórka potrzebuje też służb oczyszczania. Lizosomy to pęcherzyki z enzymami trawiennymi, które działają w kwaśnym środowisku. Trawią to, co komórka pobrała w fagocytozie, i zużyte organelle. Peroksysomy rozkładają nadtlenek wodoru, toksyczny produkt przemian, za pomocą katalazy.
+
+[pytanie: lizosomy]
+
+Sprawdź się. Których organelli będzie dużo w makrofagach, komórkach pochłaniających bakterie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Lizosomów, bo zawierają enzymy trawiące pochłonięte bakterie.
+
+[koniec odpowiedzi]
+
+## Dlaczego jądro jest odgrodzone
+
+Po co eukariontom osobny przedział na DNA? Otoczka jądrowa oddziela odczytywanie genów od produkcji białek. W jądrze powstaje pre-mRNA, które jest jeszcze obrabiane: wycina się z niego introny. Dopiero gotowe mRNA wychodzi przez pory do rybosomów. U bakterii nie ma takiej kontroli: rybosomy zaczynają tłumaczyć mRNA, zanim jego synteza się skończy.
+
+Większość komórek ma jedno jądro, ale są wyjątki. Erytrocyty ssaków tracą jądro podczas dojrzewania, a włókna mięśni szkieletowych mają ich wiele.
 
 ## Co z tego będzie na maturze
 

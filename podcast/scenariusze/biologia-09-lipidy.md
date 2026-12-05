@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 9 · „Co jest w garbie wielbłąda”
 Temat: Lipidy
 Dział: Biochemia
-Długość: ok. 8 minut (format 2.0), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 750 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-09-lipidy.json
 
 ---
@@ -89,6 +89,30 @@ Jeden kwas tłuszczowy jest zastąpiony grupą z resztą fosforanową. Ta częś
 Steroidy to cztery połączone pierścienie węglowe. Najważniejszy to cholesterol. Reguluje płynność błon komórek zwierzęcych i jest surowcem do produkcji hormonów płciowych, hormonów kory nadnerczy i witaminy D.
 
 Woski są twarde i bardzo hydrofobowe. Na liściach tworzą kutykulę, która ogranicza parowanie, a ptakom wodnym chronią pióra przed nasiąkaniem.
+
+## Trawienie i utwardzanie tłuszczów
+
+Tłuszcz w jelicie jest problemem, bo enzymy działają w wodzie, a tłuszcz zbija się w krople. Dlatego najpierw działa żółć z wątroby. Nie jest enzymem. Rozbija duże krople na drobne, czyli emulguje tłuszcz. Powierzchnia rośnie wielokrotnie i lipaza z trzustki może się do niego dobrać. Rozkłada wiązania estrowe i uwalnia glicerol oraz kwasy tłuszczowe. To hydroliza, odwrotność kondensacji.
+
+[wolniej] Żółć nie trawi tłuszczu. Żółć ułatwia trawienie, zwiększając powierzchnię kropli.
+
+Druga sprawa: margaryna. Olej roślinny jest płynny, bo ma wiązania podwójne. Kiedy przyłączy się do nich wodór, łańcuchy się prostują i olej twardnieje. To utwardzanie tłuszczów. Przy częściowym utwardzaniu powstają tłuszcze trans, które podnoszą stężenie złego cholesterolu i sprzyjają chorobom serca.
+
+[pytanie: zolc]
+
+Sprawdź się. Jaka jest rola żółci w trawieniu tłuszczów?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Emulguje tłuszcze, czyli rozbija duże krople na drobne. Zwiększa to powierzchnię, na której działa lipaza. Żółć nie jest enzymem.
+
+[koniec odpowiedzi]
+
+## Cholesterol: wróg czy budulec?
+
+Cholesterol ma złą sławę, a jest niezbędny. Organizm sam go wytwarza, głównie w wątrobie. We krwi cholesterol nie pływa luzem, bo nie rozpuszcza się w wodzie. Wożą go lipoproteiny, czyli kulki z białek i lipidów. LDL dostarcza cholesterol do tkanek i jego nadmiar odkłada się w ścianach tętnic, tworząc blaszki miażdżycowe. HDL zabiera nadmiar z tkanek z powrotem do wątroby. Dlatego LDL nazywa się potocznie złym, a HDL dobrym cholesterolem, choć cholesterol w obu jest ten sam.
 
 ## Co z tego będzie na maturze
 

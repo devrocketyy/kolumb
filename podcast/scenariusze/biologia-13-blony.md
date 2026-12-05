@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 13 · „Ogórek i krwinka”
 Temat: Błony i transport
 Dział: Komórka
-Długość: ok. 7 minut (format 2.0), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 720 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-13-blony.json
 
 ---
@@ -89,6 +89,32 @@ Sprawdź się. Dlaczego sałata z dressingiem po pół godzinie więdnie?
 [odpowiedź]
 
 Bo dressing z solą i cukrem jest hipertoniczny. Woda wypływa z komórek liści i tracą one turgor.
+
+[koniec odpowiedzi]
+
+## Gdy cząsteczka jest za duża
+
+Przez kanały i przenośniki przechodzą jony i małe cząsteczki. Ale co z bakterią albo kroplą płynu? Wtedy błona po prostu się zagina.
+
+Endocytoza to pobieranie przez wpuklenie błony. Komórka otacza cząstkę, błona się zamyka i do wnętrza trafia pęcherzyk. Gdy pobierane są ciała stałe, na przykład bakterie przez makrofaga, to fagocytoza. Gdy krople płynu, to pinocytoza.
+
+Egzocytoza działa odwrotnie. Pęcherzyk z wnętrza komórki łączy się z błoną i wylewa zawartość na zewnątrz. Tak komórki trzustki wydzielają enzymy, a neurony neuroprzekaźniki.
+
+Oba procesy zużywają energię z ATP, więc należą do transportu aktywnego.
+
+## Płynna mozaika
+
+Błona nie jest sztywna. Fosfolipidy i białka przesuwają się w niej jak kra po wodzie. To model płynnej mozaiki. W błonach zwierzęcych cholesterol stabilizuje tę płynność. A na zewnętrznej powierzchni sterczą łańcuchy cukrów przyłączone do białek i lipidów. To glikokaliks, dzięki któremu komórki rozpoznają się nawzajem, na przykład komórki odpornościowe odróżniają swoje od obcych.
+
+[pytanie: fagocytoza]
+
+Sprawdź się. Jak nazywa się pobieranie bakterii przez makrofaga i czy wymaga energii?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To fagocytoza, rodzaj endocytozy. Wymaga energii z ATP.
 
 [koniec odpowiedzi]
 

@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 17 · Powtórka działu „Podróż cząsteczki glukozy”
 Dział: Komórka (odcinki 12–16)
-Długość: ok. 7 minut (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 420 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-17-powtorka-komorka.json
 
 ---
@@ -108,6 +108,38 @@ Sprawdź się. Jakie jest powiększenie i czy da się zobaczyć rybosomy?
 [odpowiedź]
 
 Czterysta razy. Rybosomów nie da się zobaczyć, bo są mniejsze niż rozdzielczość mikroskopu świetlnego.
+
+[koniec odpowiedzi]
+
+## Sprzątanie
+
+W makrofagu, który właśnie pochłonął bakterię, pęcherzyk z bakterią łączy się z innymi pęcherzykami.
+
+[pytanie: lizosom]
+
+Sprawdź się. Z jakimi organellami łączy się pęcherzyk z bakterią i co się z nią dzieje?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Z lizosomami. Ich enzymy trawienne rozkładają bakterię.
+
+[koniec odpowiedzi]
+
+## Rozmiar
+
+Komórka jajowa żaby jest ogromna, ale jest wyjątkiem: ma zapas żółtka, a nie dużą aktywną cytoplazmę.
+
+[pytanie: rozmiar]
+
+Sprawdź się. Dlaczego większość komórek jest bardzo mała?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo przy małych rozmiarach stosunek powierzchni do objętości jest duży i wymiana substancji przez błonę nadąża za potrzebami komórki.
 
 [koniec odpowiedzi]
 

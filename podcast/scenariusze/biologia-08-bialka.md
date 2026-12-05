@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 8 · „Jajko, którego nie da się odgotować”
 Temat: Białka
 Dział: Biochemia
-Długość: ok. 9 minut (format 2.0), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 760 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-08-bialka.json
 Uwaga dla lektora: „disiarczkowe” czytamy: di-siar-CZKO-we.
 
@@ -92,6 +92,30 @@ Nie. Struktura pierwszorzędowa zostaje. Niszczone są słabsze oddziaływania u
 [koniec odpowiedzi]
 
 Białka wykrywa się próbą biuretową: zasada i siarczan miedzi dają fioletowy kolor, jeśli są wiązania peptydowe.
+
+## Do czego służą białka
+
+Białka to najbardziej wszechstronne cząsteczki w organizmie. Zapamiętaj je przez przykłady.
+
+Enzymy przyspieszają reakcje, jak amylaza w ślinie. Hemoglobina transportuje tlen. Kolagen i keratyna budują ścięgna, skórę i włosy. Przeciwciała bronią przed antygenami. Insulina reguluje poziom glukozy. Aktyna i miozyna kurczą mięśnie. Kazeina w mleku i albumina w jajku są zapasem aminokwasów. A receptory w błonach odbierają sygnały.
+
+[wolniej] Jedno białko, jedna funkcja wynikająca z kształtu.
+
+Kształt dzieli też białka na dwie grupy. Fibrylarne są wydłużone, nierozpuszczalne w wodzie i wytrzymałe, jak lina. To kolagen, keratyna, elastyna. Pełnią funkcje budulcowe. Globularne są zwinięte w kłębek i rozpuszczalne. To enzymy, hemoglobina, przeciwciała.
+
+Część białek ma dołączony element, który nie jest aminokwasem. Hemoglobina ma hem z żelazem, glikoproteiny mają cukry. To białka złożone. Białka zbudowane wyłącznie z aminokwasów to białka proste.
+
+[pytanie: funkcje-bialek]
+
+Sprawdź się. Połącz białko z funkcją: hemoglobina, kolagen, insulina, przeciwciało.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Hemoglobina transportuje tlen. Kolagen buduje ścięgna i skórę. Insulina reguluje poziom glukozy. Przeciwciało rozpoznaje antygen i bierze udział w obronie.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

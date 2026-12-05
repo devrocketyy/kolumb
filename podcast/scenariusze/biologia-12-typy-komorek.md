@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 12 · „Kupiec z Delft”
 Temat: Typy komórek i obserwacje mikroskopowe
 Dział: Komórka
-Długość: ok. 7 minut (format 2.0), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 720 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-12-typy-komorek.json
 Uwaga dla lektora: „van Leeuwenhoek” czytamy: wan LEW-en-huk.
 
@@ -90,6 +90,34 @@ Sześćset razy.
 Najczęstsze źródło straconych punktów. Na zdjęciu komórka ma czterdzieści milimetrów, a powiększenie to czterysta razy. Dzielisz: czterdzieści przez czterysta to jedna dziesiąta milimetra, czyli sto mikrometrów.
 
 Pilnuj jednostek. Milimetr to tysiąc mikrometrów. Komórki zwierzęce mają zwykle od kilku do kilkudziesięciu mikrometrów, bakterie od jednego do kilku. Jeśli wyszło ci, że bakteria ma pół metra, gdzieś jest błąd.
+
+## Dlaczego komórki są małe
+
+Dlaczego nie ma komórek wielkości piłki? Bo wszystko, czego komórka potrzebuje, wchodzi przez jej powierzchnię, a zużywa to cała objętość. Kiedy komórka rośnie, objętość rośnie szybciej niż powierzchnia. Duży sześcian ma mniej powierzchni na każdą jednostkę objętości niż mały. W końcu błona nie nadąża z dostarczaniem tlenu i składników.
+
+[wolniej] Im mniejsza komórka, tym większy stosunek powierzchni do objętości i tym sprawniejsza wymiana z otoczeniem.
+
+Dlatego komórki, które muszą wchłaniać dużo, zwiększają powierzchnię bez zwiększania objętości. Komórki nabłonka jelita mają mikrokosmki, a włośniki korzenia są długie i cienkie.
+
+## Wyjątki od reguły
+
+Nie każda komórka ma jedno jądro. Dojrzały erytrocyt ssaka nie ma go wcale: więcej miejsca na hemoglobinę. Włókno mięśnia szkieletowego ma setki jąder, bo powstało z połączenia wielu komórek. Komórki sitowe łyka nie mają jądra i obsługują je komórki przyrurkowe.
+
+[pytanie: powierzchnia]
+
+Sprawdź się. Dlaczego komórki nabłonka jelita mają mikrokosmki?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Mikrokosmki zwiększają powierzchnię błony, a więc powierzchnię wchłaniania, bez dużego wzrostu objętości komórki.
+
+[koniec odpowiedzi]
+
+## Jak przygotować preparat
+
+Na maturze pojawia się też praca z mikroskopem. Preparat ze skórki cebuli robi się tak: cienki, jednowarstwowy kawałek kładzie się w kropli wody na szkiełku i przykrywa szkiełkiem nakrywkowym, opuszczając je pod kątem, żeby nie powstały pęcherzyki powietrza. Jądra lepiej widać po zabarwieniu jodyną albo błękitem metylenowym. Obserwację zaczyna się zawsze od najmniejszego powiększenia.
 
 ## Co z tego będzie na maturze
 
