@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 39 · Powtórka działu „Pięć stolic”
 Temat: Powtórka działu: Systemy polityczne państw
 Dział: Systemy polityczne państw (odcinki 33–38)
-Długość: ok. 5 minut (format 2.0, ok. 320 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 420 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-39-powtorka-systemy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -102,6 +102,10 @@ Sprawdź się. Do którego z odwiedzonych modeli najbardziej podobny jest polski
 Do systemu parlamentarno-gabinetowego, z elementami prezydenckimi, na przykład prezydentem wybieranym w wyborach powszechnych. Konstruktywne wotum nieufności przypomina model niemiecki.
 
 [koniec odpowiedzi]
+
+## Ściąga z pojęć
+
+Zbierzmy porównanie. W systemie parlamentarno-gabinetowym, jak w Wielkiej Brytanii i Niemczech, rząd wyłania się z parlamentu i przed nim odpowiada, a parlament może go odwołać. W systemie prezydenckim, jak w Stanach Zjednoczonych, prezydent jest jednocześnie głową państwa i szefem rządu, a władze są ściśle rozdzielone i nawzajem się hamują. We Francji działa system semiprezydencki z silnym prezydentem wybieranym w wyborach powszechnych i premierem odpowiedzialnym przed parlamentem. Szwajcaria ma system dyrektorialny i rozwiniętą demokrację bezpośrednią. Konstruktywne wotum nieufności, znane z Niemiec i Polski, wymaga jednoczesnego wskazania nowego premiera. Na maturze rozpoznaje się system po opisie relacji między władzami.
 
 ## Wielki obraz
 
