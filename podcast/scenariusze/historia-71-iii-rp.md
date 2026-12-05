@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 71 · „Dwie daty”
 Temat: Narodziny III Rzeczypospolitej
 Dział: Polska po 1945 r.
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 600 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-71-iii-rp.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -88,6 +88,34 @@ Sprawdź się. Kiedy Polska weszła do NATO, a kiedy do Unii Europejskiej?
 [odpowiedź]
 
 Do NATO dwunastego marca tysiąc dziewięćset dziewięćdziesiątego dziewiątego roku, do Unii Europejskiej pierwszego maja dwa tysiące czwartego roku.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: 1991-wybory]
+
+Sprawdź się. Kiedy odbyły się pierwsze w pełni wolne wybory do Sejmu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1991 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: walesa-prezydent]
+
+Sprawdź się. Kto wygrał pierwsze powszechne wybory prezydenckie w 1990 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Lech Wałęsa.
 
 [koniec odpowiedzi]
 

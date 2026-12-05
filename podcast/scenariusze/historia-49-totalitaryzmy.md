@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 49 · „Noc kryształowa”
 Temat: Totalitaryzmy
 Dział: Lata 1914–1939
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 640 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-49-totalitaryzmy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -90,6 +90,34 @@ I jeszcze jedno. Co wprowadziły ustawy norymberskie?
 [odpowiedź]
 
 Odebrały Żydom niemieckie obywatelstwo i prawa obywatelskie oraz zakazały małżeństw i związków między Żydami a Niemcami.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: gulag]
+
+Sprawdź się. Czym był Gułag?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Systemem obozów pracy przymusowej w Związku Sowieckim.
+
+[koniec odpowiedzi]
+
+[pytanie: mussolini]
+
+Sprawdź się. Kto stworzył faszyzm we Włoszech?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Benito Mussolini.
 
 [koniec odpowiedzi]
 

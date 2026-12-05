@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 57 · „Walka o piętro kamienicy”
 Temat: II wojna światowa i jej etapy
 Dział: II wojna światowa
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-57-ii-wojna.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -94,6 +94,34 @@ Sprawdź się. Kiedy skapitulowały Niemcy, a kiedy Japonia?
 [odpowiedź]
 
 Niemcy ósmego maja tysiąc dziewięćset czterdziestego piątego roku, Japonia drugiego września tysiąc dziewięćset czterdziestego piątego roku.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: pearl]
+
+Sprawdź się. Jakie wydarzenie z grudnia 1941 roku wciągnęło USA do wojny?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Japoński atak na Pearl Harbor.
+
+[koniec odpowiedzi]
+
+[pytanie: normandia]
+
+Sprawdź się. Kiedy i gdzie alianci otworzyli drugi front w Europie Zachodniej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W czerwcu 1944 roku w Normandii.
 
 [koniec odpowiedzi]
 

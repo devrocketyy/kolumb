@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 65 · „Mur pada przez pomyłkę”
 Temat: Świat na przełomie tysiącleci
 Dział: Świat po 1945 r.
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 630 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-65-przelom-tysiacleci.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -86,6 +86,46 @@ Traktat z Maastricht, podpisany w tysiąc dziewięćset dziewięćdziesiątym dr
 ## Jedenasty września
 
 Jedenastego września dwa tysiące pierwszego roku terroryści z Al-Kaidy porwali cztery samoloty. Dwa uderzyły w wieże World Trade Center w Nowym Jorku, jeden w Pentagon. Zginęło prawie trzy tysiące ludzi. USA rozpoczęły wojnę z terroryzmem: interwencję w Afganistanie, a w dwa tysiące trzecim w Iraku, z udziałem Polski.
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: mur-1989]
+
+Sprawdź się. Kiedy upadł mur berliński?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W listopadzie 1989 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: rozpad-zsrs]
+
+Sprawdź się. Kiedy rozpadł się Związek Sowiecki?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W grudniu 1991 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: jugoslawia]
+
+Sprawdź się. Gdzie w latach dziewięćdziesiątych toczyły się krwawe wojny po rozpadzie państwa federacyjnego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W byłej Jugosławii.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

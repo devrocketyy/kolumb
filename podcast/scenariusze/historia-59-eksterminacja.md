@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 59 · „Ochotnik do Auschwitz”
 Temat: Niemiecka polityka eksterminacji
 Dział: II wojna światowa
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 620 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-59-eksterminacja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -82,6 +82,46 @@ Sprawdź się. Czym była „Żegota”?
 [odpowiedź]
 
 Radą Pomocy Żydom, działającą od tysiąc dziewięćset czterdziestego drugiego roku przy Delegaturze Rządu na Kraj. Zapewniała Żydom kryjówki, fałszywe dokumenty, pieniądze i opiekę nad dziećmi.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: getto-warszawa]
+
+Sprawdź się. Kiedy wybuchło powstanie w getcie warszawskim?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W kwietniu 1943 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: pilecki]
+
+Sprawdź się. Który żołnierz podziemia dobrowolnie trafił do Auschwitz, by przygotować raport?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Witold Pilecki.
+
+[koniec odpowiedzi]
+
+[pytanie: karski]
+
+Sprawdź się. Kto przekazał aliantom informacje o zagładzie Żydów?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Jan Karski, kurier Polskiego Państwa Podziemnego.
 
 [koniec odpowiedzi]
 

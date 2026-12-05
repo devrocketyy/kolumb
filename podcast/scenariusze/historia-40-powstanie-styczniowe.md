@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 40 · „Ostatni dyktator”
 Temat: Powstanie styczniowe
 Dział: Wiek XIX
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 720 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-40-powstanie-styczniowe.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -100,6 +100,22 @@ Sprawdź się. Dlaczego car ogłosił uwłaszczenie chłopów w Królestwie w ty
 [odpowiedź]
 
 Aby pozyskać chłopów dla władzy carskiej, odciągnąć ich od powstania i osłabić ziemiaństwo, które uważał za główną siłę ruchu narodowego.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: 1864-ukaz]
+
+Sprawdź się. Kiedy i jak zakończyło się powstanie styczniowe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1864 roku klęską, po aresztowaniu i straceniu Romualda Traugutta.
 
 [koniec odpowiedzi]
 

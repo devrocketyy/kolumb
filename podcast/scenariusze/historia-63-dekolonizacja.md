@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 63 · „Garść soli”
 Temat: Dekolonizacja, integracja europejska i nowe konflikty
 Dział: Świat po 1945 r.
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 610 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-63-dekolonizacja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,46 @@ Sprawdź się. Jaki był cel Europejskiej Wspólnoty Węgla i Stali?
 [odpowiedź]
 
 Wspólne zarządzanie węglem i stalą przez Francję, RFN i inne państwa, tak aby kolejna wojna między nimi była praktycznie niemożliwa, oraz współpraca gospodarcza.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: indie]
+
+Sprawdź się. Kto przewodził pokojowej walce o niepodległość Indii?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Mahatma Gandhi.
+
+[koniec odpowiedzi]
+
+[pytanie: rok-afryki]
+
+Sprawdź się. Dlaczego rok 1960 nazywa się Rokiem Afryki?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo wtedy niepodległość uzyskało kilkanaście państw afrykańskich.
+
+[koniec odpowiedzi]
+
+[pytanie: izrael]
+
+Sprawdź się. Kiedy powstało państwo Izrael?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1948 roku.
 
 [koniec odpowiedzi]
 

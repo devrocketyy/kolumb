@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 58 · „Prawda o Katyniu”
 Temat: Polska pod okupacją
 Dział: II wojna światowa
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-58-okupacja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,46 @@ Sprawdź się. Kto i kiedy dokonał zbrodni katyńskiej?
 [odpowiedź]
 
 NKWD, na rozkaz władz Związku Sowieckiego ze Stalinem na czele, wiosną tysiąc dziewięćset czterdziestego roku. Zamordowano blisko dwadzieścia dwa tysiące obywateli polskich, głównie oficerów.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: gg]
+
+Sprawdź się. Czym było Generalne Gubernatorstwo?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Częścią okupowanych ziem polskich, której nie wcielono do Rzeszy, z siedzibą władz w Krakowie.
+
+[koniec odpowiedzi]
+
+[pytanie: deportacje]
+
+Sprawdź się. Co spotkało wielu Polaków pod okupacją sowiecką?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Masowe deportacje w głąb Związku Sowieckiego.
+
+[koniec odpowiedzi]
+
+[pytanie: sonderaktion]
+
+Sprawdź się. Czym była Sonderaktion Krakau?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Aresztowaniem profesorów krakowskich uczelni w listopadzie 1939 roku.
 
 [koniec odpowiedzi]
 

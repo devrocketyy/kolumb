@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 64 · „Mały krok”
 Temat: Przemiany cywilizacyjne po 1945 r.
 Dział: Świat po 1945 r.
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-64-przemiany-cywilizacyjne.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,46 @@ Na przykład: msza w językach narodowych zamiast łaciny, otwarcie na dialog z 
 ## Postęp techniczny
 
 Po wojnie rozwijała się energetyka jądrowa, komputery, tranzystory, telewizja, a od lat siedemdziesiątych komputery osobiste. Internet, który zaczynał jako projekt wojskowy, w latach dziewięćdziesiątych zmienił świat. Rozwijała się medycyna: antybiotyki, szczepionki, przeszczepy.
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: ksiezyc]
+
+Sprawdź się. Kiedy człowiek po raz pierwszy stanął na Księżycu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1969 roku, w misji Apollo 11.
+
+[koniec odpowiedzi]
+
+[pytanie: gagarin]
+
+Sprawdź się. Kto był pierwszym człowiekiem w kosmosie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Jurij Gagarin, w 1961 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: maj68]
+
+Sprawdź się. Czym był rok 1968 na Zachodzie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rokiem masowych protestów studenckich i kontrkultury.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

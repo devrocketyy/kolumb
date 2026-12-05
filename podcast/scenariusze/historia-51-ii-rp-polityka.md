@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 51 · „Pięć dni prezydentury”
 Temat: Dzieje polityczne II Rzeczypospolitej
 Dział: Lata 1914–1939
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 620 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-51-ii-rp-polityka.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -92,6 +92,34 @@ Sprawdź się. Na czym polegała polityka równowagi ministra Becka?
 [odpowiedź]
 
 Na utrzymywaniu poprawnych stosunków z Niemcami i ZSRR jednocześnie, bez sojuszu z żadnym z nich. Wyrazem tego były pakt o nieagresji z ZSRR z tysiąc dziewięćset trzydziestego drugiego roku i deklaracja z Niemcami z tysiąc dziewięćset trzydziestego czwartego.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: narutowicz]
+
+Sprawdź się. Kto był pierwszym prezydentem Polski i co go spotkało?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Gabriel Narutowicz, zamordowany kilka dni po objęciu urzędu w 1922 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: brzesc]
+
+Sprawdź się. Czym był proces brzeski?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Procesem przywódców opozycji centrolewicy, uwięzionych w twierdzy brzeskiej w czasach sanacji.
 
 [koniec odpowiedzi]
 

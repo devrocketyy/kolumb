@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 68 · „Chcemy chleba!”
 Temat: Stalinizm i jego erozja
 Dział: Polska po 1945 r.
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-68-stalinizm.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,46 @@ I jeszcze. Czego domagali się robotnicy w Poznaniu w czerwcu tysiąc dziewięć
 [odpowiedź]
 
 Poprawy warunków życia i płac, obniżenia norm pracy, a także wolności. Ich hasło brzmiało „Chcemy chleba!”.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: konstytucja52]
+
+Sprawdź się. Jak nazwano państwo w konstytucji z 1952 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Polska Rzeczpospolita Ludowa.
+
+[koniec odpowiedzi]
+
+[pytanie: wyszynski]
+
+Sprawdź się. Który prymas był więziony w czasach stalinowskich?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Kardynał Stefan Wyszyński.
+
+[koniec odpowiedzi]
+
+[pytanie: kolektywizacja]
+
+Sprawdź się. Czym była kolektywizacja rolnictwa?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przymusowym tworzeniem spółdzielni produkcyjnych zamiast gospodarstw indywidualnych.
 
 [koniec odpowiedzi]
 

@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 47 · „Kadrówka”
 Temat: Sprawa polska w czasie I wojny światowej
 Dział: Lata 1914–1939
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 620 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-47-sprawa-polska-iws.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -84,6 +84,34 @@ Sprawdź się. Co zapowiadał trzynasty punkt Wilsona?
 [odpowiedź]
 
 Utworzenie niepodległego państwa polskiego, obejmującego ziemie zamieszkane przez ludność polską, z wolnym dostępem do morza.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: legiony-pilsudski]
+
+Sprawdź się. Kto stworzył Legiony Polskie walczące u boku Austro-Węgier?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Józef Piłsudski.
+
+[koniec odpowiedzi]
+
+[pytanie: dmowski]
+
+Sprawdź się. Kto reprezentował Polskę na konferencji pokojowej w Paryżu obok Paderewskiego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Roman Dmowski.
 
 [koniec odpowiedzi]
 

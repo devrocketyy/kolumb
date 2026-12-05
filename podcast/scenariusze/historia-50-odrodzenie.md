@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 50 · „Cud nad Wisłą”
 Temat: Odrodzenie państwa polskiego
 Dział: Lata 1914–1939
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 600 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-50-odrodzenie.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -90,6 +90,34 @@ I jeszcze. Jakie znaczenie miała bitwa warszawska?
 [odpowiedź]
 
 Zatrzymała pochód Armii Czerwonej na Zachód, ocaliła niepodległość Polski i odwróciła losy wojny polsko-bolszewickiej, co doprowadziło do traktatu ryskiego.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: ryga]
+
+Sprawdź się. Jakim traktatem zakończyła się wojna polsko-bolszewicka?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pokojem ryskim w 1921 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: slask]
+
+Sprawdź się. Ile powstań śląskich wybuchło?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Trzy, w latach 1919–1921.
 
 [koniec odpowiedzi]
 

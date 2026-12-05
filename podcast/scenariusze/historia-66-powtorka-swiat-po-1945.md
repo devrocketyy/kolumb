@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 66 · Powtórka działu „Życie muru”
 Temat: Powtórka działu: Świat po 1945 r.
 Dział: Świat po 1945 r. (odcinki 62–65)
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 420 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-66-powtorka-swiat-po-1945.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -94,6 +94,34 @@ Na przykład: kryzys gospodarczy bloku wschodniego, reformy Gorbaczowa i rezygna
 [muzyka, krótko]
 
 Po wojnie świat podzielił się na dwa bloki. Przez prawie pół wieku trwała zimna wojna: kryzysy, wojny zastępcze, wyścig zbrojeń i kosmiczny. W tym czasie rozpadły się imperia kolonialne, a Europa Zachodnia zaczęła się jednoczyć. W tysiąc dziewięćset osiemdziesiątym dziewiątym roku komunizm upadł, w tysiąc dziewięćset dziewięćdziesiątym pierwszym rozpadł się ZSRR, a Europa Środkowa ruszyła w stronę NATO i Unii.
+
+## Dwie daty
+
+Dwie daty, które zamykają tę historię.
+
+[pytanie: mur-1961]
+
+Sprawdź się. Kiedy zbudowano mur berliński?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1961 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: zjednoczenie-niemiec]
+
+Sprawdź się. Kiedy zjednoczyły się Niemcy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W październiku 1990 roku.
+
+[koniec odpowiedzi]
 
 ## Na spokojnie
 

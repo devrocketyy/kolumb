@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 41 · „Afryka podzielona przy stole”
 Temat: Europa i świat w II poł. XIX i na pocz. XX w.
 Dział: Wiek XIX
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-41-swiat-xix-xx.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -102,6 +102,22 @@ Bo krzyżowały się tam interesy wielu państw i narodów: słabnącej Turcji, 
 W Rosji klęska z Japonią i bieda wywołały rewolucję. Dwudziestego drugiego stycznia tysiąc dziewięćset piątego roku wojsko strzelało do pokojowej manifestacji robotników w Petersburgu. Ten dzień nazwano krwawą niedzielą. Wybuchły strajki i bunty, również na ziemiach polskich.
 
 Car musiał ustąpić. Wydał manifest październikowy, obiecujący swobody obywatelskie i parlament, czyli Dumę Państwową. Ale wkrótce ograniczył jej uprawnienia.
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: ententa]
+
+Sprawdź się. Jakie państwa tworzyły trójporozumienie, czyli ententę?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Francja, Wielka Brytania i Rosja.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

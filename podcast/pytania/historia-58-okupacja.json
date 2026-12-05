@@ -1,8 +1,83 @@
 {
   "odcinek": "historia-58-okupacja",
   "pytania": [
-    {"id": "podzial", "typ": "abcd", "pytanie": "Generalne Gubernatorstwo to:", "odpowiedzi": ["Okupowana przez Niemców centralna część Polski", "Ziemie wcielone do Rzeszy", "Ziemie zajęte przez ZSRR", "Wolne Miasto Gdańsk"], "poprawna": 0, "wyjasnienie": "Stolicą był Kraków, rządził Hans Frank."},
-    {"id": "niemcy", "typ": "abcd", "pytanie": "Sonderaktion Krakau to:", "odpowiedzi": ["Aresztowanie profesorów UJ w 1939 r.", "Deportacja na Syberię", "Powstanie w Krakowie", "Akcja pomocy Żydom"], "poprawna": 0, "wyjasnienie": "Eksterminacja polskich elit."},
-    {"id": "katyn", "typ": "abcd", "pytanie": "Zbrodni katyńskiej dokonało w 1940 r.:", "odpowiedzi": ["NKWD na rozkaz władz ZSRR", "Gestapo", "SS w Generalnym Gubernatorstwie", "Wehrmacht w czasie kampanii wrześniowej"], "poprawna": 0, "wyjasnienie": "ZSRR przyznał się dopiero w 1990 r."}
+    {
+      "id": "podzial",
+      "typ": "abcd",
+      "pytanie": "Generalne Gubernatorstwo to:",
+      "odpowiedzi": [
+        "Okupowana przez Niemców centralna część Polski",
+        "Ziemie wcielone do Rzeszy",
+        "Ziemie zajęte przez ZSRR",
+        "Wolne Miasto Gdańsk"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Stolicą był Kraków, rządził Hans Frank."
+    },
+    {
+      "id": "niemcy",
+      "typ": "abcd",
+      "pytanie": "Sonderaktion Krakau to:",
+      "odpowiedzi": [
+        "Aresztowanie profesorów UJ w 1939 r.",
+        "Deportacja na Syberię",
+        "Powstanie w Krakowie",
+        "Akcja pomocy Żydom"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Eksterminacja polskich elit."
+    },
+    {
+      "id": "katyn",
+      "typ": "abcd",
+      "pytanie": "Zbrodni katyńskiej dokonało w 1940 r.:",
+      "odpowiedzi": [
+        "NKWD na rozkaz władz ZSRR",
+        "Gestapo",
+        "SS w Generalnym Gubernatorstwie",
+        "Wehrmacht w czasie kampanii wrześniowej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "ZSRR przyznał się dopiero w 1990 r."
+    },
+    {
+      "id": "gg",
+      "typ": "abcd",
+      "pytanie": "Siedzibą władz Generalnego Gubernatorstwa był:",
+      "odpowiedzi": [
+        "Kraków",
+        "Warszawa",
+        "Lublin",
+        "Łódź"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Hans Frank."
+    },
+    {
+      "id": "deportacje",
+      "typ": "abcd",
+      "pytanie": "Pod okupacją sowiecką masowo stosowano:",
+      "odpowiedzi": [
+        "deportacje w głąb ZSRS",
+        "germanizację nazwisk",
+        "wysiedlenia do Francji",
+        "branki do armii austriackiej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "1940–1941."
+    },
+    {
+      "id": "sonderaktion",
+      "typ": "abcd",
+      "pytanie": "Sonderaktion Krakau to aresztowanie:",
+      "odpowiedzi": [
+        "profesorów krakowskich",
+        "powstańców warszawskich",
+        "oficerów w Katyniu",
+        "Żydów z Łodzi"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Niszczenie elit."
+    }
   ]
 }

@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 52 · „Port z rybackiej wioski”
 Temat: Społeczeństwo i gospodarka II Rzeczypospolitej
 Dział: Lata 1914–1939
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 590 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-52-ii-rp-spoleczenstwo.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -90,6 +90,34 @@ Sprawdź się. Która mniejszość narodowa była w II Rzeczypospolitej najliczn
 [odpowiedź]
 
 Ukraińska. Mieszkała głównie w Małopolsce Wschodniej i na Wołyniu.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: gdynia]
+
+Sprawdź się. Dlaczego w II RP zbudowano port w Gdyni?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Aby Polska miała własny port niezależny od Wolnego Miasta Gdańska.
+
+[koniec odpowiedzi]
+
+[pytanie: analfabetyzm]
+
+Sprawdź się. Jakim wyzwaniem społecznym był analfabetyzm w II RP?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Dużym: wiele osób, zwłaszcza na wschodzie kraju, nie umiało czytać ani pisać, dlatego wprowadzono obowiązek szkolny.
 
 [koniec odpowiedzi]
 

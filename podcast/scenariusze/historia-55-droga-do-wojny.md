@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 55 · „Pokój dla naszych czasów”
 Temat: Świat na drodze do II wojny światowej
 Dział: II wojna światowa
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 610 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-55-droga-do-wojny.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -82,6 +82,34 @@ Podział Europy Środkowo-Wschodniej na niemiecką i sowiecką strefę wpływów
 [koniec odpowiedzi]
 
 Dwudziestego piątego sierpnia Polska podpisała sojusz wojskowy z Wielką Brytanią. Hitler przesunął atak o kilka dni. Ale nie zrezygnował.
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: anschluss]
+
+Sprawdź się. Czym był Anschluss?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przyłączeniem Austrii do Niemiec w 1938 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: monachium]
+
+Sprawdź się. Co postanowiono w Monachium w 1938 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Oddanie Niemcom Kraju Sudetów, części Czechosłowacji, bez udziału Czechosłowacji.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

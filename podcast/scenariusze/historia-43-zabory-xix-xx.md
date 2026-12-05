@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 43 · „Dzieci z Wrześni”
 Temat: Ziemie polskie pod zaborami (II poł. XIX w.)
 Dział: Wiek XIX
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 760 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-43-zabory-xix-xx.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -110,6 +110,22 @@ Sprawdź się. Którą partię kojarzysz z Józefem Piłsudskim, a którą z Rom
 [odpowiedź]
 
 Piłsudski z Polską Partią Socjalistyczną. Dmowski z Narodową Demokracją, czyli endecją.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: wrzesnia]
+
+Sprawdź się. Czego dotyczył strajk dzieci we Wrześni na początku dwudziestego wieku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Protestu przeciw nauce religii po niemiecku.
 
 [koniec odpowiedzi]
 
