@@ -656,6 +656,60 @@ window.KALK = {
         {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
       {n:'Budownictwo', suma:'suma', rozne:false, sk:[
         {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Elektromobilność', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Elektronika i fotonika', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Elektroradiologia', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['bio','chem','fiz'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Geoenergetyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','geo','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Geoinformatyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','geo','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Gospodarka o obiegu zamkniętym i ochrona klimatu', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['bio','chem','fiz','geo','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Górnictwo i geologia', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['chem','fiz','geo'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Informatyczne systemy automatyki', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Inteligentna elektronika', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Inżynieria pojazdów i napędów niskoemisyjnych', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Inżynieria surowców mineralnych', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['chem','fiz','geo'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Inżynieria systemów', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Matematyka i analiza danych', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Mechatroniczne systemy automatyki', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Optyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['bio','chem','fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Robotyka i automatyzacja procesów', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Zarządzanie i inżynieria produkcji', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Zarządzanie infrastrukturą i środowiskiem', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['bio','chem','fiz','geo','inf','mat'],wolny:true},
         {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]}
     ]},
   { id:'uam', nazwa:'Uniwersytet im. Adama Mickiewicza', skrot:'UAM',
@@ -1107,6 +1161,42 @@ window.KALK = {
       {n:'Zarządzanie zasobami ludzkimi', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/zarzadzanie-zasobami-ludzkimi-1', sk:[
         {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]}
     ]},
+  { id:'uml', nazwa:'Uniwersytet Medyczny w Łodzi', skrot:'UMed Łódź',
+    zrodlo:'https://rekrutacja.umed.pl/pliki/Uchwala_2026_57.pdf',
+    akt:'Uchwała nr 57/2026 Senatu UM w Łodzi z 25.06.2026 (§ 11 i zał. 1–14)', skala:'punkty', max:400,
+    uwaga:'1% podstawy = 1 pkt, 1% rozszerzenia = 2 pkt (angielski rozszerzony na farmacji i analityce = 0,5 pkt). Wynik z polskiego na lekarskim decyduje tylko przy remisie.',
+    kierunki:[
+      {n:'Kierunek lekarski', max:400, suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['bio:0:2','chem:0:2','mat:0:2','fiz:0:2']},{w:1,t:'W',p:['bio:0:2','chem:0:2','mat:0:2','fiz:0:2']}]},
+      {n:'Kierunek lekarsko-dentystyczny', max:400, suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['bio:0:2','chem:0:2','mat:0:2','fiz:0:2']},{w:1,t:'W',p:['bio:0:2','chem:0:2','mat:0:2','fiz:0:2']}]},
+      {n:'Farmacja', max:400, suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['chem:0:2']},{w:1,t:'W',p:['bio:1:2','mat:1:2','fiz:1:2','ang:0:0.5']}]},
+      {n:'Analityka medyczna', max:400, suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['bio:0:2']},{w:1,t:'W',p:['chem:1:2','fiz:1:2','mat:1:2','ang:0:0.5']}]},
+      {n:'Fizjoterapia', max:400, suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['bio:1:2']},{w:1,t:'W',p:['fiz:1:2','mat:1:2','chem:1:2','ang:0:2']}]},
+      {n:'Ratownictwo medyczne', max:800, suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['mat:1:2']},{w:1,t:'W',p:['pol:1:2']},{w:1,t:'W',p:['ang:1:2','obcy2:1:2']},{w:1,t:'W',p:['bio:1:2','fiz:1:2','chem:1:2','inf:1:2']}]}
+    ]},
+  { id:'sum', nazwa:'Śląski Uniwersytet Medyczny', skrot:'ŚUM',
+    zrodlo:'https://kandydat.sum.edu.pl/wp-content/uploads/2026/06/40-2026-Zalacznik-nr-2-Uchwaly-nr-40_2026.pdf', zrodloNazwa:'zał. 2 do uchwały 40/2026 (PDF)',
+    akt:'Uchwała nr 40/2026 Senatu ŚUM z 17.06.2026, zał. 2', skala:'punkty', max:200,
+    uwaga:'Lekarski i lekarsko-dentystyczny: biologia R + chemia, fizyka albo matematyka R, minimum 30% z każdego. Fizjoterapia: podstawa ×1, rozszerzenie ×1,5 (od 30%).',
+    kierunki:[
+      {n:'Kierunek lekarski', max:200, suma:'suma', rozne:true, wym:[['bio',30]], sk:[
+        {w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Kierunek lekarski (Filia w Bielsku-Białej)', max:200, suma:'suma', rozne:true, wym:[['bio',30]], sk:[
+        {w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Kierunek lekarsko-dentystyczny', max:200, suma:'suma', rozne:true, wym:[['bio',30]], sk:[
+        {w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Farmacja', max:200, suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['bio:0:1','chem:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Analityka medyczna', max:100, suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Fizjoterapia', max:150, suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['bio:1:1.5','chem:1:1.5','fiz:1:1.5','mat:1:1.5']}]}
+    ]},
   { id:'wum', nazwa:'Warszawski Uniwersytet Medyczny', skrot:'WUM',
     zrodlo:'https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik.pdf',
     akt:'Uchwała nr 42/2026 Senatu WUM, załączniki 6–14 (każdy kierunek osobno)',
@@ -1157,5 +1247,5 @@ window.KALK = {
         progi:[[2023,60,498,102],[2024,135,1133,102],[2025,132,1080,102],[2026,123,1573,110]]}
     ]}
   ],
-  wkrotce: ['Gdański, Śląski i Łódzki Uniwersytet Medyczny','Uniwersytet Medyczny w Poznaniu']
+  wkrotce: ['Gdański Uniwersytet Medyczny','Uniwersytet Medyczny w Poznaniu']
 };

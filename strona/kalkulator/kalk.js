@@ -32,7 +32,7 @@ function licz(k){ // najlepszy przydział przedmiotów do składników
 function analiza(k,u,pkt,pusty){
   if(!k.progi){return k.progiUwaga?`<div class="an"><p class="mut">${k.progiUwaga}</p></div>`:''}
   const max=k.max||u.max, pr=k.progi, ost=pr[pr.length-1], ys=pr.map(x=>x[1]);
-  const W=440,H=230,L=36,R=24,T=34,B=34, lo=Math.max(0,Math.floor(Math.min(...ys,pusty?Infinity:pkt)*.92)), hi=Math.min(max,Math.ceil(Math.max(...ys,pusty?0:pkt)*1.04));
+  const MOB=innerWidth<560,W=MOB?330:440,H=MOB?250:230,L=36,R=MOB?12:24,T=34,B=34, lo=Math.max(0,Math.floor(Math.min(...ys,pusty?Infinity:pkt)*.92)), hi=Math.min(max,Math.ceil(Math.max(...ys,pusty?0:pkt)*1.04));
   const PAD=22,X=i=>L+PAD+(pr.length===1?(W-L-R-2*PAD)/2:i*(W-L-R-2*PAD)/(pr.length-1)), Y=v=>T+(H-T-B)*(1-(v-lo)/((hi-lo)||1));
   const P=pr.map((x,i)=>[X(i),Y(x[1])]);
   let d=`M${P[0][0]},${P[0][1]}`;for(let i=1;i<P.length;i++){const [x0,y0]=P[i-1],[x1,y1]=P[i],cx=(x1-x0)/2;d+=` C${x0+cx},${y0} ${x1-cx},${y1} ${x1},${y1}`}
