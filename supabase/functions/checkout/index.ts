@@ -2,17 +2,42 @@
 //  • miesiac — subskrypcja odnawiana co miesiąc (karta, Apple Pay / Google Pay), anulowanie w każdej chwili;
 //  • matura  — jednorazowa płatność za dostęp do dnia DOSTEP_MATURA_DO (karta, BLIK, Przelewy24).
 // Cena zależy od planu i liczby przedmiotów: sekrety STRIPE_PRICE_MATURA_1/2/3 i STRIPE_PRICE_MIESIAC_1/2/3.
-import { stripe, json, cors, uczen, klientStripe, appUrl, listaPrzedmiotow } from '../_shared/wspolne.ts';
+//
+// POST { produkt: 'kurs', kurs: 'owopc' } → kurs olimpijski (kursy.indexlab.pl): jednorazowo, cena z sekretu
+// STRIPE_PRICE_KURS_OWOPC (zmiana ceny = nowa cena w Stripe i podmiana ID w sekrecie). Dostęp nadaje stripe-webhook.
+import { stripe, corsDla, jsonDla, uczen, klientStripe, appUrl, kursUrl, KURSY, listaPrzedmiotow } from '../_shared/wspolne.ts';
 
 // Progi cenowe: 1 przedmiot, 2 przedmioty, 3 i więcej (cena „wszystko”).
 const cena = (plan: string, n: number) => Deno.env.get(`STRIPE_PRICE_${plan.toUpperCase()}_${Math.min(n, 3)}`);
 
 Deno.serve(async (req) => {
-  if (req.method === 'OPTIONS') return new Response('ok', { headers: cors });
+  if (req.method === 'OPTIONS') return new Response('ok', { headers: corsDla(req) });
+  const json = (body: unknown, status = 200) => jsonDla(req, body, status);
   try {
     const user = await uczen(req);
     if (!user) return json({ error: 'Zaloguj się, aby kupić dostęp.' }, 401);
     const body = await req.json().catch(() => ({}));
+    if (body.produkt === 'kurs') {
+      const kurs = String(body.kurs ?? '');
+      if (!KURSY.includes(kurs)) return json({ error: 'Nieznany kurs.' }, 400);
+      const price = Deno.env.get(`STRIPE_PRICE_KURS_${kurs.toUpperCase()}`);
+      if (!price) return json({ error: 'Sprzedaż tego kursu jeszcze się nie rozpoczęła.' }, 400);
+      const meta = { app: 'indexlab', typ: 'kurs', kurs, user_id: user.id };
+      const session = await stripe.checkout.sessions.create({
+        customer: await klientStripe(user.id, user.email),
+        client_reference_id: user.id,
+        line_items: [{ price, quantity: 1 }],
+        mode: 'payment',
+        payment_method_types: ['card', 'blik', 'p24'],
+        success_url: kursUrl('#/plany/ok'),
+        cancel_url: kursUrl('#/plany'),
+        locale: 'pl',
+        allow_promotion_codes: true,
+        metadata: meta,
+        payment_intent_data: { metadata: meta },
+      });
+      return json({ url: session.url });
+    }
     const plan = body.plan;
     const przedmioty = listaPrzedmiotow(body.przedmioty);
     if (!['miesiac', 'matura'].includes(plan)) return json({ error: 'Nieznany plan.' }, 400);

@@ -3,11 +3,13 @@
 // Jedno konto Stripe może obsługiwać inne projekty: zdarzenia bez metadata.app='indexlab' są pomijane.
 // zdarzenia: checkout.session.completed, invoice.paid, customer.subscription.updated, customer.subscription.deleted
 import Stripe from 'npm:stripe@17.7.0';
-import { stripe, admin, listaPrzedmiotow } from '../_shared/wspolne.ts';
+import { stripe, admin, listaPrzedmiotow, KURSY } from '../_shared/wspolne.ts';
 
 const SECRET = Deno.env.get('STRIPE_WEBHOOK_SECRET') ?? '';
 const MATURA_DO = Deno.env.get('DOSTEP_MATURA_DO') ?? '2027-05-31'; // koniec dostępu „do matury”
 const crypto = Stripe.createSubtleCryptoProvider();
+// Koniec dostępu do kursu olimpijskiego: sekret DOSTEP_KURS_<KURS>_DO, np. DOSTEP_KURS_OWOPC_DO=2028-05-31.
+const KURS_DO: Record<string, string> = { owopc: Deno.env.get('DOSTEP_KURS_OWOPC_DO') ?? '2028-05-31' };
 
 const iso = (sec?: number | null) => (sec ? new Date(sec * 1000).toISOString() : null);
 const koniecOkresu = (sub: Stripe.Subscription) =>
@@ -78,6 +80,21 @@ Deno.serve(async (req) => {
         if (!nasze(s.metadata)) break;
         const uid = s.client_reference_id || s.metadata?.user_id;
         if (!uid) break;
+        // kurs olimpijski (kursy.indexlab.pl) — osobna tabela, bez programu poleceń matury
+        if (s.metadata?.typ === 'kurs') {
+          const kurs = s.metadata?.kurs ?? '';
+          if (s.payment_status !== 'paid' || !KURSY.includes(kurs)) break;
+          await admin.from('dostep').upsert({ user_id: uid, stripe_customer: s.customer, updated_at: new Date().toISOString() });
+          const koniec = new Date(`${KURS_DO[kurs] ?? '2028-05-31'}T23:59:59+02:00`).toISOString();
+          const { data: stary } = await admin.from('dostep_kurs').select('wazne_do').eq('user_id', uid).eq('kurs', kurs).maybeSingle();
+          const { error } = await admin.from('dostep_kurs').upsert({
+            user_id: uid, kurs, plan: 'kurs', zrodlo: 'stripe', status: 'active', stripe_payment: (s.payment_intent as string) ?? s.id,
+            wazne_do: stary?.wazne_do && new Date(stary.wazne_do) > new Date(koniec) ? stary.wazne_do : koniec,
+            updated_at: new Date().toISOString(),
+          });
+          if (error) throw error;
+          break;
+        }
         if (s.mode === 'subscription' && s.subscription) {
           await zSubskrypcji(await stripe.subscriptions.retrieve(s.subscription as string));
         } else if (s.mode === 'payment' && s.payment_status === 'paid') {

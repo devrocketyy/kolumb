@@ -6,6 +6,7 @@ import * as cloud from './cloud.js';
 import * as dostep from './dostep.js';
 import * as podcast from './podcast.js';
 import * as CFG from './config.js';
+import { APL } from './aplikacja.js';
 if (CFG.WYGLAD?.nowy) document.documentElement.classList.add('wyglad-nowy');
 import { cardKey, nextState, intervalLabel, summary, buildQueue, newAllowance, MASTERED_BOX, setAutoRate, tempoAuto, newPerDay } from './srs.js';
 
@@ -407,7 +408,7 @@ function coreCard(s) {
   const tematy = all.filter((u) => { const x = summary(s.id, [u], 0); return x.total && x.seen === x.total; }).length;
   const rows = s.dzialy.map((d) => { const x = summary(s.id, d.poddzialy, 0); return { d, p: x.total ? x.seen / x.total : 0, m: x.total ? x.mastered / x.total : 0 }; });
   return `<section class="core-card" aria-label="Postęp w podstawie programowej">
-    <div class="core-head"><span class="eyebrow">Podstawa programowa · ${esc(s.nazwa)}</span><a href="#/nauka" class="core-link">Nauka ${ICONS.next}</a></div>
+    <div class="core-head"><span class="eyebrow">${APL.tryb === 'kurs' ? 'Kurs' : 'Podstawa programowa'} · ${esc(s.nazwa)}</span><a href="#/nauka" class="core-link">Nauka ${ICONS.next}</a></div>
     <div class="core-num"><b>${pctFine(done)}</b><span>%</span></div>
     <p class="core-sub">materiału przerobione</p>
     <div class="core-bar" role="img" aria-label="Przerobione ${pct(done)}%, opanowane ${pct(mast)}%"><i style="width:${done * 100}%"></i><i class="m" style="width:${mast * 100}%"></i></div>
@@ -503,14 +504,14 @@ function planCard(s) {
   const zOk = p.zRate && p.zDzis >= p.zRate;
   return `<section class="card plan-card">
     <a class="plan-top" href="#/plan" aria-label="Zmień plan">
-      <div class="plan-days"><b>${p.dniDoMatury}</b><span>${plural(p.dniDoMatury, 'dzień', 'dni', 'dni')} do matury</span></div>
+      <div class="plan-days"><b>${p.dniDoMatury}</b><span>${plural(p.dniDoMatury, 'dzień', 'dni', 'dni')} ${APL.doEgzaminu}</span></div>
       <div class="plan-text"><strong>Plan na dziś</strong><small>koniec materiału: ${fmtShort(p.koniec)} · ok. ${p.minuty} min${p.rezerwa < POWTORKI_MIN && p.fresh ? ' · <b>za mało czasu na powtórki</b>' : ''}</small></div>
       <span class="plan-edit">${ICONS.next}</span>
     </a>
     <div class="plan-today">
       <a class="plan-chip" href="${(() => { const r = recommendedUnit(s); return r?.u ? `#/lekcja/${enc(s.id)}/p/${enc(r.u.id)}` : '#/nauka'; })()}"><b>${npd}</b><span>${plural(npd, 'nowa fiszka', 'nowe fiszki', 'nowych fiszek')} →</span></a>
-      <a class="plan-chip ${zOk ? 'ok' : ''}" href="${nextTasksHref(s)}"><b>${p.zDzis}/${p.zRate}</b><span>zadania ${zOk ? '✓' : '→'}</span>
-        <i style="width:${p.zRate ? Math.min(100, (p.zDzis / p.zRate) * 100) : 100}%"></i></a>
+      ${p.zRate ? `<a class="plan-chip ${zOk ? 'ok' : ''}" href="${nextTasksHref(s)}"><b>${p.zDzis}/${p.zRate}</b><span>zadania ${zOk ? '✓' : '→'}</span>
+        <i style="width:${Math.min(100, (p.zDzis / p.zRate) * 100)}%"></i></a>` : APL.tryb === 'kurs' ? '<a class="plan-chip" href="#/moduly"><b>PDF</b><span>moduły →</span></a>' : `<a class="plan-chip ok" href="${nextTasksHref(s)}"><b>0/0</b><span>zadania ✓</span><i style="width:100%"></i></a>`}
     </div>
   </section>`;
 }
@@ -812,7 +813,7 @@ function wlasnaCard(s) {
   const ile = (r) => (sc ? pulaWlasna(sc, r).length : 0);
   return `<section class="card plan-card">
     <a class="plan-top" href="#/powtorka">
-      ${p.data ? `<div class="plan-days"><b>${p.dniDoMatury}</b><span>${plural(p.dniDoMatury, 'dzień', 'dni', 'dni')} do matury</span></div>` : ''}
+      ${p.data ? `<div class="plan-days"><b>${p.dniDoMatury}</b><span>${plural(p.dniDoMatury, 'dzień', 'dni', 'dni')} ${APL.doEgzaminu}</span></div>` : ''}
       <div class="plan-text"><strong>Twoja powtórka</strong><small>uczysz się na własną rękę · ${sel.tematy.length ? `${sel.tematy.length} ${plural(sel.tematy.length, 'temat', 'tematy', 'tematów')}` : 'cały kurs'}</small></div>
       <span class="plan-edit">${ICONS.next}</span>
     </a>
@@ -939,8 +940,8 @@ function viewPlan() {
       <div class="plan-tile"><b id="pl-z"></b><span>zadań dziennie</span></div>
       <div class="plan-tile" id="pl-mt"><b id="pl-m"></b><span>minut dziennie</span></div>
     </div>
-    <details class="card plan-exam"><summary>Matura: <b id="pl-ed"></b></summary>
-      <input class="type-input" type="date" id="plan-data" value="${esc(draft.data)}" min="${isoDay(todayStart() + 2 * DAY)}" aria-label="Data matury">
+    <details class="card plan-exam"><summary>${duza(APL.egzamin)}: <b id="pl-ed"></b></summary>
+      <input class="type-input" type="date" id="plan-data" value="${esc(draft.data)}" min="${isoDay(todayStart() + 2 * DAY)}" aria-label="Data: ${APL.egzamin}">
     </details>
     <button type="button" class="btn btn-primary btn-lg" data-act="save">${first ? 'Zaczynam' : 'Zapisz plan'}</button>
     <div class="plan-more">
@@ -959,7 +960,7 @@ function viewPlan() {
     range.value = p.dni;
     range.style.setProperty('--v', `${(p.dni / max) * 100}%`);
     $('#pl-date').textContent = fmtDay(p.koniec);
-    $('#pl-egz').textContent = `matura ${fmtShort(egz)}`;
+    $('#pl-egz').textContent = `${APL.egzamin} ${fmtShort(egz)}`;
     $('#pl-ed').textContent = fmtDay(egz);
     $('#pl-learn').style.width = `${(p.dni / max) * 100}%`;
     $('#pl-rez').style.width = `${100 - (p.dni / max) * 100}%`;
@@ -1033,7 +1034,7 @@ function viewHome() {
     <div class="t-blk" style="order:10">${s ? planHtml(s, rec, todo, best) : ''}</div>
     </div><div class="today-side">
     <div class="t-blk" style="order:1">${subjSwitch()}</div>
-    <div class="t-blk" style="order:4">${s ? prognozaCard(s) : ''}</div>
+    <div class="t-blk" style="order:4">${s && APL.prognoza ? prognozaCard(s) : ''}</div>
     <div class="t-blk" style="order:5">${premiumCard()}</div>
     <div class="t-blk" style="order:7">${showInstall ? `<div class="install-banner">
         <div><strong>Zainstaluj IndexLab</strong><span>Ikona na ekranie głównym i nauka bez internetu.</span></div>
@@ -1111,12 +1112,12 @@ function viewNauka() {
     <div class="plan-tiles nauka-tiles">
       <a class="plan-tile" href="#/statystyki"><b>${pct(sm.progress)}%</b><span>opanowane</span></a>
       <a class="plan-tile ${best ? '' : 'off'}" href="${best ? `#/fiszki/${enc(s.id)}/d/${enc(best.d.id)}` : '#/nauka'}"><b>${sm.due}</b><span>do powtórki</span></a>
-      <a class="plan-tile" href="${nextTasksHref(s)}"><b>${zDone}<small>/${zad.length}</small></b><span>zadań</span></a>
+      ${APL.tryb === 'kurs' && !zad.length ? '<a class="plan-tile" href="#/moduly"><b>20</b><span>modułów</span></a>' : `<a class="plan-tile" href="${nextTasksHref(s)}"><b>${zDone}<small>/${zad.length}</small></b><span>zadań</span></a>`}
     </div>
     <a class="card rev-link" href="#/powtorka"><span class="quest-icon">${ICONS.redo}</span><span class="plan-text"><strong>Własna powtórka</strong><small>Wybierz tematy i powtarzaj, co chcesz</small></span>${ICONS.next}</a>
     ${wydarzeniaChronologii(s).length ? `<a class="card rev-link" href="#/os-czasu"><span class="quest-icon">${ICONS.clock}</span><span class="plan-text"><strong>Oś czasu</strong><small>Gra: ułóż wydarzenia od najstarszego</small></span>${ICONS.next}</a>` : ''}
     ${schematyOf(s).length ? `<a class="card rev-link" href="#/schematy/${enc(s.id)}"><span class="quest-icon">${ICONS.schemat}</span><span class="plan-text"><strong>Schematy</strong><small>${schematyOf(s).length} rysunków i procesów do ćwiczenia</small></span>${ICONS.next}</a>` : ''}
-    <a class="card rev-link" href="#/podcast"><span class="quest-icon">${ICONS.play}</span><span class="plan-text"><strong>Podcast IndexLab</strong><small>Słuchaj tematów w drodze do szkoły</small></span>${ICONS.next}</a>
+    ${APL.tryb === 'kurs' ? '' : `<a class="card rev-link" href="#/podcast"><span class="quest-icon">${ICONS.play}</span><span class="plan-text"><strong>Podcast IndexLab</strong><small>Słuchaj tematów w drodze do szkoły</small></span>${ICONS.next}</a>`}
     <div class="route" data-sid="${esc(s.id)}">${pathHtml(s, rec)}</div>`;
   bindSubjSwitch(viewNauka);
   const wrap = app.querySelector('.route');
@@ -3147,12 +3148,15 @@ function viewKonto() {
       <aside class="auth-hero" aria-hidden="true">
         <div class="auth-logo">${BRAND_NAME}</div>
         <div class="auth-stack">
-          <div class="auth-card"><small>Historia</small><b>15 VII 1410</b><span>Bitwa pod Grunwaldem</span></div>
+          ${APL.tryb === 'kurs' ? `<div class="auth-card"><small>Prawa człowieka</small><b>10 XII 1948</b><span>Powszechna Deklaracja Praw Człowieka</span></div>
+          <div class="auth-card"><small>Rada Europy</small><b>1950</b><span>Europejska Konwencja Praw Człowieka</span></div>
+          <div class="auth-card"><small>Konstytucja RP</small><b>Art. 80</b><span>Wniosek do RPO</span></div>
+          <div class="auth-card"><small>ONZ</small><b>1989</b><span>Konwencja o prawach dziecka</span></div>` : `<div class="auth-card"><small>Historia</small><b>15 VII 1410</b><span>Bitwa pod Grunwaldem</span></div>
           <div class="auth-card"><small>Biologia</small><b>2n = 46</b><span>Kariotyp człowieka</span></div>
           <div class="auth-card"><small>WOS</small><b>Art. 158</b><span>Konstruktywne wotum nieufności</span></div>
-          <div class="auth-card"><small>Historia</small><b>3 V 1791</b><span>Konstytucja 3 maja</span></div>
+          <div class="auth-card"><small>Historia</small><b>3 V 1791</b><span>Konstytucja 3 maja</span></div>`}
         </div>
-        <p class="auth-claim">Fiszki, zadania i próbne matury<br>w jednym miejscu.</p>
+        <p class="auth-claim">${APL.hasloLogowania}</p>
       </aside>
       <div class="auth-main">
         <div class="auth-logo auth-logo-sm">${BRAND_NAME}</div>
@@ -3298,7 +3302,7 @@ function viewPrzedmiot() {
       return `<button type="button" class="subj-tile ${s.id === cur ? 'active' : ''}" data-sid="${esc(s.id)}">
         <span class="subj-icon" data-sid="${esc(s.id)}">${subjectIcon(s)}</span>
         <span class="subj-body"><span class="subj-name">${esc(s.nazwa)}</span>
-          <small>Matura rozszerzona${dni > 0 ? ` · egzamin za ${dni} ${plural(dni, 'dzień', 'dni', 'dni')}` : ''}</small>
+          <small>${esc(APL.podpisPrzedmiotu)}${dni > 0 ? ` · ${APL.tryb === 'kurs' ? esc(APL.egzamin) : 'egzamin'} za ${dni} ${plural(dni, 'dzień', 'dni', 'dni')}` : ''}</small>
           ${sm ? `<span class="subj-prog"><span class="core-mini"><i style="width:${sm.progress * 100}%"></i></span><b>${pctFine(sm.progress)}%</b></span>` : ''}</span>
         ${s.id === cur ? '<span class="subj-badge">Wybrany</span>' : ICONS.next}</button>`; }).join('')}</div>
     <button type="button" class="link-btn" data-act="logout">Zmień profil</button>
@@ -3503,15 +3507,95 @@ function premiumCard() {
   if (!dostep.wlaczone()) return '';
   const s = currentSubject();
   if (s && dostep.aktywny(s.id)) {
-    const st = dostep.pelny() ? dostep.biezacy() : dostep.mojePrzedmioty().find((r) => r.przedmiot === s.id);
+    const st = APL.tryb === 'kurs' ? dostep.mojeKursy().find((r) => r.kurs === s.id) : dostep.pelny() ? dostep.biezacy() : dostep.mojePrzedmioty().find((r) => r.przedmiot === s.id);
     return `<a class="card plan-card" href="#/plany"><span class="quest-icon">${ICONS.check}</span>
       <span class="plan-text"><strong>${dostep.pelny() ? 'IndexLab Premium' : `${esc(s.nazwa)} — pełny kurs`}</strong><small>Aktywny do ${fmtDay(new Date(st.wazne_do).getTime())}${st.plan === 'miesiac' && st.status === 'active' ? ' · odnawia się automatycznie' : st.status === 'anulowana' ? ' · subskrypcja anulowana' : ''}</small></span>${ICONS.next}</a>`;
   }
   return maZablokowane() ? `<a class="card plan-card premium-cta" href="#/plany"><span class="quest-icon">${ICONS.lock}</span>
-    <span class="plan-text"><strong>Odblokuj pełny kurs${s ? ` — ${esc(s.nazwa)}` : ''}</strong><small>Wszystkie działy, arkusze CKE z omówieniem i bank zadań. Około 30% kursu masz za darmo.</small></span>${ICONS.next}</a>` : '';
+    <span class="plan-text"><strong>Odblokuj pełny kurs${s ? ` — ${esc(s.nazwa)}` : ''}</strong><small>${APL.tryb === 'kurs' ? 'Wszystkie moduły, fiszki i arkusze próbne. Część kursu masz za darmo.' : 'Wszystkie działy, arkusze CKE z omówieniem i bank zadań. Około 30% kursu masz za darmo.'}</small></span>${ICONS.next}</a>` : '';
+}
+
+const duza = (t) => String(t || '').charAt(0).toUpperCase() + String(t || '').slice(1);
+
+// ---------- aplikacja kursowa: zakup kursu ----------
+async function viewPlanyKurs(ok) {
+  const zalogowany = !!cloud.account();
+  const render = (msg = '') => {
+    const moje = dostep.mojeKursy();
+    const kursy = APL.kursy || [];
+    app.innerHTML = `
+      ${pageHead('Kursy IndexLab', '#/', 'Zakup i dostęp')}
+      ${ok && !dostep.aktywny() ? '<section class="card"><p><strong>Dziękujemy!</strong> Czekamy na potwierdzenie płatności — to zwykle kilka sekund.</p></section>' : ''}
+      ${moje.length ? `<section class="card premium-on">
+          <h2 class="card-title">Twoje kursy</h2>
+          <ul class="moje-kursy">${moje.map((r) => `<li><span class="mk-check">${ICONS.check}</span><b>${esc((kursy.find((k) => k.id === r.kurs) || {}).nazwa || r.kurs)}</b><small>dostęp do ${fmtDay(new Date(r.wazne_do).getTime())}</small></li>`).join('')}</ul>
+          <a class="btn btn-primary btn-lg" href="#/">Ucz się</a>
+        </section>` : ''}
+      ${kursy.filter((k) => !moje.some((r) => r.kurs === k.id)).map((k) => `<section class="card kup-box">
+          <h2 class="card-title">${esc(k.nazwa)}</h2>
+          <p class="plan-cena"><b>${esc(k.cena)}</b><span>jednorazowo · ${esc(k.cenaOpis || '')} · dostęp do ${esc(k.dostepDo)}</span></p>
+          <ul class="premium-list">${(k.zawartosc || []).map((z) => `<li>${esc(z)}</li>`).join('')}</ul>
+          <p class="muted small">Płatność BLIK-iem, Przelewy24 lub kartą. Bez odnawiania. Rodzic może zapłacić swoją kartą — dostęp trafia na konto, na którym jesteś zalogowany.</p>
+          ${zalogowany ? `<label class="auth-check zgoda-kup"><input type="checkbox" id="zgoda-kup"><span>Chcę mieć dostęp od razu. Wiem, że po rozpoczęciu dostarczania treści tracę prawo odstąpienia od umowy w ciągu 14 dni (<a href="prawne/regulamin.html#odstapienie" target="_blank" rel="noopener">§ 7 Regulaminu</a>).</span></label>` : connectHtml(true, 'Kurs przypisujemy do konta e-mail — to samo konto działa w aplikacji maturalnej IndexLab. Postęp zapisuje się na każdym urządzeniu.')}
+          <button type="button" class="btn btn-primary btn-xl" data-kurs="${esc(k.id)}" ${zalogowany ? '' : 'disabled'}>Kup kurs</button>
+        </section>`).join('')}
+      <section class="card">
+        <h2 class="card-title">Masz kod dostępu?</h2>
+        <form class="pop-row" id="kod-form"><input class="type-input" name="kod" maxlength="40" placeholder="np. ABCD-EFGH-JKLM" autocomplete="off" autocapitalize="characters" aria-label="Kod dostępu" ${zalogowany ? '' : 'disabled'}><button type="submit" class="btn btn-ghost btn-sm" ${zalogowany ? '' : 'disabled'}>Aktywuj</button></form>
+        <p class="muted small">Kod dostajesz np. w prezencie albo po zakupie przelewem.</p>
+      </section>
+      ${msg ? `<p class="acc-msg" role="status">${esc(msg)}</p>` : ''}
+      <p class="muted small">Płatności obsługuje Stripe — IndexLab nie widzi danych Twojej karty. Pytania: kontakt.indexlab@gmail.com</p>`;
+    bindConnect(() => viewPlany());
+    app.querySelectorAll('[data-kurs]').forEach((b) => b.addEventListener('click', async () => {
+      const z = app.querySelector('#zgoda-kup');
+      if (z && !z.checked) { z.closest('label').classList.add('shake'); setTimeout(() => z.closest('label').classList.remove('shake'), 500); return toast('Zaznacz zgodę na natychmiastowy dostęp.'); }
+      b.disabled = true;
+      try { await dostep.kupKurs(b.dataset.kurs); } catch (err) { b.disabled = false; toast(err.message); }
+    }));
+    app.querySelector('#kod-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const kod = e.target.kod.value.trim();
+      if (!kod) return;
+      try { await dostep.wykorzystajKod(kod); await zaladujTresci(); game.sound('ok'); render('Kod aktywny — kurs odblokowany.'); } catch (err) { render(err.message); }
+    });
+  };
+  render();
+  await dostep.odswiez().catch(() => null);
+  if (ok && !dostep.aktywny()) {
+    for (let i = 0; i < 10 && !dostep.aktywny() && location.hash === '#/plany/ok'; i++) {
+      await new Promise((r) => setTimeout(r, 2000));
+      await dostep.odswiez().catch(() => null);
+    }
+  }
+  if (!location.hash.startsWith('#/plany')) return;
+  if (dostep.aktywny() && maZablokowane()) await zaladujTresci();
+  render(ok && dostep.aktywny() ? 'Płatność przyjęta — kurs odblokowany. Zacznij od Modułu 0.' : '');
+}
+
+// ---------- aplikacja kursowa: moduły i arkusze (PDF z prywatnego kubła Storage) ----------
+function viewModuly() {
+  const s = currentSubject();
+  const grupy = s?.moduly || [];
+  const ma = s && dostep.aktywny(s.id);
+  app.innerHTML = `${pageHead('Moduły', null, s ? s.nazwa : '')}
+    ${!grupy.length ? '<section class="card"><p class="muted">Materiały tego kursu pojawią się wkrótce.</p></section>' : grupy.map((g) => `<section class="card">
+      <h2 class="card-title">${esc(g.nazwa)}</h2>${g.opis ? `<p class="muted small">${esc(g.opis)}</p>` : ''}
+      <div class="dzial-list">${(g.pliki || []).map((f) => {
+        const wolny = f.demo || ma;
+        return `<button type="button" class="dzial-row" data-plik="${esc(f.plik)}" ${wolny ? '' : 'data-zamek="1"'}>
+          <span class="dzial-name">${esc(f.nazwa)}${f.opis ? `<small class="muted">${esc(f.opis)}</small>` : ''}</span>${wolny ? ICONS.next : ICONS.lock}</button>`;
+      }).join('')}</div></section>`).join('')}`;
+  app.querySelectorAll('[data-plik]').forEach((b) => b.addEventListener('click', async () => {
+    if (b.dataset.zamek) { location.hash = '#/plany'; return; }
+    const okno = window.open('', '_blank');
+    try { const u = await dostep.linkDoPliku(b.dataset.plik); if (okno) okno.location.href = u; else location.href = u; }
+    catch (e) { okno?.close(); toast(e.message); }
+  }));
 }
 
 async function viewPlany(ok) {
+  if (APL.tryb === 'kurs') return viewPlanyKurs(ok);
   if (!dostep.wlaczone()) {
     app.innerHTML = `${pageHead('Plany', '#/profil')}<section class="card"><p>Wszystkie treści IndexLab są teraz dostępne bez opłat.</p></section>`;
     return;
@@ -4213,6 +4297,7 @@ const routes = [
   [/^#\/podcast\/(.+)$/, viewOdcinek],
   [/^#\/os-czasu$/, viewOsCzasu],
   [/^#\/plany(?:\/(ok))?$/, viewPlany],
+  [/^#\/moduly$/, viewModuly],
   [/^#\/panel$/, viewPanel],
 ];
 
@@ -4244,7 +4329,7 @@ function route() {
   } else notFound();
 
   const tab = /^#\/(statystyki|profil|ustawienia)/.test(hash) ? 'stats'
-    : hash.startsWith('#/matura') || hash.startsWith('#/zadania') || hash.startsWith('#/egzamin') ? 'matura'
+    : hash.startsWith('#/matura') || hash.startsWith('#/moduly') || hash.startsWith('#/zadania') || hash.startsWith('#/egzamin') ? 'matura'
     : hash.startsWith('#/aktualnosci') ? 'news'
     : /^#\/(nauka|podcast|os-czasu|szukaj|d\/|p\/|lista|schemat|fiszki|test|lekcja)/.test(hash) ? 'nauka' : 'home';
   document.querySelectorAll('.tabbar a').forEach((a) => {
@@ -4334,7 +4419,7 @@ async function init() {
   if (!(await prywatnyDostep())) {
     document.body.classList.add('in-gate', 'wkrotce-on');
     app.innerHTML = `<section class="wkrotce"><div class="auth-logo">${BRAND_NAME}</div>
-      <h1>Już wkrótce</h1><p>Pracujemy nad aplikacją do nauki na maturę rozszerzoną z WOS i historii.</p>
+      <h1>Już wkrótce</h1><p>${APL.wkrotce}</p>
       <p class="wkrotce-mail">kontakt.indexlab@gmail.com</p></section>`;
     return;
   }

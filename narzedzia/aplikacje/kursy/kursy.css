@@ -1,0 +1,15 @@
+/* IndexLab Kursy — granatowy akcent, żeby aplikacji nie dało się pomylić z maturalną. Dołączany tylko w buildzie kursy. */
+:root { --accent: #1B2F5E; --accent-shadow: #101D3D; --accent-text: #1B2F5E; --accent-soft: #E4E9F4; --on-accent: #FFFFFF; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --accent: #9DB4E8; --accent-shadow: #7D96D0; --accent-text: #B5C7F0; --accent-soft: #151E33; --on-accent: #0B1120; }
+}
+:root[data-theme="dark"] { --accent: #9DB4E8; --accent-shadow: #7D96D0; --accent-text: #B5C7F0; --accent-soft: #151E33; --on-accent: #0B1120; }
+.wyglad-nowy .subj-icon[data-sid="owopc"], .wyglad-nowy[data-przedmiot="owopc"] .course-pill-icon { background: #1B2F5E; color: #fff; }
+.wyglad-nowy[data-przedmiot="owopc"] { --s-kolor: #1B2F5E; --s-kolor-soft: #E4E9F4; }
+.btn-primary { --b: var(--accent); --bs: var(--accent-shadow); --bc: var(--on-accent); }
+/* Moduły: lista plików PDF */
+button.dzial-row { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+button.dzial-row .dzial-name { display: flex; flex-direction: column; font-weight: 600; }
+button.dzial-row .dzial-name small { font-weight: 400; }
+button.dzial-row svg { width: 20px; height: 20px; flex: none; }
+.core-head .eyebrow { color: #A9BCE8; }
