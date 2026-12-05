@@ -63,6 +63,7 @@ crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)).then(b=>{const h=[..
     <p class="mut drobne">Wyniki zapisują się tylko w tej przeglądarce.</p>
   </section>
   <section class="wyj" aria-label="Wyniki">
+    <div class="szukaj"><input id="szukaj" type="search" placeholder="Szukaj kierunku, np. psychologia" aria-label="Szukaj kierunku"></div>
     <div class="filtry">
       <div class="chipy" id="chipy" role="tablist" aria-label="Uczelnia"></div>
       <label class="sortuj">Kolejność <select id="sort"><option value="ucz">wg uczelni</option><option value="pct">najlepiej dla mnie</option></select></label>

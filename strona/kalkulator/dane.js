@@ -301,20 +301,256 @@ window.KALK = {
     akt:'Uchwała nr 218/2025/2026 Senatu UAM z 29.06.2026, zał. 1', skala:'0–100 pkt', max:100,
     uwaga:'Każdy przedmiot ma osobną wagę dla podstawy i rozszerzenia; liczy się korzystniejsza.',
     kierunki:[
-      {n:'Prawo', suma:'suma', rozne:true, sk:[
+      {n:'Administracja', suma:'suma', rozne:true, s:3, sk:[
         {w:1,t:'W',p:['pol:0.15:0.3']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['his:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
-      {n:'Administracja', suma:'suma', rozne:true, sk:[
-        {w:1,t:'W',p:['pol:0.15:0.3']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['his:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
-      {n:'Psychologia', suma:'suma', rozne:true, sk:[
-        {w:1,t:'W',p:['ang:0.1:0.3','obcy2:0.1:0.3']},{w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['bio:0.2:0.4','chem:0.2:0.4','filoz:0.2:0.4','fiz:0.2:0.4','geo:0.2:0.4','his:0.2:0.4','inf:0.2:0.4','gre:0.2:0.4','lac:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
-      {n:'Informatyka', suma:'suma', rozne:true, sk:[
-        {w:1,t:'W',p:['mat:0:0.8']},{w:1,t:'W',p:['inf:0:0.2','chem:0:0.1','fiz:0:0.1']}]},
-      {n:'Filologia angielska', suma:'suma', rozne:true, sk:[
+      {n:'Akustyka, specjalność protetyka słuchu i ochrona przed hałasem', suma:'suma', rozne:true, s:5, sk:[
+        {w:1,t:'W',p:['pol:0.05:0.1']},{w:1,t:'W',p:['ang:0.05:0.1','obcy2:0.05:0.1']},{w:1,t:'W',p:['fiz:0:0.8','mat:0.6:0.8','inf:0:0.5','bio:0:0.3','chem:0:0.3','geo:0:0.3']}]},
+      {n:'Amerykanistyka', suma:'suma', rozne:true, s:6, sk:[
         {w:1,t:'W',p:['pol:0:0.2']},{w:1,t:'W',p:['ang:0:0.8']}]},
-      {n:'Biologia', suma:'suma', rozne:true, sk:[
+      {n:'Archeologia', suma:'suma', rozne:true, s:11, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.3']},{w:1,t:'W',p:['mat:0.1:0.2']},{w:1,t:'W',p:['pol:0.1:0.2','mat:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','bio:0.1:0.2','chem:0.1:0.2','fiz:0.1:0.2','inf:0.1:0.2','his:0.1:0.2','wos:0.1:0.2','geo:0.1:0.2','filoz:0.1:0.2','lac:0.1:0.2','biz:0.1:0.2','hsz:0.1:0.2','hmu:0.1:0.2','gre:0.1:0.2']},{w:1,t:'W',p:['geo:0:0.3','his:0:0.3']}]},
+      {n:'Astronomia', suma:'suma', rozne:true, s:14, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.1']},{w:1,t:'W',p:['ang:0.2:0.3','ang:0.1:0.1','obcy2:0.1:0.1']},{w:1,t:'W',p:['fiz:0.4:0.6','mat:0.4:0.6','geo:0.2:0.4','inf:0.2:0.4','bio:0.1:0.2','chem:0.1:0.2']}]},
+      {n:'Bałkanistyka', suma:'suma', rozne:true, s:16, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.3:0.6','obcy2:0.3:0.6']}]},
+      {n:'Bezpieczeństwo narodowe', suma:'suma', rozne:true, s:17, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.3']},{w:1,t:'W',p:['ang:0.2:0.2','obcy2:0.2:0.2']},{w:1,t:'W',p:['wos:0.3:0.5','his:0.2:0.4','pol:0.1:0.2','mat:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','bio:0.1:0.2','chem:0.1:0.2','fiz:0.1:0.2','inf:0.1:0.2','his:0.1:0.2','wos:0.1:0.2','geo:0.1:0.2','filoz:0.1:0.2','lac:0.1:0.2','biz:0.1:0.2','hsz:0.1:0.2','hmu:0.1:0.2','gre:0.1:0.2']}]},
+      {n:'Biofizyka', suma:'suma', rozne:true, s:19, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.3:0.6','chem:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6']}]},
+      {n:'Bioinformatyka', suma:'suma', rozne:true, s:20, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.2']},{w:1,t:'W',p:['mat:0.1:0.4']},{w:1,t:'W',p:['bio:0.1:0.4','inf:0.1:0.4','chem:0.1:0.35','fiz:0.1:0.3']}]},
+      {n:'Biologia', suma:'suma', rozne:true, s:22, sk:[
         {w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.4:0.8','chem:0.35:0.7','fiz:0.3:0.6','geo:0.3:0.6','mat:0.3:0.6']}]},
-      {n:'Chemia', suma:'suma', rozne:true, sk:[
-        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.1:0.2']},{w:1,t:'W',p:['chem:0.3:0.6','bio:0.25:0.5','fiz:0.25:0.5','mat:0.25:0.5','geo:0.2:0.4']}]}
+      {n:'Biologia i zdrowie człowieka', suma:'suma', rozne:true, s:26, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.4:0.8','chem:0.35:0.7','fiz:0.3:0.6','geo:0.3:0.6','mat:0.3:0.6']}]},
+      {n:'Biotechnologia', suma:'suma', rozne:true, s:28, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.4:0.8','chem:0.35:0.7','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6']}]},
+      {n:'Chemia', suma:'suma', rozne:true, s:34, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['chem:0.3:0.6','bio:0.25:0.5','fiz:0.25:0.5','mat:0.25:0.5','geo:0.2:0.4']}]},
+      {n:'Chemia aplikacyjna', suma:'suma', rozne:true, s:39, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['chem:0.3:0.6','bio:0.25:0.5','fiz:0.25:0.5','mat:0.25:0.5','geo:0.2:0.4']}]},
+      {n:'Chemia medyczna z projektowaniem leków', suma:'suma', rozne:true, s:42, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['chem:0.3:0.6','bio:0.25:0.5','fiz:0.2:0.4','mat:0.2:0.4']}]},
+      {n:'Dziennikarstwo i komunikacja społeczna', suma:'suma', rozne:true, s:49, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.3']},{w:1,t:'W',p:['ang:0.2:0.2','obcy2:0.2:0.2']},{w:1,t:'W',p:['wos:0.3:0.5','his:0.2:0.4','pol:0.1:0.2','mat:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','bio:0.1:0.2','chem:0.1:0.2','fiz:0.1:0.2','inf:0.1:0.2','his:0.1:0.2','wos:0.1:0.2','geo:0.1:0.2','filoz:0.1:0.2','lac:0.1:0.2','biz:0.1:0.2','hsz:0.1:0.2','hmu:0.1:0.2','gre:0.1:0.2']}]},
+      {n:'Edukacja artystyczna w zakresie sztuk muzycznych (Kalisz)', suma:'suma', rozne:true, s:51, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['pol:0.25:0.5','mat:0.25:0.5','ang:0.25:0.5','obcy2:0.25:0.5','bio:0.25:0.5','chem:0.25:0.5','fiz:0.25:0.5','inf:0.25:0.5','his:0.25:0.5','wos:0.25:0.5','geo:0.25:0.5','filoz:0.25:0.5','lac:0.25:0.5','biz:0.25:0.5','hsz:0.25:0.5','hmu:0.25:0.5','gre:0.25:0.5']}]},
+      {n:'Edukacja artystyczna w zakresie sztuk plastycznych (Kalisz)', suma:'suma', rozne:true, s:53, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['pol:0.25:0.5','mat:0.25:0.5','ang:0.25:0.5','obcy2:0.25:0.5','bio:0.25:0.5','chem:0.25:0.5','fiz:0.25:0.5','inf:0.25:0.5','his:0.25:0.5','wos:0.25:0.5','geo:0.25:0.5','filoz:0.25:0.5','lac:0.25:0.5','biz:0.25:0.5','hsz:0.25:0.5','hmu:0.25:0.5','gre:0.25:0.5']}]},
+      {n:'Etnolingwistyka, specjalność bałtologia', suma:'suma', rozne:true, s:56, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.4']},{w:1,t:'W',p:['geo:0.1:0.3','his:0.1:0.3','ang:0.1:0.3','obcy2:0.1:0.3','mat:0.1:0.3']}]},
+      {n:'Etnolingwistyka, specjalność wietnamistyka', suma:'suma', rozne:true, s:57, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.4']},{w:1,t:'W',p:['geo:0.1:0.3','his:0.1:0.3','ang:0.1:0.3','obcy2:0.1:0.3','mat:0.1:0.3']}]},
+      {n:'Etnolingwistyka', suma:'suma', rozne:true, s:58, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.4']},{w:1,t:'W',p:['geo:0.1:0.3','his:0.1:0.3','ang:0.1:0.3','obcy2:0.1:0.3','mat:0.1:0.3']}]},
+      {n:'Etnologia', suma:'suma', rozne:true, s:61, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.2:0.4','obcy2:0.2:0.4']},{w:1,t:'W',p:['pol:0.2:0.4','mat:0.2:0.4','ang:0.2:0.4','obcy2:0.2:0.4','bio:0.2:0.4','chem:0.2:0.4','fiz:0.2:0.4','inf:0.2:0.4','his:0.2:0.4','wos:0.2:0.4','geo:0.2:0.4','filoz:0.2:0.4','lac:0.2:0.4','biz:0.2:0.4','hsz:0.2:0.4','hmu:0.2:0.4','gre:0.2:0.4']}]},
+      {n:'Filmoznawstwo i kultura mediów', suma:'suma', rozne:true, s:65, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.1:0.3','obcy2:0.1:0.3']},{w:1,t:'W',p:['filoz:0.1:0.3','his:0.1:0.3','hmu:0.1:0.3','hsz:0.1:0.3','gre:0.1:0.3','lac:0.1:0.3','wos:0.1:0.3']}]},
+      {n:'Filologia angielska', suma:'suma', rozne:true, s:67, sk:[
+        {w:1,t:'W',p:['pol:0:0.2']},{w:1,t:'W',p:['ang:0:0.8']}]},
+      {n:'Filologia angielska z pedagogiką (Kalisz)', suma:'suma', rozne:true, s:70, sk:[
+        {w:1,t:'W',p:['pol:0.15:0.3']},{w:1,t:'W',p:['ang:0.35:0.7']}]},
+      {n:'Filologia angielsko-celtycka', suma:'suma', rozne:true, s:71, sk:[
+        {w:1,t:'W',p:['pol:0:0.2']},{w:1,t:'W',p:['ang:0:0.8']}]},
+      {n:'Filologia angielsko-chińska', suma:'suma', rozne:true, s:72, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0:0.6']}]},
+      {n:'Filologia arabska', suma:'suma', rozne:true, s:73, sk:[
+        {w:1,t:'W',p:['ang:0.3:0.6','obcy2:0.3:0.6']},{w:1,t:'W',p:['filoz:0.2:0.4','his:0.2:0.4','hsz:0.2:0.4','pol:0.2:0.4','lac:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Filologia francuska', suma:'suma', rozne:true, s:74, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['obcy2:0:0.7','ang:0:0.5','obcy2:0:0.5']}]},
+      {n:'Filologia germańska (grupa z językiem niemieckim od poziomu A1)', suma:'suma', rozne:true, s:77, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0.4:0.7','obcy2:0.4:0.7']}]},
+      {n:'Filologia germańska', suma:'suma', rozne:true, s:77, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0.4:0.7','obcy2:0.4:0.7']}]},
+      {n:'Filologia hiszpańska', suma:'suma', rozne:true, s:80, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['obcy2:0:0.7','ang:0:0.5','obcy2:0:0.5']}]},
+      {n:'Filologia klasyczna', suma:'suma', rozne:true, s:83, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['mat:0.1:0.2']},{w:1,t:'W',p:['his:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','lac:0.1:0.2','wos:0.1:0.2']}]},
+      {n:'Filologia koreańska', suma:'suma', rozne:true, s:85, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.4']},{w:1,t:'W',p:['geo:0.1:0.3','his:0.1:0.3','ang:0.1:0.3','obcy2:0.1:0.3','mat:0.1:0.3']}]},
+      {n:'Filologia polska (Kalisz)', suma:'suma', rozne:true, s:87, sk:[
+        {w:1,t:'W',p:['pol:0.3:0.6']},{w:1,t:'W',p:['his:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','lac:0.1:0.2','wos:0.1:0.2']},{w:1,t:'W',p:['his:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','lac:0.1:0.2','wos:0.1:0.2']}]},
+      {n:'Filologia polska', suma:'suma', rozne:true, s:88, sk:[
+        {w:1,t:'W',p:['pol:0.3:0.6']},{w:1,t:'W',p:['his:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','lac:0.1:0.2','wos:0.1:0.2']},{w:1,t:'W',p:['his:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','lac:0.1:0.2','wos:0.1:0.2']}]},
+      {n:'Filologia polska jako obca', suma:'suma', rozne:true, s:91, sk:[
+        {w:1,t:'W',p:['pol:0.3:0.6']},{w:1,t:'W',p:['his:0.2:0.4','ang:0.2:0.4','obcy2:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Filologia portugalska', suma:'suma', rozne:true, s:92, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.7','obcy2:0:0.7']}]},
+      {n:'Filologia skandynawska, specjalność filologia duńska', suma:'suma', rozne:true, s:94, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.5','obcy2:0:0.5']},{w:1,t:'W',p:['filoz:0:0.2','geo:0:0.2','his:0:0.2','hmu:0:0.2','hsz:0:0.2','lac:0:0.2','mat:0:0.2','wos:0:0.2']}]},
+      {n:'Filologia skandynawska, specjalność filologia szwedzka', suma:'suma', rozne:true, s:95, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.5','obcy2:0:0.5']},{w:1,t:'W',p:['filoz:0:0.2','geo:0:0.2','his:0:0.2','hmu:0:0.2','hsz:0:0.2','lac:0:0.2','mat:0:0.2','wos:0:0.2']}]},
+      {n:'Filologia włoska', suma:'suma', rozne:true, s:97, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['obcy2:0:0.7','ang:0:0.5','obcy2:0:0.5']}]},
+      {n:'Filologia wschodniosłowiańska, specjalność filologia białoruska z filologią rosyjską', suma:'suma', rozne:true, s:100, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0.4:0.7','obcy2:0.4:0.7']}]},
+      {n:'Filologia wschodniosłowiańska, specjalność filologia białoruska z filologią ukraińską', suma:'suma', rozne:true, s:100, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0.4:0.7','obcy2:0.4:0.7']}]},
+      {n:'Filologia wschodniosłowiańska, specjalność filologia rosyjska (grupa bez znajomości języka rosyjskiego)', suma:'suma', rozne:true, s:101, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0.4:0.7','obcy2:0.4:0.7']}]},
+      {n:'Filologia wschodniosłowiańska, specjalność filologia rosyjska z filologią angielską', suma:'suma', rozne:true, s:101, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.7']}]},
+      {n:'Filologia wschodniosłowiańska, specjalność filologia rosyjska z filologią ukraińską', suma:'suma', rozne:true, s:102, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0.4:0.7','obcy2:0.4:0.7']}]},
+      {n:'Filologia wschodniosłowiańska, specjalność filologia rosyjska z lingwistyką stosowaną', suma:'suma', rozne:true, s:102, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0.4:0.7','obcy2:0.4:0.7']}]},
+      {n:'Filologia wschodniosłowiańska, specjalność filologia ukraińska', suma:'suma', rozne:true, s:103, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0.4:0.7','obcy2:0.4:0.7']}]},
+      {n:'Filologia wschodniosłowiańska, specjalność filologia ukraińska z filologią angielską', suma:'suma', rozne:true, s:103, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.7']}]},
+      {n:'Filologie regionów, specjalność filologia nowogrecka', suma:'suma', rozne:true, s:108, sk:[
+        {w:1,t:'W',p:['ang:0:0.7','obcy2:0:0.7']},{w:1,t:'W',p:['geo:0.1:0.3','his:0.1:0.3','pol:0.1:0.3','mat:0.1:0.3']}]},
+      {n:'Filologie regionów, specjalność lingwistyka kulturowa (region europejski: bałtycki)', suma:'suma', rozne:true, s:109, sk:[
+        {w:1,t:'W',p:['ang:0:0.7','obcy2:0:0.7']},{w:1,t:'W',p:['geo:0.1:0.3','his:0.1:0.3','pol:0.1:0.3','mat:0.1:0.3']}]},
+      {n:'Filologie regionów, specjalność lingwistyka kulturowa (region azjatycki: dalekowschodni)', suma:'suma', rozne:true, s:110, sk:[
+        {w:1,t:'W',p:['ang:0:0.7','obcy2:0:0.7']},{w:1,t:'W',p:['geo:0.1:0.3','his:0.1:0.3','pol:0.1:0.3','mat:0.1:0.3']}]},
+      {n:'Filologie regionów, specjalność lingwistyka kulturowa (region europejski: węgierski)', suma:'suma', rozne:true, s:111, sk:[
+        {w:1,t:'W',p:['ang:0:0.7','obcy2:0:0.7']},{w:1,t:'W',p:['geo:0.1:0.3','his:0.1:0.3','pol:0.1:0.3','mat:0.1:0.3']}]},
+      {n:'Filozofia', suma:'suma', rozne:true, s:112, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.4']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.2:0.4','chem:0.2:0.4','filoz:0.2:0.4','fiz:0.2:0.4','geo:0.2:0.4','his:0.2:0.4','hmu:0.2:0.4','hsz:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Fizyka', suma:'suma', rozne:true, s:114, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.1']},{w:1,t:'W',p:['ang:0.1:0.1','obcy2:0.1:0.1']},{w:1,t:'W',p:['mat:0.2:0.4']},{w:1,t:'W',p:['fiz:0:0.4','mat:0:0.4','chem:0:0.3','inf:0:0.3']}]},
+      {n:'Fizyka medyczna', suma:'suma', rozne:true, s:116, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0:0.6','chem:0:0.6','fiz:0:0.6','inf:0:0.6','mat:0.3:0.6']}]},
+      {n:'Geoanglistyka: literatura, kultura i komunikacja medialna', suma:'suma', rozne:true, s:117, sk:[
+        {w:1,t:'W',p:['ang:0:0.2','obcy2:0:0.2','pol:0:0.2']},{w:1,t:'W',p:['ang:0:0.8']}]},
+      {n:'Geodezja i kartografia', suma:'suma', rozne:true, s:118, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6']}]},
+      {n:'Geografia', suma:'suma', rozne:true, s:120, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']}]},
+      {n:'Geoinformacja', suma:'suma', rozne:true, s:124, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']}]},
+      {n:'Geologia', suma:'suma', rozne:true, s:126, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.2:0.4']}]},
+      {n:'Geologia inżynierska i hydrogeologia', suma:'suma', rozne:true, s:130, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.2:0.4']}]},
+      {n:'Gospodarka i ekonomia w dziejach', suma:'suma', rozne:true, s:133, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['pol:0.25:0.5','mat:0.25:0.5','ang:0.25:0.5','obcy2:0.25:0.5','bio:0.25:0.5','chem:0.25:0.5','fiz:0.25:0.5','inf:0.25:0.5','his:0.25:0.5','wos:0.25:0.5','geo:0.25:0.5','filoz:0.25:0.5','lac:0.25:0.5','biz:0.25:0.5','hsz:0.25:0.5','hmu:0.25:0.5','gre:0.25:0.5']}]},
+      {n:'Gospodarka przestrzenna (studia 3,5-letnie)', suma:'suma', rozne:true, s:134, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']}]},
+      {n:'Gospodarka przestrzenna i rozwój terytorialny', suma:'suma', rozne:true, s:137, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']}]},
+      {n:'Groznawstwo', suma:'suma', rozne:true, s:139, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.1:0.3','obcy2:0.1:0.3']},{w:1,t:'W',p:['his:0.1:0.3','hmu:0.1:0.3','hsz:0.1:0.3','gre:0.1:0.3','lac:0.1:0.3','mat:0.1:0.3','wos:0.1:0.3']}]},
+      {n:'Hebraistyka', suma:'suma', rozne:true, s:140, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.4:0.8','obcy2:0.4:0.8']}]},
+      {n:'Historia', suma:'suma', rozne:true, s:141, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['his:0.25:0.5','pol:0.2:0.35','mat:0.2:0.35','ang:0.2:0.35','obcy2:0.2:0.35','bio:0.2:0.35','chem:0.2:0.35','fiz:0.2:0.35','inf:0.2:0.35','his:0.2:0.35','wos:0.2:0.35','geo:0.2:0.35','filoz:0.2:0.35','lac:0.2:0.35','biz:0.2:0.35','hsz:0.2:0.35','hmu:0.2:0.35','gre:0.2:0.35']}]},
+      {n:'Historia sztuki', suma:'suma', rozne:true, s:144, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.2:0.3','obcy2:0.2:0.3']},{w:1,t:'W',p:['filoz:0.2:0.3','geo:0.2:0.3','his:0.2:0.3','hmu:0.2:0.3','hsz:0.2:0.3','gre:0.2:0.3','lac:0.2:0.3','mat:0.2:0.3','wos:0.2:0.3']}]},
+      {n:'Humanistyka w szkole - polonistyczno-historyczne studia nauczycielskie', suma:'suma', rozne:true, s:146, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['pol:0.2:0.4','mat:0.2:0.4','ang:0.2:0.4','obcy2:0.2:0.4','bio:0.2:0.4','chem:0.2:0.4','fiz:0.2:0.4','inf:0.2:0.4','his:0.2:0.4','wos:0.2:0.4','geo:0.2:0.4','filoz:0.2:0.4','lac:0.2:0.4','biz:0.2:0.4','hsz:0.2:0.4','hmu:0.2:0.4','gre:0.2:0.4']}]},
+      {n:'Hydrologia, meteorologia i klimatologia', suma:'suma', rozne:true, s:147, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']}]},
+      {n:'Indologia', suma:'suma', rozne:true, s:151, sk:[
+        {w:1,t:'W',p:['pol:0:0.3']},{w:1,t:'W',p:['ang:0:0.4','obcy2:0:0.4']},{w:1,t:'W',p:['filoz:0.1:0.3','geo:0.1:0.3','his:0.1:0.3','hmu:0.1:0.3','hsz:0.1:0.3','lac:0.1:0.3','wos:0.1:0.3']}]},
+      {n:'Informacja naukowa i bibliotekoznawstwo (Kalisz)', suma:'suma', rozne:true, s:152, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['pol:0.25:0.5','mat:0.25:0.5','ang:0.25:0.5','obcy2:0.25:0.5','bio:0.25:0.5','chem:0.25:0.5','fiz:0.25:0.5','inf:0.25:0.5','his:0.25:0.5','wos:0.25:0.5','geo:0.25:0.5','filoz:0.25:0.5','lac:0.25:0.5','biz:0.25:0.5','hsz:0.25:0.5','hmu:0.25:0.5','gre:0.25:0.5']}]},
+      {n:'Informatyka', suma:'suma', rozne:true, s:153, sk:[
+        {w:1,t:'W',p:['mat:0:0.8']},{w:1,t:'W',p:['inf:0:0.2','chem:0:0.1','fiz:0:0.1']}]},
+      {n:'Informatyka kwantowa', suma:'suma', rozne:true, s:157, sk:[
+        {w:1,t:'W',p:['mat:0:0.8']},{w:1,t:'W',p:['fiz:0:0.2','inf:0:0.2','chem:0:0.1']}]},
+      {n:'Japonistyka', suma:'suma', rozne:true, s:158, sk:[
+        {w:1,t:'W',p:['pol:0:0.3']},{w:1,t:'W',p:['ang:0:0.4','obcy2:0:0.4']},{w:1,t:'W',p:['filoz:0.1:0.3','geo:0.1:0.3','his:0.1:0.3','hmu:0.1:0.3','hsz:0.1:0.3','lac:0.1:0.3','wos:0.1:0.3']}]},
+      {n:'Językoznawstwo i zarządzanie informacją', suma:'suma', rozne:true, s:162, sk:[
+        {w:1,t:'W',p:['ang:0:0.7','obcy2:0:0.7']},{w:1,t:'W',p:['geo:0:0.3','his:0:0.3','ang:0:0.3','obcy2:0:0.3','mat:0:0.3']}]},
+      {n:'Kognitywistyka', suma:'suma', rozne:true, s:166, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.3','obcy2:0.1:0.3']},{w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['bio:0.2:0.4','chem:0.2:0.4','filoz:0.2:0.4','fiz:0.2:0.4','his:0.2:0.4','inf:0.2:0.4','gre:0.2:0.4','lac:0.2:0.4','mat:0.2:0.4']}]},
+      {n:'Kulturoznawstwo', suma:'suma', rozne:true, s:169, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.4']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['his:0.2:0.4','hsz:0.2:0.4','mat:0.2:0.4','filoz:0.15:0.3','geo:0.15:0.3','hmu:0.15:0.3','wos:0.15:0.3']}]},
+      {n:'Lingwistyka stosowana, specjalność lingwistyka komputerowa', suma:'suma', rozne:true, s:174, sk:[
+        {w:1,t:'W',p:['ang:0:0.7']},{w:1,t:'W',p:['fiz:0:0.3','geo:0:0.3','his:0:0.3','inf:0:0.3','mat:0:0.3']}]},
+      {n:'Lingwistyka stosowana (język angielski z niemieckim od podstaw)', suma:'suma', rozne:true, s:175, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['ang:0:0.7','ang:0:0.5','obcy2:0:0.5']}]},
+      {n:'Lingwistyka stosowana (język niemiecki z angielskim)', suma:'suma', rozne:true, s:176, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['obcy2:0.5:0.7','ang:0.3:0.5','obcy2:0.3:0.5']}]},
+      {n:'Matematyka', suma:'suma', rozne:true, s:179, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['mat:0.4:0.8']}]},
+      {n:'Międzydziedzinowe Studia Indywidualne', suma:'suma', rozne:true, s:182, sk:[
+        {w:1,t:'W',p:['pol:0:0.3']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['filoz:0.2:0.4','his:0.2:0.4','hmu:0.2:0.4','hsz:0.2:0.4','gre:0.2:0.4','lac:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Muzykologia', suma:'suma', rozne:true, s:184, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.6']},{w:1,t:'W',p:['his:0.2:0.4','hmu:0.3:0.4','mat:0.2:0.4']}]},
+      {n:'Nauczanie biologii i przyrody', suma:'suma', rozne:true, s:185, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.4:0.8','chem:0.35:0.7','geo:0.35:0.7','fiz:0.3:0.6','mat:0.3:0.6']}]},
+      {n:'Nauczanie matematyki i informatyki', suma:'suma', rozne:true, s:188, sk:[
+        {w:1,t:'W',p:['ang:0.05:0.1','obcy2:0.05:0.1']},{w:1,t:'W',p:['pol:0.05:0.1']},{w:1,t:'W',p:['mat:0.3:0']},{w:1,t:'W',p:['inf:0:0.5','mat:0:0.5']}]},
+      {n:'Niderlandystyka', suma:'suma', rozne:true, s:191, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0:0.6','obcy2:0:0.6']}]},
+      {n:'Ochrona dóbr kultury (Kalisz)', suma:'suma', rozne:true, s:193, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['pol:0.25:0.5','mat:0.25:0.5','ang:0.25:0.5','obcy2:0.25:0.5','bio:0.25:0.5','chem:0.25:0.5','fiz:0.25:0.5','inf:0.25:0.5','his:0.25:0.5','wos:0.25:0.5','geo:0.25:0.5','filoz:0.25:0.5','lac:0.25:0.5','biz:0.25:0.5','hsz:0.25:0.5','hmu:0.25:0.5','gre:0.25:0.5']}]},
+      {n:'Ochrona środowiska', suma:'suma', rozne:true, s:194, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.4:0.8','chem:0.35:0.7','geo:0.35:0.7','fiz:0.3:0.6','mat:0.3:0.6']}]},
+      {n:'Optyka okularowa i optometria', suma:'suma', rozne:true, s:197, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.3:0.6','chem:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6']}]},
+      {n:'Pedagogika, specjalność doradztwo zawodowe i edukacja karierowa', suma:'suma', rozne:true, s:198, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Pedagogika, specjalność edukacja medialna i zajęcia komputerowe', suma:'suma', rozne:true, s:199, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Pedagogika, specjalność mediacje i interwencja kryzysowa w edukacji', suma:'suma', rozne:true, s:200, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Pedagogika, specjalność pedagogika opiekuńczo-wychowawcza', suma:'suma', rozne:true, s:201, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Pedagogika, specjalność pedagogika środowiskowa i animacja społeczności lokalnych', suma:'suma', rozne:true, s:202, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Pedagogika, specjalność resocjalizacja', suma:'suma', rozne:true, s:203, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Pedagogika, specjalność socjoterapia i promocja zdrowia', suma:'suma', rozne:true, s:204, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Pedagogika (Kalisz)', suma:'suma', rozne:true, s:205, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['pol:0.25:0.5','mat:0.25:0.5','ang:0.25:0.5','obcy2:0.25:0.5','bio:0.25:0.5','chem:0.25:0.5','fiz:0.25:0.5','inf:0.25:0.5','his:0.25:0.5','wos:0.25:0.5','geo:0.25:0.5','filoz:0.25:0.5','lac:0.25:0.5','biz:0.25:0.5','hsz:0.25:0.5','hmu:0.25:0.5','gre:0.25:0.5']}]},
+      {n:'Pedagogika przedszkolna i wczesnoszkolna', suma:'suma', rozne:true, s:212, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Pedagogika przedszkolna i wczesnoszkolna (Kalisz)', suma:'suma', rozne:true, s:213, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['pol:0.25:0.5','mat:0.25:0.5','ang:0.25:0.5','obcy2:0.25:0.5','bio:0.25:0.5','chem:0.25:0.5','fiz:0.25:0.5','inf:0.25:0.5','his:0.25:0.5','wos:0.25:0.5','geo:0.25:0.5','filoz:0.25:0.5','lac:0.25:0.5','biz:0.25:0.5','hsz:0.25:0.5','hmu:0.25:0.5','gre:0.25:0.5']}]},
+      {n:'Pedagogika specjalna', suma:'suma', rozne:true, s:215, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Pedagogika specjalna (dla kandydatów na specjalność logopedia)', suma:'suma', rozne:true, s:216, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['bio:0.15:0.3','his:0.15:0.3','inf:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3','chem:0.1:0.2','fiz:0.1:0.2','geo:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2']}]},
+      {n:'Politologia', suma:'suma', rozne:true, s:219, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.3']},{w:1,t:'W',p:['ang:0.2:0.2','obcy2:0.2:0.2']},{w:1,t:'W',p:['wos:0.3:0.5','his:0.2:0.4','pol:0.1:0.2','mat:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','bio:0.1:0.2','chem:0.1:0.2','fiz:0.1:0.2','inf:0.1:0.2','his:0.1:0.2','wos:0.1:0.2','geo:0.1:0.2','filoz:0.1:0.2','lac:0.1:0.2','biz:0.1:0.2','hsz:0.1:0.2','hmu:0.1:0.2','gre:0.1:0.2']}]},
+      {n:'Polonistyczno-filozoficzne studia nauczycielskie', suma:'suma', rozne:true, s:221, sk:[
+        {w:1,t:'W',p:['pol:0.3:0.6']},{w:1,t:'W',p:['filoz:0.1:0.2','his:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','lac:0.1:0.2','wos:0.1:0.2']},{w:1,t:'W',p:['filoz:0.1:0.2','his:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','lac:0.1:0.2','wos:0.1:0.2']}]},
+      {n:'Praca socjalna', suma:'suma', rozne:true, s:222, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.2:0.4','filoz:0.2:0.4','geo:0.2:0.4','his:0.2:0.4','hsz:0.2:0.4','inf:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Prawo', suma:'suma', rozne:true, s:224, sk:[
+        {w:1,t:'W',p:['pol:0.15:0.3']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['his:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Prawo europejskie', suma:'suma', rozne:true, s:226, sk:[
+        {w:1,t:'W',p:['pol:0.15:0.3']},{w:1,t:'W',p:['ang:0.2:0.4']},{w:1,t:'W',p:['his:0.15:0.3','obcy2:0.15:0.3','mat:0.15:0.3','wos:0.15:0.3']}]},
+      {n:'Psychologia', suma:'suma', rozne:true, s:228, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.3','obcy2:0.1:0.3']},{w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['bio:0.2:0.4','chem:0.2:0.4','filoz:0.2:0.4','fiz:0.2:0.4','geo:0.2:0.4','his:0.2:0.4','inf:0.2:0.4','gre:0.2:0.4','lac:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Reżyseria dźwięku', suma:'suma', rozne:true, s:231, sk:[
+        {w:1,t:'W',p:['pol:0.05:0.1']},{w:1,t:'W',p:['ang:0.05:0.1','obcy2:0.05:0.1']},{w:1,t:'W',p:['fiz:0:0.8','mat:0.6:0.8','inf:0:0.5','bio:0:0.3','chem:0:0.3','geo:0:0.3']}]},
+      {n:'Sinologia', suma:'suma', rozne:true, s:232, sk:[
+        {w:1,t:'W',p:['pol:0:0.3']},{w:1,t:'W',p:['ang:0:0.4','obcy2:0:0.4']},{w:1,t:'W',p:['filoz:0.1:0.3','geo:0.1:0.3','his:0.1:0.3','hmu:0.1:0.3','hsz:0.1:0.3','lac:0.1:0.3','wos:0.1:0.3']}]},
+      {n:'Socjologia', suma:'suma', rozne:true, s:234, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.2:0.4','filoz:0.2:0.4','geo:0.2:0.4','his:0.2:0.4','hsz:0.2:0.4','inf:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Stosunki międzynarodowe', suma:'suma', rozne:true, s:236, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.3']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['wos:0.3:0.5','his:0.2:0.4','pol:0.1:0.2','mat:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','bio:0.1:0.2','chem:0.1:0.2','fiz:0.1:0.2','inf:0.1:0.2','his:0.1:0.2','wos:0.1:0.2','geo:0.1:0.2','filoz:0.1:0.2','lac:0.1:0.2','biz:0.1:0.2','hsz:0.1:0.2','hmu:0.1:0.2','gre:0.1:0.2']}]},
+      {n:'Studia slawistyczne', suma:'suma', rozne:true, s:241, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.3:0.6','obcy2:0.3:0.6']}]},
+      {n:'Studia śródziemnomorskie', suma:'suma', rozne:true, s:242, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.2:0.4','obcy2:0.2:0.4']},{w:1,t:'W',p:['filoz:0.1:0.2','geo:0.1:0.2','his:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','lac:0.1:0.2','wos:0.1:0.2']}]},
+      {n:'Teatr i sztuki performatywne', suma:'suma', rozne:true, s:246, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.4']},{w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['his:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','lac:0.1:0.2','mat:0.1:0.2','wos:0.1:0.2']},{w:1,t:'W',p:['his:0.1:0.2','hmu:0.1:0.2','hsz:0.1:0.2','gre:0.1:0.2','lac:0.1:0.2','mat:0.1:0.2','wos:0.1:0.2']}]},
+      {n:'Technologie komputerowe', suma:'suma', rozne:true, s:247, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.1']},{w:1,t:'W',p:['ang:0.1:0.1','obcy2:0.1:0.1']},{w:1,t:'W',p:['mat:0.2:0.4']},{w:1,t:'W',p:['fiz:0:0.4','inf:0:0.4','chem:0:0.2']}]},
+      {n:'Turkologia', suma:'suma', rozne:true, s:256, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.4:0.8','obcy2:0.4:0.8']}]},
+      {n:'Turystyka i rekreacja', suma:'suma', rozne:true, s:257, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']}]},
+      {n:'Wschodoznawstwo', suma:'suma', rozne:true, s:259, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['obcy2:0.3:0.5','ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['pol:0.2:0.3','mat:0.2:0.3','ang:0.2:0.3','obcy2:0.2:0.3','bio:0.2:0.3','chem:0.2:0.3','fiz:0.2:0.3','inf:0.2:0.3','his:0.2:0.3','wos:0.2:0.3','geo:0.2:0.3','filoz:0.2:0.3','lac:0.2:0.3','biz:0.2:0.3','hsz:0.2:0.3','hmu:0.2:0.3','gre:0.2:0.3']}]},
+      {n:'Zarządzanie i prawo w biznesie', suma:'suma', rozne:true, s:261, sk:[
+        {w:1,t:'W',p:['geo:0.3:0.6','his:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']},{w:1,t:'W',p:['ang:0.2:0.4']}]},
+      {n:'Zarządzanie państwem', suma:'suma', rozne:true, s:263, sk:[
+        {w:1,t:'W',p:['pol:0.2:0.3']},{w:1,t:'W',p:['ang:0.2:0.2','obcy2:0.2:0.2']},{w:1,t:'W',p:['wos:0.3:0.5','his:0.2:0.4','pol:0.1:0.2','mat:0.1:0.2','ang:0.1:0.2','obcy2:0.1:0.2','bio:0.1:0.2','chem:0.1:0.2','fiz:0.1:0.2','inf:0.1:0.2','his:0.1:0.2','wos:0.1:0.2','geo:0.1:0.2','filoz:0.1:0.2','lac:0.1:0.2','biz:0.1:0.2','hsz:0.1:0.2','hmu:0.1:0.2','gre:0.1:0.2']}]},
+      {n:'Zarządzanie środowiskiem', suma:'suma', rozne:true, s:265, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']}]},
+      {n:'Zintegrowane planowanie rozwoju', suma:'suma', rozne:true, s:267, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']}]},
+      {n:'Zmiany klimatu Ziemi', suma:'suma', rozne:true, s:268, sk:[
+        {w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['geo:0.35:0.7','bio:0.3:0.6','fiz:0.3:0.6','inf:0.3:0.6','mat:0.3:0.6','wos:0.3:0.6']}]}
     ]},
   { id:'sgh', nazwa:'Szkoła Główna Handlowa', skrot:'SGH',
     zrodlo:'https://www.otouczelnie.pl/uczelnia_dzial/11467/Zasady-rekrutacji-na-SGH-20272028', zrodloNazwa:'tekst uchwały (otouczelnie.pl)',
@@ -342,6 +578,172 @@ window.KALK = {
       {n:'Zrównoważony biznes i finanse', suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
         {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]}
+    ]},
+  { id:'ul', nazwa:'Uniwersytet Łódzki', skrot:'UŁ',
+    zrodlo:'https://www.bip.uni.lodz.pl/fileadmin/user_upload/Uchwa%C5%82a_nr_309_Senatu_U%C5%81_z_23.06.2026_r.pdf', zrodloNazwa:'uchwała nr 309 (PDF)',
+    akt:'Uchwała nr 309 Senatu UŁ z 23.06.2026 (rekrutacja 2027/2028); przedmioty i mnożniki ze strony kierunku w ofercie UŁ', skala:'0–900 pkt', max:900,
+    uwaga:'Kategoria 1: P×1,5 albo R×4 · kategoria 2: P×1 albo R×3 · kategoria 3 (do 2 przedmiotów, nieobowiązkowe): P×0,5 albo R×1. Każdy przedmiot liczy się raz. Bez poziomu dwujęzycznego i nowych przedmiotów (ekonomia, psychologia, społeczeństwo cyfrowe).',
+    kierunki:[
+      {n:'Administracja', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/administracja-7', sk:[
+        {w:1,t:'W',p:['mat:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['pol:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Analityka biznesu', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/analityka-biznesu-1', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Analityka chemiczna', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/analityka-chemiczna-3', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Analiza danych', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/analiza-danych-9', sk:[
+        {w:1,t:'W',p:['mat:1.5:4','inf:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','fiz:1:3','mat:1:3','inf:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','chem:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','chem:0.5:1']}]},
+      {n:'Archeologia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/archeologia-3', sk:[
+        {w:1,t:'W',p:['pol:1.5:4','hsz:1.5:4','fiz:1.5:4','mat:1.5:4','inf:1.5:4','bio:1.5:4','chem:1.5:4','geo:1.5:4','his:1.5:4']},{w:1,t:'W',p:['pol:1:3','hsz:1:3','fiz:1:3','mat:1:3','inf:1:3','bio:1:3','chem:1:3','geo:1:3','his:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1']}]},
+      {n:'Automatyzacja procesów biznesowych - BPA', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/automatyzacja-procesow-biznesowych-bpa', sk:[
+        {w:1,t:'W',p:['ang:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Bankowość i finanse cyfrowe', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/bankowosc-i-finanse-cyfrowe-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4']},{w:1,t:'W',p:['mat:1:3','inf:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Bezpieczeństwo narodowe', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/bezpieczenstwo-narodowe-1', sk:[
+        {w:1,t:'W',p:['mat:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Biologia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/biologia-7', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4','geo:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','fiz:1:3','mat:1:3','inf:1:3','bio:1:3','chem:1:3','geo:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Biologia i biomedycyna cyfrowa', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/biologia-i-biomedycyna-cyfrowa', sk:[
+        {w:1,t:'W',p:['bio:1.5:4','chem:1.5:4']},{w:1,t:'W',p:['fiz:1:3','mat:1:3','inf:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1']}]},
+      {n:'Biologia kryminalistyczna', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/biologia-kryminalistyczna-1', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','fiz:1:3','mat:1:3','inf:1:3','bio:1:3','chem:1:3','geo:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Biotechnologia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/biotechnologia-3', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4','geo:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','fiz:1:3','mat:1:3','inf:1:3','bio:1:3','chem:1:3','geo:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Chemia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/chemia-3', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Chemia kosmetyków i farmaceutyków z elementami biznesu', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/chemia-kosmetykow-i-farmaceutykow-z-elementami-biznesu-2', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Chemia materiałów i nanotechnologia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/chemia-materialow-i-nanotechnologia-1', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Chemia sądowa i toksykologia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/chemia-sadowa-i-toksykologia', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Cyfryzacja i zarządzanie danymi w biznesie', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/cyfryzacja-i-zarzadzanie-danymi-w-biznesie-1', sk:[
+        {w:1,t:'W',p:['ang:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Dziennikarstwo, media i projektowanie komunikacji', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/dziennikarstwo-media-i-projektowanie-komunikacji-3', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','mat:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Dziennikarstwo międzynarodowe', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/dziennikarstwo-miedzynarodowe-1', sk:[
+        {w:1,t:'W',p:['ang:1.5:4']},{w:1,t:'W',p:['pol:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Edukacja artystyczna w zakresie plastyki i muzyki', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/edukacja-artystyczna-w-zakresie-plastyki-i-muzyki', sk:[
+        {w:1,t:'W',p:['pol:1.5:4','mat:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','lac:0.5:1','hsz:0.5:1','hmu:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','lac:0.5:1','hsz:0.5:1','hmu:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Ekomiasto', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/ekomiasto-2', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['mat:1:3','inf:1:3','bio:1:3','geo:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','wos:0.5:1']}]},
+      {n:'Ekonometria i analityka danych', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/ekonometria-i-analityka-danych-1', sk:[
+        {w:1,t:'W',p:['mat:1.5:4']},{w:1,t:'W',p:['ang:1:3','fiz:1:3','inf:1:3','chem:1:3','geo:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','fiz:0.5:1','inf:0.5:1','chem:0.5:1','geo:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','fiz:0.5:1','inf:0.5:1','chem:0.5:1','geo:0.5:1','wos:0.5:1']}]},
+      {n:'Ekonomia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/ekonomia-7', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','mat:1.5:4']},{w:1,t:'W',p:['biz:1:3','fiz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Etnologia i antropologia kulturowa', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/etnologia-i-antropologia-kulturowa-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4','pol:1.5:4','mat:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','mat:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','hsz:0.5:1','mat:0.5:1','geo:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','hsz:0.5:1','mat:0.5:1','geo:0.5:1','filoz:0.5:1']}]},
+      {n:'Filmoznawstwo i wiedza o mediach audiowizualnych', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filmoznawstwo-i-wiedza-o-mediach-audiowizualnych-1', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['lac:0.5:1','hsz:0.5:1','hmu:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['lac:0.5:1','hsz:0.5:1','hmu:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Filologia angielska', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filologia-angielska-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4']},{w:1,t:'W',p:['pol:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1']}]},
+      {n:'Filologia germańska (język niemiecki od podstaw lub zaawansowany)', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filologia-germanska-2', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['pol:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Filologia klasyczna z kulturą śródziemnomorską', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filologia-klasyczna-z-kultura-srodziemnomorska-2', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','hsz:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','hsz:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Filologia polska', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filologia-polska-2', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['lac:0.5:1','biz:0.5:1','hsz:0.5:1','hmu:0.5:1','mat:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['lac:0.5:1','biz:0.5:1','hsz:0.5:1','hmu:0.5:1','mat:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Filologia romańska', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filologia-romanska-2', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['pol:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Filologia rosyjska', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filologia-rosyjska-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['pol:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Filologia słowiańska', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filologia-slowianska-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['pol:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','biz:0.5:1','hsz:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','biz:0.5:1','hsz:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Filologia włoska', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filologia-wloska-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['pol:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Filozofia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/filozofia-3', sk:[
+        {w:1,t:'W',p:['pol:1.5:4','mat:1.5:4','bio:1.5:4','his:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['hsz:0.5:1','fiz:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['hsz:0.5:1','fiz:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Finanse i biznes międzynarodowy', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/finanse-i-biznes-miedzynarodowy-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4']},{w:1,t:'W',p:['mat:1:3','inf:1:3','geo:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1']}]},
+      {n:'Finanse i inwestycje', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/finanse-i-inwestycje-1', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Finanse i rachunkowość', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/finanse-i-rachunkowosc-7', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['mat:1:3','inf:1:3','geo:1:3','his:1:3']},{w:1,t:'W',opc:true,p:['mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1']},{w:1,t:'W',opc:true,p:['mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1']}]},
+      {n:'Fizyka', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/fizyka-3', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','inf:1.5:4','bio:1.5:4','chem:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Geografia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/geografia-3', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','bio:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','fiz:1:3','mat:1:3','inf:1:3','bio:1:3','chem:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Geoinformacja', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/geoinformacja-2', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','inf:1.5:4','geo:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','fiz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Geomonitoring', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/geomonitoring-1', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','inf:1.5:4','bio:1.5:4','chem:1.5:4','geo:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','fiz:1:3','mat:1:3','inf:1:3','bio:1:3','chem:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Gospodarka przestrzenna', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/gospodarka-przestrzenna-5', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4','mat:1.5:4','inf:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Historia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/historia-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4','pol:1.5:4','geo:1.5:4','his:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','mat:1:3','geo:1:3','his:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','lac:0.5:1','hsz:0.5:1','mat:0.5:1','inf:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','lac:0.5:1','hsz:0.5:1','mat:0.5:1','inf:0.5:1']}]},
+      {n:'Historia sztuki', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/historia-sztuki-3', sk:[
+        {w:1,t:'W',p:['pol:1.5:4','hsz:1.5:4','his:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','hsz:1:3','his:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','lac:0.5:1','hsz:0.5:1','hmu:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','lac:0.5:1','hsz:0.5:1','hmu:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Informacja w środowisku cyfrowym', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/informacja-w-srodowisku-cyfrowym-1', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','biz:0.5:1','mat:0.5:1','inf:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','biz:0.5:1','mat:0.5:1','inf:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Informatyka', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/informatyka-11', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','inf:1.5:4','bio:1.5:4','chem:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1']}]},
+      {n:'Informatyka ekonomiczna', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/informatyka-ekonomiczna-1', sk:[
+        {w:1,t:'W',p:['mat:1.5:4','inf:1.5:4']},{w:1,t:'W',p:['ang:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','chem:0.5:1','geo:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','chem:0.5:1','geo:0.5:1','wos:0.5:1']}]},
+      {n:'Interkulturowa i regionalna humanistyka cyfrowa', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/interkulturowa-i-regionalna-humanistyka-cyfrowa', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','biz:0.5:1','hsz:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','lac:0.5:1','biz:0.5:1','hsz:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Inwestycje i nieruchomości', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/inwestycje-i-nieruchomosci-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['fiz:1:3','mat:1:3','inf:1:3','chem:1:3','geo:1:3','his:1:3','wos:1:3','filoz:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','inf:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Kulturoznawstwo', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/kulturoznawstwo-1', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['lac:0.5:1','hsz:0.5:1','hmu:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['lac:0.5:1','hsz:0.5:1','hmu:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Leśnictwo', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/lesnictwo-3', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4','geo:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Lingwistyka dla biznesu', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/lingwistyka-dla-biznesu-1', sk:[
+        {w:1,t:'W',p:['ang:1.5:4']},{w:1,t:'W',p:['obcy2:1:3','pol:1:3','mat:1:3','inf:1:3','geo:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['obcy2:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Logistyka', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/logistyka-5', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Logopedia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/logopedia-2', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','bio:0.5:1']},{w:1,t:'W',opc:true,p:['fiz:0.5:1','mat:0.5:1','bio:0.5:1']}]},
+      {n:'Marketing', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/marketing-1', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Matematyka', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/matematyka-5', sk:[
+        {w:1,t:'W',p:['mat:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','fiz:1:3','inf:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','fiz:0.5:1','inf:0.5:1','chem:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','fiz:0.5:1','inf:0.5:1','chem:0.5:1']}]},
+      {n:'Międzynarodowe studia kulturowe', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/miedzynarodowe-studia-kulturowe-1', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4','pol:1.5:4','hsz:1.5:4']},{w:1,t:'W',p:['pol:1:3','hsz:1:3','geo:1:3','his:1:3','wos:1:3','filoz:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','hmu:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','hmu:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Mikrobiologia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/mikrobiologia-3', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4','geo:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','fiz:1:3','mat:1:3','inf:1:3','bio:1:3','chem:1:3','geo:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Nowe media i kultura cyfrowa', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/nowe-media-i-kultura-cyfrowa-1', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['hsz:0.5:1','hmu:0.5:1','inf:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['hsz:0.5:1','hmu:0.5:1','inf:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Ochrona środowiska', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/ochrona-srodowiska-6', sk:[
+        {w:1,t:'W',p:['fiz:1.5:4','mat:1.5:4','bio:1.5:4','chem:1.5:4','geo:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','fiz:1:3','mat:1:3','inf:1:3','bio:1:3','chem:1:3','geo:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','pol:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1']}]},
+      {n:'Pedagogika', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/pedagogika-4', sk:[
+        {w:1,t:'W',p:['pol:1.5:4','mat:1.5:4','bio:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','hmu:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','hmu:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Pedagogika przedszkolna i wczesnoszkolna', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/pedagogika-przedszkolna-i-wczesnoszkolna-3', sk:[
+        {w:1,t:'W',p:['pol:1.5:4','mat:1.5:4','bio:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','hmu:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','hmu:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Politologia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/politologia-2', sk:[
+        {w:1,t:'W',p:['mat:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Praca socjalna', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/praca-socjalna-7', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['pol:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Prawo', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/prawo-4', sk:[
+        {w:1,t:'W',p:['mat:1.5:4','geo:1.5:4','his:1.5:4']},{w:1,t:'W',p:['pol:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','lac:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','lac:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Prawo służb mundurowych i celno-skarbowych (studia 3,5 letnie)', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/prawo-sluzb-mundurowych-i-celno-skarbowych', sk:[
+        {w:1,t:'W',p:['mat:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3']},{w:1,t:'W',opc:true,p:[]},{w:1,t:'W',opc:true,p:[]}]},
+      {n:'Produkcja teatralna i organizacja widowisk', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/produkcja-teatralna-i-organizacja-widowisk-1', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['lac:0.5:1','hsz:0.5:1','hmu:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['lac:0.5:1','hsz:0.5:1','hmu:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Przedsiębiorczość i zarządzanie innowacjami', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/przedsiebiorczosc-i-zarzadzanie-innowacjami-1', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Psychologia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/psychologia-2', sk:[
+        {w:1,t:'W',p:['pol:1.5:4','mat:1.5:4','bio:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Rachunkowość w biznesie', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/rachunkowosc-w-biznesie', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Socjologia', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/socjologia-7', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['pol:1:3','mat:1:3','geo:1:3','his:1:3','wos:1:3','filoz:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','mat:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Stosunki międzynarodowe', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/stosunki-miedzynarodowe-2', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['mat:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Studia azjatyckie', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/studia-azjatyckie-1', sk:[
+        {w:1,t:'W',p:['pol:1.5:4','mat:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','mat:0.5:1','inf:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Turystyka i rekreacja', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/turystyka-i-rekreacja-4', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4','mat:1.5:4','inf:1.5:4','bio:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','mat:1:3','inf:1:3','bio:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Twórcze pisanie', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/tworcze-pisanie-1', sk:[
+        {w:1,t:'W',p:['pol:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['lac:0.5:1','hsz:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['lac:0.5:1','hsz:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Wojskoznawstwo', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/wojskoznawstwo-3', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4','pol:1.5:4','mat:1.5:4','inf:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','pol:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','fiz:0.5:1','bio:0.5:1','chem:0.5:1']},{w:1,t:'W',opc:true,p:['ang:0.5:1','obcy2:0.5:1','fiz:0.5:1','bio:0.5:1','chem:0.5:1']}]},
+      {n:'Wychowanie fizyczne i zdrowotne', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/wychowanie-fizyczne-i-zdrowotne', sk:[
+        {w:1,t:'W',p:['pol:1.5:4','mat:1.5:4','bio:1.5:4','geo:1.5:4','his:1.5:4','wos:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','hmu:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']},{w:1,t:'W',opc:true,p:['pol:0.5:1','hsz:0.5:1','hmu:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1','filoz:0.5:1']}]},
+      {n:'Zarządzanie', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/zarzadzanie-6', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Zarządzanie środowiskowe', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/zarzadzanie-srodowiskowe', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]},
+      {n:'Zarządzanie zasobami ludzkimi', suma:'suma', rozne:true, url:'https://www.uni.lodz.pl/rekrutacja/oferta-studiow/zarzadzanie-zasobami-ludzkimi-1', sk:[
+        {w:1,t:'W',p:['ang:1.5:4','obcy2:1.5:4']},{w:1,t:'W',p:['ang:1:3','obcy2:1:3','biz:1:3','mat:1:3','inf:1:3','geo:1:3','his:1:3','wos:1:3']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']},{w:1,t:'W',opc:true,p:['biz:0.5:1','fiz:0.5:1','mat:0.5:1','inf:0.5:1','bio:0.5:1','chem:0.5:1','geo:0.5:1','his:0.5:1','wos:0.5:1']}]}
     ]},
   { id:'wum', nazwa:'Warszawski Uniwersytet Medyczny', skrot:'WUM',
     zrodlo:'https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik.pdf',
@@ -393,5 +795,5 @@ window.KALK = {
         progi:[[2023,60,498,102],[2024,135,1133,102],[2025,132,1080,102],[2026,123,1573,110]]}
     ]}
   ],
-  wkrotce: ['Uniwersytet Łódzki','Gdański, Śląski i Łódzki Uniwersytet Medyczny','Uniwersytet Medyczny w Poznaniu']
+  wkrotce: ['Gdański, Śląski i Łódzki Uniwersytet Medyczny','Uniwersytet Medyczny w Poznaniu']
 };
