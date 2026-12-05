@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 35 · „Obiady czwartkowe”
 Temat: Kultura oświecenia w Rzeczypospolitej
 Dział: XVIII wiek i epoka napoleońska
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 590 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-35-kultura-oswiecenia.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -90,6 +90,22 @@ Sprawdź się. Podaj przykład budowli klasycystycznej w Polsce i jedną cechę 
 [odpowiedź]
 
 Na przykład Pałac na Wyspie w Łazienkach Królewskich w Warszawie. Cechy: nawiązanie do antyku, kolumny, trójkątne frontony, symetria, prostota.
+
+[koniec odpowiedzi]
+
+## Jeszcze jedno
+
+
+
+[pytanie: obiady]
+
+Sprawdź się. Jak nazywano spotkania króla Stanisława Augusta z uczonymi i pisarzami?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Obiadami czwartkowymi.
 
 [koniec odpowiedzi]
 

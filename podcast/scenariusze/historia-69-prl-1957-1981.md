@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 69 · „Dwie deski”
 Temat: Polska 1957–1981
 Dział: Polska po 1945 r.
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-69-prl-1957-1981.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -92,6 +92,34 @@ Sprawdź się. Jaki był najważniejszy postulat strajkujących w sierpniu tysi�
 [odpowiedź]
 
 Utworzenie wolnych związków zawodowych, niezależnych od partii i pracodawców. Jego realizacją było powstanie „Solidarności”.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: grudzien70]
+
+Sprawdź się. Co wydarzyło się w grudniu 1970 roku na Wybrzeżu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Robotnicy protestowali przeciw podwyżkom cen, a władze krwawo stłumiły protesty.
+
+[koniec odpowiedzi]
+
+[pytanie: papiez]
+
+Sprawdź się. Który polski kardynał został papieżem w 1978 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Karol Wojtyła, jako Jan Paweł II.
 
 [koniec odpowiedzi]
 

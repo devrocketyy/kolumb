@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 6 · „Świątynia starsza niż rolnictwo”
 Temat: Pradzieje i historia starożytnego Wschodu
 Dział: Starożytność
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 8 minut (format 2.0, ok. 890 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane. „Göbekli Tepe” czytamy: gebekli TEPE. „Hammurabi” — ham-mu-RA-bi.
 Pytania: podcast/pytania/historia-06-wschod.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,34 @@ Egipcjanie używali pisma hieroglificznego. Odczytano je dopiero w 1822 roku, dz
 ## Izraelici i monoteizm
 
 Na koniec mały lud, który miał ogromny wpływ na historię świata. Izraelici, mieszkający w Palestynie, wyznawali wiarę w jednego Boga. To monoteizm, w odróżnieniu od politeizmu, czyli wiary w wielu bogów, typowej dla innych ludów starożytnego Wschodu. Ich święte księgi weszły w skład Biblii. Z judaizmu wyrosło chrześcijaństwo, a pośrednio także islam.
+
+## Szybki sprawdzian
+
+Zanim przejdziemy do matury, dwa szybkie pytania.
+
+[pytanie: piramidy]
+
+Sprawdź się. Jaką funkcję pełniły piramidy w Egipcie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Były grobowcami faraonów.
+
+[koniec odpowiedzi]
+
+[pytanie: neolit]
+
+Sprawdź się. Na czym polegała rewolucja neolityczna?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przejściu od zbieractwa i łowiectwa do rolnictwa, hodowli i osiadłego trybu życia.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

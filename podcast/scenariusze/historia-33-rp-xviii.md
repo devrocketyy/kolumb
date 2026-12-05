@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 33 · „Trzeci maja”
 Temat: Rzeczpospolita w XVIII w.
 Dział: XVIII wiek i epoka napoleońska
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 760 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-33-rp-xviii.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -100,6 +100,22 @@ Na przykład: trójpodział władzy, zniesienie liberum veto i decyzje większo�
 ## Ocena
 
 Konstytucja nie zmieniła ustroju stanowego. Szlachta zachowała przywileje, a chłopi pańszczyznę. Ale usuwała największe wady ustroju i tworzyła sprawne państwo. Na maturze często pojawia się pytanie: dlaczego Rosja i jej stronnicy tak gwałtownie zareagowali? Bo silna, zreformowana Rzeczpospolita wymknęłaby się spod kontroli Petersburga.
+
+## Jeszcze jedno
+
+
+
+[pytanie: rada-nieustajaca]
+
+Sprawdź się. Jaki organ powołano po pierwszym rozbiorze jako pierwszy stały rząd Rzeczypospolitej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Radę Nieustającą.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

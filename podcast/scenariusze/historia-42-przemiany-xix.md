@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 42 · „Noc zamieniona w dzień”
 Temat: Przemiany gospodarcze i ideowe
 Dział: Wiek XIX
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 670 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-42-przemiany-xix.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -110,6 +110,22 @@ Sprawdź się. Czego domagały się sufrażystki?
 [odpowiedź]
 
 Praw wyborczych dla kobiet, a szerzej równouprawnienia, w tym dostępu do nauki i pracy.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: maszyna-parowa]
+
+Sprawdź się. Jaki wynalazek Jamesa Watta stał się symbolem rewolucji przemysłowej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Udoskonalona maszyna parowa.
 
 [koniec odpowiedzi]
 

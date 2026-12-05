@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 54 · Powtórka działu „Dwadzieścia lat wolności”
 Temat: Powtórka działu: Lata 1914–1939
 Dział: Lata 1914–1939 (odcinki 46–53)
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 470 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-54-powtorka-1914-1939.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -96,6 +96,34 @@ Piąte pytanie. Podaj jedną cechę wspólną i jedną różnicę między nazizm
 [odpowiedź]
 
 Wspólne: jedna partia, kult wodza, terror, obozy, propaganda. Różnica: w nazizmie wrogiem była inna rasa, przede wszystkim Żydzi, a w komunizmie wróg klasowy. Nazizm zachował własność prywatną pod kontrolą państwa, a komunizm ją zniósł.
+
+[koniec odpowiedzi]
+
+## Dwie postacie
+
+Na koniec dwie postacie, które często pojawiają się w zadaniach.
+
+[pytanie: rydz]
+
+Sprawdź się. Kto był faktycznym przywódcą państwa po śmierci Piłsudskiego w 1935 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Władza była podzielona, ale wpływową pozycję miał marszałek Edward Rydz-Śmigły obok prezydenta Mościckiego.
+
+[koniec odpowiedzi]
+
+[pytanie: kwiatkowski]
+
+Sprawdź się. Kto był twórcą Centralnego Okręgu Przemysłowego i portu w Gdyni?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Eugeniusz Kwiatkowski.
 
 [koniec odpowiedzi]
 

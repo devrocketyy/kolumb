@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 56 · „Siedem dni Westerplatte”
 Temat: Wojna obronna Polski 1939
 Dział: II wojna światowa
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-56-wrzesien-1939.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -78,6 +78,46 @@ Sprawdź się. Podaj dwie przyczyny klęski Polski we wrześniu tysiąc dziewię
 [odpowiedź]
 
 Na przykład: przewaga techniczna Niemiec, atak z kilku stron, agresja ZSRR siedemnastego września, bierność Francji i Wielkiej Brytanii, niekorzystny plan obrony.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: westerplatte]
+
+Sprawdź się. Gdzie rozpoczęła się obrona przed niemiecką inwazją pierwszego września 1939 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Między innymi na Westerplatte, ostrzelanym przez pancernik Schleswig-Holstein.
+
+[koniec odpowiedzi]
+
+[pytanie: bzura]
+
+Sprawdź się. Jaka była największa bitwa wojny obronnej 1939 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bitwa nad Bzurą.
+
+[koniec odpowiedzi]
+
+[pytanie: kock]
+
+Sprawdź się. Jaka bitwa zakończyła działania regularnych wojsk polskich w 1939 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bitwa pod Kockiem na początku października.
 
 [koniec odpowiedzi]
 

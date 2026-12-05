@@ -2,6 +2,8 @@
    Każdy kierunek przepisany ręcznie z uchwały uczelni; link w polu `zrodlo`.
    Tryby wyniku: P = tylko podstawa, R = tylko rozszerzenie, PR = max(0,6·P; R),
    PR1 = max(P; R), PWR = max(P; P+1,5R; 2,5R) (Politechnika Wrocławska).
+   Przedmiot zapisany jako 'mat~0.7' = max(0,7·P; R) tylko dla tego przedmiotu.
+   progi: [rok rekrutacji, próg (wynik ostatniej przyjętej osoby), kandydaci, miejsca] — z oficjalnych zestawień uczelni.
    suma: 'suma' = Σ waga·wynik; 'srednia' = Σ waga·wynik / Σ wag (0–100); 'procent' = Σ waga%·wynik / 100. */
 window.KALK = {
   stan: '5 grudnia 2026',
@@ -14,24 +16,34 @@ window.KALK = {
   { id:'uw', nazwa:'Uniwersytet Warszawski', skrot:'UW',
     zrodlo:'https://rekrutacja.uw.edu.pl/files/pdf/Zal_1_uchwala_278_rekrutacja_2027-28.pdf',
     akt:'Uchwała nr 278 Senatu UW z 20.05.2026, zał. 1', skala:'0–100 pkt', max:100,
+    progiZrodlo:'https://rekrutacja.uw.edu.pl/statystyki-rekrutacyjne/',
     kierunki:[
-      {n:'Prawo', suma:'procent', rozne:true, prog:60, s:386, sk:[
+      {n:'Prawo', progi:[[2022,73.6],[2023,74.33],[2024,74.5],[2025,74],[2026,80.1]], suma:'procent', rozne:true, prog:60, s:386, sk:[
         {w:15,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:10,t:'PR',p:['ang','obcy2']},
         {w:30,t:'R',p:['bio','chem','filoz','fiz','geo','his','inf','lac','wos','obcy2']},
         {w:30,t:'R',p:['bio','chem','filoz','fiz','geo','his','inf','lac','wos']}]},
-      {n:'Psychologia', suma:'procent', rozne:true, prog:50, s:398, sk:[
+      {n:'Psychologia', progi:[[2022,77.7],[2023,79.25],[2024,80.2],[2025,80.1],[2026,80.75]], suma:'procent', rozne:true, prog:50, s:398, sk:[
         {w:25,t:'PR',p:['pol']},{w:25,t:'PR',p:['mat']},{w:25,t:'PR',p:['ang','obcy2']},
         {w:25,t:'R',p:['obcy2','bio','chem','filoz','fiz','geo','his','inf','wos','lac']}]},
-      {n:'Informatyka', suma:'procent', rozne:false, prog:55, s:228, sk:[
+      {n:'Informatyka', progi:[[2022,92.25],[2023,93.65],[2024,91.14],[2025,90.36],[2026,91.1]], suma:'procent', rozne:false, prog:55, s:228, sk:[
         {w:5,t:'PR',p:['pol']},{w:15,t:'R',p:['mat']},{w:10,t:'PR',p:['ang','obcy2']},
         {w:50,t:'R',p:['mat','inf']},
         {w:20,t:'R',p:['pol','mat','ang','obcy2','bio','chem','fiz','inf','his','wos','geo','filoz','lac']}]},
-      {n:'Stosunki międzynarodowe', suma:'procent', rozne:true, prog:50, s:436, sk:[
+      {n:'Stosunki międzynarodowe', progi:[[2022,74.08],[2023,73.55],[2024,73.97],[2025,75.66],[2026,77.75]], suma:'procent', rozne:true, prog:50, s:436, sk:[
         {w:25,t:'PR',p:['pol']},{w:20,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},
         {w:35,t:'R',p:['obcy2','his','wos','geo','filoz','lac','bio','chem','fiz','inf']}]},
-      {n:'Finanse, biznes i rachunkowość', suma:'procent', rozne:true, prog:50, s:172, sk:[
+      {n:'Finanse, biznes i rachunkowość', progi:[[2024,71],[2025,73],[2026,76]], suma:'procent', rozne:true, prog:50, s:172, sk:[
         {w:10,t:'PR',p:['pol']},{w:40,t:'PR',p:['mat']},{w:30,t:'PR',p:['ang','obcy2']},
-        {w:20,t:'R',p:['bio','chem','filoz','fiz','geo','his','inf','obcy2','wos']}]}
+        {w:20,t:'R',p:['bio','chem','filoz','fiz','geo','his','inf','obcy2','wos']}]},
+      {n:'Administracja', progi:[[2022,50.02],[2023,50.2],[2024,52.35],[2025,54.68],[2026,61.67]], suma:'procent', rozne:true, prog:50, s:25, sk:[
+        {w:35,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:25,t:'PR',p:['ang','obcy2']},
+        {w:25,t:'R',p:['bio','chem','filoz','fiz','geo','his','inf','lac','wos','obcy2']}]},
+      {n:'Biotechnologia', progi:[[2022,67.5],[2023,71.67],[2024,68.61],[2025,60.96],[2026,64.54]], suma:'procent', rozne:true, prog:50, s:81, sk:[
+        {w:10,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat'],wolny:true},{w:10,t:'PR',p:['ang','obcy2']},
+        {w:35,t:'R',p:['bio']},{w:30,t:'R',p:['chem','fiz','inf','mat~0.6']}]},
+      {n:'Dziennikarstwo i medioznawstwo', progi:[[2022,64.88],[2023,65.5],[2024,69.2],[2025,66],[2026,71.03]], suma:'procent', rozne:true, prog:50, s:99, sk:[
+        {w:35,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},
+        {w:30,t:'R',p:['his','wos','geo','inf','filoz']}]}
     ]},
   { id:'uj', nazwa:'Uniwersytet Jagielloński', skrot:'UJ',
     zrodlo:'https://bip.uj.edu.pl/documents/1384597/161027656/zal5uchw62.pdf',
@@ -84,7 +96,56 @@ window.KALK = {
       {n:'Cyberbezpieczeństwo', suma:'suma', rozne:false, sk:[
         {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf'],wolny:true},
         {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]}
+    ]},
+  { id:'wum', nazwa:'Warszawski Uniwersytet Medyczny', skrot:'WUM',
+    zrodlo:'https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik.pdf',
+    akt:'Uchwała nr 42/2026 Senatu WUM, załączniki 6–14 (każdy kierunek osobno)',
+    progiZrodlo:'https://rekrutacja-info.wum.edu.pl/progi-punktowe', skala:'punkty', max:300,
+    uwaga:'Bez Egzaminu Wstępnego WUM (można go zdawać zamiast matury z biologii, chemii, matematyki, polskiego i angielskiego).',
+    kierunki:[
+      {n:'Kierunek lekarski', max:300, suma:'suma', rozne:true, zal:9, sk:[
+        {w:1,t:'R',p:['bio']},{w:1,t:'R',p:['chem']},{w:1,t:'R',p:['fiz','mat~0.5']}],
+        progi:[[2022,231,2882,550],[2023,237.2,3136,550],[2024,213,3042,550],[2025,221,3401,550],[2026,229,3861,550]]},
+      {n:'Kierunek lekarsko-dentystyczny', max:300, suma:'suma', rozne:true, zal:10, sk:[
+        {w:1,t:'R',p:['bio']},{w:1,t:'R',p:['chem']},{w:1,t:'R',p:['fiz','mat~0.5']}],
+        progi:[[2022,225.8,664,82],[2023,238,839,84],[2024,218,831,84],[2025,210,787,84],[2026,228.8,1137,84]]},
+      {n:'Farmacja', max:200, suma:'suma', rozne:true, zal:6, sk:[
+        {w:1,t:'R',p:['bio','chem']},{w:1,t:'R',p:['bio','chem','fiz','mat~0.7']}],
+        progi:[[2022,104,490,190],[2023,114.9,478,190],[2024,42,536,190],[2025,71.4,611,180],[2026,83,732,180]]},
+      {n:'Fizjoterapia', max:300, suma:'suma', rozne:true, zal:7, sk:[
+        {w:1,t:'R',p:['ang~0.8','obcy2~0.8']},{w:1,t:'R',p:['bio']},{w:1,t:'R',p:['fiz','chem','mat']}],
+        progi:[[2022,202.8,498,150],[2023,206,539,150],[2024,207.8,799,150],[2025,221.2,846,150],[2026,226.8,1069,150]]},
+      {n:'Ratownictwo medyczne', max:200, suma:'suma', rozne:true, zal:14, sk:[
+        {w:1,t:'R',p:['ang~0.8','obcy2~0.8']},{w:1,t:'R',p:['bio','chem','fiz','wos']}],
+        progi:[[2022,120.8,324,74],[2023,138,291,74],[2024,50,398,120],[2025,119.8,568,120],[2026,149.8,769,120]]},
+      {n:'Pielęgniarstwo', max:200, suma:'suma', rozne:true, zal:12, sk:[
+        {w:1,t:'R',p:['ang~0.8','obcy2~0.8']},{w:1,t:'R',p:['pol','mat','ang','obcy2','bio','chem','fiz','inf','his','wos','geo','filoz','lac']}],
+        progiUwaga:'W poprzednich latach WUM liczył punkty na pielęgniarstwo inaczej (progi przekraczały dzisiejsze maksimum 200 pkt), więc nie da się ich porównać z nowym wzorem.'}
+    ]},
+  { id:'umw', nazwa:'Uniwersytet Medyczny we Wrocławiu', skrot:'UMW',
+    zrodlo:'https://rekrutacja.umw.edu.pl/wp-content/uploads/2026/06/2918_1.pdf',
+    akt:'Uchwała nr 2918 Senatu UMW z 27.05.2026, zał. 1 (tabela 1)',
+    progiZrodlo:'https://rekrutacja.umw.edu.pl/statystyki/', skala:'0–200 pkt', max:200,
+    uwaga:'Lekarski i lekarsko-dentystyczny: minimum 100 pkt łącznie i co najmniej 30% z każdego przedmiotu. Pozostałe: co najmniej 30% z każdego przedmiotu.',
+    kierunki:[
+      {n:'Kierunek lekarski', suma:'suma', rozne:true, sk:[
+        {w:1,t:'R',p:['bio']},{w:1,t:'R',p:['chem','mat','fiz']}],
+        progi:[[2024,159,4166,310],[2025,165,4233,335],[2026,165,5218,360]],
+        progiUwaga:'W 2023 r. obowiązywał inny wzór (próg 242 pkt, ponad dzisiejsze maksimum), więc pokazujemy lata 2024–2026.'},
+      {n:'Kierunek lekarsko-dentystyczny', suma:'suma', rozne:true, sk:[
+        {w:1,t:'R',p:['bio']},{w:1,t:'R',p:['chem','mat','fiz']}],
+        progi:[[2024,158,1367,53],[2025,158,1550,53],[2026,165,1960,53]],
+        progiUwaga:'W 2023 r. obowiązywał inny wzór (próg 243 pkt), więc pokazujemy lata 2024–2026.'},
+      {n:'Farmacja', suma:'suma', rozne:true, sk:[
+        {w:1,t:'R',p:['chem~0.8','bio~0.8','mat~0.8']},{w:1,t:'R',p:['chem~0.8','bio~0.8','mat~0.8']}],
+        progi:[[2023,67,443,171],[2024,70,410,171],[2025,79,407,151],[2026,68,615,155]]},
+      {n:'Analityka medyczna', suma:'suma', rozne:true, sk:[
+        {w:1,t:'R',p:['bio~0.8']},{w:1,t:'R',p:['chem~0.8','mat~0.8']}],
+        progi:[[2023,72,374,90],[2024,89,520,90],[2025,117,677,102],[2026,129,1257,100]]},
+      {n:'Fizjoterapia', suma:'suma', rozne:true, sk:[
+        {w:1,t:'R',p:['bio~0.8']},{w:1,t:'R',p:['chem~0.8','mat~0.8','fiz~0.8']}],
+        progi:[[2023,60,498,102],[2024,135,1133,102],[2025,132,1080,102],[2026,123,1573,110]]}
     ]}
   ],
-  wkrotce: ['Politechnika Warszawska','SGH','Warszawski Uniwersytet Medyczny','Uniwersytet im. Adama Mickiewicza','Uniwersytet Łódzki','Uniwersytet Medyczny we Wrocławiu']
+  wkrotce: ['Politechnika Warszawska','SGH','Uniwersytet im. Adama Mickiewicza','Uniwersytet Łódzki','Gdański, Śląski i Łódzki Uniwersytet Medyczny','Uniwersytet Medyczny w Poznaniu']
 };

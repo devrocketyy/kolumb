@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 48 · „Ta sama sala w Wersalu”
 Temat: Europa i świat po I wojnie światowej
 Dział: Lata 1914–1939
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-48-europa-po-iws.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -88,6 +88,34 @@ Sprawdź się. Na czym polegał New Deal?
 [odpowiedź]
 
 Na interwencji państwa w gospodarkę w czasie wielkiego kryzysu: roboty publiczne, pomoc dla bezrobotnych, ubezpieczenia społeczne i kontrola banków. Wprowadził go prezydent Roosevelt.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: wielki-kryzys]
+
+Sprawdź się. W którym roku zaczął się wielki kryzys gospodarczy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1929 roku, od krachu na giełdzie w Nowym Jorku.
+
+[koniec odpowiedzi]
+
+[pytanie: new-deal]
+
+Sprawdź się. Jak nazywał się program walki z kryzysem prezydenta Roosevelta?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+New Deal, czyli Nowy Ład.
 
 [koniec odpowiedzi]
 

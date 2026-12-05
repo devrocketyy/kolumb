@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 46 · „Zły zakręt w Sarajewie”
 Temat: I wojna światowa
 Dział: Lata 1914–1939
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 650 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-46-i-wojna.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -94,6 +94,22 @@ Sprawdź się. Które cesarstwa upadły w wyniku pierwszej wojny światowej?
 [odpowiedź]
 
 Rosyjskie, niemieckie, austro-węgierskie i osmańskie.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: sarajewo]
+
+Sprawdź się. Jakie wydarzenie stało się bezpośrednim pretekstem do wybuchu pierwszej wojny światowej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zamach w Sarajewie na arcyksięcia Franciszka Ferdynanda w 1914 roku.
 
 [koniec odpowiedzi]
 

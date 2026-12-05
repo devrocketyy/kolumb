@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 70 · „Niedziela bez Teleranka”
 Temat: Dekada 1981–1989
 Dział: Polska po 1945 r.
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-70-dekada-80.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -80,6 +80,46 @@ Sprawdź się. Co ustalono przy Okrągłym Stole w sprawie wyborów?
 [odpowiedź]
 
 Że wybory do nowo utworzonego Senatu będą całkowicie wolne, a do Sejmu częściowo wolne: opozycja mogła zdobyć do trzydziestu pięciu procent mandatów, resztę zagwarantowano obozowi władzy.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: 13grudnia]
+
+Sprawdź się. Kiedy wprowadzono stan wojenny?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Trzynastego grudnia 1981 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: 4czerwca]
+
+Sprawdź się. Kiedy odbyły się częściowo wolne wybory?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Czwartego czerwca 1989 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: wujek]
+
+Sprawdź się. Gdzie podczas stanu wojennego zginęło dziewięciu górników?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W kopalni Wujek w Katowicach.
 
 [koniec odpowiedzi]
 

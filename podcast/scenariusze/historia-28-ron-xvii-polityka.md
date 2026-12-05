@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 28 · „Potop i odsiecz”
 Temat: Polityka Rzeczypospolitej w XVII w.
 Dział: Nowożytność
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 8 minut (format 2.0, ok. 820 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-28-ron-xvii-polityka.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -106,6 +106,22 @@ Zatrzymała ekspansję turecką w Europie Środkowej. Od tego czasu imperium osm
 ## Bilans
 
 Wojny siedemnastego wieku przyniosły ogromne straty: zniszczone miasta i wsie, spadek liczby ludności, upadek gospodarki. Rzeczpospolita straciła Inflanty na rzecz Szwecji, a w pokoju z Moskwą, w tysiąc sześćset sześćdziesiątym siódmym roku w Andruszowie, Smoleńsk, Kijów i lewobrzeżną Ukrainę.
+
+## Jeszcze jedno
+
+
+
+[pytanie: oliwa]
+
+Sprawdź się. Jakim pokojem zakończył się potop szwedzki?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pokojem w Oliwie w 1660 roku.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

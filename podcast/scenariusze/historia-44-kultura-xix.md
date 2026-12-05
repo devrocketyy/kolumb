@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 44 · „Dwa Noble Marii”
 Temat: Kultura i nauka polska (II poł. XIX w.)
 Dział: Wiek XIX
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-44-kultura-xix.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -94,6 +94,34 @@ Sprawdź się. Za co Maria Skłodowska-Curie otrzymała Nagrody Nobla?
 [odpowiedź]
 
 Za badania promieniotwórczości, z fizyki w tysiąc dziewięćset trzecim roku, oraz za odkrycie polonu i radu, z chemii w tysiąc dziewięćset jedenastym roku.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: chopin]
+
+Sprawdź się. Który kompozytor epoki romantyzmu wprowadził do muzyki poważnej mazurki i polonezy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Fryderyk Chopin.
+
+[koniec odpowiedzi]
+
+[pytanie: wyspianski]
+
+Sprawdź się. Kto napisał „Wesele” i był jednym z czołowych twórców Młodej Polski?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Stanisław Wyspiański.
 
 [koniec odpowiedzi]
 

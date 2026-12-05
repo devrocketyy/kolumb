@@ -1,8 +1,96 @@
 {
   "odcinek": "wos-61-ue-instytucje",
   "pytania": [
-    {"id": "rady", "typ": "abcd", "pytanie": "Prawo UE razem z Parlamentem Europejskim uchwala:", "odpowiedzi": ["Rada Unii Europejskiej", "Rada Europejska", "Rada Europy", "Trybunał Sprawiedliwości"], "poprawna": 0, "wyjasnienie": "Rada Europy nie jest instytucją UE."},
-    {"id": "komisja", "typ": "abcd", "pytanie": "Strażniczką traktatów nazywana jest:", "odpowiedzi": ["Komisja Europejska", "Rada Europejska", "Parlament Europejski", "Rada Europy"], "poprawna": 0, "wyjasnienie": "Pilnuje przestrzegania prawa UE."},
-    {"id": "tsue", "typ": "abcd", "pytanie": "Trybunał Sprawiedliwości UE ma siedzibę w:", "odpowiedzi": ["Luksemburgu", "Strasburgu", "Hadze", "Brukseli"], "poprawna": 0, "wyjasnienie": "Dba o jednolitą wykładnię prawa Unii."}
+    {
+      "id": "rady",
+      "typ": "abcd",
+      "pytanie": "Prawo UE razem z Parlamentem Europejskim uchwala:",
+      "odpowiedzi": [
+        "Rada Unii Europejskiej",
+        "Rada Europejska",
+        "Rada Europy",
+        "Trybunał Sprawiedliwości"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Rada Europy nie jest instytucją UE."
+    },
+    {
+      "id": "komisja",
+      "typ": "abcd",
+      "pytanie": "Strażniczką traktatów nazywana jest:",
+      "odpowiedzi": [
+        "Komisja Europejska",
+        "Rada Europejska",
+        "Parlament Europejski",
+        "Rada Europy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pilnuje przestrzegania prawa UE."
+    },
+    {
+      "id": "tsue",
+      "typ": "abcd",
+      "pytanie": "Trybunał Sprawiedliwości UE ma siedzibę w:",
+      "odpowiedzi": [
+        "Luksemburgu",
+        "Strasburgu",
+        "Hadze",
+        "Brukseli"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Dba o jednolitą wykładnię prawa Unii."
+    },
+    {
+      "id": "inicjatywa",
+      "typ": "abcd",
+      "pytanie": "Prawo inicjatywy ustawodawczej w UE ma przede wszystkim:",
+      "odpowiedzi": [
+        "Komisja Europejska",
+        "Rada Europejska",
+        "TSUE",
+        "Europejski Bank Centralny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Strażniczka traktatów."
+    },
+    {
+      "id": "procedura",
+      "typ": "abcd",
+      "pytanie": "W zwykłej procedurze ustawodawczej akty UE przyjmują:",
+      "odpowiedzi": [
+        "Parlament Europejski i Rada UE",
+        "Komisja i TSUE",
+        "Rada Europejska sama",
+        "parlamenty narodowe"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Współdecydowanie."
+    },
+    {
+      "id": "ebc",
+      "typ": "abcd",
+      "pytanie": "Polityką pieniężną strefy euro kieruje:",
+      "odpowiedzi": [
+        "Europejski Bank Centralny",
+        "Europejski Trybunał Obrachunkowy",
+        "Komisja Europejska",
+        "Bank Światowy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Siedziba we Frankfurcie."
+    },
+    {
+      "id": "inicjatywa-obyw",
+      "typ": "abcd",
+      "pytanie": "Europejska inicjatywa obywatelska wymaga:",
+      "odpowiedzi": [
+        "miliona podpisów",
+        "100 tysięcy podpisów",
+        "10 tysięcy podpisów",
+        "zgody Rady Europejskiej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Obywatele z kilku państw."
+    }
   ]
 }

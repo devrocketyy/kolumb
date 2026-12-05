@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 60 · „Godzina W”
 Temat: Państwo podziemne i władze na uchodźstwie
 Dział: II wojna światowa
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 680 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-60-panstwo-podziemne.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -78,6 +78,46 @@ Sprawdź się. Jakie były cele polityczne powstania warszawskiego?
 [odpowiedź]
 
 Wyzwolić Warszawę własnymi siłami przed wejściem Armii Czerwonej i przyjąć ją jako gospodarze, by władze podległe rządowi w Londynie objęły rządy, a nie komuniści zależni od Moskwy.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: monte-cassino]
+
+Sprawdź się. Gdzie w 1944 roku walczył 2 Korpus Polski generała Andersa?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pod Monte Cassino we Włoszech.
+
+[koniec odpowiedzi]
+
+[pytanie: dywizjon303]
+
+Sprawdź się. Czym zasłynął Dywizjon 303?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Udziałem w bitwie o Anglię w 1940 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: burza]
+
+Sprawdź się. Czym była akcja „Burza”?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Planem Armii Krajowej walki z Niemcami przed nadejściem Armii Czerwonej, by wystąpić jako gospodarz terenu.
 
 [koniec odpowiedzi]
 

@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 39 · „Noc w Belwederze”
 Temat: Ziemie polskie 1815–1848
 Dział: Wiek XIX
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 700 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-39-ziemie-1815-1848.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -112,6 +112,22 @@ Sprawdź się. Czym była rabacja galicyjska?
 [odpowiedź]
 
 Krwawym wystąpieniem chłopów galicyjskich przeciw szlachcie w tysiąc osiemset czterdziestym szóstym roku, podsycanym przez władze austriackie. Przywódcą był Jakub Szela.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: noc-listopadowa]
+
+Sprawdź się. Kiedy wybuchło powstanie listopadowe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W nocy z dwudziestego dziewiątego na trzydziesty listopada 1830 roku.
 
 [koniec odpowiedzi]
 

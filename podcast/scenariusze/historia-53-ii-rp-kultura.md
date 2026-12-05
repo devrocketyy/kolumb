@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 53 · „Trzej matematycy i Enigma”
 Temat: Kultura i nauka II Rzeczypospolitej
 Dział: Lata 1914–1939
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 500 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-53-ii-rp-kultura.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -70,6 +70,46 @@ I jeszcze. Kto złamał szyfr Enigmy?
 [odpowiedź]
 
 Polscy matematycy z Biura Szyfrów: Marian Rejewski, Jerzy Różycki i Henryk Zygalski.
+
+[koniec odpowiedzi]
+
+## Nauka i nowe media
+
+W dwudziestoleciu działały uniwersytety w Warszawie, Krakowie, Lwowie, Wilnie i Poznaniu, a lwowska szkoła matematyczna była znana na świecie. Rozwijała się awangarda: Witkacy tworzył teorię Czystej Formy, a Bruno Schulz pisał prozę pełną wyobraźni. Kultura stawała się masowa: ludzie chodzili do kina, które od lat trzydziestych było dźwiękowe, i słuchali radia. Polskie Radio nadawało muzykę, słuchowiska i wiadomości do coraz większej liczby domów.
+
+[pytanie: nauka-ii-rp]
+
+Sprawdź się. Wymień dwa polskie ośrodki uniwersyteckie II Rzeczypospolitej poza Warszawą i Krakowem.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład Lwów, Wilno, Poznań.
+
+[koniec odpowiedzi]
+
+[pytanie: witkacy]
+
+Sprawdź się. Kto był malarzem i dramatopisarzem awangardy, autorem teorii Czystej Formy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Stanisław Ignacy Witkiewicz, czyli Witkacy.
+
+[koniec odpowiedzi]
+
+[pytanie: film-radio]
+
+Sprawdź się. Jakie nowe media zyskały popularność w dwudziestoleciu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Kino, zwłaszcza dźwiękowe, oraz radio.
 
 [koniec odpowiedzi]
 

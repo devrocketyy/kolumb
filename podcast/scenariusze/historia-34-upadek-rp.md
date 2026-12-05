@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 34 · „Kosy pod Racławicami”
 Temat: Upadek Rzeczypospolitej
 Dział: XVIII wiek i epoka napoleońska
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 710 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-34-upadek-rp.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -106,6 +106,22 @@ Sprawdź się. Podaj jedną wewnętrzną i jedną zewnętrzną przyczynę upadku
 [odpowiedź]
 
 Wewnętrzna: na przykład liberum veto, słabe wojsko, egoizm magnatów, zdrada targowiczan. Zewnętrzna: na przykład siła i wspólny interes Rosji, Prus i Austrii, brak pomocy z zachodu Europy.
+
+[koniec odpowiedzi]
+
+## Jeszcze jedno
+
+
+
+[pytanie: raclawice]
+
+Sprawdź się. Jaką bitwę wygrał Kościuszko w kwietniu 1794 roku dzięki kosynierom?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bitwę pod Racławicami.
 
 [koniec odpowiedzi]
 

@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 7 · „Maraton”
 Temat: Świat starożytnych Greków
 Dział: Starożytność
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 9 minut (format 2.0, ok. 920 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane. „Klejstenes” czytamy: KLEJ-ste-nes. „Polis” — PO-lis.
 Pytania: podcast/pytania/historia-07-grecja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,34 @@ Jego imperium się rozpadło, ale zostało coś trwalszego. Kultura grecka rozpr
 ## Dziedzictwo
 
 Grecy dali nam filozofię: Sokrates, Platon, Arystoteles. Historiografię: Herodot i Tukidydes. Teatr, tragedię i komedię. Igrzyska olimpijskie. Architekturę z kolumnami, jak Partenon na Akropolu. I samo słowo demokracja: władza ludu.
+
+## Szybki sprawdzian
+
+Dwa szybkie pytania przed maturalnym podsumowaniem.
+
+[pytanie: maraton]
+
+Sprawdź się. Kto zwyciężył w bitwie pod Maratonem w 490 roku przed naszą erą?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Ateńczycy, którzy pokonali Persów.
+
+[koniec odpowiedzi]
+
+[pytanie: hellenizm]
+
+Sprawdź się. Czym był hellenizm?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Kulturą powstałą po podbojach Aleksandra Wielkiego z połączenia kultury greckiej i wschodniej.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

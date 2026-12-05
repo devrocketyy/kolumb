@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 62 · „Cztery swobody”
 Temat: Prawo i polityki UE, obywatelstwo, Polska w UE
 Dział: Integracja europejska
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 600 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-62-ue-prawo-polityki.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,62 @@ Sprawdź się. Jaki jest cel polityki spójności?
 [odpowiedź]
 
 Zmniejszanie różnic w poziomie rozwoju między regionami Unii, na przykład przez fundusze na infrastrukturę.
+
+[koniec odpowiedzi]
+
+## Zasady prawa Unii
+
+Prawo Unii ma pierwszeństwo przed prawem krajowym w razie sprzeczności, co wynika z orzecznictwa Trybunału Sprawiedliwości. Rozporządzenie obowiązuje bezpośrednio we wszystkich państwach. Dyrektywa wiąże co do celu, a państwo samo wybiera formę i środki. Decyzja wiąże tylko tych, do których jest skierowana. Zalecenia i opinie nie są wiążące. Unia działa zgodnie z zasadą pomocniczości: zajmuje się tym, czego państwa nie zrobią lepiej same.
+
+[pytanie: rozporzadzenie]
+
+Sprawdź się. Czym różni się rozporządzenie od dyrektywy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rozporządzenie obowiązuje bezpośrednio w całości. Dyrektywę państwo musi wdrożyć do swojego prawa, wiąże ono tylko co do celu.
+
+[koniec odpowiedzi]
+
+[pytanie: pomocniczosc-ue]
+
+Sprawdź się. Na czym polega zasada pomocniczości w UE?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Unia działa tylko wtedy, gdy cel nie może być lepiej osiągnięty przez same państwa członkowskie.
+
+[koniec odpowiedzi]
+
+## Polityki wspólne
+
+Wspólna polityka rolna wspiera rolników dopłatami i rozwój wsi. Polityka spójności zmniejsza różnice w rozwoju regionów. Polityka handlowa należy do wyłącznych kompetencji Unii, więc umowy handlowe z innymi państwami negocjuje Komisja. Wspólna polityka zagraniczna i bezpieczeństwa wymaga zwykle jednomyślności państw.
+
+[pytanie: wylaczne]
+
+Sprawdź się. Podaj przykład wyłącznej kompetencji Unii.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład wspólna polityka handlowa, unia celna albo polityka pieniężna strefy euro.
+
+[koniec odpowiedzi]
+
+[pytanie: wpzib]
+
+Sprawdź się. Jak zwykle zapadają decyzje we wspólnej polityce zagranicznej i bezpieczeństwa?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Jednomyślnie.
 
 [koniec odpowiedzi]
 

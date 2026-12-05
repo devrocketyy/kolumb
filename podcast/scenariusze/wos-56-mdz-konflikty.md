@@ -117,7 +117,7 @@ Konfliktem stron o bardzo nierównym potencjale, na przykład regularnej armii z
 
 ## Na koniec
 
-Konflikty międzynarodowe i wewnętrzne, ich przyczyny. Wojna hybrydowa i granica z Białorusią. Wojna Rosji z Ukrainą od tysiąc czternastego, a pełnoskalowa od dwa tysiące dwudziestego drugiego roku. Terroryzm. Bezpieczeństwo energetyczne i cybernetyczne.
+Konflikty międzynarodowe i wewnętrzne, ich przyczyny. Wojna hybrydowa i granica z Białorusią. Wojna Rosji z Ukrainą od dwa tysiące czternastego, a pełnoskalowa od dwa tysiące dwudziestego drugiego roku. Terroryzm. Bezpieczeństwo energetyczne i cybernetyczne.
 
 W następnym odcinku globalizacja i problemy globalne.
 

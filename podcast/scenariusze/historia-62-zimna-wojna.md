@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 62 · „Most powietrzny”
 Temat: Początek zimnej wojny
 Dział: Świat po 1945 r.
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 640 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-62-zimna-wojna.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,46 @@ Sprawdź się. Na czym polegał kryzys kubański?
 [odpowiedź]
 
 ZSRR rozmieścił na Kubie rakiety z głowicami jądrowymi. USA odpowiedziały blokadą morską. Świat był na krawędzi wojny atomowej, ale ZSRR wycofał rakiety w zamian za gwarancję nienaruszalności Kuby i wycofanie rakiet USA z Turcji.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: nato-1949]
+
+Sprawdź się. Kiedy powstało NATO?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1949 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: uklad-warszawski]
+
+Sprawdź się. Kiedy powstał Układ Warszawski?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1955 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: korea]
+
+Sprawdź się. Gdzie toczyła się pierwsza wielka wojna zimnej wojny w latach 1950–1953?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W Korei.
 
 [koniec odpowiedzi]
 

@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 67 · „Trzy razy tak”
 Temat: Przejmowanie władzy przez komunistów
 Dział: Polska po 1945 r.
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 610 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-67-przejecie-wladzy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,46 @@ Sprawdź się. Jaki był skutek sfałszowanych wyborów z tysiąc dziewięćset 
 [odpowiedź]
 
 Komuniści przejęli pełnię władzy, legalna opozycja w postaci PSL została rozbita, a Mikołajczyk musiał uciec z kraju.
+
+[koniec odpowiedzi]
+
+## Szybki sprawdzian
+
+Jeszcze kilka szybkich pytań na utrwalenie.
+
+[pytanie: referendum46]
+
+Sprawdź się. Czym było referendum ludowe z 1946 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Głosowaniem nad trzema pytaniami, którego wyniki komuniści sfałszowali.
+
+[koniec odpowiedzi]
+
+[pytanie: mikolajczyk]
+
+Sprawdź się. Kto był przywódcą legalnej opozycji wobec komunistów po wojnie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Stanisław Mikołajczyk, przywódca PSL.
+
+[koniec odpowiedzi]
+
+[pytanie: pzpr]
+
+Sprawdź się. Kiedy powstała PZPR?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1948 roku z połączenia PPR i PPS.
 
 [koniec odpowiedzi]
 

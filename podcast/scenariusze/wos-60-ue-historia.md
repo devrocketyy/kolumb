@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 60 · „Deklaracja Schumana”
 Temat: Historia integracji i traktaty
 Dział: Integracja europejska
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 630 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-60-ue-historia.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,62 @@ Sprawdź się. Ile państw liczy dziś Unia Europejska i kiedy dołączyła do n
 [odpowiedź]
 
 Dwadzieścia siedem państw. Polska dołączyła pierwszego maja dwa tysiące czwartego roku.
+
+[koniec odpowiedzi]
+
+## Ojcowie i cele integracji
+
+Za ojców integracji uważa się Roberta Schumana, Jeana Monneta, Konrada Adenauera i Alcide De Gasperiego. Celem było przede wszystkim trwałe pojednanie Francji i Niemiec oraz uniemożliwienie kolejnej wojny przez wspólną kontrolę nad węglem i stalą, czyli surowcami wojny. Do tego doszła odbudowa gospodarcza. Szóstkę założycieli tworzyły Francja, RFN, Włochy, Belgia, Holandia i Luksemburg.
+
+[pytanie: szostka]
+
+Sprawdź się. Wymień państwa założycielskie Wspólnot.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Francja, Republika Federalna Niemiec, Włochy, Belgia, Holandia i Luksemburg.
+
+[koniec odpowiedzi]
+
+[pytanie: cel-integracji]
+
+Sprawdź się. Dlaczego integracja zaczęła się od węgla i stali?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo były to surowce potrzebne do prowadzenia wojny. Wspólna kontrola nad nimi miała uniemożliwić kolejny konflikt Francji z Niemcami.
+
+[koniec odpowiedzi]
+
+## Schengen i euro
+
+Układ z Schengen z 1985 roku zniósł kontrole na granicach wewnętrznych państw strefy. Wspólna waluta euro weszła do obrotu gotówkowego w 2002 roku. Polska jest w strefie Schengen od 2007 roku, ale nie przyjęła euro, choć zobowiązała się do tego w traktacie akcesyjnym, bez określenia terminu. Wyjście z Unii umożliwia artykuł 50 Traktatu o Unii Europejskiej, z którego jako pierwsze skorzystało Zjednoczone Królestwo.
+
+[pytanie: schengen]
+
+Sprawdź się. Co zniósł układ z Schengen?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Kontrole osób na granicach wewnętrznych między państwami strefy Schengen.
+
+[koniec odpowiedzi]
+
+[pytanie: art50]
+
+Sprawdź się. Który artykuł Traktatu o UE reguluje wystąpienie z Unii?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Artykuł 50.
 
 [koniec odpowiedzi]
 

@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 36 · „Szarża pod Somosierrą”
 Temat: Epoka napoleońska
 Dział: XVIII wiek i epoka napoleońska
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 780 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-36-napoleon.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -114,6 +114,22 @@ Sprawdź się. Co postanowił kongres wiedeński w sprawie ziem polskich?
 [odpowiedź]
 
 Utworzono Królestwo Polskie połączone unią z Rosją, Wielkie Księstwo Poznańskie pod władzą Prus i Wolne Miasto Kraków pod opieką trzech państw zaborczych.
+
+[koniec odpowiedzi]
+
+## Jeszcze jedno
+
+
+
+[pytanie: mazurek]
+
+Sprawdź się. Gdzie powstała pieśń, która dziś jest hymnem Polski?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+We Włoszech, w Legionach Polskich. Napisał ją Józef Wybicki w 1797 roku.
 
 [koniec odpowiedzi]
 

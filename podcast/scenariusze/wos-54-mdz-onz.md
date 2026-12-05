@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 54 · „Weto w Nowym Jorku”
 Temat: Organizacja Narodów Zjednoczonych
 Dział: Stosunki międzynarodowe
-Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 580 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-54-mdz-onz.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -104,6 +104,22 @@ Sprawdź się. Podaj jeden argument krytyków działania Rady Bezpieczeństwa ON
 [odpowiedź]
 
 Na przykład: prawo weta pozwala jednemu państwu zablokować reakcję, a skład stałych członków odzwierciedla układ sił z 1945 roku.
+
+[koniec odpowiedzi]
+
+## Agendy wyspecjalizowane
+
+Wokół ONZ działa rodzina organizacji wyspecjalizowanych. Światowa Organizacja Zdrowia zajmuje się zdrowiem publicznym i walką z epidemiami. UNICEF pomaga dzieciom. Organizacja Narodów Zjednoczonych do spraw Wyżywienia i Rolnictwa, czyli FAO, walczy z głodem. Wysoki Komisarz do spraw Uchodźców chroni uchodźców.
+
+[pytanie: who]
+
+Sprawdź się. Czym zajmuje się Światowa Organizacja Zdrowia?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zdrowiem publicznym na świecie, między innymi walką z epidemiami.
 
 [koniec odpowiedzi]
 

@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 25 · „Sejm, z którego wyjechali”
 Temat: Unia lubelska
 Dział: Nowożytność
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 680 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-25-unia-lubelska.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -98,6 +98,22 @@ Sprawdź się. Podaj jeden pozytywny i jeden negatywny skutek unii lubelskiej.
 [odpowiedź]
 
 Pozytywny: powstanie dużego, silnego państwa i wspólna obrona przed Moskwą. Negatywny: wciągnięcie Polski w konflikty na wschodzie albo wzrost potęgi magnatów kresowych.
+
+[koniec odpowiedzi]
+
+## Jeszcze jedno
+
+
+
+[pytanie: 1569]
+
+Sprawdź się. W którym roku zawarto unię lubelską?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1569 roku.
 
 [koniec odpowiedzi]
 

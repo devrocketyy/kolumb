@@ -5,10 +5,11 @@ const NAZWA=Object.fromEntries(K.przedmioty);
 let wyn={};try{wyn=JSON.parse(localStorage.getItem('ixl-kalk')||'{}')}catch(e){}
 const num=v=>{const x=parseFloat(v);return isFinite(x)?Math.max(0,Math.min(100,x)):null};
 
-function wartosc(t,p){const P=wyn[p+'P'],R=wyn[p+'R'];
+function wartosc(t,p){let mP=.6;if(p.includes('~')){[p,mP]=p.split('~');mP=+mP;t='PRx'}
+  const P=wyn[p+'P'],R=wyn[p+'R'];
   const a=P??0,b=R??0;if(P==null&&R==null)return null;
   if(t==='P')return P;if(t==='R')return R;
-  if(t==='PR')return Math.max(a*.6,b);if(t==='PR1')return Math.max(a,b);
+  if(t==='PR')return Math.max(a*.6,b);if(t==='PRx')return Math.max(a*mP,b);if(t==='PR1')return Math.max(a,b);
   if(t==='PWR')return Math.max(a,R==null?0:a+1.5*b,2.5*b);}
 
 function licz(k){ // najlepszy przydział przedmiotów do składników
@@ -18,7 +19,7 @@ function licz(k){ // najlepszy przydział przedmiotów do składników
     const s=k.sk[i];let jest=false;
     for(const p of s.p){if(k.rozne&&!s.wolny&&uz.has(p))continue;
       const v=wartosc(s.t,p);if(v==null)continue;jest=true;
-      if(!s.wolny)uz.add(p);wyb.push({p,v,s});rek(i+1,uz,sum+s.w*v,wyb);wyb.pop();if(!s.wolny)uz.delete(p);}
+      if(!s.wolny)uz.add(p);wyb.push({p:p.split('~')[0],m:p.split('~')[1],v,s});rek(i+1,uz,sum+s.w*v,wyb);wyb.pop();if(!s.wolny)uz.delete(p);}
     if(!jest){wyb.push({p:null,v:0,s});rek(i+1,uz,sum,wyb);wyb.pop()}};
   rek(0,new Set(),0,[]);
   const W=k.sk.reduce((a,s)=>a+s.w,0);
@@ -27,27 +28,50 @@ function licz(k){ // najlepszy przydział przedmiotów do składników
   const wym=(k.wym||[]).filter(([p,m])=>(wyn[p+'R']??0)<m);
   return {pkt:Math.round(pkt*100)/100,wyb:best.wyb,brak,wym};}
 
+function analiza(k,u,pkt,pusty){
+  if(!k.progi){return k.progiUwaga?`<div class="an"><p class="mut">${k.progiUwaga}</p></div>`:''}
+  const max=k.max||u.max, pr=k.progi, ost=pr[pr.length-1], ys=pr.map(x=>x[1]);
+  const W=420,H=210,L=40,R=22,T=22,B=30, lo=Math.max(0,Math.floor(Math.min(...ys,pusty?Infinity:pkt)*.9)), hi=Math.min(max,Math.ceil(Math.max(...ys,pusty?0:pkt)*1.05));
+  const X=i=>L+(pr.length===1?0:i*(W-L-R)/(pr.length-1)), Y=v=>T+(H-T-B)*(1-(v-lo)/((hi-lo)||1));
+  const pts=pr.map((x,i)=>`${X(i)},${Y(x[1])}`).join(' ');
+  const ticks=[lo,(lo+hi)/2,hi].map(v=>`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" class="gl"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${fmt(Math.round(v))}</text>`).join('');
+  const kropki=pr.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x[1])}" r="5"><title>${x[0]}: ${fmt(x[1])} pkt</title></circle><text x="${X(i)}" y="${H-8}" text-anchor="middle">${x[0]}</text><text x="${X(i)}" y="${Y(x[1])-11}" text-anchor="middle" class="wv">${fmt(x[1])}</text>`).join('');
+  const ja=pusty?'':`<line x1="${L}" x2="${W-R}" y1="${Y(pkt)}" y2="${Y(pkt)}" class="ja"/>`;
+  const pow=ys.filter(v=>pkt>=v).length, sr=ys.reduce((a,b)=>a+b,0)/ys.length;
+  let wer='';
+  if(!pusty){const d=pkt-ost[1];
+    const kl=pow===ys.length?'ok':pow===0?'bad':'mid';
+    const txt=pow===ys.length?'Twój wynik jest wyższy od progu w każdym roku z zestawienia.':pow===0?'Twój wynik jest niższy od progu w każdym roku z zestawienia.':`Twój wynik przekracza próg w ${pow} z ${ys.length} lat.`;
+    wer=`<div class="wer ${kl}"><b>${d>=0?'+':''}${fmt(Math.round(d*100)/100)} pkt</b> względem progu z ${ost[0]} r. <span>${txt}</span></div>`}
+  const kand=pr.some(x=>x[2]);
+  return `<div class="an"><h4>Progi z ostatnich lat</h4>${wer}
+  <p class="leg"><span class="l1"></span>próg w danym roku${pusty?'':'<span class="l2"></span>Twój wynik: '+fmt(pkt)}</p><svg viewBox="0 0 ${W} ${H}" class="wyk" role="img" aria-label="Progi punktowe ${pr.map(x=>x[0]+': '+x[1]).join(', ')}">${ticks}<polyline points="${pts}"/>${kropki}${ja}</svg>
+  <table class="tp"><tr><th>Rekrutacja</th><th>Próg</th>${kand?'<th>Kandydaci</th><th>Miejsca</th><th>Na 1 miejsce</th>':''}</tr>
+  ${pr.slice().reverse().map(x=>`<tr><td>${x[0]}/${String(x[0]+1).slice(2)}</td><td><b>${fmt(x[1])}</b></td>${kand?`<td>${x[2]?x[2].toLocaleString('pl-PL'):'—'}</td><td>${x[3]??'—'}</td><td>${x[2]&&x[3]?fmt(Math.round(x[2]/x[3]*10)/10):'—'}</td>`:''}</tr>`).join('')}</table>
+  <p class="src">Średni próg: ${fmt(Math.round(sr*100)/100)} pkt. Próg = wynik ostatniej osoby przyjętej${u.id==='uw'?' w I turze':''} (stacjonarne), ${u.progiZrodlo?`<a href="${u.progiZrodlo}" target="_blank" rel="noopener">zestawienie uczelni</a>`:''}. ${k.progiUwaga||''} Zasady liczenia punktów w starszych latach mogły się różnić, a próg w kolejnym roku może być wyższy.</p></div>`}
+
 const fmt=x=>x.toLocaleString('pl-PL',{maximumFractionDigits:2});
-const TRYB={P:'podst.',R:'rozsz.',PR:'P×0,6 lub R',PR1:'P lub R',PWR:'max(P; P+1,5R; 2,5R)'};
+const TRYB={PRx:'',P:'podst.',R:'rozsz.',PR:'P×0,6 lub R',PR1:'P lub R',PWR:'max(P; P+1,5R; 2,5R)'};
 
 function render(){
   const f=$('#filtr').value, lista=$('#wyniki');lista.innerHTML='';
   const wiersze=[];
   K.uczelnie.forEach(u=>{if(f!=='all'&&f!==u.id)return;u.kierunki.forEach(k=>{wiersze.push({u,k,r:licz(k)})})});
   const pusty=!Object.values(wyn).some(v=>v!=null);
-  if($('#sort').value==='pct')wiersze.sort((a,b)=>b.r.pkt/b.u.max-a.r.pkt/a.u.max);
+  if($('#sort').value==='pct')wiersze.sort((a,b)=>b.r.pkt/(b.k.max||b.u.max)-a.r.pkt/(a.k.max||a.u.max));
   wiersze.forEach(({u,k,r})=>{
-    const pct=r.pkt/u.max*100, el=document.createElement('details');el.className='kier';
+    const MX=k.max||u.max, pct=r.pkt/MX*100, el=document.createElement('details');el.className='kier';
     const ok=k.prog!=null?(r.pkt>=k.prog):null;
     el.innerHTML=`<summary><span class="u">${u.skrot}</span><span class="n">${k.n}</span>
-      <span class="pk"><b>${pusty?'—':fmt(r.pkt)}</b><small>/ ${u.max}</small></span>
-      <span class="bar"><i style="width:${pusty?0:pct}%"></i>${k.prog!=null?`<em style="left:${k.prog/u.max*100}%" title="minimum z uchwały"></em>`:''}</span></summary>
+      <span class="pk"><b>${pusty?'—':fmt(r.pkt)}</b><small>/ ${MX}</small></span>
+      <span class="bar"><i style="width:${pusty?0:pct}%"></i>${k.progi?`<em class="pp" style="left:${k.progi[k.progi.length-1][1]/MX*100}%" title="próg ${k.progi[k.progi.length-1][0]}"></em>`:''}${k.prog!=null?`<em style="left:${k.prog/MX*100}%" title="minimum z uchwały"></em>`:''}</span></summary>
       <div class="det">
-        <table>${r.wyb.map(x=>`<tr><td>${x.p?NAZWA[x.p]:'<span class="mut">brak wyniku — '+x.s.p.map(p=>NAZWA[p]).join(', ')+'</span>'}</td><td class="mut">${TRYB[x.s.t]}</td><td>× ${fmt(x.s.w)}${k.suma==='procent'?'%':''}</td><td><b>${fmt(Math.round(x.v*100)/100)}</b></td></tr>`).join('')}</table>
+        <table>${r.wyb.map(x=>`<tr><td>${x.p?NAZWA[x.p]:'<span class="mut">brak wyniku — '+x.s.p.map(p=>NAZWA[p]).join(', ')+'</span>'}</td><td class="mut">${x.m?'P×'+String(x.m).replace('.',',')+' lub R':TRYB[x.s.t]}</td><td>× ${fmt(x.s.w)}${k.suma==='procent'?'%':''}</td><td><b>${fmt(Math.round(x.v*100)/100)}</b></td></tr>`).join('')}</table>
         ${k.prog!=null?`<p class="${ok?'ok':'bad'}">${ok?'✓':'✗'} Minimum z uchwały: ${k.prog} pkt${ok?' — spełnione':''}. To nie jest próg przyjęcia z listy rankingowej.</p>`:''}
         ${r.wym.length?`<p class="bad">✗ Wymagane minimum: ${r.wym.map(([p,m])=>NAZWA[p]+' rozsz. '+m+'%').join(', ')}.</p>`:''}
         ${r.brak?`<p class="mut">Brakuje ${r.brak} ${r.brak>1?'przedmiotów':'przedmiotu'} — wpisz wynik, żeby wynik był pełny.</p>`:''}
-        <p class="src">${u.akt}${k.s?`, s. ${k.s}`:''} · <a href="${u.zrodlo}" target="_blank" rel="noopener">uchwała (PDF)</a>${u.zrodlo2?` · <a href="${u.zrodlo2}" target="_blank" rel="noopener">zał. z przedmiotami</a>`:''}${u.uwaga?`<br>${u.uwaga}`:''}</p>
+        ${analiza(k,u,r.pkt,pusty)}
+        <p class="src">${u.akt}${k.s?`, s. ${k.s}`:''}${k.zal?` · <a href="https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_${k.zal}.pdf" target="_blank" rel="noopener">zał. ${k.zal} (ten kierunek)</a>`:''} · <a href="${u.zrodlo}" target="_blank" rel="noopener">uchwała (PDF)</a>${u.zrodlo2?` · <a href="${u.zrodlo2}" target="_blank" rel="noopener">zał. z przedmiotami</a>`:''}${u.uwaga?`<br>${u.uwaga}`:''}</p>
       </div>`;
     lista.append(el);});
 }
