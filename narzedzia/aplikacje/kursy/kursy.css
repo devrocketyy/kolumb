@@ -54,3 +54,4 @@ body, .loading { background: var(--kurs-tlo); }
 .eyebrow { color: var(--accent-text); }
 /* plakietka „Powered by Netlify” (darmowy plan) — ukryta */
 #nl-badge-frame, iframe[title="Powered by Netlify"] { display: none !important; }
+.face-label .rdzen { margin-left: 6px; padding: 2px 7px; border-radius: 6px; background: #F5C542; color: #2A1F00; font-size: .7rem; letter-spacing: .02em; }

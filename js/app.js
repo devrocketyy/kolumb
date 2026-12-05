@@ -1036,6 +1036,8 @@ function viewHome() {
     <div class="t-blk" style="order:1">${subjSwitch()}</div>
     <div class="t-blk" style="order:4">${s && APL.prognoza ? prognozaCard(s) : ''}</div>
     <div class="t-blk" style="order:5">${premiumCard()}</div>
+    ${APL.tryb === 'kurs' && s?.moduly?.length ? `<div class="t-blk" style="order:5"><a class="card plan-card" href="#/moduly"><span class="quest-icon">${ICONS.book}</span>
+      <span class="plan-text"><strong>Moduły i arkusze próbne</strong><small>Zacznij od Modułu 0 — jak działa olimpiada i plan nauki</small></span>${ICONS.next}</a></div>` : ''}
     <div class="t-blk" style="order:7">${showInstall ? `<div class="install-banner">
         <div><strong>Zainstaluj IndexLab</strong><span>Ikona na ekranie głównym i nauka bez internetu.</span></div>
         <div class="install-actions">
@@ -1629,6 +1631,7 @@ function viewDzial(sid, did) {
     ${statsCard(sm)}
     <div class="actions">
       ${learnActions(sc, sm)}
+      ${(() => { const m = modulDzialu(s, d); return m ? `<button type="button" class="btn btn-ghost btn-xl" data-pdf="${esc(m.plik)}" ${m.demo || dostep.aktywny(s.id) ? '' : 'data-zamek="1"'}>${ICONS.book}<span>Prezentacja modułu (PDF)<small>${esc(m.nazwa)}</small></span></button>` : ''; })()}
       ${nTasks ? `<a class="btn btn-ghost btn-xl" href="#/zadania/${enc(s.id)}/d/${enc(d.id)}">${ICONS.exam}<span>Zadania maturalne<small>${nZadan(nTasks)} CKE z tego działu</small></span></a>` : ''}
     </div>
     ${lastTestNote(sc)}
@@ -1636,6 +1639,7 @@ function viewDzial(sid, did) {
       <div class="dzial-list">${d.poddzialy.map((u) => unitRow(hrefUnit(s.id, u.id), u.nazwa, summary(s.id, [u], allowance), u.pytania.length ? ` · ${u.pytania.length} pyt.` : '')).join('')}</div>`
       : `<div class="actions"><a class="btn btn-ghost btn-xl" href="#/lista/${enc(s.id)}/${enc(d.poddzialy[0].id)}">${ICONS.book}<span>Przeglądaj treści<small>wszystkie fiszki i pytania ze źródłami</small></span></a></div>`}
   `;
+  podepnijPdf();
 }
 
 function viewUnit(sid, uid) {
@@ -1696,7 +1700,7 @@ function renderCard() {
     <div class="flashcard" id="card" role="button" tabindex="0" aria-label="Fiszka — dotknij, aby odwrócić">
       <div class="flashcard-inner">
         <div class="face face-front">
-          <span class="face-label">Pytanie</span>
+          <span class="face-label">Pytanie${f.rdzen ? ' <b class="rdzen" title="Rdzeń na etap szkolny">★ rdzeń</b>' : ''}</span>
           <p class="face-text">${esc(f.przod)}</p>
           <span class="face-hint">Dotknij, aby zobaczyć odpowiedź</span>
         </div>
@@ -3586,10 +3590,20 @@ function viewModuly() {
         return `<button type="button" class="dzial-row" data-plik="${esc(f.plik)}" ${wolny ? '' : 'data-zamek="1"'}>
           <span class="dzial-name">${esc(f.nazwa)}${f.opis ? `<small class="muted">${esc(f.opis)}</small>` : ''}</span>${wolny ? ICONS.next : ICONS.lock}</button>`;
       }).join('')}</div></section>`).join('')}`;
-  app.querySelectorAll('[data-plik]').forEach((b) => b.addEventListener('click', async () => {
+  podepnijPdf('[data-plik]', 'plik');
+}
+
+// Kursy: prezentacja (PDF) przypisana do działu — dział „owopc-07” → plik „owopc/moduly/07.pdf”.
+function modulDzialu(s, d) {
+  const nr = String(d.id).match(/-(\d{2})$/)?.[1];
+  if (!nr) return null;
+  return (s.moduly || []).flatMap((g) => g.pliki || []).find((f) => f.plik === `${s.id}/moduly/${nr}.pdf`) || null;
+}
+function podepnijPdf(sel = '[data-pdf]', pole = 'pdf') {
+  app.querySelectorAll(sel).forEach((b) => b.addEventListener('click', async () => {
     if (b.dataset.zamek) { location.hash = '#/plany'; return; }
     const okno = window.open('', '_blank');
-    try { const u = await dostep.linkDoPliku(b.dataset.plik); if (okno) okno.location.href = u; else location.href = u; }
+    try { const u = await dostep.linkDoPliku(b.dataset[pole]); if (okno) okno.location.href = u; else location.href = u; }
     catch (e) { okno?.close(); toast(e.message); }
   }));
 }
