@@ -75,7 +75,33 @@ window.KALK = {
       {n:'Kierunek lekarski', suma:'srednia', rozne:true, sk:[
         {w:1,t:'R',p:['bio','chem','mat']},{w:1,t:'R',p:['bio','chem','mat']}],
         wym:[['bio',60],['chem',60]]},
-      {n:'Informatyka', suma:'srednia', rozne:true, sk:[{w:1,t:'R',p:['inf','mat']}]}
+      {n:'Informatyka', suma:'srednia', rozne:true, sk:[{w:1,t:'R',p:['inf','mat']}]},
+      {n:'Ekonomia', suma:'srednia', rozne:true, sk:[
+        {w:1,t:'R',p:['bio','biz','chem','fiz','filoz','geo','his','hmu','hsz','inf','ang','obcy2','lac','pol','mat','wos']},{w:1,t:'R',p:['bio','biz','chem','fiz','filoz','geo','his','hmu','hsz','inf','ang','obcy2','lac','pol','mat','wos']}]},
+      {n:'Finanse, bankowość, ubezpieczenia', suma:'srednia', rozne:true, sk:[
+        {w:1,t:'R',p:['bio','biz','chem','fiz','filoz','geo','his','hmu','hsz','inf','ang','obcy2','lac','pol','mat','wos']},{w:1,t:'R',p:['bio','biz','chem','fiz','filoz','geo','his','hmu','hsz','inf','ang','obcy2','lac','pol','mat','wos']}]},
+      {n:'Zarządzanie – firmą, personelem, międzynarodowe', suma:'srednia', rozne:true, sk:[
+        {w:1,t:'R',p:['bio','biz','chem','fiz','filoz','geo','his','hmu','hsz','inf','ang','obcy2','lac','pol','mat','wos']},{w:1,t:'R',p:['bio','biz','chem','fiz','filoz','geo','his','hmu','hsz','inf','ang','obcy2','lac','pol','mat','wos']}]},
+      {n:'Dziennikarstwo i komunikacja społeczna', suma:'srednia', rozne:true, sk:[
+        {w:1,t:'R',p:['bio','chem','fiz','filoz','geo','his','hmu','hsz','inf','ang','obcy2','lac','pol','mat','wos']},{w:1,t:'R',p:['bio','chem','fiz','filoz','geo','his','hmu','hsz','inf','ang','obcy2','lac','pol','mat','wos']}]},
+      {n:'Psychologia (Wydz. Zarządzania i KS, profil praktyczny)', suma:'srednia', rozne:true, sk:[
+        {w:1,t:'R',p:['bio','chem','fiz','filoz','geo','his','pol','mat','wos']},{w:1,t:'R',p:['bio','chem','fiz','filoz','geo','his','pol','mat','wos']}]},
+      {n:'Biotechnologia', suma:'srednia', rozne:true, sk:[
+        {w:1,t:'R',p:['bio','chem','fiz','mat']},{w:1,t:'R',p:['bio','chem','fiz','mat']}]},
+      {n:'Biochemia', suma:'srednia', rozne:true, sk:[
+        {w:1,t:'R',p:['bio','chem','fiz','mat']},{w:1,t:'R',p:['bio','chem','fiz','mat']}]},
+      {n:'Chemia', suma:'srednia', rozne:true, sk:[
+        {w:1,t:'R',p:['bio','chem','fiz','geo','inf','mat']},{w:1,t:'R',p:['bio','chem','fiz','geo','inf','mat']}]},
+      {n:'Biologia', suma:'suma', W:3, rozne:true, sk:[
+        {w:1,t:'W',p:['bio:0:2']},{w:1,t:'W',p:['chem:0:1','fiz:0:1','geo:0:1','inf:0:1','ang:0:1','obcy2:0:1','mat:0:1']}]},
+      {n:'Filologia angielska', suma:'suma', W:7, rozne:true, sk:[
+        {w:1,t:'W',p:['ang:0:4']},{w:1,t:'W',p:['obcy2:0:2','lac:0:2','pol:0:3']}]},
+      {n:'Farmacja', suma:'srednia', rozne:true, wym:[['chem',30]], sk:[
+        {w:1,t:'R',p:['chem']},{w:1,t:'R',p:['bio','fiz','mat']}]},
+      {n:'Analityka medyczna', suma:'srednia', rozne:true, wym:[['chem',30]], sk:[
+        {w:1,t:'R',p:['chem']},{w:1,t:'R',p:['bio','fiz','mat']}]},
+      {n:'Kierunek lekarsko-dentystyczny', suma:'srednia', rozne:true, wym:[['bio',60],['chem',60]], sk:[
+        {w:1,t:'R',p:['bio']},{w:1,t:'R',p:['chem']}]}
     ]},
   { id:'agh', nazwa:'AGH w Krakowie', skrot:'AGH',
     zrodlo:'https://rekrutacja.agh.edu.pl/wp-content/uploads/2026/06/uchwala_2027_2028_warunki_rekrutacji.pdf',
@@ -114,6 +140,70 @@ window.KALK = {
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf','geo']},{w:2,t:'R',p:['mat','fiz','inf','geo','ang','obcy2']}]},
       {n:'Inżynieria materiałowa', suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]}
+    ]},
+  { id:'pw', nazwa:'Politechnika Warszawska', skrot:'PW',
+    zrodlo:'https://www.bip.pw.edu.pl/var/pw/storage/original/application/cb795d397e309dd949d450a52a690266.pdf',
+    akt:'Uchwała nr 294/LI/2026 Senatu PW z 24.06.2026, zał. 2 (§ 2, tabela 2.1)', skala:'0–225 pkt', max:225,
+    uwaga:'PK = Pmat·Wmat + Pwyb·W + Pjo·Wjo. Punkty z przedmiotu: wynik rozszerzony, a bez rozszerzenia 0,5 wyniku podstawowego. Przedmiotem do wyboru może być też matematyka. Kierunki w Warszawie.',
+    kierunki:[
+      {n:'Automatyka i robotyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Biotechnologia', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.5:1:r','inf:0.25:0.5:r','bio:0.5:1:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Budownictwo', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.25:0.5:r','geo:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Cyberbezpieczeństwo', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.5:1:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Elektronika', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.5:1:r','inf:0.5:1:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Elektronika i telekomunikacja', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Elektrotechnika', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Energetyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Geodezja i kartografia', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r','geo:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Gospodarka przestrzenna', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.5:1:r','wos:0.5:1:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Informatyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.5:1:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Informatyka i systemy informacyjne', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.5:1:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Informatyka stosowana', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.5:1:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynieria biomedyczna', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynieria chemiczna i procesowa', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.5:1:r','inf:0.5:1:r','bio:0.5:1:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynieria i analiza danych', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.625:1.25:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r','geo:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynieria materiałowa', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.5:1:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynieria środowiska', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.5:1:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynieria zarządzania', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.5:1:r','bio:0.25:0.5:r','geo:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Lotnictwo i kosmonautyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Mechanika i budowa maszyn', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Mechatronika', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Ochrona środowiska', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.5:1:r','inf:0.5:1:r','bio:0.5:1:r','geo:0.5:1:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Technologia chemiczna', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.5:1:r','inf:0.25:0.5:r','bio:0.5:1:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Telekomunikacja', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.5:1:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Transport', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r','geo:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Matematyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.75:1.5:r']},{w:1,t:'W',p:['mat:0.25:0.5:r','fiz:0.25:0.5:r','chem:0.25:0.5:r','inf:0.25:0.5:r','bio:0.25:0.5:r','geo:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Zarządzanie', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.25:0.5:r','obcy2:0.25:0.5:r']}]},
+      {n:'Administracja zarządcza', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.375:0.75:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.25:0.5:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r','geo:0.375:0.75:r','wos:0.375:0.75:r','pol:0.375:0.75:r','his:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.375:0.75:r','obcy2:0.375:0.75:r']}]}
     ]},
   { id:'pwr', nazwa:'Politechnika Wrocławska', skrot:'PWr',
     zrodlo:'https://rekrutacja.pwr.edu.pl/wp-content/uploads/2026/06/WIR-2027_2028-Zalacznik-nr-1-dokument-glowny.pdf',
@@ -206,6 +296,53 @@ window.KALK = {
         {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz'],wolny:true},
         {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]}
     ]},
+  { id:'uam', nazwa:'Uniwersytet im. Adama Mickiewicza', skrot:'UAM',
+    zrodlo:'https://bip.amu.edu.pl/__data/assets/pdf_file/0030/672555/US-218-2025-2026-Zal.1.pdf',
+    akt:'Uchwała nr 218/2025/2026 Senatu UAM z 29.06.2026, zał. 1', skala:'0–100 pkt', max:100,
+    uwaga:'Każdy przedmiot ma osobną wagę dla podstawy i rozszerzenia; liczy się korzystniejsza.',
+    kierunki:[
+      {n:'Prawo', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['pol:0.15:0.3']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['his:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Administracja', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['pol:0.15:0.3']},{w:1,t:'W',p:['ang:0.15:0.3','obcy2:0.15:0.3']},{w:1,t:'W',p:['his:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Psychologia', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.3','obcy2:0.1:0.3']},{w:1,t:'W',p:['pol:0.1:0.3']},{w:1,t:'W',p:['bio:0.2:0.4','chem:0.2:0.4','filoz:0.2:0.4','fiz:0.2:0.4','geo:0.2:0.4','his:0.2:0.4','inf:0.2:0.4','gre:0.2:0.4','lac:0.2:0.4','mat:0.2:0.4','wos:0.2:0.4']}]},
+      {n:'Informatyka', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['mat:0:0.8']},{w:1,t:'W',p:['inf:0:0.2','chem:0:0.1','fiz:0:0.1']}]},
+      {n:'Filologia angielska', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['pol:0:0.2']},{w:1,t:'W',p:['ang:0:0.8']}]},
+      {n:'Biologia', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['ang:0.1:0.2','obcy2:0.1:0.2']},{w:1,t:'W',p:['bio:0.4:0.8','chem:0.35:0.7','fiz:0.3:0.6','geo:0.3:0.6','mat:0.3:0.6']}]},
+      {n:'Chemia', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['pol:0.1:0.2']},{w:1,t:'W',p:['ang:0.1:0.2']},{w:1,t:'W',p:['chem:0.3:0.6','bio:0.25:0.5','fiz:0.25:0.5','mat:0.25:0.5','geo:0.2:0.4']}]}
+    ]},
+  { id:'sgh', nazwa:'Szkoła Główna Handlowa', skrot:'SGH',
+    zrodlo:'https://www.otouczelnie.pl/uczelnia_dzial/11467/Zasady-rekrutacji-na-SGH-20272028', zrodloNazwa:'tekst uchwały (otouczelnie.pl)',
+    akt:'Uchwała nr 223 Senatu SGH (rekrutacja 2027/2028), § 26–27 i zał. 3 — tekst za otouczelnie.pl i przelicznik SGH', skala:'0–333 pkt z matury', max:333,
+    uwaga:'Matematyka R + jeden z: biznes i zarządzanie, fizyka, informatyka, geografia, historia, WOS (R) + język obcy R + drugi język (P lub R) × 1/3. Liczy się tylko poziom rozszerzony (poza drugim językiem). Na studia stacjonarne dochodzi test SGH (do 100 pkt) — kalkulator go nie liczy. Bez dodatków za matury dwujęzyczne.',
+    kierunki:[
+      {n:'Ekonomia stosowana', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
+        {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
+      {n:'Finanse i rachunkowość', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
+        {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
+      {n:'Globalny biznes, finanse i zarządzanie', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
+        {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
+      {n:'Logistyka', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
+        {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
+      {n:'Metody ilościowe w ekonomii i systemy informacyjne', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
+        {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
+      {n:'Zarządzanie', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
+        {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
+      {n:'Zrównoważony biznes i finanse', suma:'suma', rozne:true, sk:[
+        {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
+        {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]}
+    ]},
   { id:'wum', nazwa:'Warszawski Uniwersytet Medyczny', skrot:'WUM',
     zrodlo:'https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik.pdf',
     akt:'Uchwała nr 42/2026 Senatu WUM, załączniki 6–14 (każdy kierunek osobno)',
@@ -256,5 +393,5 @@ window.KALK = {
         progi:[[2023,60,498,102],[2024,135,1133,102],[2025,132,1080,102],[2026,123,1573,110]]}
     ]}
   ],
-  wkrotce: ['Politechnika Warszawska','SGH','Uniwersytet im. Adama Mickiewicza','Uniwersytet Łódzki','Gdański, Śląski i Łódzki Uniwersytet Medyczny','Uniwersytet Medyczny w Poznaniu']
+  wkrotce: ['Uniwersytet Łódzki','Gdański, Śląski i Łódzki Uniwersytet Medyczny','Uniwersytet Medyczny w Poznaniu']
 };
