@@ -85,15 +85,18 @@ const HASLA = ['Fiszki z powtórkami', 'Ocena AI według klucza', 'Podcast z pyt
 const pas = HASLA.map((h) => `<span>${h}${GW}</span>`).join('');
 $('#marq').innerHTML = pas + pas;
 
-// ---------- liczniki ----------
-const licz = (el) => {
-  const n = +el.dataset.n, t0 = performance.now();
-  const f = (t) => { const p = Math.min(1, (t - t0) / 1200); el.textContent = nf(Math.round(n * (1 - (1 - p) ** 3))); if (p < 1) requestAnimationFrame(f); };
-  requestAnimationFrame(f);
+// ---------- liczniki (bębenki jak w liczniku) ----------
+const beben = (el) => {
+  const txt = nf(+el.dataset.n);
+  el.setAttribute('aria-label', txt);
+  el.innerHTML = [...txt].map((c, i) => /\d/.test(c)
+    ? `<i class="bb" aria-hidden="true"><i class="bbs" style="--c:${c};--i:${i}">${'01234567890123456789'.split('').map((d) => `<i>${d}</i>`).join('')}</i></i>`
+    : '<i class="bsep" aria-hidden="true"></i>').join('');
 };
 document.querySelectorAll('#nums b').forEach((b) => { b.textContent = nf(+b.dataset.n); });
 if (ruch && 'IntersectionObserver' in window) {
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { licz(e.target); io.unobserve(e.target); } }), { threshold: 0.6 });
+  document.querySelectorAll('#nums b').forEach(beben);
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('kreci'); io.unobserve(e.target); } }), { threshold: 0.5 });
   document.querySelectorAll('#nums b').forEach((b) => io.observe(b));
 }
 
