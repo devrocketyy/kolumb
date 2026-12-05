@@ -32,12 +32,18 @@ function licz(k){ // najlepszy przydział przedmiotów do składników
 function analiza(k,u,pkt,pusty){
   if(!k.progi){return k.progiUwaga?`<div class="an"><p class="mut">${k.progiUwaga}</p></div>`:''}
   const max=k.max||u.max, pr=k.progi, ost=pr[pr.length-1], ys=pr.map(x=>x[1]);
-  const W=420,H=210,L=40,R=22,T=22,B=30, lo=Math.max(0,Math.floor(Math.min(...ys,pusty?Infinity:pkt)*.9)), hi=Math.min(max,Math.ceil(Math.max(...ys,pusty?0:pkt)*1.05));
-  const X=i=>L+(pr.length===1?0:i*(W-L-R)/(pr.length-1)), Y=v=>T+(H-T-B)*(1-(v-lo)/((hi-lo)||1));
-  const pts=pr.map((x,i)=>`${X(i)},${Y(x[1])}`).join(' ');
-  const ticks=[lo,(lo+hi)/2,hi].map(v=>`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" class="gl"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${fmt(Math.round(v))}</text>`).join('');
-  const kropki=pr.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x[1])}" r="5"><title>${x[0]}: ${fmt(x[1])} pkt</title></circle><text x="${X(i)}" y="${H-8}" text-anchor="middle">${x[0]}</text><text x="${X(i)}" y="${Y(x[1])-11}" text-anchor="middle" class="wv">${fmt(x[1])}</text>`).join('');
-  const ja=pusty?'':`<line x1="${L}" x2="${W-R}" y1="${Y(pkt)}" y2="${Y(pkt)}" class="ja"/>`;
+  const W=440,H=230,L=36,R=24,T=34,B=34, lo=Math.max(0,Math.floor(Math.min(...ys,pusty?Infinity:pkt)*.92)), hi=Math.min(max,Math.ceil(Math.max(...ys,pusty?0:pkt)*1.04));
+  const PAD=22,X=i=>L+PAD+(pr.length===1?(W-L-R-2*PAD)/2:i*(W-L-R-2*PAD)/(pr.length-1)), Y=v=>T+(H-T-B)*(1-(v-lo)/((hi-lo)||1));
+  const P=pr.map((x,i)=>[X(i),Y(x[1])]);
+  let d=`M${P[0][0]},${P[0][1]}`;for(let i=1;i<P.length;i++){const [x0,y0]=P[i-1],[x1,y1]=P[i],cx=(x1-x0)/2;d+=` C${x0+cx},${y0} ${x1-cx},${y1} ${x1},${y1}`}
+  const gid='g'+Math.random().toString(36).slice(2,8);
+  const area=`${d} L${P[P.length-1][0]},${H-B} L${P[0][0]},${H-B} Z`;
+  const ticks=[lo,(lo+hi)/2,hi].map((v,j)=>`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" class="gl"/>`+(j===1?'':`<text x="${L-6}" y="${Y(v)+4}" text-anchor="end" class="ax">${fmt(Math.round(v))}</text>`)).join('');
+  const kropki=pr.map((x,i)=>{const st=pusty?'':(pkt>=x[1]?'ok':'bad'),last=i===pr.length-1;
+    return `<g class="pt ${st}${last?' last':''}" style="--d:${.35+i*.12}s"><circle cx="${P[i][0]}" cy="${P[i][1]}" r="${last?7:5.5}"><title>${x[0]}: ${fmt(x[1])} pkt</title></circle>
+    <text x="${P[i][0]}" y="${P[i][1]-14}" text-anchor="middle" class="wv">${fmt(x[1])}</text></g><text x="${P[i][0]}" y="${H-10}" text-anchor="middle" class="ax${last?' axl':''}">${x[0]}</text>`}).join('');
+  const ja=pusty?'':(()=>{const y=Y(pkt),lab=`Ty: ${fmt(pkt)}`,w=lab.length*7+16;return `<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" class="ja"/><g class="jl"><rect x="${W-R-w}" y="${y-11}" width="${w}" height="22" rx="11"/><text x="${W-R-w/2}" y="${y+4}" text-anchor="middle">${lab}</text></g>`})();
+  const svg=`<svg viewBox="0 0 ${W} ${H}" class="wyk" role="img" aria-label="Progi punktowe ${pr.map(x=>x[0]+': '+x[1]).join(', ')}"><defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".32"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></linearGradient></defs>${ticks}<path d="${area}" fill="url(#${gid})" class="ar2"/><path d="${d}" class="ln" pathLength="1"/>${ja}${kropki}</svg>`;
   const pow=ys.filter(v=>pkt>=v).length, sr=ys.reduce((a,b)=>a+b,0)/ys.length;
   let wer='';
   if(!pusty){const d=pkt-ost[1];
@@ -46,7 +52,7 @@ function analiza(k,u,pkt,pusty){
     wer=`<div class="wer ${kl}"><b>${d>=0?'+':''}${fmt(Math.round(d*100)/100)} pkt</b> względem progu z ${ost[0]} r. <span>${txt}</span></div>`}
   const kand=pr.some(x=>x[2]);
   return `<div class="an"><h4>Progi z ostatnich lat</h4>${wer}
-  <p class="leg"><span class="l1"></span>próg w danym roku${pusty?'':'<span class="l2"></span>Twój wynik: '+fmt(pkt)}</p><svg viewBox="0 0 ${W} ${H}" class="wyk" role="img" aria-label="Progi punktowe ${pr.map(x=>x[0]+': '+x[1]).join(', ')}">${ticks}<polygon class="ar" points="${X(0)},${Y(lo)} ${pts} ${X(pr.length-1)},${Y(lo)}"/><polyline points="${pts}"/>${kropki}${ja}</svg>
+  <p class="leg"><span class="lg l1"></span>próg<span class="lg dot ok"></span>wystarczyłoby<span class="lg dot bad"></span>za mało${pusty?'':'<span class="lg l2"></span>Twój wynik'}</p>${svg}
   <table class="tp"><tr><th>Rekrutacja</th><th>Próg</th>${kand?'<th>Kandydaci</th><th>Miejsca</th><th>Na 1 miejsce</th>':''}</tr>
   ${pr.slice().reverse().map(x=>`<tr><td>${x[0]}/${String(x[0]+1).slice(2)}</td><td><b>${fmt(x[1])}</b></td>${kand?`<td>${x[2]?x[2].toLocaleString('pl-PL'):'—'}</td><td>${x[3]??'—'}</td><td>${x[2]&&x[3]?fmt(Math.round(x[2]/x[3]*10)/10):'—'}</td>`:''}</tr>`).join('')}</table>
   <p class="src">Średni próg: ${fmt(Math.round(sr*100)/100)} pkt. Próg = wynik ostatniej osoby przyjętej${u.id==='uw'?' w I turze':''} (stacjonarne), ${u.progiZrodlo?`<a href="${u.progiZrodlo}" target="_blank" rel="noopener">zestawienie uczelni</a>`:''}. ${k.progiUwaga||''} Zasady liczenia punktów w starszych latach mogły się różnić, a próg w kolejnym roku może być wyższy.</p></div>`}
