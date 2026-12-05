@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 46 · „Proces w trzech odsłonach”
 Temat: Postępowanie sądowe i ochrona prawna
 Dział: Prawo w Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 510 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-46-prawo-postepowania.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,50 @@ Sprawdź się. Kto sporządza akty notarialne, a kto egzekwuje wyroki?
 Akty notarialne sporządza notariusz, a wyroki egzekwuje komornik.
 
 [koniec odpowiedzi]
+
+## Środki odwoławcze
+
+Od wyroku sądu pierwszej instancji przysługuje apelacja do sądu drugiej instancji, wnoszona w określonym terminie od doręczenia wyroku z uzasadnieniem. Od prawomocnych wyroków w niektórych sprawach można wnieść kasację do Sądu Najwyższego, która jest środkiem nadzwyczajnym. Oskarżony ma prawo do obrony, a jeśli nie stać go na adwokata, sąd może wyznaczyć obrońcę z urzędu.
+
+[pytanie: apelacja]
+
+Sprawdź się. Jak nazywa się środek odwoławczy od wyroku sądu pierwszej instancji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Apelacja.
+
+[koniec odpowiedzi]
+
+[pytanie: kasacja]
+
+Sprawdź się. Do jakiego sądu wnosi się kasację?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do Sądu Najwyższego.
+
+[koniec odpowiedzi]
+
+[pytanie: obronca]
+
+Sprawdź się. Co gwarantuje oskarżonemu, którego nie stać na adwokata, prawo do obrony?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Możliwość otrzymania obrońcy z urzędu.
+
+[koniec odpowiedzi]
+
+## Jawność i sąd polubowny
+
+Rozprawy są co do zasady jawne, żeby społeczeństwo mogło kontrolować wymiar sprawiedliwości. Sąd może wyłączyć jawność, na przykład ze względu na ochronę życia prywatnego albo bezpieczeństwo państwa, ale wyrok ogłasza się publicznie. Spory gospodarcze strony mogą też powierzyć sądowi polubownemu, czyli arbitrażowi, którego wyrok ma moc taką jak wyrok sądu państwowego po jego uznaniu.
 
 ## Na koniec
 

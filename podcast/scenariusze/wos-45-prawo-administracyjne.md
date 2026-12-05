@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 45 · „Decyzja z urzędu”
 Temat: Prawo i postępowanie administracyjne
 Dział: Prawo w Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-45-prawo-administracyjne.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,46 @@ Sprawdź się. Czym różni się skarga od wniosku w trybie KPA?
 [odpowiedź]
 
 Skarga zawiera zarzut wobec działania urzędu, na przykład opieszałości. Wniosek zawiera propozycję ulepszenia pracy urzędu.
+
+[koniec odpowiedzi]
+
+## Terminy i bezczynność
+
+Urząd nie może zwlekać w nieskończoność. Sprawę wymagającą postępowania wyjaśniającego załatwia się w ciągu miesiąca, a szczególnie skomplikowaną w ciągu dwóch miesięcy. Sprawy proste należy załatwić od razu. Jeśli urząd nie zdąży, obywatel może złożyć ponaglenie, a potem skargę na bezczynność do sądu administracyjnego. Decyzja, od której nie przysługuje już odwołanie, jest ostateczna. W wielu sprawach samorządowych organem drugiej instancji jest samorządowe kolegium odwoławcze.
+
+[pytanie: termin-adm]
+
+Sprawdź się. W jakim terminie urząd powinien załatwić sprawę wymagającą postępowania wyjaśniającego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W ciągu miesiąca, a sprawę szczególnie skomplikowaną w ciągu dwóch miesięcy.
+
+[koniec odpowiedzi]
+
+[pytanie: ponaglenie]
+
+Sprawdź się. Co może zrobić obywatel, gdy urząd nie załatwia sprawy w terminie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Złożyć ponaglenie, a następnie skargę na bezczynność do wojewódzkiego sądu administracyjnego.
+
+[koniec odpowiedzi]
+
+[pytanie: sko]
+
+Sprawdź się. Kto rozpatruje odwołanie od decyzji wójta w sprawach z zakresu administracji publicznej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Najczęściej samorządowe kolegium odwoławcze.
 
 [koniec odpowiedzi]
 

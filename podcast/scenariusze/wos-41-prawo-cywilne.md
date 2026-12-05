@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 41 · „Rower z ogłoszenia”
 Temat: Prawo cywilne
 Dział: Prawo w Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-41-prawo-cywilne.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -70,6 +70,50 @@ Sprawdź się. Co oznacza przyjęcie spadku z dobrodziejstwem inwentarza?
 [odpowiedź]
 
 Że spadkobierca odpowiada za długi spadkowe tylko do wartości odziedziczonego majątku.
+
+[koniec odpowiedzi]
+
+## Testament i zachowek
+
+Testament można sporządzić własnoręcznie, ale musi być w całości napisany ręcznie, podpisany i opatrzony datą. Wydruk komputerowy z samym podpisem nie jest ważnym testamentem własnoręcznym. Można też sporządzić testament u notariusza. Najbliżsi, czyli zstępni, małżonek i rodzice, których testator pominął, mają prawo do zachowku, czyli części wartości tego, co dostaliby z ustawy.
+
+[pytanie: testament]
+
+Sprawdź się. Jakie warunki musi spełniać testament własnoręczny?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Musi być w całości napisany ręcznie przez spadkodawcę, podpisany i opatrzony datą.
+
+[koniec odpowiedzi]
+
+[pytanie: zachowek]
+
+Sprawdź się. Czym jest zachowek?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Roszczeniem pieniężnym najbliższych krewnych, pominiętych w testamencie, o zapłatę części wartości udziału, który dostaliby z ustawy.
+
+[koniec odpowiedzi]
+
+## Przedawnienie
+
+Roszczenia nie trwają wiecznie. Po upływie określonego czasu dłużnik może uchylić się od zapłaty, powołując się na przedawnienie. Terminy zależą od rodzaju roszczenia, więc warto dochodzić swoich praw bez zwłoki.
+
+[pytanie: przedawnienie]
+
+Sprawdź się. Co oznacza przedawnienie roszczenia?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Po upływie określonego terminu dłużnik może odmówić spełnienia świadczenia, powołując się na przedawnienie.
 
 [koniec odpowiedzi]
 

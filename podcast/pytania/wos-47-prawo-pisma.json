@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-47-prawo-pisma",
   "pytania": [
-    {"id": "elementy", "typ": "abcd", "pytanie": "Element, bez którego pismo do sądu jest wadliwe, to:", "odpowiedzi": ["Podpis", "Ozdobna czcionka", "Numer telefonu adresata", "Pieczątka szkoły"], "poprawna": 0, "wyjasnienie": "Także data, dane stron, żądanie."},
-    {"id": "pozew", "typ": "abcd", "pytanie": "Powództwo wytacza się co do zasady przed sąd właściwy dla miejsca zamieszkania:", "odpowiedzi": ["Pozwanego", "Powoda", "Świadka", "Notariusza"], "poprawna": 0, "wyjasnienie": "Właściwość miejscowa ogólna."},
-    {"id": "reklamacja", "typ": "abcd", "pytanie": "Brak odpowiedzi sprzedawcy na reklamację w ciągu 14 dni oznacza:", "odpowiedzi": ["Uznanie reklamacji", "Odrzucenie reklamacji", "Skierowanie sprawy do sądu", "Przedłużenie terminu o miesiąc"], "poprawna": 0, "wyjasnienie": "Ochrona konsumenta."}
+    {
+      "id": "elementy",
+      "typ": "abcd",
+      "pytanie": "Element, bez którego pismo do sądu jest wadliwe, to:",
+      "odpowiedzi": [
+        "Podpis",
+        "Ozdobna czcionka",
+        "Numer telefonu adresata",
+        "Pieczątka szkoły"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Także data, dane stron, żądanie."
+    },
+    {
+      "id": "pozew",
+      "typ": "abcd",
+      "pytanie": "Powództwo wytacza się co do zasady przed sąd właściwy dla miejsca zamieszkania:",
+      "odpowiedzi": [
+        "Pozwanego",
+        "Powoda",
+        "Świadka",
+        "Notariusza"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Właściwość miejscowa ogólna."
+    },
+    {
+      "id": "reklamacja",
+      "typ": "abcd",
+      "pytanie": "Brak odpowiedzi sprzedawcy na reklamację w ciągu 14 dni oznacza:",
+      "odpowiedzi": [
+        "Uznanie reklamacji",
+        "Odrzucenie reklamacji",
+        "Skierowanie sprawy do sądu",
+        "Przedłużenie terminu o miesiąc"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ochrona konsumenta."
+    },
+    {
+      "id": "informacja",
+      "typ": "abcd",
+      "pytanie": "Informację publiczną udostępnia się co do zasady w terminie:",
+      "odpowiedzi": [
+        "14 dni",
+        "3 dni",
+        "30 dni",
+        "6 miesięcy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ustawa o dostępie do informacji publicznej."
+    },
+    {
+      "id": "interes",
+      "typ": "abcd",
+      "pytanie": "Wnioskodawca żądający informacji publicznej:",
+      "odpowiedzi": [
+        "nie musi wykazywać interesu prawnego",
+        "musi być pełnoletnim obywatelem polskim zamieszkałym w gminie",
+        "musi uzasadnić wniosek",
+        "musi być dziennikarzem"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Prawo powszechne."
+    },
+    {
+      "id": "pelnomocnictwo",
+      "typ": "abcd",
+      "pytanie": "Pisemne upoważnienie do działania w cudzym imieniu to:",
+      "odpowiedzi": [
+        "pełnomocnictwo",
+        "pozew",
+        "reklamacja",
+        "skarga"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wymagane np. w urzędzie."
+    }
   ]
 }

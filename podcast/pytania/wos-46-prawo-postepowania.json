@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-46-prawo-postepowania",
   "pytania": [
-    {"id": "cywilny", "typ": "abcd", "pytanie": "W procesie cywilnym osoba wnosząca pozew to:", "odpowiedzi": ["Powód", "Oskarżyciel", "Pozwany", "Świadek"], "poprawna": 0, "wyjasnienie": "Druga strona to pozwany."},
-    {"id": "karny", "typ": "abcd", "pytanie": "Oskarżycielem publicznym jest:", "odpowiedzi": ["Prokurator", "Pokrzywdzony", "Adwokat", "Ławnik"], "poprawna": 0, "wyjasnienie": "Pokrzywdzony może być oskarżycielem posiłkowym."},
-    {"id": "zawody", "typ": "abcd", "pytanie": "Wyroki sądowe w sprawach o zapłatę egzekwuje:", "odpowiedzi": ["Komornik", "Notariusz", "Prokurator", "Radca prawny"], "poprawna": 0, "wyjasnienie": "Notariusz sporządza akty notarialne."}
+    {
+      "id": "cywilny",
+      "typ": "abcd",
+      "pytanie": "W procesie cywilnym osoba wnosząca pozew to:",
+      "odpowiedzi": [
+        "Powód",
+        "Oskarżyciel",
+        "Pozwany",
+        "Świadek"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Druga strona to pozwany."
+    },
+    {
+      "id": "karny",
+      "typ": "abcd",
+      "pytanie": "Oskarżycielem publicznym jest:",
+      "odpowiedzi": [
+        "Prokurator",
+        "Pokrzywdzony",
+        "Adwokat",
+        "Ławnik"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pokrzywdzony może być oskarżycielem posiłkowym."
+    },
+    {
+      "id": "zawody",
+      "typ": "abcd",
+      "pytanie": "Wyroki sądowe w sprawach o zapłatę egzekwuje:",
+      "odpowiedzi": [
+        "Komornik",
+        "Notariusz",
+        "Prokurator",
+        "Radca prawny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Notariusz sporządza akty notarialne."
+    },
+    {
+      "id": "apelacja",
+      "typ": "abcd",
+      "pytanie": "Od wyroku sądu pierwszej instancji przysługuje:",
+      "odpowiedzi": [
+        "apelacja",
+        "kasacja",
+        "skarga konstytucyjna",
+        "petycja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Sąd drugiej instancji."
+    },
+    {
+      "id": "kasacja",
+      "typ": "abcd",
+      "pytanie": "Kasację rozpatruje:",
+      "odpowiedzi": [
+        "Sąd Najwyższy",
+        "sąd rejonowy",
+        "Trybunał Konstytucyjny",
+        "wojewódzki sąd administracyjny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Nadzwyczajny środek zaskarżenia."
+    },
+    {
+      "id": "obronca",
+      "typ": "abcd",
+      "pytanie": "Oskarżony, którego nie stać na adwokata, może otrzymać:",
+      "odpowiedzi": [
+        "obrońcę z urzędu",
+        "kuratora sądowego",
+        "mediatora",
+        "notariusza"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Prawo do obrony."
+    }
   ]
 }

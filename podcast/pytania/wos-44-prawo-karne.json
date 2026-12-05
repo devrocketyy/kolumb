@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-44-prawo-karne",
   "pytania": [
-    {"id": "zbrodnia", "typ": "abcd", "pytanie": "Zbrodnia to czyn zagrożony karą pozbawienia wolności co najmniej:", "odpowiedzi": ["3 lat", "1 roku", "5 lat", "6 miesięcy"], "poprawna": 0, "wyjasnienie": "Występki są zagrożone łagodniejszymi karami."},
-    {"id": "wiek", "typ": "abcd", "pytanie": "Odpowiedzialność karną jak dorosły ponosi co do zasady osoba, która ukończyła:", "odpowiedzi": ["17 lat", "13 lat", "18 lat", "15 lat"], "poprawna": 0, "wyjasnienie": "Wyjątkowo od 15 lat za najcięższe czyny."},
-    {"id": "niewinnosc", "typ": "abcd", "pytanie": "Zasada, że oskarżonego uważa się za niewinnego do czasu prawomocnego wyroku, to:", "odpowiedzi": ["Domniemanie niewinności", "Kontratyp", "Vacatio legis", "Zasada legalizmu"], "poprawna": 0, "wyjasnienie": "Wątpliwości rozstrzyga się na korzyść oskarżonego."}
+    {
+      "id": "zbrodnia",
+      "typ": "abcd",
+      "pytanie": "Zbrodnia to czyn zagrożony karą pozbawienia wolności co najmniej:",
+      "odpowiedzi": [
+        "3 lat",
+        "1 roku",
+        "5 lat",
+        "6 miesięcy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Występki są zagrożone łagodniejszymi karami."
+    },
+    {
+      "id": "wiek",
+      "typ": "abcd",
+      "pytanie": "Odpowiedzialność karną jak dorosły ponosi co do zasady osoba, która ukończyła:",
+      "odpowiedzi": [
+        "17 lat",
+        "13 lat",
+        "18 lat",
+        "15 lat"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wyjątkowo od 15 lat za najcięższe czyny."
+    },
+    {
+      "id": "niewinnosc",
+      "typ": "abcd",
+      "pytanie": "Zasada, że oskarżonego uważa się za niewinnego do czasu prawomocnego wyroku, to:",
+      "odpowiedzi": [
+        "Domniemanie niewinności",
+        "Kontratyp",
+        "Vacatio legis",
+        "Zasada legalizmu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wątpliwości rozstrzyga się na korzyść oskarżonego."
+    },
+    {
+      "id": "obrona",
+      "typ": "abcd",
+      "pytanie": "Odpieranie bezpośredniego, bezprawnego zamachu na dobro chronione prawem to:",
+      "odpowiedzi": [
+        "obrona konieczna",
+        "stan wyższej konieczności",
+        "przekroczenie uprawnień",
+        "samosąd"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Musi być współmierna."
+    },
+    {
+      "id": "wyzsza",
+      "typ": "abcd",
+      "pytanie": "Poświęcenie dobra mniej cennego dla ratowania cenniejszego to:",
+      "odpowiedzi": [
+        "stan wyższej konieczności",
+        "obrona konieczna",
+        "zbrodnia",
+        "wykroczenie"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Art. 26 Kodeksu karnego."
+    },
+    {
+      "id": "nieletni",
+      "typ": "abcd",
+      "pytanie": "Sprawami nieletnich zajmuje się:",
+      "odpowiedzi": [
+        "sąd rodzinny",
+        "Trybunał Stanu",
+        "sąd administracyjny",
+        "NIK"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Środki wychowawcze i poprawcze."
+    }
   ]
 }

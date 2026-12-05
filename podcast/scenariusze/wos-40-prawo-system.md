@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 40 · „Piramida Kelsena”
 Temat: Prawo i system źródeł prawa
 Dział: Prawo w Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-40-prawo-system.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,48 @@ Sprawdź się. Co oznacza vacatio legis?
 [odpowiedź]
 
 Okres między ogłoszeniem aktu prawnego a jego wejściem w życie, zwykle czternaście dni.
+
+[koniec odpowiedzi]
+
+## Kolizje i wykładnia
+
+Gdy dwa przepisy sobie przeczą, pomagają reguły kolizyjne. Lex superior: akt wyższego rzędu ma pierwszeństwo. Lex posterior: nowszy akt uchyla starszy tego samego rzędu. Lex specialis: przepis szczególny ma pierwszeństwo przed ogólnym. A prawo co do zasady nie działa wstecz, co wyraża zasada lex retro non agit.
+
+Przepis trzeba też zrozumieć. To wykładnia. Językowa bada znaczenie słów, systemowa miejsce przepisu w całym systemie, a celowościowa pyta, jaki cel chciał osiągnąć ustawodawca.
+
+[pytanie: lex-specialis]
+
+Sprawdź się. Co oznacza zasada lex specialis derogat legi generali?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przepis szczególny ma pierwszeństwo przed przepisem ogólnym.
+
+[koniec odpowiedzi]
+
+[pytanie: retro]
+
+Sprawdź się. Co oznacza zasada lex retro non agit?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Prawo nie działa wstecz, czyli nowe przepisy co do zasady nie obejmują zdarzeń sprzed ich wejścia w życie.
+
+[koniec odpowiedzi]
+
+[pytanie: wykladnia]
+
+Sprawdź się. Jaki rodzaj wykładni pyta o cel, który chciał osiągnąć ustawodawca?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wykładnia celowościowa.
 
 [koniec odpowiedzi]
 

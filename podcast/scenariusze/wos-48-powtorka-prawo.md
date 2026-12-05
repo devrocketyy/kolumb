@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 48 · „Rok z życia Kuby”
 Temat: Powtórka działu: Prawo w Rzeczypospolitej Polskiej
 Dział: Prawo w Rzeczypospolitej Polskiej (odcinki 40–47)
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 360 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-48-powtorka-prawo.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -86,6 +86,34 @@ Sprawdź się. Przepisy o hulajnogach zawiera ustawa, a szczegóły rozporządze
 [odpowiedź]
 
 Rozporządzenie jest aktem wykonawczym. Wydaje się je na podstawie szczegółowego upoważnienia w ustawie i nie może być z nią sprzeczne.
+
+[koniec odpowiedzi]
+
+## Rower i piłka
+
+Na koniec roku ktoś próbuje ukraść Kubie rower, a Kuba go odpycha. W tym samym tygodniu kolega Kuby, piętnastolatek, wybija szybę w szkole.
+
+[pytanie: obrona-powt]
+
+Sprawdź się. Czy Kuba, odpychając złodzieja, popełnił przestępstwo?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie, jeśli działał w obronie koniecznej współmiernej do zamachu.
+
+[koniec odpowiedzi]
+
+[pytanie: nieletni-powt]
+
+Sprawdź się. Który sąd zajmie się sprawą piętnastolatka?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sąd rodzinny, który zastosuje środki wychowawcze.
 
 [koniec odpowiedzi]
 

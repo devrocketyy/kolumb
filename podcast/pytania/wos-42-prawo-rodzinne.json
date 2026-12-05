@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-42-prawo-rodzinne",
   "pytania": [
-    {"id": "slub", "typ": "abcd", "pytanie": "Ślub konkordatowy to:", "odpowiedzi": ["Ślub wyznaniowy ze skutkami cywilnymi", "Ślub tylko cywilny", "Ślub za granicą", "Unieważnienie małżeństwa"], "poprawna": 0, "wyjasnienie": "Nie trzeba osobno iść do urzędu."},
-    {"id": "intercyza", "typ": "abcd", "pytanie": "Umowa majątkowa małżeńska zawierana u notariusza to:", "odpowiedzi": ["Intercyza", "Separacja", "Zachowek", "Darowizna"], "poprawna": 0, "wyjasnienie": "Może wprowadzić rozdzielność majątkową."},
-    {"id": "alimenty", "typ": "abcd", "pytanie": "Obowiązek alimentacyjny wobec dziecka, które nie może się samo utrzymać, obciąża przede wszystkim:", "odpowiedzi": ["Rodziców", "Gminę", "Szkołę", "Dziadków przed rodzicami"], "poprawna": 0, "wyjasnienie": "Dotyczy krewnych w linii prostej i rodzeństwa."}
+    {
+      "id": "slub",
+      "typ": "abcd",
+      "pytanie": "Ślub konkordatowy to:",
+      "odpowiedzi": [
+        "Ślub wyznaniowy ze skutkami cywilnymi",
+        "Ślub tylko cywilny",
+        "Ślub za granicą",
+        "Unieważnienie małżeństwa"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Nie trzeba osobno iść do urzędu."
+    },
+    {
+      "id": "intercyza",
+      "typ": "abcd",
+      "pytanie": "Umowa majątkowa małżeńska zawierana u notariusza to:",
+      "odpowiedzi": [
+        "Intercyza",
+        "Separacja",
+        "Zachowek",
+        "Darowizna"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Może wprowadzić rozdzielność majątkową."
+    },
+    {
+      "id": "alimenty",
+      "typ": "abcd",
+      "pytanie": "Obowiązek alimentacyjny wobec dziecka, które nie może się samo utrzymać, obciąża przede wszystkim:",
+      "odpowiedzi": [
+        "Rodziców",
+        "Gminę",
+        "Szkołę",
+        "Dziadków przed rodzicami"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Dotyczy krewnych w linii prostej i rodzeństwa."
+    },
+    {
+      "id": "powinowactwo",
+      "typ": "abcd",
+      "pytanie": "Teściów i zięcia łączy:",
+      "odpowiedzi": [
+        "powinowactwo",
+        "pokrewieństwo w linii prostej",
+        "przysposobienie",
+        "opieka prawna"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Więź przez małżeństwo."
+    },
+    {
+      "id": "adopcja",
+      "typ": "abcd",
+      "pytanie": "O przysposobieniu orzeka:",
+      "odpowiedzi": [
+        "sąd opiekuńczy",
+        "urząd stanu cywilnego",
+        "notariusz",
+        "wójt"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Decyduje dobro dziecka."
+    },
+    {
+      "id": "separacja",
+      "typ": "abcd",
+      "pytanie": "Po orzeczeniu separacji małżonkowie:",
+      "odpowiedzi": [
+        "nie mogą zawrzeć nowego małżeństwa",
+        "mogą od razu wziąć nowy ślub",
+        "zachowują wspólność majątkową",
+        "tracą władzę rodzicielską"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Małżeństwo formalnie trwa."
+    }
   ]
 }

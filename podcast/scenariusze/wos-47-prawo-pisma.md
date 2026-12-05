@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 47 · „Jedno pismo, cztery elementy”
 Temat: Pisma procesowe i użytkowe
 Dział: Prawo w Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-47-prawo-pisma.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,54 @@ Sprawdź się. Co się dzieje, jeśli sprzedawca nie odpowie na reklamację w ci
 Reklamację uważa się za uznaną, czyli uzasadnioną.
 
 [koniec odpowiedzi]
+
+## Wniosek o informację publiczną
+
+Każdy może poprosić urząd o informację publiczną, na przykład o wydatki gminy na park. Nie trzeba wykazywać interesu prawnego. Wniosek może być pisemny albo elektroniczny, a urząd ma co do zasady czternaście dni na odpowiedź. Odmowa następuje w formie decyzji, od której można się odwołać. Gdy działasz za kogoś, na przykład za babcię, potrzebujesz pełnomocnictwa, czyli pisemnego upoważnienia.
+
+[pytanie: informacja]
+
+Sprawdź się. W jakim terminie urząd powinien co do zasady udostępnić informację publiczną?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W ciągu czternastu dni od złożenia wniosku.
+
+[koniec odpowiedzi]
+
+[pytanie: interes]
+
+Sprawdź się. Czy wnioskodawca musi uzasadnić, dlaczego chce otrzymać informację publiczną?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie. Od wnioskodawcy nie wolno żądać wykazania interesu prawnego ani faktycznego.
+
+[koniec odpowiedzi]
+
+## Jak pisać na maturze
+
+W zadaniu z pismem zwróć uwagę na trzy rzeczy: właściwy adresat, konkretne żądanie i uzasadnienie oparte na faktach. Podpis i data są obowiązkowe. Brak żądania to najczęstszy błąd, przez który traci się punkty.
+
+[pytanie: pelnomocnictwo]
+
+Sprawdź się. Jak nazywa się pisemne upoważnienie do działania w czyimś imieniu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pełnomocnictwo.
+
+[koniec odpowiedzi]
+
+## Skarga i wniosek
+
+Skarga to pismo, w którym obywatel zarzuca urzędowi zaniedbanie, opieszałość albo naruszenie prawa. Wniosek proponuje usprawnienie, na przykład lepszą organizację pracy urzędu. Organ powinien odpowiedzieć bez zbędnej zwłoki, nie później niż w ciągu miesiąca. Pisząc skargę, opisz konkretne zdarzenie, datę i to, czego oczekujesz.
 
 ## Na koniec
 
