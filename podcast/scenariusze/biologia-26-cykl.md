@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 26 · „Neuron i komórka jelita”
 Temat: Cykl komórkowy
 Dział: Podziały komórki
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 680 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-26-cykl.json
 Uwaga dla lektora: „G1”, „G2” czytamy: gie jeden, gie dwa. „G0” — gie zero. Zapis „2n 4c” czytamy: dwa en, cztery ce.
 
@@ -68,6 +68,44 @@ Sprawdź się. Komórka ma zapis dwa n, cztery c. W jakiej fazie może być?
 W fazie G2 albo na początku mitozy, czyli po replikacji, a przed rozdzieleniem chromatyd.
 
 [koniec odpowiedzi]
+
+## Wykres DNA w cyklu
+
+Na maturze często jest wykres ilości DNA w komórce w czasie. W G1 linia jest płaska na poziomie dwa c. W fazie S rośnie łagodnie, bo DNA kopiuje się stopniowo, aż do czterech c. W G2 i w mitozie trzyma się na czterech c. Po cytokinezie spada skokowo z powrotem do dwóch c w każdej komórce potomnej.
+
+[wolniej] Łagodny wzrost to faza S. Nagły spadek to koniec podziału.
+
+[pytanie: wykres]
+
+Sprawdź się. Na wykresie ilość DNA rośnie łagodnie od dwóch c do czterech c. Jaka to faza?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Faza S interfazy, czyli replikacja DNA.
+
+[koniec odpowiedzi]
+
+## Rak to cykl bez hamulców
+
+Zdrowa komórka dzieli się tylko na sygnał, a punkty kontrolne zatrzymują ją przy uszkodzeniach. Komórka nowotworowa ma zmutowane geny kontrolujące cykl. Dzieli się bez sygnału, ignoruje punkty kontrolne i nie reaguje na kontakt z sąsiadami. Dlatego wiele leków przeciwnowotworowych hamuje replikację DNA albo tworzenie wrzeciona. Uderzają w komórki, które dzielą się najczęściej, ale też w szpik i mieszki włosowe. Stąd wypadanie włosów przy chemioterapii.
+
+[pytanie: chemia]
+
+Sprawdź się. Dlaczego chemioterapia często powoduje wypadanie włosów?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo leki uderzają w komórki szybko się dzielące, a takie są nie tylko w nowotworze, ale też w mieszkach włosowych.
+
+[koniec odpowiedzi]
+
+## Ile trwa cykl
+
+Długość cyklu zależy od rodzaju komórki. W hodowli komórki człowieka dzielą się mniej więcej raz na dobę, z czego sama mitoza zajmuje około godziny. Komórki zarodka żaby dzielą się co pół godziny, bo pomijają fazy wzrostu: dzielą jedną dużą komórkę jajową na coraz mniejsze. Komórki wątroby zwykle są w G0, ale po usunięciu części narządu wracają do cyklu i wątroba odrasta.
 
 ## Co z tego będzie na maturze
 

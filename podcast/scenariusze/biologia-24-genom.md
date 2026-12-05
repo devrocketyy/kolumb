@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 24 · „Dwa metry w piłce tenisowej”
 Temat: Organizacja materiału genetycznego
 Dział: Podziały komórki
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 670 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-24-genom.json
 
 ---
@@ -81,6 +81,44 @@ Dwadzieścia trzy, po jednym z każdej pary.
 Bakteria ma zwykle jeden kolisty chromosom w nukleoidzie, bez otoczki jądrowej i bez histonów. Ma też plazmidy, małe koliste cząsteczki DNA, często z genami oporności na antybiotyki.
 
 [wolniej] I zaskoczenie. U bakterii prawie całe DNA to geny. U człowieka geny kodujące białka to około półtora procent DNA.
+
+## Ile DNA, ile genów
+
+Genom to cały materiał genetyczny organizmu. Ludzki ma około trzech miliardów par nukleotydów w zestawie haploidalnym i około dwudziestu tysięcy genów kodujących białka. To mniej, niż się spodziewano, i mniej więcej tyle, co u myszy. Geny kodujące białka zajmują zaledwie około dwóch procent DNA. Reszta to introny, sekwencje regulatorowe, geny RNA i sekwencje powtarzalne, na przykład telomery i centromery.
+
+[wolniej] Wielkość genomu nie mówi, jak złożony jest organizm. Niektóre płazy i rośliny mają DNA wielokrotnie więcej niż człowiek.
+
+[pytanie: genom]
+
+Sprawdź się. Czy organizm o większym genomie jest zawsze bardziej złożony? Uzasadnij.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie. Duża część DNA nie koduje białek, a niektóre płazy i rośliny mają genom wielokrotnie większy od ludzkiego.
+
+[koniec odpowiedzi]
+
+## Nie tylko w jądrze
+
+Komórka człowieka ma też DNA poza jądrem: kilkaset kopii małego kolistego DNA w każdym mitochondrium. Dziedziczymy je prawie wyłącznie od matki, bo mitochondria plemnika nie przechodzą do zygoty. Dzięki temu DNA mitochondrialne służy do śledzenia linii matczynych i badania pokrewieństwa.
+
+[pytanie: mtdna]
+
+Sprawdź się. Od którego z rodziców dziedziczymy DNA mitochondrialne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Od matki, bo mitochondria zygoty pochodzą z komórki jajowej.
+
+[koniec odpowiedzi]
+
+## Chromosom pod mikroskopem
+
+Najłatwiej zobaczyć chromosomy w metafazie, gdy są najbardziej skondensowane. Do badania kariotypu pobiera się zwykle limfocyty z krwi, pobudza je do podziałów i zatrzymuje w metafazie kolchicyną, która blokuje wrzeciono. Potem chromosomy barwi się, fotografuje i układa w pary od największej do najmniejszej. Po kształcie, położeniu centromeru i wzorze prążków rozpoznaje się każdą parę.
 
 ## Co z tego będzie na maturze
 

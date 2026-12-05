@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 29 · Powtórka działu „Życie jednej komórki”
 Dział: Podziały komórki (odcinki 24–28)
-Długość: ok. 5 minut (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 400 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-29-powtorka-podzialy.json
 
 ---
@@ -57,6 +57,22 @@ Dwa n, cztery c.
 
 [koniec odpowiedzi]
 
+## Kontrola
+
+Komórka jest w G2. Sprawdza, czy DNA skopiowano bez błędów. Gdyby gdzieś nić została uszkodzona, cykl by się zatrzymał.
+
+[pytanie: punkt-kontrolny]
+
+Sprawdź się. Jak nazywa się miejsce w cyklu, w którym komórka sprawdza poprawność DNA przed podziałem?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To punkt kontrolny. Przed mitozą jest punkt kontrolny pod koniec fazy G2.
+
+[koniec odpowiedzi]
+
 ## Podział
 
 Komórka wchodzi w mitozę. Chromosomy ustawiają się na środku, potem chromatydy rozchodzą się do biegunów.
@@ -100,6 +116,26 @@ Sprawdź się. Co zrobi komórka i dlaczego to dobrze dla organizmu?
 Uruchomi apoptozę. Zginie, zanim przekaże uszkodzone DNA komórkom potomnym, które mogłyby dać nowotwór.
 
 [koniec odpowiedzi]
+
+## Na marginesie
+
+Gdyby ta komórka była w jajniku, mejoza mogłaby się pomylić i chromosomy by się nie rozeszły. Komórka skóry tego ryzyka nie ma, bo dzieli się tylko mitotycznie. Za to telomery skracają się jej przy każdym podziale, aż w końcu przestanie się dzielić.
+
+[pytanie: telomery-powt]
+
+Sprawdź się. Co ogranicza liczbę podziałów tej komórki skóry?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Skracanie się telomerów przy każdej replikacji DNA.
+
+[koniec odpowiedzi]
+
+## Bilans życia
+
+Przez całe życie ta komórka skóry dzieliła się mitotycznie, a jej potomne komórki dostawały identyczne DNA. Za każdym razem, w fazie S, polimeraza kopiowała dwa metry nici, dzięki enzymom i semikonserwatywnemu modelowi replikacji. W ciele człowieka codziennie dzieją się miliardy takich historii, a apoptoza równoważy podziały i utrzymuje stałą liczbę komórek.
 
 ## Na koniec
 

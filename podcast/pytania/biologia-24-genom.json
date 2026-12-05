@@ -52,6 +52,32 @@
       "wyjasnienie": "Gamety mają jeden zestaw chromosomów, po jednym z każdej pary."
     },
     {
+      "id": "genom",
+      "typ": "abcd",
+      "pytanie": "Prawdziwe zdanie o ludzkim genomie to:",
+      "odpowiedzi": [
+        "Geny kodujące białka stanowią niewielki procent DNA",
+        "Każdy fragment DNA koduje białko",
+        "Człowiek ma najwięcej DNA spośród organizmów",
+        "Genom znajduje się wyłącznie w jądrze"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Sekwencje kodujące to ok. 2% genomu; DNA jest też w mitochondriach."
+    },
+    {
+      "id": "mtdna",
+      "typ": "abcd",
+      "pytanie": "DNA mitochondrialne człowiek dziedziczy:",
+      "odpowiedzi": [
+        "wyłącznie lub prawie wyłącznie po matce",
+        "wyłącznie po ojcu",
+        "po połowie od obojga rodziców",
+        "od dziadków ze strony ojca"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Mitochondria zygoty pochodzą z komórki jajowej."
+    },
+    {
       "id": "homologiczne",
       "typ": "abcd",
       "pytanie": "Czym są chromosomy homologiczne?",

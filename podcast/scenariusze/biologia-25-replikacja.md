@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 25 · „Zważyć DNA”
 Temat: Replikacja DNA
 Dział: Podziały komórki
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 680 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-25-replikacja.json
 Uwaga dla lektora: „Meselson” — ME-sel-son. „Stahl” — sztal.
 
@@ -88,6 +88,44 @@ Bo polimeraza buduje tylko od pięć prim do trzy prim, a nici matrycowe są ant
 Na końcu chromosomu, po usunięciu ostatniego startera, zostaje luka, której polimeraza nie wypełni. Chromosom skraca się przy każdym podziale. Dlatego na końcach są telomery bez genów. Po kilkudziesięciu podziałach są za krótkie i komórka przestaje się dzielić.
 
 Komórki macierzyste i nowotworowe mają telomerazę, która odbudowuje telomery. Dlatego komórki nowotworowe mogą dzielić się bez końca.
+
+## Dokładność
+
+Polimeraza DNA myli się rzadko, a dodatkowo sprawdza swoją pracę: jeśli wstawi niepasujący nukleotyd, cofa się, wycina go i wstawia właściwy. Po replikacji działają jeszcze systemy naprawy. W efekcie zostaje mniej więcej jeden błąd na miliard nukleotydów. Błąd, który nie zostanie naprawiony, utrwala się w kolejnej replikacji jako mutacja.
+
+[pytanie: korekta]
+
+Sprawdź się. Dlaczego replikacja DNA jest tak dokładna?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo polimeraza DNA dobiera nukleotydy komplementarnie i sama poprawia swoje błędy, a po replikacji działają systemy naprawy DNA.
+
+[koniec odpowiedzi]
+
+## Wiele miejsc naraz
+
+Chromosom bakterii ma jedno miejsce startu replikacji, a widełki idą w dwie strony, aż spotkają się po drugiej stronie koła. Chromosom człowieka jest tak długi, że z jednego startu kopiowanie trwałoby tygodnie. Dlatego ma tysiące miejsc inicjacji, a replikacja idzie jednocześnie na wielu odcinkach, w tak zwanych oczkach replikacyjnych.
+
+[wolniej] Replikacja jest semikonserwatywna: każda nowa cząsteczka ma jedną nić starą i jedną nową.
+
+[pytanie: ori]
+
+Sprawdź się. Dlaczego chromosomy eukariontów mają wiele miejsc rozpoczęcia replikacji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo są bardzo długie. Replikacja z jednego miejsca trwałaby zbyt długo, więc zachodzi równocześnie na wielu odcinkach.
+
+[koniec odpowiedzi]
+
+## Kiedy i gdzie
+
+Replikacja zachodzi raz w cyklu, w fazie S, w jądrze komórkowym. Dzięki temu każda komórka potomna dostaje komplet DNA, ani mniej, ani więcej. Własne DNA kopiują też mitochondria i chloroplasty, niezależnie od jądra, co jest jeszcze jednym śladem ich bakteryjnego pochodzenia.
 
 ## Co z tego będzie na maturze
 

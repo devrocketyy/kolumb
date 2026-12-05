@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 28 · „Wiosła zamiast palców”
 Temat: Apoptoza i nekroza
 Dział: Podziały komórki
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 590 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-28-apoptoza.json
 Uwaga dla lektora: „p53” czytamy: pe pięćdziesiąt trzy.
 
@@ -74,6 +74,46 @@ Sprawdź się. Jak uszkodzenie genu białka p53 może prowadzić do nowotworu?
 Bez p53 komórka z uszkodzonym DNA nie ginie w apoptozie, tylko się dzieli i przekazuje błędy dalej.
 
 [koniec odpowiedzi]
+
+## Starzenie się komórek
+
+Komórki ciała nie mogą dzielić się w nieskończoność. Po kilkudziesięciu podziałach telomery są tak krótkie, że komórka przestaje się dzielić. To starzenie komórkowe. Komórka żyje dalej, ale już nie wchodzi w cykl. Uczony Leonard Hayflick zauważył to w hodowlach fibroblastów, stąd nazwa limit Hayflicka. Komórki nowotworowe omijają ten limit dzięki telomerazie i ucieczce przed apoptozą.
+
+[pytanie: hayflick]
+
+Sprawdź się. Dlaczego zwykłe komórki ciała mogą podzielić się tylko ograniczoną liczbę razy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo przy każdym podziale skracają się telomery. Gdy staną się za krótkie, komórka przestaje się dzielić.
+
+[koniec odpowiedzi]
+
+## Apoptoza w odporności
+
+Limfocyty, które w grasicy rozpoznają własne białka organizmu, giną w apoptozie, zanim wyjdą do krwi. Gdyby przeżyły, atakowałyby własne tkanki. Niektóre choroby autoimmunologiczne wynikają właśnie z tego, że ta selekcja zawiodła. Apoptoza pilnuje więc nie tylko kształtu ciała, ale i tego, żeby układ odporności nie zaatakował gospodarza.
+
+[wolniej] Apoptoza: kształt ciała, usuwanie uszkodzonych komórek, odporność.
+
+[pytanie: grasica]
+
+Sprawdź się. Co dzieje się w grasicy z limfocytami T, które rozpoznają własne białka organizmu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Giną w apoptozie. Dzięki temu nie atakują własnych tkanek.
+
+[koniec odpowiedzi]
+
+## Liczby
+
+W ciele dorosłego człowieka w apoptozie ginie każdego dnia kilkadziesiąt miliardów komórek. Mniej więcej tyle samo powstaje w podziałach. Ta równowaga utrzymuje stałą wielkość narządów. Gdy przeważa podział, rośnie guz. Gdy przeważa śmierć, narząd zanika.
+
+[wolniej] Liczba komórek to stały bilans: podział minus apoptoza.
 
 ## Co z tego będzie na maturze
 
