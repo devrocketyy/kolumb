@@ -52,3 +52,5 @@ body, .loading { background: var(--kurs-tlo); }
 .core-card .core-link svg { color: #fff; }
 .core-bar, .nauka-hero .core-bar { background: rgba(255, 255, 255, .22) !important; }
 .eyebrow { color: var(--accent-text); }
+/* plakietka „Powered by Netlify” (darmowy plan) — ukryta */
+#nl-badge-frame, iframe[title="Powered by Netlify"] { display: none !important; }
