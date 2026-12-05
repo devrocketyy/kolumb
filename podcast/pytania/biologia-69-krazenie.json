@@ -1,5 +1,94 @@
-{"odcinek": "biologia-69-krazenie", "pytania": [
- {"id": "automatyzm", "typ": "abcd", "pytanie": "Dlaczego przeszczepione serce bije bez połączeń nerwowych?", "odpowiedzi": ["Ma automatyzm — rozrusznikiem jest węzeł zatokowo-przedsionkowy", "Pobudza je rdzeń kręgowy", "Bije dzięki lekom", "Napędza je przepona"], "poprawna": 0, "wyjasnienie": "Nerwy i hormony tylko zmieniają tempo pracy serca."},
- {"id": "tetnice", "typ": "abcd", "pytanie": "Dlaczego tętnica płucna jest tętnicą, choć niesie krew odtlenowaną?", "odpowiedzi": ["Niesie krew od serca", "Ma zastawki", "Leży w płucach", "Ma cienkie ściany"], "poprawna": 0, "wyjasnienie": "O nazwie naczynia decyduje kierunek przepływu krwi."},
- {"id": "lewa-komora", "typ": "laczenie", "polecenie": "Połącz element z funkcją.", "pary": [["Lewa komora", "pompuje krew do aorty"], ["Prawa komora", "pompuje krew do płuc"], ["Naczynia włosowate", "wymiana substancji"], ["Zastawki", "zapobiegają cofaniu się krwi"]], "wyjasnienie": "Lewa komora ma najgrubszą ścianę."}
-]}
+{
+  "odcinek": "biologia-69-krazenie",
+  "pytania": [
+    {
+      "id": "automatyzm",
+      "typ": "abcd",
+      "pytanie": "Dlaczego przeszczepione serce bije bez połączeń nerwowych?",
+      "odpowiedzi": [
+        "Ma automatyzm — rozrusznikiem jest węzeł zatokowo-przedsionkowy",
+        "Pobudza je rdzeń kręgowy",
+        "Bije dzięki lekom",
+        "Napędza je przepona"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Nerwy i hormony tylko zmieniają tempo pracy serca."
+    },
+    {
+      "id": "tetnice",
+      "typ": "abcd",
+      "pytanie": "Dlaczego tętnica płucna jest tętnicą, choć niesie krew odtlenowaną?",
+      "odpowiedzi": [
+        "Niesie krew od serca",
+        "Ma zastawki",
+        "Leży w płucach",
+        "Ma cienkie ściany"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "O nazwie naczynia decyduje kierunek przepływu krwi."
+    },
+    {
+      "id": "cisnienie",
+      "typ": "abcd",
+      "pytanie": "W zapisie ciśnienia 120/80 wartość 120 to ciśnienie:",
+      "odpowiedzi": [
+        "skurczowe",
+        "rozkurczowe",
+        "w żyłach",
+        "w płucach"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Mierzone w chwili skurczu komór."
+    },
+    {
+      "id": "fibryna",
+      "typ": "abcd",
+      "pytanie": "Skrzep tworzy sieć białka:",
+      "odpowiedzi": [
+        "fibryny",
+        "albuminy",
+        "hemoglobiny",
+        "kolagenu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Fibrynogen przechodzi w fibrynę."
+    },
+    {
+      "id": "wezly",
+      "typ": "abcd",
+      "pytanie": "Węzły chłonne:",
+      "odpowiedzi": [
+        "filtrują limfę i zawierają limfocyty",
+        "pompują krew",
+        "wytwarzają żółć",
+        "magazynują glikogen"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Powiększają się przy infekcji."
+    },
+    {
+      "id": "lewa-komora",
+      "typ": "laczenie",
+      "polecenie": "Połącz element z funkcją.",
+      "pary": [
+        [
+          "Lewa komora",
+          "pompuje krew do aorty"
+        ],
+        [
+          "Prawa komora",
+          "pompuje krew do płuc"
+        ],
+        [
+          "Naczynia włosowate",
+          "wymiana substancji"
+        ],
+        [
+          "Zastawki",
+          "zapobiegają cofaniu się krwi"
+        ]
+      ],
+      "wyjasnienie": "Lewa komora ma najgrubszą ścianę."
+    }
+  ]
+}

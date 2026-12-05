@@ -1,5 +1,94 @@
-{"odcinek": "biologia-73-ruch", "pytania": [
- {"id": "kosc", "typ": "laczenie", "polecenie": "Połącz składnik z rolą.", "pary": [["Sole wapnia", "twardość kości"], ["Kolagen", "elastyczność kości"], ["Ścięgno", "łączy mięsień z kością"], ["Szpik kostny", "wytwarza komórki krwi"]], "wyjasnienie": "Kość to tkanka łączna."},
- {"id": "atp", "typ": "abcd", "pytanie": "Dlaczego po śmierci mięśnie sztywnieją?", "odpowiedzi": ["Brak ATP uniemożliwia odczepienie miozyny od aktyny", "Mięśnie wysychają", "Nerwy wysyłają ostatnie impulsy", "Kości się kurczą"], "poprawna": 0, "wyjasnienie": "ATP jest potrzebne do rozluźnienia, nie tylko do skurczu."},
- {"id": "antagonisci", "typ": "abcd", "pytanie": "Dlaczego mięśnie szkieletowe działają parami?", "odpowiedzi": ["Mięsień może tylko się kurczyć, nie wypycha", "Jeden mięsień jest zawsze zmęczony", "Mięśnie dzielą się pracą przy oddychaniu", "Tak jest tylko w nogach"], "poprawna": 0, "wyjasnienie": "Np. biceps zgina, triceps prostuje."}
-]}
+{
+  "odcinek": "biologia-73-ruch",
+  "pytania": [
+    {
+      "id": "kosc",
+      "typ": "laczenie",
+      "polecenie": "Połącz składnik z rolą.",
+      "pary": [
+        [
+          "Sole wapnia",
+          "twardość kości"
+        ],
+        [
+          "Kolagen",
+          "elastyczność kości"
+        ],
+        [
+          "Ścięgno",
+          "łączy mięsień z kością"
+        ],
+        [
+          "Szpik kostny",
+          "wytwarza komórki krwi"
+        ]
+      ],
+      "wyjasnienie": "Kość to tkanka łączna."
+    },
+    {
+      "id": "atp",
+      "typ": "abcd",
+      "pytanie": "Dlaczego po śmierci mięśnie sztywnieją?",
+      "odpowiedzi": [
+        "Brak ATP uniemożliwia odczepienie miozyny od aktyny",
+        "Mięśnie wysychają",
+        "Nerwy wysyłają ostatnie impulsy",
+        "Kości się kurczą"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "ATP jest potrzebne do rozluźnienia, nie tylko do skurczu."
+    },
+    {
+      "id": "staw",
+      "typ": "abcd",
+      "pytanie": "Przykładem stawu kulistego jest staw:",
+      "odpowiedzi": [
+        "barkowy",
+        "łokciowy",
+        "kolanowy",
+        "międzypaliczkowy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pozwala na ruch we wszystkich płaszczyznach."
+    },
+    {
+      "id": "wlokna",
+      "typ": "abcd",
+      "pytanie": "Włókna mięśniowe wolnokurczliwe:",
+      "odpowiedzi": [
+        "zawierają dużo mitochondriów i mioglobiny",
+        "pracują głównie beztlenowo",
+        "szybko się męczą",
+        "nie zawierają miozyny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Typowe dla wysiłku wytrzymałościowego."
+    },
+    {
+      "id": "osteoporoza",
+      "typ": "abcd",
+      "pytanie": "Ryzyko osteoporozy zmniejsza:",
+      "odpowiedzi": [
+        "regularny ruch i odpowiednia podaż wapnia",
+        "unikanie słońca",
+        "dieta bez nabiału",
+        "długotrwałe unieruchomienie"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Kości wzmacniają się pod obciążeniem."
+    },
+    {
+      "id": "antagonisci",
+      "typ": "abcd",
+      "pytanie": "Dlaczego mięśnie szkieletowe działają parami?",
+      "odpowiedzi": [
+        "Mięsień może tylko się kurczyć, nie wypycha",
+        "Jeden mięsień jest zawsze zmęczony",
+        "Mięśnie dzielą się pracą przy oddychaniu",
+        "Tak jest tylko w nogach"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. biceps zgina, triceps prostuje."
+    }
+  ]
+}

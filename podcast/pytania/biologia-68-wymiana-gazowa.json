@@ -1,5 +1,83 @@
-{"odcinek": "biologia-68-wymiana-gazowa", "pytania": [
- {"id": "pecherzyki", "typ": "abcd", "pytanie": "Co ułatwia wymianę gazową w pęcherzykach płucnych?", "odpowiedzi": ["Ogromna powierzchnia, cienkie ściany i gęsta sieć naczyń", "Grube ściany chroniące przed infekcją", "Mała liczba pęcherzyków", "Chrząstki w ścianach"], "poprawna": 0, "wyjasnienie": "Gazy dyfundują zgodnie z różnicą stężeń."},
- {"id": "wysokosc", "typ": "abcd", "pytanie": "Dlaczego po aklimatyzacji w górach oddycha się łatwiej?", "odpowiedzi": ["Przybywa erytrocytów dzięki erytropoetynie", "Powietrze ma więcej tlenu", "Płuca się powiększają dwukrotnie", "Spada liczba erytrocytów"], "poprawna": 0, "wyjasnienie": "Erytropoetynę wydzielają nerki."},
- {"id": "co2", "typ": "abcd", "pytanie": "Na co przede wszystkim reaguje ośrodek oddechowy?", "odpowiedzi": ["Na wzrost stężenia CO₂ we krwi", "Na spadek temperatury", "Na stężenie glukozy", "Na ilość azotu"], "poprawna": 0, "wyjasnienie": "Leży w rdzeniu przedłużonym."}
-]}
+{
+  "odcinek": "biologia-68-wymiana-gazowa",
+  "pytania": [
+    {
+      "id": "pecherzyki",
+      "typ": "abcd",
+      "pytanie": "Co ułatwia wymianę gazową w pęcherzykach płucnych?",
+      "odpowiedzi": [
+        "Ogromna powierzchnia, cienkie ściany i gęsta sieć naczyń",
+        "Grube ściany chroniące przed infekcją",
+        "Mała liczba pęcherzyków",
+        "Chrząstki w ścianach"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Gazy dyfundują zgodnie z różnicą stężeń."
+    },
+    {
+      "id": "wysokosc",
+      "typ": "abcd",
+      "pytanie": "Dlaczego po aklimatyzacji w górach oddycha się łatwiej?",
+      "odpowiedzi": [
+        "Przybywa erytrocytów dzięki erytropoetynie",
+        "Powietrze ma więcej tlenu",
+        "Płuca się powiększają dwukrotnie",
+        "Spada liczba erytrocytów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Erytropoetynę wydzielają nerki."
+    },
+    {
+      "id": "pojemnosc",
+      "typ": "abcd",
+      "pytanie": "Pojemność życiowa płuc to:",
+      "odpowiedzi": [
+        "maksymalna objętość wydechu po maksymalnym wdechu",
+        "objętość powietrza w spokojnym oddechu",
+        "powietrze zalegające",
+        "objętość krwi w płucach"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Mierzy się ją spirometrem."
+    },
+    {
+      "id": "rzeski",
+      "typ": "abcd",
+      "pytanie": "Rzęski nabłonka dróg oddechowych:",
+      "odpowiedzi": [
+        "przesuwają śluz z zanieczyszczeniami do gardła",
+        "wymieniają gazy",
+        "wytwarzają przeciwciała",
+        "ogrzewają powietrze"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Dym tytoniowy je niszczy."
+    },
+    {
+      "id": "czad",
+      "typ": "abcd",
+      "pytanie": "Tlenek węgla jest groźny, ponieważ:",
+      "odpowiedzi": [
+        "trwale wiąże się z hemoglobiną",
+        "rozpuszcza erytrocyty",
+        "blokuje przeponę",
+        "niszczy pęcherzyki płucne"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Zajmuje miejsca wiązania tlenu."
+    },
+    {
+      "id": "co2",
+      "typ": "abcd",
+      "pytanie": "Na co przede wszystkim reaguje ośrodek oddechowy?",
+      "odpowiedzi": [
+        "Na wzrost stężenia CO₂ we krwi",
+        "Na spadek temperatury",
+        "Na stężenie glukozy",
+        "Na ilość azotu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Leży w rdzeniu przedłużonym."
+    }
+  ]
+}

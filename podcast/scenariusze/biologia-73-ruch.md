@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 73 · „Stężenie pośmiertne”
 Temat: Układ ruchu i skurcz mięśnia
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 530 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-73-ruch.json
 Uwaga dla lektora: „sarkomer” — sar-KO-mer.
 
@@ -62,6 +62,52 @@ Bo kończy się ATP, które jest potrzebne, by główki miozyny odczepiły się 
 ## Mięśnie pracują parami
 
 Mięsień potrafi tylko się kurczyć, nie wypycha. Dlatego mięśnie działają parami antagonistycznymi. Biceps zgina ramię w łokciu, triceps je prostuje.
+
+## Stawy i postawa
+
+Kości łączą się stawami. Powierzchnie stawowe pokrywa gładka chrząstka, a w torebce stawowej jest maź, która zmniejsza tarcie. Staw kulisty, jak barkowy, pozwala na ruch we wszystkich kierunkach. Zawiasowy, jak łokciowy, tylko na zginanie i prostowanie. Kręgosłup ma cztery naturalne krzywizny, które amortyzują wstrząsy przy chodzeniu. Wady postawy, jak skolioza, powstają często przez złe nawyki przy siedzeniu.
+
+[pytanie: staw]
+
+Sprawdź się. Jaki typ stawu pozwala na ruch we wszystkich kierunkach i gdzie występuje?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Staw kulisty, na przykład barkowy albo biodrowy.
+
+[koniec odpowiedzi]
+
+## Mięśnie i trening
+
+Mięśnie mają dwa typy włókien. Wolnokurczliwe mają dużo mitochondriów i mioglobiny, są czerwone i męczą się powoli, idealne dla maratończyka. Szybkokurczliwe są jaśniejsze, korzystają głównie z glikolizy i dają dużą siłę, ale szybko się męczą, jak u sprintera. Trening zwiększa grubość włókien i liczbę mitochondriów. Kości też reagują na obciążenie: ruch wzmacnia je, a brak ruchu i niedobór wapnia sprzyja osteoporozie.
+
+[wolniej] Maratończyk: wolne, tlenowe. Sprinter: szybkie, beztlenowe.
+
+[pytanie: wlokna]
+
+Sprawdź się. Dlaczego u maratończyków przeważają włókna wolnokurczliwe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo mają dużo mitochondriów i mioglobiny, pracują tlenowo i męczą się powoli, co sprzyja długiemu wysiłkowi.
+
+[koniec odpowiedzi]
+
+[pytanie: osteoporoza]
+
+Sprawdź się. Podaj dwa czynniki, które zmniejszają ryzyko osteoporozy.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład aktywność fizyczna i dieta bogata w wapń oraz witaminę D.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

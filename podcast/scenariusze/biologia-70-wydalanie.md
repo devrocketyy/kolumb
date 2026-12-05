@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 70 · „Woda morska dla rozbitka”
 Temat: Układ wydalniczy i osmoregulacja
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 530 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-70-wydalanie.json
 Uwaga dla lektora: „nefron” — NE-fron. „Henlego” — HEN-le-go. „ADH” — a-de-ha.
 
@@ -58,6 +58,52 @@ Sprawdź się. Jak ADH wpływa na ilość moczu?
 [odpowiedź]
 
 Zmniejsza ją, bo zwiększa zwrotne wchłanianie wody w kanalikach.
+
+[koniec odpowiedzi]
+
+## Mocz pierwotny i ostateczny
+
+Nerki filtrują około stu osiemdziesięciu litrów osocza na dobę. Tyle powstaje moczu pierwotnego. Moczu ostatecznego jest tylko około półtora litra. Różnica to woda i substancje odzyskane w kanalikach. Mocz pierwotny przypomina osocze bez białek i krwinek, które są za duże, by przejść przez filtr. Białko lub krew w moczu ostatecznym to sygnał, że kłębuszki są uszkodzone.
+
+[pytanie: bialko-mocz]
+
+Sprawdź się. Dlaczego w moczu zdrowego człowieka nie ma białek?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo białka osocza są za duże, żeby przejść przez filtr w kłębuszku nerkowym.
+
+[koniec odpowiedzi]
+
+## Nie tylko nerki
+
+Wydalanie to usuwanie zbędnych produktów przemiany materii. Płuca wydalają dwutlenek węgla, skóra z potem trochę mocznika i soli. Kał to głównie niestrawione resztki, więc jego usuwanie to defekacja, a nie wydalanie. Zwierzęta wodne wydalają toksyczny amoniak, bo mają dużo wody do jego rozcieńczenia. Ssaki zamieniają go w mocznik. Ptaki i gady wydalają kwas moczowy, prawie bez wody, co oszczędza wodę i masę.
+
+[wolniej] Ryba: amoniak. Ssak: mocznik. Ptak: kwas moczowy.
+
+[pytanie: narzady]
+
+Sprawdź się. Wymień dwa narządy człowieka, oprócz nerek, które biorą udział w wydalaniu.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Płuca, które usuwają dwutlenek węgla, i skóra, która z potem usuwa trochę mocznika i soli.
+
+[koniec odpowiedzi]
+
+[pytanie: kwas-moczowy]
+
+Sprawdź się. Jaką korzyść daje ptakom wydalanie kwasu moczowego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Kwas moczowy jest mało toksyczny i wydalany prawie bez wody, więc ptak oszczędza wodę i nie nosi ciężkiego moczu.
 
 [koniec odpowiedzi]
 

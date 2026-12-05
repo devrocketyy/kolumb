@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 67 · „Dojarki, które nie chorowały”
 Temat: Układ odpornościowy
 Dział: Fizjologia człowieka
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-67-odpornosc.json
 Uwaga dla lektora: „Jenner” — DŻE-ner.
 
@@ -62,6 +62,54 @@ Sprawdź się. Czym różni się szczepionka od surowicy?
 [odpowiedź]
 
 Szczepionka wywołuje odporność czynną, długotrwałą, z komórkami pamięci. Surowica daje gotowe przeciwciała, czyli odporność bierną, natychmiastową, ale krótką.
+
+[koniec odpowiedzi]
+
+## Stan zapalny i gorączka
+
+Skaleczenie się czerwieni, puchnie, boli i jest ciepłe. To stan zapalny, część odporności nieswoistej. Uszkodzone komórki wydzielają histaminę, która rozszerza naczynia i zwiększa ich przepuszczalność. Do rany napływa więcej krwi, a z nią fagocyty. Gorączka działa podobnie w skali całego ciała: utrudnia namnażanie drobnoustrojów i przyspiesza reakcje obronne.
+
+[pytanie: zapalenie]
+
+Sprawdź się. Dlaczego miejsce zapalenia jest zaczerwienione i obrzęknięte?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo histamina rozszerza naczynia i zwiększa ich przepuszczalność. Napływa więcej krwi, a płyn i fagocyty przechodzą do tkanki.
+
+[koniec odpowiedzi]
+
+## Limfocyty T i zaburzenia odporności
+
+Limfocyty T dojrzewają w grasicy. Pomocnicze koordynują odpowiedź i pobudzają limfocyty B. Cytotoksyczne zabijają komórki zakażone wirusem i komórki nowotworowe. HIV niszczy właśnie limfocyty T pomocnicze, dlatego w AIDS organizm przegrywa z infekcjami, z którymi zwykle radzi sobie bez trudu.
+
+Odporność może też się mylić. Alergia to przesadna reakcja na nieszkodliwy antygen, jak pyłek. Choroba autoimmunologiczna to atak na własne tkanki, jak w cukrzycy typu pierwszego.
+
+[wolniej] B: przeciwciała. T pomocnicze: dowodzenie. T cytotoksyczne: zabijanie zakażonych komórek.
+
+[pytanie: hiv]
+
+Sprawdź się. Dlaczego zakażenie HIV prowadzi do osłabienia całego układu odporności?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo HIV niszczy limfocyty T pomocnicze, które koordynują odpowiedź odpornościową i pobudzają limfocyty B.
+
+[koniec odpowiedzi]
+
+[pytanie: alergia]
+
+Sprawdź się. Czym jest alergia?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nadmierną reakcją układu odpornościowego na antygen, który sam w sobie jest nieszkodliwy, na przykład pyłek.
 
 [koniec odpowiedzi]
 

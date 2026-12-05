@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 68 · „Czekanie pod Everestem”
 Temat: Układ oddechowy i wymiana gazowa
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 530 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-68-wymiana-gazowa.json
 
 ---
@@ -61,6 +61,52 @@ Sprawdź się. Dlaczego po kilku tygodniach w górach oddycha się łatwiej?
 [odpowiedź]
 
 Bo erytropoetyna pobudza szpik i we krwi przybywa erytrocytów, więc krew przenosi więcej tlenu.
+
+[koniec odpowiedzi]
+
+## Pojemności płuc
+
+Spokojny oddech wymienia około pół litra powietrza. Przy głębokim wdechu i wydechu, czyli pojemności życiowej płuc, nawet trzy do pięciu litrów. Ale części powietrza nie da się wydmuchać nigdy, zostaje w płucach jako powietrze zalegające. Mierzy to spirometr. Pojemność życiowa rośnie u osób trenujących wytrzymałościowo i spada u palaczy.
+
+[pytanie: pojemnosc]
+
+Sprawdź się. Co to jest pojemność życiowa płuc?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Największa objętość powietrza, jaką można wydmuchać po najgłębszym wdechu.
+
+[koniec odpowiedzi]
+
+## Dym i oskrzela
+
+Drogi oddechowe oczyszczają powietrze. Śluz wyłapuje pył i bakterie, a rzęski nabłonka przesuwają go w górę, do gardła. Dym tytoniowy uszkadza i niszczy rzęski. Śluz zalega, stąd poranny kaszel palacza i częste zapalenia oskrzeli. Tlenek węgla z dymu i spalin wiąże się z hemoglobiną dużo silniej niż tlen i blokuje jej miejsca. Dlatego czad jest tak groźny: krwi jest dużo, a tlenu dociera mało.
+
+[wolniej] Czad nie dusi płuc. Zabiera tlenowi miejsce w hemoglobinie.
+
+[pytanie: rzeski]
+
+Sprawdź się. Jaką rolę pełnią rzęski nabłonka dróg oddechowych?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przesuwają śluz z wyłapanym pyłem i drobnoustrojami w stronę gardła, oczyszczając drogi oddechowe.
+
+[koniec odpowiedzi]
+
+[pytanie: czad]
+
+Sprawdź się. Dlaczego zatrucie tlenkiem węgla jest groźne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo tlenek węgla wiąże się z hemoglobiną znacznie silniej niż tlen i blokuje jej przenoszenie tlenu do tkanek.
 
 [koniec odpowiedzi]
 

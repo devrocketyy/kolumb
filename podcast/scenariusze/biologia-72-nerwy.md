@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 72 · „Nie połaskoczesz się sam”
 Temat: Układ nerwowy i narządy zmysłów
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 500 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-72-nerwy.json
 
 ---
@@ -63,6 +63,52 @@ Sprawdź się. Wymień po kolei elementy łuku odruchowego.
 [odpowiedź]
 
 Receptor, neuron czuciowy, ośrodek nerwowy, neuron ruchowy i efektor.
+
+[koniec odpowiedzi]
+
+## Mózg i rdzeń
+
+Ośrodkowy układ nerwowy to mózgowie i rdzeń kręgowy. Kora mózgu odpowiada za myślenie, mowę, pamięć i świadome ruchy. Móżdżek koordynuje ruchy i równowagę, dlatego po alkoholu chód jest chwiejny. Pień mózgu, z rdzeniem przedłużonym, steruje oddychaniem i pracą serca. Podwzgórze kontroluje temperaturę, głód, pragnienie i przysadkę. Rdzeń kręgowy przewodzi impulsy i jest ośrodkiem prostych odruchów.
+
+[pytanie: mozdzek]
+
+Sprawdź się. Która część mózgowia odpowiada za koordynację ruchów i równowagę?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Móżdżek.
+
+[koniec odpowiedzi]
+
+## Neuroprzekaźniki i używki
+
+Wiele substancji działa na synapsy. Nikotyna naśladuje acetylocholinę. Kofeina blokuje receptory substancji, która daje uczucie zmęczenia. Narkotyki, jak kokaina, zwiększają ilość dopaminy w synapsach układu nagrody. Mózg się do tego dostosowuje i bez substancji czuje niedobór. Tak powstaje uzależnienie. Niektóre trucizny, jak jad kiełbasiany, blokują uwalnianie acetylocholiny i porażają mięśnie.
+
+[wolniej] Synapsa to miejsce, gdzie leki, używki i trucizny najłatwiej zmieniają działanie mózgu.
+
+[pytanie: dopamina]
+
+Sprawdź się. Na jaki neuroprzekaźnik działają substancje uzależniające w układzie nagrody?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na dopaminę. Zwiększają jej ilość w synapsach.
+
+[koniec odpowiedzi]
+
+[pytanie: jad]
+
+Sprawdź się. Dlaczego toksyna botulinowa, czyli jad kiełbasiany, poraża mięśnie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo blokuje uwalnianie acetylocholiny w synapsach nerwowo-mięśniowych, więc mięśnie nie dostają sygnału do skurczu.
 
 [koniec odpowiedzi]
 

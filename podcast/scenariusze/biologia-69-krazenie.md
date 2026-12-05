@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 69 · „Serce, które bije samo”
 Temat: Układ krwionośny i serce
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 510 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-69-krazenie.json
 Uwaga dla lektora: „Religi” — re-LI-gi.
 
@@ -60,6 +60,52 @@ Bo niesie krew od serca. O nazwie decyduje kierunek przepływu, a nie zawartoś�
 ## Krew
 
 Erytrocyty przenoszą tlen, leukocyty bronią organizm, a płytki krwi uczestniczą w krzepnięciu. Osocze transportuje składniki odżywcze, hormony i dwutlenek węgla.
+
+## Ciśnienie i tętno
+
+Ciśnienie krwi zapisuje się dwiema liczbami, na przykład sto dwadzieścia na osiemdziesiąt milimetrów słupa rtęci. Pierwsza to ciśnienie skurczowe, w chwili skurczu komór. Druga to rozkurczowe, gdy serce odpoczywa. Tętno to fala rozciągania tętnic po każdym skurczu, wyczuwalna na nadgarstku. Przy wysiłku tętno rośnie, bo mięśnie potrzebują więcej tlenu.
+
+[pytanie: cisnienie]
+
+Sprawdź się. Co oznacza pierwsza liczba w zapisie ciśnienia krwi?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Ciśnienie skurczowe, czyli ciśnienie w tętnicach w chwili skurczu komór.
+
+[koniec odpowiedzi]
+
+## Krzepnięcie i układ limfatyczny
+
+Po skaleczeniu płytki krwi przyklejają się do uszkodzenia i uwalniają czynniki krzepnięcia. W łańcuchu reakcji, z udziałem jonów wapnia i witaminy K, rozpuszczalny fibrynogen zamienia się w nitki fibryny, które łapią krwinki w skrzep. Część osocza wycieka z naczyń włosowatych do tkanek. Wraca do krwi naczyniami limfatycznymi. Po drodze limfa przechodzi przez węzły chłonne, gdzie limfocyty wyłapują drobnoustroje. Dlatego przy infekcji węzły puchną.
+
+[wolniej] Płytki, wapń, witamina K, fibryna.
+
+[pytanie: fibryna]
+
+Sprawdź się. Jakie białko tworzy sieć skrzepu i z czego powstaje?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Fibryna, która powstaje z rozpuszczalnego fibrynogenu osocza.
+
+[koniec odpowiedzi]
+
+[pytanie: wezly]
+
+Sprawdź się. Dlaczego podczas infekcji węzły chłonne mogą być powiększone?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo namnażają się w nich limfocyty, które walczą z drobnoustrojami przyniesionymi z limfą.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 
