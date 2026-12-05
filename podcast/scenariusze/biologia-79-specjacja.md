@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 79 · „Neandertalczyk w nas”
 Temat: Powstawanie gatunków i ewolucja człowieka
 Dział: Ewolucja i ekologia
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 540 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-79-specjacja.json
 Uwaga dla lektora: „Pääbo” — PE-bo. „specjacja” — spe-CJA-cja.
 
@@ -62,6 +62,52 @@ Na rozdzieleniu populacji barierą geograficzną, po czym obie części ewoluuj�
 ## Człowiek
 
 Człowiek i szympans mają wspólnego przodka sprzed kilku milionów lat. Kluczowe zmiany w linii człowieka to dwunożność, a później duży mózg i posługiwanie się narzędziami. Homo sapiens powstał w Afryce, skąd rozprzestrzenił się po świecie, spotykając po drodze neandertalczyków.
+
+## Ewolucja zbieżna i rozbieżna
+
+Zięby Darwina to ewolucja rozbieżna: wspólny przodek, różne środowiska, różne dzioby. Odwrotny przypadek to ewolucja zbieżna. Niespokrewnione organizmy w podobnych warunkach upodabniają się, jak rekin i delfin albo kret i australijski kret workowaty. Daje to narządy analogiczne. Ewolucja rozbieżna daje narządy homologiczne: ręka człowieka, płetwa wieloryba i skrzydło nietoperza mają ten sam plan kości.
+
+[pytanie: zbiezna]
+
+Sprawdź się. Rekin i delfin mają podobny kształt ciała. Jaki to typ ewolucji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Ewolucja zbieżna, czyli konwergencja. Podobne środowisko wytworzyło podobne przystosowania u niespokrewnionych grup.
+
+[koniec odpowiedzi]
+
+## Ewolucja człowieka
+
+Linia człowieka oddzieliła się od linii szympansa kilka milionów lat temu w Afryce. Najpierw pojawiła się dwunożność, a dopiero potem duży mózg. Australopiteki chodziły na dwóch nogach, ale miały mózg wielkości szympansiego. Rodzaj Homo z coraz większym mózgiem zaczął wytwarzać narzędzia i używać ognia. Homo sapiens powstał w Afryce i stamtąd rozprzestrzenił się po świecie, spotykając po drodze neandertalczyków.
+
+[wolniej] Człowiek nie pochodzi od szympansa. Mają wspólnego przodka.
+
+[pytanie: dwunoznosc]
+
+Sprawdź się. Co pojawiło się wcześniej w ewolucji człowieka: dwunożność czy duży mózg?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Dwunożność. Australopiteki chodziły na dwóch nogach, a mózg miały niewielki.
+
+[koniec odpowiedzi]
+
+[pytanie: przodek]
+
+Sprawdź się. Dlaczego stwierdzenie, że człowiek pochodzi od szympansa, jest błędne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo człowiek i szympans mają wspólnego przodka, z którego wyewoluowały obie linie. Szympans to współczesny gatunek, a nie nasz przodek.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

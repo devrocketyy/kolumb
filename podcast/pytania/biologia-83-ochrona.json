@@ -1,5 +1,94 @@
-{"odcinek": "biologia-83-ochrona", "pytania": [
- {"id": "inwazyjne", "typ": "abcd", "pytanie": "Dlaczego gatunki inwazyjne zagrażają przyrodzie?", "odpowiedzi": ["Nie mają naturalnych wrogów i wypierają gatunki rodzime", "Są zawsze trujące", "Żyją tylko w miastach", "Nie rozmnażają się"], "poprawna": 0, "wyjasnienie": "Np. barszcz Sosnowskiego, norka amerykańska."},
- {"id": "zubr", "typ": "abcd", "pytanie": "Dlaczego mała różnorodność genetyczna żubrów jest zagrożeniem?", "odpowiedzi": ["Populacja jest mniej odporna na choroby, a chów wsobny ujawnia szkodliwe allele", "Żubry stają się większe", "Żubry przestają jeść", "Nie jest zagrożeniem"], "poprawna": 0, "wyjasnienie": "Żubry pochodzą od kilkunastu przodków — efekt wąskiego gardła."},
- {"id": "formy", "typ": "laczenie", "polecenie": "Połącz formę ochrony z rodzajem.", "pary": [["Park narodowy", "in situ"], ["Bank nasion", "ex situ"], ["Rezerwat", "in situ"], ["Ogród zoologiczny", "ex situ"]], "wyjasnienie": "In situ — w naturalnym środowisku, ex situ — poza nim."}
-]}
+{
+  "odcinek": "biologia-83-ochrona",
+  "pytania": [
+    {
+      "id": "inwazyjne",
+      "typ": "abcd",
+      "pytanie": "Dlaczego gatunki inwazyjne zagrażają przyrodzie?",
+      "odpowiedzi": [
+        "Nie mają naturalnych wrogów i wypierają gatunki rodzime",
+        "Są zawsze trujące",
+        "Żyją tylko w miastach",
+        "Nie rozmnażają się"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. barszcz Sosnowskiego, norka amerykańska."
+    },
+    {
+      "id": "zubr",
+      "typ": "abcd",
+      "pytanie": "Dlaczego mała różnorodność genetyczna żubrów jest zagrożeniem?",
+      "odpowiedzi": [
+        "Populacja jest mniej odporna na choroby, a chów wsobny ujawnia szkodliwe allele",
+        "Żubry stają się większe",
+        "Żubry przestają jeść",
+        "Nie jest zagrożeniem"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Żubry pochodzą od kilkunastu przodków — efekt wąskiego gardła."
+    },
+    {
+      "id": "park",
+      "typ": "abcd",
+      "pytanie": "Najwyższą formą ochrony obszarowej w Polsce jest:",
+      "odpowiedzi": [
+        "park narodowy",
+        "park krajobrazowy",
+        "obszar chronionego krajobrazu",
+        "pomnik przyrody"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Parki narodowe mają najsurowszy reżim ochrony."
+    },
+    {
+      "id": "czynna",
+      "typ": "abcd",
+      "pytanie": "Przykładem ochrony czynnej jest:",
+      "odpowiedzi": [
+        "wykaszanie łąk, aby nie zarosły",
+        "całkowity zakaz wstępu",
+        "pozostawienie martwego drewna bez ingerencji",
+        "zakaz zbioru grzybów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ochrona czynna wymaga działań człowieka."
+    },
+    {
+      "id": "reintrodukcja",
+      "typ": "abcd",
+      "pytanie": "Reintrodukcja to:",
+      "odpowiedzi": [
+        "przywrócenie gatunku na obszar, gdzie wyginął",
+        "wprowadzenie gatunku obcego",
+        "hodowla w zoo bez wypuszczania",
+        "usunięcie gatunku inwazyjnego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. żubr, ryś, bóbr."
+    },
+    {
+      "id": "formy",
+      "typ": "laczenie",
+      "polecenie": "Połącz formę ochrony z rodzajem.",
+      "pary": [
+        [
+          "Park narodowy",
+          "in situ"
+        ],
+        [
+          "Bank nasion",
+          "ex situ"
+        ],
+        [
+          "Rezerwat",
+          "in situ"
+        ],
+        [
+          "Ogród zoologiczny",
+          "ex situ"
+        ]
+      ],
+      "wyjasnienie": "In situ — w naturalnym środowisku, ex situ — poza nim."
+    }
+  ]
+}

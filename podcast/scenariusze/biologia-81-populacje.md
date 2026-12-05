@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 81 · „Zające i rysie”
 Temat: Ekologia populacji
 Dział: Ewolucja i ekologia
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-81-populacje.json
 
 ---
@@ -57,6 +57,52 @@ Sprawdź się. Dlaczego szczyt liczebności rysi przypada później niż szczyt 
 [odpowiedź]
 
 Bo rysie rozmnażają się dzięki obfitości zajęcy, więc ich liczebność rośnie z opóźnieniem, gdy zajęcy już jest dużo.
+
+[koniec odpowiedzi]
+
+## Rozmieszczenie osobników
+
+Osobniki w populacji mogą być rozmieszczone na trzy sposoby. Skupiskowo, gdy trzymają się razem, jak ławica ryb albo kępy roślin wokół źródła wody. Równomiernie, gdy rywalizują o przestrzeń, jak terytorialne ptaki albo drzewa w sadzie. Losowo, gdy nic ich nie przyciąga ani nie odpycha, co w przyrodzie jest rzadkie. Najczęstsze jest rozmieszczenie skupiskowe.
+
+[pytanie: rozmieszczenie]
+
+Sprawdź się. Jaki typ rozmieszczenia mają osobniki zwierząt terytorialnych?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Równomierny, bo każdy broni swojego terytorium i trzyma się z dala od sąsiadów.
+
+[koniec odpowiedzi]
+
+## Strategie r i K
+
+Gatunki różnie inwestują w potomstwo. Strategia r to dużo potomstwa i mała opieka, jak u myszy, much czy ryb składających tysiące jaj. Większość młodych ginie, ale populacja szybko odbudowuje się po katastrofie. Strategia K to mało potomstwa i długa opieka, jak u słoni, wielorybów i ludzi. Takie populacje są stabilne, ale długo odbudowują się po spadku liczebności, dlatego duże ssaki są szczególnie narażone na wyginięcie.
+
+[wolniej] r: ilość. K: jakość.
+
+[pytanie: strategia-k]
+
+Sprawdź się. Dlaczego gatunki o strategii K, jak słonie, są bardziej narażone na wyginięcie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo rodzą mało młodych i późno dojrzewają, więc po spadku liczebności ich populacja odbudowuje się bardzo powoli.
+
+[koniec odpowiedzi]
+
+[pytanie: przezywalnosc]
+
+Sprawdź się. Który kształt krzywej przeżywania pasuje do człowieka: większość dożywa starości czy większość ginie zaraz po urodzeniu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Większość dożywa starości. To typowe dla gatunków o strategii K z opieką nad potomstwem.
 
 [koniec odpowiedzi]
 

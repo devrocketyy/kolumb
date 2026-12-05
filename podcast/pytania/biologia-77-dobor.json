@@ -1,5 +1,90 @@
-{"odcinek": "biologia-77-dobor", "pytania": [
- {"id": "krepak", "typ": "abcd", "pytanie": "Dlaczego w czasach przemysłowych przybyło czarnych krępaków?", "odpowiedzi": ["Na ciemnej korze były słabiej widoczne dla ptaków i częściej przeżywały", "Sadza zabarwiła je na czarno", "Ćmy zmieniły kolor, by się ukryć", "Czarne ćmy wolą miasta"], "poprawna": 0, "wyjasnienie": "Dobór wybiera spośród istniejącej zmienności."},
- {"id": "rodzaje", "typ": "laczenie", "polecenie": "Połącz rodzaj doboru z przykładem.", "pary": [["Kierunkowy", "coraz więcej czarnych krępaków"], ["Stabilizujący", "najczęściej przeżywają noworodki o średniej masie"], ["Rozrywający", "faworyzowane oba skrajne warianty"]], "wyjasnienie": "Kierunkowy przesuwa cechę w jedną stronę."},
- {"id": "lamarck", "typ": "abcd", "pytanie": "Co jest błędem w zdaniu „ćmy sczerniały, żeby ukryć się przed ptakami”?", "odpowiedzi": ["Sugeruje celową zmianę osobników, a zmieniła się częstość cech w populacji", "Ćmy nie mają wrogów", "Ptaki nie widzą kolorów", "Nic, zdanie jest poprawne"], "poprawna": 0, "wyjasnienie": "Osobniki nie zmieniają się, bo czegoś potrzebują."}
-]}
+{
+  "odcinek": "biologia-77-dobor",
+  "pytania": [
+    {
+      "id": "krepak",
+      "typ": "abcd",
+      "pytanie": "Dlaczego w czasach przemysłowych przybyło czarnych krępaków?",
+      "odpowiedzi": [
+        "Na ciemnej korze były słabiej widoczne dla ptaków i częściej przeżywały",
+        "Sadza zabarwiła je na czarno",
+        "Ćmy zmieniły kolor, by się ukryć",
+        "Czarne ćmy wolą miasta"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Dobór wybiera spośród istniejącej zmienności."
+    },
+    {
+      "id": "rodzaje",
+      "typ": "laczenie",
+      "polecenie": "Połącz rodzaj doboru z przykładem.",
+      "pary": [
+        [
+          "Kierunkowy",
+          "coraz więcej czarnych krępaków"
+        ],
+        [
+          "Stabilizujący",
+          "najczęściej przeżywają noworodki o średniej masie"
+        ],
+        [
+          "Rozrywający",
+          "faworyzowane oba skrajne warianty"
+        ]
+      ],
+      "wyjasnienie": "Kierunkowy przesuwa cechę w jedną stronę."
+    },
+    {
+      "id": "opornosc-dobor",
+      "typ": "abcd",
+      "pytanie": "Wzrost odsetka bakterii opornych po stosowaniu antybiotyku to przykład:",
+      "odpowiedzi": [
+        "doboru naturalnego",
+        "dryfu genetycznego",
+        "dziedziczenia cech nabytych",
+        "specjacji sympatrycznej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Antybiotyk eliminuje wrażliwe osobniki."
+    },
+    {
+      "id": "paw",
+      "typ": "abcd",
+      "pytanie": "Ozdobny ogon pawia jest efektem:",
+      "odpowiedzi": [
+        "doboru płciowego",
+        "doboru stabilizującego",
+        "dryfu genetycznego",
+        "efektu założyciela"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Cecha zwiększa sukces rozrodczy."
+    },
+    {
+      "id": "lamarck-zyrafa",
+      "typ": "abcd",
+      "pytanie": "Zgodnie ze współczesną wiedzą cechy nabyte w ciągu życia:",
+      "odpowiedzi": [
+        "nie są dziedziczone genetycznie",
+        "zawsze są dziedziczone",
+        "dziedziczą się tylko u ssaków",
+        "dziedziczą się w linii matczynej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pogląd Lamarcka odrzucono."
+    },
+    {
+      "id": "lamarck",
+      "typ": "abcd",
+      "pytanie": "Co jest błędem w zdaniu „ćmy sczerniały, żeby ukryć się przed ptakami”?",
+      "odpowiedzi": [
+        "Sugeruje celową zmianę osobników, a zmieniła się częstość cech w populacji",
+        "Ćmy nie mają wrogów",
+        "Ptaki nie widzą kolorów",
+        "Nic, zdanie jest poprawne"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Osobniki nie zmieniają się, bo czegoś potrzebują."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 78 · „Wyspa, która nie widzi kolorów”
 Temat: Genetyka populacji
 Dział: Ewolucja i ekologia
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-78-genetyka-populacji.json
 Uwaga dla lektora: „Pingelap” — PIN-ge-lap. „Hardy’ego-Weinberga” — HAR-di-e-go WAJN-ber-ga. Wzory czytamy słownie.
 
@@ -60,6 +60,52 @@ Sprawdź się. Jakie zjawisko wyjaśnia częstą ślepotę barw na Pingelap?
 [odpowiedź]
 
 Dryf genetyczny, a dokładnie efekt wąskiego gardła. Po tajfunie przeżyło niewiele osób, w tym nosiciel rzadkiego allelu.
+
+[koniec odpowiedzi]
+
+## Warunki równowagi
+
+Prawo Hardy’ego-Weinberga działa tylko w populacji idealnej: bardzo dużej, bez mutacji, migracji i doboru, w której osobniki łączą się losowo. Takiej populacji w naturze nie ma, ale prawo jest punktem odniesienia. Jeśli rzeczywiste częstości różnią się od obliczonych, wiadomo, że działa któryś z czynników ewolucji. Ewolucja to w tym ujęciu po prostu zmiana częstości alleli w puli genowej.
+
+[pytanie: warunki-hw]
+
+Sprawdź się. Podaj dwa warunki, które musi spełniać populacja, żeby była w równowadze Hardy’ego-Weinberga.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład: bardzo duża liczebność, brak mutacji, brak migracji, brak doboru, losowe kojarzenie się osobników.
+
+[koniec odpowiedzi]
+
+## Liczymy nosicieli
+
+Wróćmy do przykładu: choruje jedna osoba na dziesięć tysięcy. q kwadrat to jedna dziesięciotysięczna, więc q to jedna setna, a p dziewięćdziesiąt dziewięć setnych. Nosiciele to dwa p q, czyli około dwóch setnych, dwa procent. Co pięćdziesiąta osoba jest nosicielem, choć chory jest tylko jeden na dziesięć tysięcy. Allele recesywne chowają się w heterozygotach i dobór ich nie usuwa.
+
+[wolniej] Chorych mało, nosicieli zaskakująco dużo.
+
+[pytanie: nosiciele-2pq]
+
+Sprawdź się. Częstość allelu recesywnego q wynosi jedną dziesiątą. Jaki odsetek populacji stanowią heterozygoty?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Osiemnaście procent. Dwa razy p razy q, czyli dwa razy dziewięć dziesiątych razy jedna dziesiąta.
+
+[koniec odpowiedzi]
+
+[pytanie: ukryte]
+
+Sprawdź się. Dlaczego dobór naturalny nie usuwa szybko z populacji szkodliwych alleli recesywnych?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo większość tych alleli jest ukryta w heterozygotach, które są zdrowe i nie podlegają eliminacji.
 
 [koniec odpowiedzi]
 

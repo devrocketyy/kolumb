@@ -1,5 +1,90 @@
-{"odcinek": "biologia-81-populacje", "pytania": [
- {"id": "wzrost", "typ": "laczenie", "polecenie": "Połącz typ wzrostu z opisem.", "pary": [["Wzrost wykładniczy", "krzywa J, nieograniczone zasoby"], ["Wzrost logistyczny", "krzywa S, stabilizacja"], ["Pojemność środowiska", "maksymalna liczebność, jaką utrzyma środowisko"]], "wyjasnienie": "Zasoby ograniczają wzrost populacji."},
- {"id": "rysie", "typ": "abcd", "pytanie": "Dlaczego szczyt liczebności rysi przypada później niż zajęcy?", "odpowiedzi": ["Rysie rozmnażają się dzięki obfitości zajęcy, z opóźnieniem", "Rysie żyją dłużej", "Zające polują na rysie", "Traperzy łapali najpierw zające"], "poprawna": 0, "wyjasnienie": "To typowy cykl drapieżnik–ofiara."},
- {"id": "piramida", "typ": "abcd", "pytanie": "Co oznacza piramida wiekowa z szeroką podstawą?", "odpowiedzi": ["Populacja będzie rosła", "Populacja będzie maleć", "Populacja jest stabilna", "Populacja wymiera"], "poprawna": 0, "wyjasnienie": "Dużo młodych osobników zapowiada wzrost."}
-]}
+{
+  "odcinek": "biologia-81-populacje",
+  "pytania": [
+    {
+      "id": "wzrost",
+      "typ": "laczenie",
+      "polecenie": "Połącz typ wzrostu z opisem.",
+      "pary": [
+        [
+          "Wzrost wykładniczy",
+          "krzywa J, nieograniczone zasoby"
+        ],
+        [
+          "Wzrost logistyczny",
+          "krzywa S, stabilizacja"
+        ],
+        [
+          "Pojemność środowiska",
+          "maksymalna liczebność, jaką utrzyma środowisko"
+        ]
+      ],
+      "wyjasnienie": "Zasoby ograniczają wzrost populacji."
+    },
+    {
+      "id": "rysie",
+      "typ": "abcd",
+      "pytanie": "Dlaczego szczyt liczebności rysi przypada później niż zajęcy?",
+      "odpowiedzi": [
+        "Rysie rozmnażają się dzięki obfitości zajęcy, z opóźnieniem",
+        "Rysie żyją dłużej",
+        "Zające polują na rysie",
+        "Traperzy łapali najpierw zające"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To typowy cykl drapieżnik–ofiara."
+    },
+    {
+      "id": "rozmieszczenie",
+      "typ": "abcd",
+      "pytanie": "Rozmieszczenie równomierne jest typowe dla:",
+      "odpowiedzi": [
+        "zwierząt broniących terytoriów",
+        "ławic ryb",
+        "roślin rosnących wokół źródła",
+        "stad antylop"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Konkurencja o przestrzeń."
+    },
+    {
+      "id": "strategia-k",
+      "typ": "abcd",
+      "pytanie": "Strategię K cechuje:",
+      "odpowiedzi": [
+        "mała liczba potomstwa i długa opieka",
+        "ogromna liczba potomstwa bez opieki",
+        "bardzo krótkie życie",
+        "szybkie odbudowywanie liczebności"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. słonie, wieloryby."
+    },
+    {
+      "id": "przezywalnosc",
+      "typ": "abcd",
+      "pytanie": "U gatunków o strategii K śmiertelność jest największa:",
+      "odpowiedzi": [
+        "w starszym wieku",
+        "zaraz po urodzeniu",
+        "równomierna przez całe życie",
+        "tylko w okresie rozrodu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Opieka chroni młode."
+    },
+    {
+      "id": "piramida",
+      "typ": "abcd",
+      "pytanie": "Co oznacza piramida wiekowa z szeroką podstawą?",
+      "odpowiedzi": [
+        "Populacja będzie rosła",
+        "Populacja będzie maleć",
+        "Populacja jest stabilna",
+        "Populacja wymiera"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Dużo młodych osobników zapowiada wzrost."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 76 · Powtórka działu „Jeden dzień ciała”
 Dział: Fizjologia człowieka (odcinki 65–75)
-Długość: ok. 5 minut (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 310 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-76-powtorka-fizjologia.json
 
 ---
@@ -104,6 +104,46 @@ Sprawdź się. Które komórki wytwarzają przeciwciała przeciw wirusowi?
 [odpowiedź]
 
 Limfocyty B.
+
+[koniec odpowiedzi]
+
+## Noc
+
+Zasypiasz. Oddech zwalnia, serce bije wolniej. Organizm przełącza się na odpoczynek. W ciemności rośnie wydzielanie melatoniny, a w nerkach ADH pilnuje, żeby nie budzić cię w nocy do toalety.
+
+[pytanie: przywspolczulny]
+
+Sprawdź się. Która część autonomicznego układu nerwowego przeważa podczas odpoczynku i snu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Część przywspółczulna. Zwalnia pracę serca i oddech, pobudza trawienie.
+
+[koniec odpowiedzi]
+
+[pytanie: kosc-noc]
+
+Sprawdź się. W czasie snu w szpiku powstają nowe krwinki. Gdzie znajduje się czerwony szpik u dorosłego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Głównie w kościach płaskich, jak mostek, żebra i kości miednicy, oraz w nasadach kości długich.
+
+[koniec odpowiedzi]
+
+[pytanie: termo-noc]
+
+Sprawdź się. W nocy jest ci zimno i pojawiają się dreszcze. Po co?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Drżenie mięśni wytwarza ciepło, a jest to element termoregulacji sterowanej przez podwzgórze.
 
 [koniec odpowiedzi]
 

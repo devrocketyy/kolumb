@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 84 · Powtórka działu „Wyspa”
 Dział: Ewolucja i ekologia (odcinki 77–83)
-Długość: ok. 5 minut (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 330 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-84-powtorka-ewolucja-ekologia.json
 
 ---
@@ -88,6 +88,46 @@ Sprawdź się. Dlaczego szczury mogą zagrozić ptakom wyspy?
 [odpowiedź]
 
 Bo jako gatunek inwazyjny nie mają tu wrogów, a ptaki nie mają przystosowań do obrony. Szczury zjadają jaja i pisklęta.
+
+[koniec odpowiedzi]
+
+## Wiele lat później
+
+Po latach wyspa porasta lasem. Część ptaków wyspiarskich zniknęła, a ludzie zakładają tu rezerwat.
+
+[pytanie: sukcesja-wyspa]
+
+Sprawdź się. Jak nazywa się zmiana od nagiej skały do lasu na wyspie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sukcesja pierwotna, bo zaczęła się na terenie bez gleby.
+
+[koniec odpowiedzi]
+
+[pytanie: in-situ]
+
+Sprawdź się. Czy rezerwat na wyspie to ochrona in situ, czy ex situ?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+In situ, bo chroni gatunki w ich naturalnym środowisku.
+
+[koniec odpowiedzi]
+
+[pytanie: r-k-wyspa]
+
+Sprawdź się. Szczury rozmnażają się bardzo szybko, a duże ptaki składają jedno jajo w roku. Które to strategia r, a które K?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Szczury to strategia r, duże ptaki strategia K.
 
 [koniec odpowiedzi]
 

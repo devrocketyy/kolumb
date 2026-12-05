@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 75 · „Dziewięć miesięcy”
 Temat: Rozmnażanie i rozwój człowieka
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 490 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-75-rozmnazanie.json
 Uwaga dla lektora: „blastocysta” — bla-sto-CY-sta.
 
@@ -60,6 +60,52 @@ Bo progesteron utrzymuje błonę śluzową macicy. Gdy ciałko żółte zanika i
 Do zapłodnienia dochodzi zwykle w jajowodzie. Zarodek zagnieżdża się w macicy i wydziela hormon hCG, który podtrzymuje ciałko żółte. Ten hormon wykrywają testy ciążowe.
 
 Łożysko łączy płód z matką. Przez nie płyną tlen, składniki odżywcze i przeciwciała, a w drugą stronę dwutlenek węgla i zbędne produkty. Krew matki i płodu się nie miesza.
+
+## Rozwój zarodka
+
+Zygota dzieli się już w jajowodzie, tworząc kulkę komórek. Po kilku dniach powstaje pęcherzyk, który zagnieżdża się w ścianie macicy. Z części komórek powstaje zarodek, a z innych błony płodowe i część łożyska. Do ósmego tygodnia mówimy o zarodku i właśnie wtedy kształtują się wszystkie narządy. Dlatego alkohol, palenie i niektóre leki są najgroźniejsze na początku ciąży, często zanim kobieta w ogóle wie, że jest w ciąży.
+
+[pytanie: zarodek-wrazliwy]
+
+Sprawdź się. Dlaczego pierwsze tygodnie ciąży są najbardziej wrażliwe na alkohol i leki?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo wtedy kształtują się wszystkie narządy zarodka, a substancje szkodliwe mogą zaburzyć ich rozwój.
+
+[koniec odpowiedzi]
+
+## Antykoncepcja i zdrowie
+
+Metody zapobiegania ciąży działają w różny sposób. Prezerwatywa jest barierą dla plemników i jako jedyna chroni też przed chorobami przenoszonymi drogą płciową, jak HIV, kiła czy rzeżączka. Pigułki hormonalne zawierają hormony podobne do estrogenów i progesteronu, które hamują owulację. Przed rakiem szyjki macicy chroni szczepionka przeciw HPV i regularne badania cytologiczne.
+
+[wolniej] Hormony antykoncepcyjne udają ciążę i blokują owulację.
+
+[pytanie: pigulka]
+
+Sprawdź się. Jak działają hormonalne tabletki antykoncepcyjne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zawierają hormony podobne do estrogenów i progesteronu, które hamują wydzielanie FSH i LH przez przysadkę, a przez to owulację.
+
+[koniec odpowiedzi]
+
+[pytanie: prezerwatywa]
+
+Sprawdź się. Która metoda antykoncepcji chroni też przed chorobami przenoszonymi drogą płciową?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Prezerwatywa.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

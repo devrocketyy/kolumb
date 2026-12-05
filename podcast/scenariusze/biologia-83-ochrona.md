@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 83 · „Ostatni żubr”
 Temat: Ochrona przyrody i różnorodność biologiczna
 Dział: Ewolucja i ekologia
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 510 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-83-ochrona.json
 Uwaga dla lektora: „Sztolcman” — SZTOL-cman.
 
@@ -64,6 +64,52 @@ Bo populacja jest mniej odporna na choroby i zmiany środowiska, a chów wsobny 
 Ochrona in situ, czyli w miejscu występowania: parki narodowe, rezerwaty, obszary Natura 2000 i ochrona gatunkowa. W Polsce jest ponad dwadzieścia parków narodowych.
 
 Ochrona ex situ, poza naturalnym środowiskiem: ogrody zoologiczne, ogrody botaniczne i banki nasion. Tak przetrwał żubr.
+
+## Formy ochrony przyrody w Polsce
+
+W Polsce jest dwadzieścia trzy parki narodowe, najwyższa forma ochrony obszarowej. Rezerwaty chronią mniejsze obszary, na przykład torfowisko albo stanowisko rzadkiej rośliny. Parki krajobrazowe łączą ochronę z gospodarką. Obszary Natura 2000 to sieć Unii Europejskiej. Ochrona indywidualna obejmuje pomniki przyrody, jak stare drzewa czy głazy. Ochrona gatunkowa zakazuje zrywania lub zabijania wymienionych gatunków.
+
+[pytanie: park]
+
+Sprawdź się. Jaka forma ochrony przyrody jest w Polsce najwyższą formą ochrony obszarowej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Park narodowy.
+
+[koniec odpowiedzi]
+
+## Ochrona czynna i bierna
+
+Ochrona bierna to pozostawienie przyrody samej sobie i zakaz ingerencji. Czynna to działania człowieka: koszenie łąk, żeby nie zarosły lasem, usuwanie gatunków inwazyjnych, budowanie przejść dla zwierząt, reintrodukcja, czyli wypuszczanie gatunków na tereny, gdzie wyginęły, jak żubra czy rysia. Czerwone księgi gatunków zagrożonych pokazują, które gatunki wymagają najpilniejszej pomocy.
+
+[wolniej] Bierna: nie przeszkadzać. Czynna: pomagać.
+
+[pytanie: czynna]
+
+Sprawdź się. Podaj przykład czynnej ochrony przyrody.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład koszenie łąk, usuwanie gatunków inwazyjnych, reintrodukcja gatunku albo budowa przejść dla zwierząt.
+
+[koniec odpowiedzi]
+
+[pytanie: reintrodukcja]
+
+Sprawdź się. Czym jest reintrodukcja?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To ponowne wprowadzenie gatunku na teren, na którym wcześniej wyginął, jak żubra w Puszczy Białowieskiej.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

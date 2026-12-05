@@ -1,5 +1,94 @@
-{"odcinek": "biologia-79-specjacja", "pytania": [
- {"id": "mul", "typ": "abcd", "pytanie": "Dlaczego koń i osioł to dwa gatunki?", "odpowiedzi": ["Ich potomstwo (muł) jest bezpłodne", "Nie mogą mieć potomstwa", "Żyją na różnych kontynentach", "Mają różne kolory"], "poprawna": 0, "wyjasnienie": "Gatunek to organizmy dające płodne potomstwo."},
- {"id": "allopatryczna", "typ": "laczenie", "polecenie": "Połącz pojęcie z opisem.", "pary": [["Specjacja allopatryczna", "rozdzielenie barierą geograficzną"], ["Specjacja sympatryczna", "bez bariery geograficznej, np. poliploidyzacja"], ["Radiacja adaptacyjna", "wiele gatunków z jednego przodka"], ["Bariera rozrodcza", "uniemożliwia krzyżowanie"]], "wyjasnienie": "Zięby Darwina to przykład radiacji adaptacyjnej."},
- {"id": "ziegby", "typ": "abcd", "pytanie": "Jak nazywamy powstanie wielu gatunków z jednego przodka, przystosowanych do różnych środowisk?", "odpowiedzi": ["Radiacja adaptacyjna", "Dryf genetyczny", "Efekt założyciela", "Konwergencja"], "poprawna": 0, "wyjasnienie": "Np. zięby Darwina na Galapagos."}
-]}
+{
+  "odcinek": "biologia-79-specjacja",
+  "pytania": [
+    {
+      "id": "mul",
+      "typ": "abcd",
+      "pytanie": "Dlaczego koń i osioł to dwa gatunki?",
+      "odpowiedzi": [
+        "Ich potomstwo (muł) jest bezpłodne",
+        "Nie mogą mieć potomstwa",
+        "Żyją na różnych kontynentach",
+        "Mają różne kolory"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Gatunek to organizmy dające płodne potomstwo."
+    },
+    {
+      "id": "allopatryczna",
+      "typ": "laczenie",
+      "polecenie": "Połącz pojęcie z opisem.",
+      "pary": [
+        [
+          "Specjacja allopatryczna",
+          "rozdzielenie barierą geograficzną"
+        ],
+        [
+          "Specjacja sympatryczna",
+          "bez bariery geograficznej, np. poliploidyzacja"
+        ],
+        [
+          "Radiacja adaptacyjna",
+          "wiele gatunków z jednego przodka"
+        ],
+        [
+          "Bariera rozrodcza",
+          "uniemożliwia krzyżowanie"
+        ]
+      ],
+      "wyjasnienie": "Zięby Darwina to przykład radiacji adaptacyjnej."
+    },
+    {
+      "id": "zbiezna",
+      "typ": "abcd",
+      "pytanie": "Podobieństwo kształtu ciała rekina i delfina to wynik:",
+      "odpowiedzi": [
+        "ewolucji zbieżnej",
+        "ewolucji rozbieżnej",
+        "wspólnego pochodzenia od ryb",
+        "dryfu genetycznego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Konwergencja daje narządy analogiczne."
+    },
+    {
+      "id": "dwunoznosc",
+      "typ": "abcd",
+      "pytanie": "W ewolucji człowieka najpierw pojawiła się:",
+      "odpowiedzi": [
+        "dwunożność",
+        "mowa artykułowana",
+        "duża objętość mózgu",
+        "umiejętność rolnictwa"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Australopiteki były dwunożne."
+    },
+    {
+      "id": "przodek",
+      "typ": "abcd",
+      "pytanie": "Człowiek i szympans:",
+      "odpowiedzi": [
+        "mają wspólnego przodka",
+        "pochodzą jeden od drugiego",
+        "należą do tego samego gatunku",
+        "nie są spokrewnieni"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Linie rozdzieliły się kilka mln lat temu."
+    },
+    {
+      "id": "ziegby",
+      "typ": "abcd",
+      "pytanie": "Jak nazywamy powstanie wielu gatunków z jednego przodka, przystosowanych do różnych środowisk?",
+      "odpowiedzi": [
+        "Radiacja adaptacyjna",
+        "Dryf genetyczny",
+        "Efekt założyciela",
+        "Konwergencja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. zięby Darwina na Galapagos."
+    }
+  ]
+}

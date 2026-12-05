@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 77 · „Czarna ćma z Manchesteru”
 Temat: Dowody ewolucji i dobór naturalny
 Dział: Ewolucja i ekologia
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-77-dobor.json
 Uwaga dla lektora: „krępak nabrzozak” — KRĘ-pak na-BRZO-zak.
 
@@ -58,6 +58,52 @@ Dobór stabilizujący.
 ## Dowody ewolucji
 
 Skamieniałości, w tym formy przejściowe, jak Tiktaalik czy praptak. Narządy homologiczne, czyli o wspólnym pochodzeniu. Narządy szczątkowe, jak kość ogonowa człowieka. Podobieństwo zarodków kręgowców. I dowody molekularne: im bliżej spokrewnione gatunki, tym bardziej podobne DNA i białka. Kod genetyczny jest uniwersalny, co wskazuje na wspólne pochodzenie całego życia.
+
+## Oporność jako ewolucja na żywo
+
+Najszybciej ewolucję widać u bakterii i owadów. Antybiotyk zabija wrażliwe bakterie, a przeżywają te, które przypadkiem mają gen oporności. Po kilkudziesięciu pokoleniach cała populacja jest oporna. Tak samo owady stają się odporne na środki owadobójcze, a chwasty na herbicydy. To dobór naturalny w czystej postaci: zmienność, presja środowiska i przeżycie najlepiej dopasowanych.
+
+[pytanie: opornosc-dobor]
+
+Sprawdź się. Wyjaśnij, jak powstaje oporność bakterii na antybiotyk, posługując się pojęciem doboru naturalnego.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W populacji są bakterie różniące się wrażliwością. Antybiotyk zabija wrażliwe, a przeżywają oporne, które się rozmnażają i przekazują gen oporności. Udział opornych rośnie.
+
+[koniec odpowiedzi]
+
+## Dobór płciowy i Lamarck
+
+Nie wszystkie cechy pomagają przeżyć. Ogon pawia utrudnia ucieczkę, ale przyciąga samice. To dobór płciowy: cecha zwiększa szansę na rozmnażanie. Wcześniej niż Darwin Lamarck twierdził, że narządy używane rosną, a nabyte zmiany przechodzą na potomstwo, jak szyja żyrafy wyciągana do liści. Dziś wiemy, że cechy nabyte w ciągu życia, jak wyćwiczone mięśnie, nie są dziedziczone.
+
+[wolniej] Na maturze odpowiedź w duchu Lamarcka nie dostaje punktu.
+
+[pytanie: paw]
+
+Sprawdź się. Dlaczego ogon pawia mógł się utrwalić, skoro utrudnia ucieczkę?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo samice wybierają samców z okazalszym ogonem. Samce te mają więcej potomstwa. To dobór płciowy.
+
+[koniec odpowiedzi]
+
+[pytanie: lamarck-zyrafa]
+
+Sprawdź się. Dlaczego wyjaśnienie, że żyrafy wydłużyły szyje, bo je wyciągały, jest błędne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo cechy nabyte w ciągu życia nie są dziedziczone. Dłuższe szyje utrwalił dobór naturalny wśród osobników, które różniły się genetycznie.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

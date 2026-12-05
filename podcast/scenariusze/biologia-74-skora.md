@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 74 · „Jaszczurka o szóstej rano”
 Temat: Skóra i termoregulacja
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 510 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-74-skora.json
 
 ---
@@ -59,6 +59,52 @@ Sprawdź się. Dlaczego pocenie się chłodzi ciało?
 [odpowiedź]
 
 Bo woda ma wysokie ciepło parowania. Parujący pot odbiera ciału dużo ciepła.
+
+[koniec odpowiedzi]
+
+## Melanina i słońce
+
+Kolor skóry nadaje melanina, wytwarzana przez melanocyty w naskórku. Chroni jądra komórek przed promieniowaniem UV, które uszkadza DNA. Opalenizna to reakcja obronna: pod wpływem słońca melaniny przybywa. Zbyt częste oparzenia słoneczne zwiększają ryzyko czerniaka, groźnego nowotworu skóry. Dlatego chroni się skórę kremem z filtrem, ale bez przesady unikać słońca też nie warto, bo bez UV nie powstanie witamina D.
+
+[pytanie: melanina]
+
+Sprawdź się. Jaka jest rola melaniny w skórze?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pochłania promieniowanie UV i chroni DNA komórek przed uszkodzeniem.
+
+[koniec odpowiedzi]
+
+## Przystosowania do zimna i upału
+
+Zwierzęta w zimnym klimacie są zwykle większe i mają krótsze uszy i kończyny niż ich krewni z ciepłych krajów. Duże ciało ma mniejszą powierzchnię w stosunku do objętości, więc traci mniej ciepła. Lis polarny ma małe uszy, fenek z pustyni ogromne, przez które oddaje ciepło. Niektóre ssaki, jak niedźwiedź czy jeż, przesypiają zimę. Jeż w hibernacji obniża temperaturę ciała i tempo metabolizmu, oszczędzając zapasy tłuszczu.
+
+[wolniej] Duże ciało i małe uszy grzeją. Małe ciało i duże uszy chłodzą.
+
+[pytanie: uszy]
+
+Sprawdź się. Dlaczego fenek pustynny ma duże uszy, a lis polarny małe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Duże, ukrwione uszy zwiększają powierzchnię oddawania ciepła, co przydaje się w upale. Małe uszy ograniczają utratę ciepła w zimnie.
+
+[koniec odpowiedzi]
+
+[pytanie: hibernacja]
+
+Sprawdź się. Co dzieje się z metabolizmem jeża w czasie snu zimowego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Spowalnia się, a temperatura ciała spada. Dzięki temu jeż zużywa mniej energii i przeżywa na zapasach tłuszczu.
 
 [koniec odpowiedzi]
 

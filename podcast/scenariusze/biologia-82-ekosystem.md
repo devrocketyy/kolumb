@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 82 · „Wilki z Yellowstone”
 Temat: Ekosystem: przepływ energii i obieg materii
 Dział: Ewolucja i ekologia
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 530 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-82-ekosystem.json
 
 ---
@@ -59,6 +59,52 @@ Sprawdź się. Jaką rolę pełnią bakterie brodawkowe roślin motylkowych?
 [odpowiedź]
 
 Wiążą azot atmosferyczny i udostępniają go roślinie, a w zamian dostają cukry.
+
+[koniec odpowiedzi]
+
+## Sukcesja
+
+Ekosystemy się zmieniają. Na nagiej skale albo hałdzie najpierw pojawiają się porosty i mchy, potem trawy, krzewy, a na końcu las. To sukcesja pierwotna. Na porzuconym polu albo po pożarze lasu zmiany idą szybciej, bo jest już gleba i nasiona. To sukcesja wtórna. Końcowy, stabilny etap nazywa się klimaksem, w Polsce jest to zwykle las.
+
+[pytanie: sukcesja-wtorna]
+
+Sprawdź się. Porzucone pole po latach zarasta krzewami, a potem lasem. Jaki to rodzaj sukcesji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sukcesja wtórna, bo zachodzi na terenie, gdzie jest już gleba.
+
+[koniec odpowiedzi]
+
+## Las i jezioro
+
+Las to ekosystem warstwowy: korony drzew, podszyt, runo i ściółka. Każda warstwa ma inne światło i wilgotność, więc inne gatunki. Jezioro ma strefę przybrzeżną z roślinami, toń wodną z planktonem i dno, gdzie destruenci rozkładają szczątki. Latem woda się warstwuje: ciepła u góry, zimna i uboga w tlen na dnie. Nadmiar azotanów i fosforanów z pól prowadzi do eutrofizacji, czyli zakwitów i przyduchy.
+
+[wolniej] Producenci, konsumenci i destruenci są w każdym ekosystemie.
+
+[pytanie: runo]
+
+Sprawdź się. Dlaczego w runie lasu wiosną kwitnie wiele roślin, zanim drzewa rozwiną liście?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo wtedy do dna lasu dociera dużo światła. Po rozwinięciu liści drzewa zacieniają runo.
+
+[koniec odpowiedzi]
+
+[pytanie: destruenci]
+
+Sprawdź się. Jaka jest rola destruentów w ekosystemie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rozkładają martwą materię organiczną na związki nieorganiczne, które znów mogą wykorzystać producenci.
 
 [koniec odpowiedzi]
 

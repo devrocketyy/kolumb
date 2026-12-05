@@ -1,5 +1,90 @@
-{"odcinek": "biologia-78-genetyka-populacji", "pytania": [
- {"id": "hw", "typ": "abcd", "pytanie": "q² = 0,16. Ile wynoszą q i p?", "odpowiedzi": ["q = 0,4; p = 0,6", "q = 0,16; p = 0,84", "q = 0,04; p = 0,96", "q = 0,6; p = 0,4"], "poprawna": 0, "wyjasnienie": "q = √0,16 = 0,4; p = 1 − q."},
- {"id": "pingelap", "typ": "abcd", "pytanie": "Co wyjaśnia częstą ślepotę barw na Pingelap?", "odpowiedzi": ["Efekt wąskiego gardła (dryf genetyczny)", "Dobór naturalny faworyzujący ślepotę", "Migracje z Europy", "Mutacje wywołane tajfunem"], "poprawna": 0, "wyjasnienie": "Po tajfunie przeżył nosiciel rzadkiego allelu."},
- {"id": "nosiciele", "typ": "laczenie", "polecenie": "Połącz wyrażenie z grupą genotypów (Hardy–Weinberg).", "pary": [["p²", "homozygoty dominujące"], ["2pq", "heterozygoty (nosiciele)"], ["q²", "homozygoty recesywne"]], "wyjasnienie": "Obliczenia zaczynaj od q² — homozygot recesywnych."}
-]}
+{
+  "odcinek": "biologia-78-genetyka-populacji",
+  "pytania": [
+    {
+      "id": "hw",
+      "typ": "abcd",
+      "pytanie": "q² = 0,16. Ile wynoszą q i p?",
+      "odpowiedzi": [
+        "q = 0,4; p = 0,6",
+        "q = 0,16; p = 0,84",
+        "q = 0,04; p = 0,96",
+        "q = 0,6; p = 0,4"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "q = √0,16 = 0,4; p = 1 − q."
+    },
+    {
+      "id": "pingelap",
+      "typ": "abcd",
+      "pytanie": "Co wyjaśnia częstą ślepotę barw na Pingelap?",
+      "odpowiedzi": [
+        "Efekt wąskiego gardła (dryf genetyczny)",
+        "Dobór naturalny faworyzujący ślepotę",
+        "Migracje z Europy",
+        "Mutacje wywołane tajfunem"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Po tajfunie przeżył nosiciel rzadkiego allelu."
+    },
+    {
+      "id": "warunki-hw",
+      "typ": "abcd",
+      "pytanie": "Warunkiem równowagi Hardy’ego-Weinberga jest:",
+      "odpowiedzi": [
+        "brak migracji",
+        "mała liczebność populacji",
+        "silny dobór naturalny",
+        "częste mutacje"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Populacja idealna nie podlega czynnikom ewolucji."
+    },
+    {
+      "id": "nosiciele-2pq",
+      "typ": "abcd",
+      "pytanie": "Gdy q = 0,1, częstość heterozygot wynosi:",
+      "odpowiedzi": [
+        "0,18",
+        "0,01",
+        "0,81",
+        "0,1"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "2pq = 2 × 0,9 × 0,1."
+    },
+    {
+      "id": "ukryte",
+      "typ": "abcd",
+      "pytanie": "Szkodliwe allele recesywne utrzymują się w populacji, ponieważ:",
+      "odpowiedzi": [
+        "ukrywają się w heterozygotach",
+        "są zawsze korzystne",
+        "nie podlegają mutacjom",
+        "występują tylko u samców"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Heterozygoty są fenotypowo zdrowe."
+    },
+    {
+      "id": "nosiciele",
+      "typ": "laczenie",
+      "polecenie": "Połącz wyrażenie z grupą genotypów (Hardy–Weinberg).",
+      "pary": [
+        [
+          "p²",
+          "homozygoty dominujące"
+        ],
+        [
+          "2pq",
+          "heterozygoty (nosiciele)"
+        ],
+        [
+          "q²",
+          "homozygoty recesywne"
+        ]
+      ],
+      "wyjasnienie": "Obliczenia zaczynaj od q² — homozygot recesywnych."
+    }
+  ]
+}
