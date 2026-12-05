@@ -1,0 +1,41 @@
+# Aplikacja kursowa `kursy.indexlab.pl` — jak działa i co trzeba włączyć (stan 5.12.2026)
+
+## Jak to jest zbudowane
+
+| Element | Gdzie | Uwagi |
+|---|---|---|
+| Wspólny kod | `index.html`, `js/`, `css/` | ten sam silnik co aplikacja maturalna |
+| Ustawienia aplikacji | `js/aplikacja.js` (matura, domyślnie) i `narzedzia/aplikacje/kursy.js` (kursy) | nazwa, teksty, tabela treści, lista kursów i cena do wyświetlenia |
+| Budowa kursów | `node narzedzia/zbuduj-aplikacje.mjs kursy` → `_kursy/` | podmienia ustawienia, ikony (granat), manifest, zakładki: Dziś · Nauka · **Moduły** · Profil. **Nie kopiuje `przedmioty/`** |
+| Hosting kursów | Netlify (build z repo) | aplikację maturalną dalej publikuje GitHub Pages (`pages.yml` bez zmian) |
+| Treści kursu | Supabase: tabela `kurs_tresci` (RLS: demo albo wykupiony kurs) | **nie ma ich w repozytorium** (repo jest publiczne) |
+| Prezentacje i arkusze PDF | Supabase Storage, prywatny kubeł `kursy` (`owopc/moduly/00.pdf`…) | link ważny 10 min, tylko z dostępem; darmowe: Moduł 0 i arkusz szkolny 1 |
+| Dostęp | tabela `dostep_kurs` (migracja `014_kursy.sql`) | dostęp maturalny NIE otwiera kursu i odwrotnie |
+| Zakup | `checkout` z `{ produkt: 'kurs', kurs: 'owopc' }` → Stripe → `stripe-webhook` zapisuje `dostep_kurs` do 31.05.2028 | ścieżki matury bez zmian; kurs nie uruchamia nagród programu poleceń |
+| Kody | `node narzedzia/kody.mjs --kursy owopc --do 2028-05-31 --ile 20` | np. prezent od rodzica, sprzedaż przelewem |
+
+## Treści OWoPC
+- Źródło: Dysk → `fiszki-netlify/fiszki/prawa-czlowieka/index.html` (2 553 fiszki, 1 131 z ★, 19 tematów, 149 bloków).
+- Konwersja: `python3 -I narzedzia/kursy/owopc.py <index.html> <folder POZA repo>` → `kurs_tresci.json`.
+  Każdy temat to dział, a każdy blok (A, B, C…) to poddział. ID fiszek są stałe (`owopc-01-001`), więc postęp się nie gubi. ★ to pole `rdzen`.
+- Wgranie: `SUPABASE_URL=… SUPABASE_SERVICE_ROLE_KEY=… node narzedzia/kursy/wgraj-kurs.mjs <folder> [folder z PDF-ami]`.
+- Darmowa próbka: temat 1 (101 fiszek), Moduł 0 i arkusz szkolny 1. Reszta jest za kłódką z przyciskiem „Kup kurs”.
+- Data etapu szkolnego XV edycji jest orientacyjna (`2027-11-04` w `owopc.py`). Popraw ją, gdy organizator poda harmonogram.
+
+## Sekrety w Supabase (Edge Functions → Secrets)
+| Nazwa | Wartość |
+|---|---|
+| `STRIPE_PRICE_KURS_OWOPC` | ID ceny kursu (`price_…`), przy zmianie ceny 249 → 299 → 329 zł wystarczy podmienić |
+| `APP_URLS` | `https://app.indexlab.pl,https://kursy.indexlab.pl` |
+| `APP_URL_KURSY` | `https://kursy.indexlab.pl` |
+| `DOSTEP_KURS_OWOPC_DO` | `2028-05-31` |
+
+Bez `APP_URLS` funkcje działają dokładnie jak dotąd (tylko `APP_URL`).
+
+## Do zrobienia później
+- PDF-y modułów: kompresja (cel 3–5 MB na moduł, dziś 11–26 MB) i wgranie do Storage.
+- Mail powitalny po zakupie (Resend) i maile opieki z docs/26.
+- Filtr „tylko rdzeń ★”, bank pytań ABCD, arkusze interaktywne, arkusze centralne (docs/26).
+- Strona `indexlab.pl`: przycisk „Kup kurs” → `https://kursy.indexlab.pl/#/plany`.
+- Regulamin: dopisać kurs (cena, dostęp do 31.05.2028, natychmiastowy dostęp).
+- Stare `fiszki.indexlab.pl/prawa-czlowieka`: po uruchomieniu kursów przekierowanie na `kursy.indexlab.pl`.

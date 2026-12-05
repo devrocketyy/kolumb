@@ -18,6 +18,22 @@ export const cors = {
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
 };
 
+// Dwie aplikacje (app.indexlab.pl i kursy.indexlab.pl) wołają te same funkcje — sekret APP_URLS (adresy po przecinku).
+// Bez APP_URLS działa jak dotąd: tylko APP_URL.
+const ORIGINS = (Deno.env.get('APP_URLS') || Deno.env.get('APP_URL') || '*').split(',').map((u) => u.trim()).filter(Boolean);
+export function corsDla(req: Request) {
+  if (ORIGINS.includes('*')) return cors;
+  const dozwolone = ORIGINS.map((u) => new URL(u).origin);
+  const o = req.headers.get('Origin') ?? '';
+  return { ...cors, 'Access-Control-Allow-Origin': dozwolone.includes(o) ? o : dozwolone[0], Vary: 'Origin' };
+}
+export const jsonDla = (req: Request, body: unknown, status = 200) =>
+  new Response(JSON.stringify(body), { status, headers: { ...corsDla(req), 'Content-Type': 'application/json' } });
+
+// Aplikacja kursowa (kursy.indexlab.pl) i jej kursy. Lista musi zgadzać się z migracją 014 (check w dostep_kurs).
+export const kursUrl = (hash: string) => `${(Deno.env.get('APP_URL_KURSY') ?? 'https://kursy.indexlab.pl').replace(/\/+$/, '')}/${hash}`;
+export const KURSY = ['owopc'];
+
 export const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { ...cors, 'Content-Type': 'application/json' } });
 

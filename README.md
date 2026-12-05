@@ -67,6 +67,10 @@ Skróty klawiszowe: **spacja** odwraca fiszkę, **1 / 2 / 3** to oceny, w teści
 
 Fiszka jest **opanowana** od pudełka 4. Nowe fiszki dochodzą w dziennym limicie na przedmiot (domyślnie 20 — zmiana w Ustawieniach), powtórki są bez limitu. Parametry: `js/srs.js`.
 
+## Druga aplikacja: IndexLab Kursy
+
+Z tego samego kodu powstaje `kursy.indexlab.pl` (kursy olimpijskie, na start OWoPC): `node narzedzia/zbuduj-aplikacje.mjs kursy` → `_kursy/`. Treści kursów są tylko w Supabase (`kurs_tresci`, Storage `kursy`), nie w repozytorium. Opis: `docs/27-aplikacja-kursy.md`.
+
 ## Struktura projektu
 
 ```

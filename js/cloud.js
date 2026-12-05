@@ -5,6 +5,7 @@ import { CLOUD } from './config.js';
 
 export const enabled = () => !!(CLOUD.url && CLOUD.anonKey);
 const base = () => CLOUD.url.replace(/\/+$/, '');
+export const baseUrl = base;
 const TABLE = CLOUD.table || 'postepy';
 
 // Limit czasu: bez niego zawieszone połączenie z bazą trzymało aplikację na ekranie wczytywania bez końca.

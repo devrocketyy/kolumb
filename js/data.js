@@ -52,6 +52,7 @@ function normalizeUnit(u, i, dzialId, zablokowany) {
       przod: f.przod || '',
       tyl: f.tyl || '',
       zrodlo: f.zrodlo || '',
+      ...(f.rdzen ? { rdzen: true } : {}), // kursy: fiszka z rdzenia na etap szkolny (★)
     })),
     pytania: (u.pytania || []).map(normalizeQuestion).filter((q) => q.odpowiedzi.length >= 2),
     schematy: Array.isArray(u.schematy) ? u.schematy : [],
@@ -162,6 +163,7 @@ async function normalizeSubject(raw, file) {
     aktualnosci,
     wagi: raw.wagi || null,
     srednia: raw.srednia || null,
+    moduly: Array.isArray(raw.moduly) ? raw.moduly : [], // aplikacja kursowa: prezentacje i arkusze PDF (Storage)
     egzamin: raw.egzamin || null, // data matury (RRRR-MM-DD) — podstawa planu nauki
   };
 }
@@ -183,7 +185,7 @@ export async function loadIndex(zrodlo) {
 function stubSubject(raw, file) {
   const id = String(raw.id || file.replace(/\.json$/, ''));
   return { id, plik: file, nazwa: raw.nazwa || id, skrot: raw.skrot || raw.nazwa || id, ikona: raw.ikona || '📘', opis: raw.opis || '',
-    dzialy: [], units: new Map(), arkusze: [], bank: [], bankZablokowany: [], aktualnosci: null, wagi: null, srednia: raw.srednia || null, egzamin: raw.egzamin || null, szkielet: true };
+    dzialy: [], units: new Map(), arkusze: [], bank: [], bankZablokowany: [], aktualnosci: null, wagi: null, srednia: raw.srednia || null, egzamin: raw.egzamin || null, moduly: [], szkielet: true };
 }
 
 export async function loadFull(entry) {

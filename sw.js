@@ -16,6 +16,7 @@ const SHELL = [
   'js/cloud.js',
   'js/dostep.js',
   'js/config.js',
+  'js/aplikacja.js',
   'js/podcast.js',
   'js/nagrania.js',
   'fonty/inter-latin-wght-normal.woff2',
