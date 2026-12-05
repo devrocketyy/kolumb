@@ -50,5 +50,5 @@ Bez `APP_URLS` funkcje działają dokładnie jak dotąd (tylko `APP_URL`).
 - **Zasada praw autorskich:** pytania piszemy od zera na podstawie własnych fiszek i modułów IndexLab. Nie przepisujemy ani nie parafrazujemy pytań z testów olimpiady (organizator, archiwa CEO/COPTiOSH) ani z innych zbiorów. Fakty mogą się pokrywać, bo wiedza jest wspólna, ale treść polecenia, dobór odpowiedzi i wyjaśnienia są nasze.
 - Format: jedna poprawna odpowiedź, trzy wiarygodne błędne i wyjaśnienie ze źródłem (artykuł Konstytucji albo „Kurs OWoPC, moduł N”).
 - Gdzie są: w `kurs_tresci` (pole `pytania` w poddziałach). Kopia źródłowa i dokument do przeglądu leżą na Dysku w folderze „StrukturaKursu - Prawa Człowieka” (`owopc-abcd-NN.json` + „bank ABCD – Moduł N (do przeglądu)”).
-- Stan: moduły 1–7, razem 384 pytania (62 + 79 + 46 + 52 + 48 + 40 + 57). Cel to ok. 75 pytań na moduł. Każda porcja przechodzi przegląd właściciela.
+- Stan: moduły 1–13, razem 668 pytań (1–10: 511; 11: 58, 12: 51, 13: 48). Cel to ok. 75 pytań na moduł. Każda porcja przechodzi przegląd właściciela.
 - Później: typ pytania olimpijskiego „1–4 poprawne, komplet albo zero” (wymaga rozbudowy silnika testów).
