@@ -1,12 +1,15 @@
 # Podcast IndexLab
 
 Format: **jeden narrator**, spokojny ton, opowieść (styl podcastu reportażowego), nie lista faktów.
-Każdy odcinek: scena otwierająca → opowieść z pojęciami wplecionymi w historię → „Co z tego będzie na maturze” → spokojne podsumowanie i trzy pytania do przemyślenia.
+Każdy odcinek: scena otwierająca → opowieść z pojęciami wplecionymi w historię i pytaniami „Sprawdź się” → „Co z tego będzie na maturze” → ostatnie pytanie i zapowiedź następnego odcinka.
 
-- Odcinki tematyczne: ok. 13–18 min (ok. 1 700–2 400 słów).
-- Odcinki działowe (powtórka przed arkuszem): ok. 25–30 min.
+Format 2.0 (zob. docs/21 i docs/23; wzorzec: geografia):
+- Odcinki tematyczne: ok. 5–9 min (ok. 500–850 słów), 6–7 pytań.
+- Powtórki działu: ok. 4–6 min (ok. 300–575 słów), 7–10 pytań; fabuła prowadzi przez cały dział.
+- Długość nie musi być równa w każdym odcinku — liczy się podobny rytm pytań i zakres jak w geografii.
+- Słowa liczy się bez nagłówka scenariusza i bez znaczników w nawiasach kwadratowych.
 
-Wskazówki dla lektora (Azure SSML) w nawiasach kwadratowych, np. [pauza], [wolniej] — generator zamieni je na znaczniki.
+Wskazówki dla lektora (Google Cloud TTS, `narzedzia/podcast-tts.py`) w nawiasach kwadratowych, np. [pauza], [wolniej] — generator zamieni je na znaczniki.
 
 ## Tryb aktywny (pytania w trakcie odcinka)
 
