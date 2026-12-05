@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 58 · „Paproć i jej drugie życie”
 Temat: Rozmnażanie roślin i przemiana pokoleń
 Dział: Rośliny
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-58-rozmnazanie-roslin.json
 Uwaga dla lektora: „sporofit” — spo-RO-fit. „gametofit” — ga-me-TO-fit.
 
@@ -66,6 +66,54 @@ Sprawdź się. Co powstaje w podwójnym zapłodnieniu?
 Zarodek z zapłodnienia komórki jajowej i triploidalne bielmo z połączenia drugiej komórki plemnikowej z komórką centralną.
 
 [koniec odpowiedzi]
+
+## Nasiono i owoc
+
+Nasiono to zarodek z zapasem pokarmu w łupinie. Może czekać na dobre warunki miesiącami, a nawet latami. To ogromna przewaga nad zarodnikiem. Do kiełkowania potrzebuje wody, tlenu i odpowiedniej temperatury, a niektóre także światła albo przemrożenia. Owoce pomagają rozsiewać nasiona. Mięsiste, jak wiśnia, zjadają zwierzęta i wydalają nasiona daleko od rośliny. Lekkie, ze skrzydełkami albo puchem, jak klon i mniszek, niesie wiatr. Rzepy łopianu czepiają się sierści.
+
+[pytanie: kielkowanie]
+
+Sprawdź się. Jakie trzy czynniki są niezbędne do kiełkowania nasion?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Woda, tlen i odpowiednia temperatura.
+
+[koniec odpowiedzi]
+
+[pytanie: rozsiewanie]
+
+Sprawdź się. W jaki sposób rozsiewane są nasiona mniszka lekarskiego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przez wiatr. Owoce mają puch, który działa jak spadochron.
+
+[koniec odpowiedzi]
+
+## Rozmnażanie wegetatywne
+
+Wiele roślin rozmnaża się też bez nasion: przez rozłogi, kłącza, bulwy, cebule albo odrosty korzeniowe. Ogrodnicy wykorzystują sadzonki i szczepienie, czyli łączenie pędu jednej rośliny z korzeniem drugiej. Tak rozmnaża się odmiany jabłoni. Potomstwo jest genetycznie identyczne, więc zachowuje cechy odmiany, ale jest też jednakowo podatne na choroby.
+
+[pytanie: szczepienie]
+
+Sprawdź się. Dlaczego odmiany jabłoni rozmnaża się przez szczepienie, a nie z nasion?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo szczepienie daje rośliny genetycznie identyczne z odmianą. Z nasion powstałyby rośliny o nowych kombinacjach genów.
+
+[koniec odpowiedzi]
+
+## Samopylność i obcopylność
+
+Wiele roślin unika zapylenia własnym pyłkiem. Pręciki i słupki dojrzewają u nich w różnym czasie albo kwiaty męskie i żeńskie są na różnych osobnikach, jak u wierzby. Zapylenie krzyżowe zwiększa różnorodność genetyczną potomstwa, a ta pomaga przetrwać zmiany środowiska.
 
 ## Co z tego będzie na maturze
 

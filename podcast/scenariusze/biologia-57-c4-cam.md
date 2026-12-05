@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 57 · „Kukurydza i ananas”
 Temat: Rośliny C3, C4 i CAM
 Dział: Rośliny
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 600 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-57-c4-cam.json
 Uwaga dla lektora: „C3” — ce trzy, „C4” — ce cztery, „CAM” — kam.
 
@@ -58,6 +58,52 @@ Sprawdź się. Dlaczego rośliny CAM otwierają szparki nocą?
 [odpowiedź]
 
 Bo nocą jest chłodniej i tracą mniej wody. Dwutlenek węgla magazynują w kwasach i zużywają w dzień.
+
+[koniec odpowiedzi]
+
+## Porównanie w tabeli
+
+Zapamiętaj trzy kolumny. Rośliny C3, jak pszenica, ryż i większość drzew, wiążą dwutlenek węgla tylko przez RuBisCO, w dzień, w komórkach miękiszu. Najlepiej radzą sobie w umiarkowanym klimacie. Rośliny C4 najpierw wiążą dwutlenek węgla w komórkach miękiszu enzymem, który nie myli go z tlenem, a potem przekazują do komórek pochwy okołowiązkowej, gdzie działa cykl Calvina. Rośliny CAM wiążą dwutlenek węgla nocą, magazynują go w wakuoli w postaci kwasów, a w dzień uwalniają do cyklu Calvina przy zamkniętych szparkach.
+
+[wolniej] C3: jeden etap. C4: dwa etapy w dwóch miejscach. CAM: dwa etapy w dwóch porach.
+
+[pytanie: pszenica]
+
+Sprawdź się. Do której grupy należy pszenica i dlaczego w upale traci więcej niż kukurydza?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pszenica to roślina C3. W upale zamyka szparki, rośnie stężenie tlenu w liściu i nasila się fotooddychanie, które obniża wydajność fotosyntezy.
+
+[koniec odpowiedzi]
+
+[pytanie: ph-cam]
+
+Sprawdź się. Dlaczego sok komórkowy roślin CAM jest rano bardziej kwaśny niż wieczorem?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo nocą dwutlenek węgla jest wiązany i magazynowany w wakuoli w postaci kwasów organicznych, które w dzień są rozkładane.
+
+[koniec odpowiedzi]
+
+## Koszt
+
+Nic za darmo. Rośliny C4 zużywają dodatkowe ATP na pompowanie dwutlenku węgla. W chłodnym klimacie, gdzie fotooddychanie jest słabe, ten koszt się nie opłaca i C3 wygrywają. Dlatego w Polsce przeważają rośliny C3, a kukurydza potrzebuje ciepłego lata.
+
+[pytanie: koszt-c4]
+
+Sprawdź się. Dlaczego w chłodnym klimacie rośliny C4 nie mają przewagi nad C3?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo mechanizm C4 kosztuje dodatkowe ATP, a w chłodzie fotooddychanie jest słabe, więc ten wydatek się nie opłaca.
 
 [koniec odpowiedzi]
 

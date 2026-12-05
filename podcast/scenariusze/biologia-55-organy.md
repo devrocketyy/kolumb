@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 55 · „Ziemniak, cebula i kaktus”
 Temat: Organy roślin i ich modyfikacje
 Dział: Rośliny
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 550 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-55-organy.json
 
 ---
@@ -63,6 +63,50 @@ Sprawdź się. Czym są kolce kaktusa i jakie mają znaczenie?
 [odpowiedź]
 
 To przekształcone liście. Ograniczają utratę wody i chronią przed roślinożercami. Fotosyntezę przejęła zielona łodyga.
+
+[koniec odpowiedzi]
+
+## Pęd i korzeń pod mikroskopem
+
+Korzeń i łodyga różnią się też układem tkanek. W korzeniu wiązki drewna i łyka leżą na przemian w środku, otoczone śródskórnią, która kontroluje, co wnika do wnętrza. W łodydze dwuliściennych wiązki tworzą pierścień, a między drewnem i łykiem jest kambium. W łodydze jednoliściennych wiązki są rozrzucone i nie ma kambium, dlatego palma czy kukurydza nie przyrastają na grubość jak dąb.
+
+[pytanie: palma]
+
+Sprawdź się. Dlaczego łodyga kukurydzy nie przyrasta na grubość tak jak pień dębu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo u roślin jednoliściennych w wiązkach nie ma kambium, które odpowiada za przyrost na grubość.
+
+[koniec odpowiedzi]
+
+## Liście różnych środowisk
+
+Liście dostosowują się do warunków. Roślina wodna, jak grzybienie, ma aparaty szparkowe na górnej skórce i duże przestwory powietrzne, które utrzymują liść na wodzie. Rośliny suchych miejsc mają liście małe, grube, owłosione albo zwijające się, jak u trawy piaskowej. Rośliny cienia mają liście cienkie i duże, z cieńszym miękiszem palisadowym. Rośliny owadożerne, jak rosiczka, mają liście przekształcone w pułapki, bo rosną na glebach ubogich w azot.
+
+[pytanie: grzybienie]
+
+Sprawdź się. Dlaczego u grzybieni aparaty szparkowe są na górnej stronie liścia?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo dolna strona leży na wodzie, a wymiana gazowa może zachodzić tylko z powietrzem nad liściem.
+
+[koniec odpowiedzi]
+
+[pytanie: rosiczka]
+
+Sprawdź się. Dlaczego rosiczka łapie owady, skoro prowadzi fotosyntezę?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo rośnie na glebach ubogich w azot. Z owadów pozyskuje związki azotu, a nie energię.
 
 [koniec odpowiedzi]
 

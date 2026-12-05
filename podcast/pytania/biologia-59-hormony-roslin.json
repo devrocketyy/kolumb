@@ -1,5 +1,98 @@
-{"odcinek": "biologia-59-hormony-roslin", "pytania": [
- {"id": "hormony", "typ": "laczenie", "polecenie": "Połącz hormon z działaniem.", "pary": [["Auksyny", "dominacja wierzchołkowa, wydłużanie komórek"], ["Gibereliny", "wydłużanie łodygi, kiełkowanie"], ["Cytokininy", "podziały komórek, opóźnianie starzenia"], ["Kwas abscysynowy", "zamykanie szparek przy suszy"], ["Etylen", "dojrzewanie owoców"]], "wyjasnienie": "Kwas abscysynowy to hormon stresu."},
- {"id": "przycinanie", "typ": "abcd", "pytanie": "Dlaczego po ścięciu wierzchołka rozwijają się pąki boczne?", "odpowiedzi": ["Usunięto źródło auksyn hamujących pąki boczne", "Roślina wytwarza więcej etylenu", "Pąki boczne dostają więcej światła", "Zmniejsza się transpiracja"], "poprawna": 0, "wyjasnienie": "To zniesienie dominacji wierzchołkowej."},
- {"id": "fototropizm", "typ": "abcd", "pytanie": "Dlaczego pęd wygina się ku światłu?", "odpowiedzi": ["Auksyny gromadzą się po stronie zacienionej i tam komórki bardziej się wydłużają", "Strona oświetlona rośnie szybciej", "Światło niszczy chlorofil", "Etylen hamuje wzrost w cieniu"], "poprawna": 0, "wyjasnienie": "To fototropizm dodatni."}
-]}
+{
+  "odcinek": "biologia-59-hormony-roslin",
+  "pytania": [
+    {
+      "id": "hormony",
+      "typ": "laczenie",
+      "polecenie": "Połącz hormon z działaniem.",
+      "pary": [
+        [
+          "Auksyny",
+          "dominacja wierzchołkowa, wydłużanie komórek"
+        ],
+        [
+          "Gibereliny",
+          "wydłużanie łodygi, kiełkowanie"
+        ],
+        [
+          "Cytokininy",
+          "podziały komórek, opóźnianie starzenia"
+        ],
+        [
+          "Kwas abscysynowy",
+          "zamykanie szparek przy suszy"
+        ],
+        [
+          "Etylen",
+          "dojrzewanie owoców"
+        ]
+      ],
+      "wyjasnienie": "Kwas abscysynowy to hormon stresu."
+    },
+    {
+      "id": "przycinanie",
+      "typ": "abcd",
+      "pytanie": "Dlaczego po ścięciu wierzchołka rozwijają się pąki boczne?",
+      "odpowiedzi": [
+        "Usunięto źródło auksyn hamujących pąki boczne",
+        "Roślina wytwarza więcej etylenu",
+        "Pąki boczne dostają więcej światła",
+        "Zmniejsza się transpiracja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To zniesienie dominacji wierzchołkowej."
+    },
+    {
+      "id": "ukorzeniacz",
+      "typ": "abcd",
+      "pytanie": "Ukorzenianie sadzonek pobudzają:",
+      "odpowiedzi": [
+        "auksyny",
+        "kwas abscysynowy",
+        "etylen",
+        "gibereliny w dużej dawce hamujące korzenie"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Auksyny stymulują korzenie przybyszowe."
+    },
+    {
+      "id": "fotoperiodyzm",
+      "typ": "abcd",
+      "pytanie": "Zależność kwitnienia od długości dnia to:",
+      "odpowiedzi": [
+        "fotoperiodyzm",
+        "fototropizm",
+        "wernalizacja",
+        "geotropizm"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Barwnik fitochrom mierzy światło."
+    },
+    {
+      "id": "wernalizacja",
+      "typ": "abcd",
+      "pytanie": "Wernalizacja to:",
+      "odpowiedzi": [
+        "indukcja kwitnienia przez okres niskiej temperatury",
+        "zamykanie szparek w suszy",
+        "dojrzewanie owoców pod wpływem etylenu",
+        "wzrost pędu w stronę światła"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Dlatego zboża ozime sieje się jesienią."
+    },
+    {
+      "id": "fototropizm",
+      "typ": "abcd",
+      "pytanie": "Dlaczego pęd wygina się ku światłu?",
+      "odpowiedzi": [
+        "Auksyny gromadzą się po stronie zacienionej i tam komórki bardziej się wydłużają",
+        "Strona oświetlona rośnie szybciej",
+        "Światło niszczy chlorofil",
+        "Etylen hamuje wzrost w cieniu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To fototropizm dodatni."
+    }
+  ]
+}

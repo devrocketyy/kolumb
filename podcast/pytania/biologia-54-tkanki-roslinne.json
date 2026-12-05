@@ -1,5 +1,94 @@
-{"odcinek": "biologia-54-tkanki-roslinne", "pytania": [
- {"id": "merystemy", "typ": "abcd", "pytanie": "Która tkanka odpowiada za przyrost drzewa na grubość?", "odpowiedzi": ["Kambium", "Merystem wierzchołkowy", "Miękisz asymilacyjny", "Skórka"], "poprawna": 0, "wyjasnienie": "Kambium odkłada drewno do środka i łyko na zewnątrz — stąd słoje."},
- {"id": "przewodzace", "typ": "laczenie", "polecenie": "Połącz tkankę z funkcją.", "pary": [["Drewno (ksylem)", "transport wody i soli w górę"], ["Łyko (floem)", "transport cukrów z liści"], ["Miękisz asymilacyjny", "fotosynteza"], ["Twardzica", "wzmocnienie, martwe komórki"]], "wyjasnienie": "Naczynia drewna są martwe, rurki sitowe łyka żywe."},
- {"id": "wlosniki", "typ": "abcd", "pytanie": "Jaka jest rola włośników?", "odpowiedzi": ["Zwiększają powierzchnię pobierania wody i soli", "Prowadzą fotosyntezę", "Chronią przed roślinożercami", "Magazynują skrobię"], "poprawna": 0, "wyjasnienie": "To wypustki komórek skórki korzenia."}
-]}
+{
+  "odcinek": "biologia-54-tkanki-roslinne",
+  "pytania": [
+    {
+      "id": "merystemy",
+      "typ": "abcd",
+      "pytanie": "Która tkanka odpowiada za przyrost drzewa na grubość?",
+      "odpowiedzi": [
+        "Kambium",
+        "Merystem wierzchołkowy",
+        "Miękisz asymilacyjny",
+        "Skórka"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Kambium odkłada drewno do środka i łyko na zewnątrz — stąd słoje."
+    },
+    {
+      "id": "przewodzace",
+      "typ": "laczenie",
+      "polecenie": "Połącz tkankę z funkcją.",
+      "pary": [
+        [
+          "Drewno (ksylem)",
+          "transport wody i soli w górę"
+        ],
+        [
+          "Łyko (floem)",
+          "transport cukrów z liści"
+        ],
+        [
+          "Miękisz asymilacyjny",
+          "fotosynteza"
+        ],
+        [
+          "Twardzica",
+          "wzmocnienie, martwe komórki"
+        ]
+      ],
+      "wyjasnienie": "Naczynia drewna są martwe, rurki sitowe łyka żywe."
+    },
+    {
+      "id": "sloje",
+      "typ": "abcd",
+      "pytanie": "Słoje przyrostów rocznych powstają dzięki:",
+      "odpowiedzi": [
+        "sezonowej aktywności kambium",
+        "podziałom merystemu wierzchołkowego",
+        "pracy fellogenu",
+        "odkładaniu skrobi w miękiszu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Drewno wiosenne i późne różnią się wielkością naczyń."
+    },
+    {
+      "id": "przetchlinki",
+      "typ": "abcd",
+      "pytanie": "Przetchlinki umożliwiają:",
+      "odpowiedzi": [
+        "wymianę gazową przez korek",
+        "transport cukrów",
+        "pobieranie wody z gleby",
+        "zapylenie"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Korek jest nieprzepuszczalny, przetchlinki go omijają."
+    },
+    {
+      "id": "naczynia-martwe",
+      "typ": "abcd",
+      "pytanie": "Naczynia drewna przewodzą wodę, będąc:",
+      "odpowiedzi": [
+        "martwymi komórkami bez cytoplazmy",
+        "żywymi komórkami z jądrem",
+        "komórkami towarzyszącymi",
+        "komórkami miękiszu asymilacyjnego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Transport wody jest bierny."
+    },
+    {
+      "id": "wlosniki",
+      "typ": "abcd",
+      "pytanie": "Jaka jest rola włośników?",
+      "odpowiedzi": [
+        "Zwiększają powierzchnię pobierania wody i soli",
+        "Prowadzą fotosyntezę",
+        "Chronią przed roślinożercami",
+        "Magazynują skrobię"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To wypustki komórek skórki korzenia."
+    }
+  ]
+}

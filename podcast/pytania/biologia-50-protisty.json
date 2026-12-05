@@ -1,5 +1,94 @@
-{"odcinek": "biologia-50-protisty", "pytania": [
- {"id": "wodniczka", "typ": "abcd", "pytanie": "Pantofelka przeniesiono do lekko zasolonej wody. Co z wodniczką tętniczą?", "odpowiedzi": ["Będzie pracować wolniej", "Będzie pracować szybciej", "Pęknie", "Zacznie pobierać sól"], "poprawna": 0, "wyjasnienie": "Mniejsza różnica stężeń = mniej wody wnika przez osmozę."},
- {"id": "malaria", "typ": "abcd", "pytanie": "Kto przenosi zarodźca malarii?", "odpowiedzi": ["Samica komara widliszka", "Mucha tse-tse", "Kleszcz", "Pchła szczura"], "poprawna": 0, "wyjasnienie": "Mucha tse-tse przenosi świdrowca śpiączki afrykańskiej."},
- {"id": "glony", "typ": "laczenie", "polecenie": "Połącz protista z cechą.", "pary": [["Pantofelek", "rzęski"], ["Ameba", "nibynóżki"], ["Okrzemka", "krzemionkowy pancerzyk"], ["Zarodziec", "pasożyt krwinek czerwonych"]], "wyjasnienie": "Glony są producentami i źródłem tlenu."}
-]}
+{
+  "odcinek": "biologia-50-protisty",
+  "pytania": [
+    {
+      "id": "wodniczka",
+      "typ": "abcd",
+      "pytanie": "Pantofelka przeniesiono do lekko zasolonej wody. Co z wodniczką tętniczą?",
+      "odpowiedzi": [
+        "Będzie pracować wolniej",
+        "Będzie pracować szybciej",
+        "Pęknie",
+        "Zacznie pobierać sól"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Mniejsza różnica stężeń = mniej wody wnika przez osmozę."
+    },
+    {
+      "id": "malaria",
+      "typ": "abcd",
+      "pytanie": "Kto przenosi zarodźca malarii?",
+      "odpowiedzi": [
+        "Samica komara widliszka",
+        "Mucha tse-tse",
+        "Kleszcz",
+        "Pchła szczura"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Mucha tse-tse przenosi świdrowca śpiączki afrykańskiej."
+    },
+    {
+      "id": "euglena",
+      "typ": "abcd",
+      "pytanie": "Euglena zielona w ciemności:",
+      "odpowiedzi": [
+        "odżywia się cudzożywnie",
+        "ginie natychmiast",
+        "prowadzi fotosyntezę",
+        "przechodzi w stan przetrwalnikowy jako zarodnik grzyba"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To miksotrof."
+    },
+    {
+      "id": "krasnorosty",
+      "typ": "abcd",
+      "pytanie": "Krasnorosty występują na dużych głębokościach dzięki:",
+      "odpowiedzi": [
+        "barwnikom pochłaniającym światło niebieskie",
+        "brakowi chlorofilu",
+        "odżywianiu cudzożywnemu",
+        "krzemionkowym pancerzykom"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Niebieskie światło dociera najgłębiej."
+    },
+    {
+      "id": "zakwit",
+      "typ": "abcd",
+      "pytanie": "Śnięcie ryb po zakwicie glonów wynika z:",
+      "odpowiedzi": [
+        "spadku stężenia tlenu w wodzie",
+        "wzrostu stężenia tlenu",
+        "zbyt niskiej temperatury",
+        "braku azotanów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Rozkład szczątków zużywa tlen."
+    },
+    {
+      "id": "glony",
+      "typ": "laczenie",
+      "polecenie": "Połącz protista z cechą.",
+      "pary": [
+        [
+          "Pantofelek",
+          "rzęski"
+        ],
+        [
+          "Ameba",
+          "nibynóżki"
+        ],
+        [
+          "Okrzemka",
+          "krzemionkowy pancerzyk"
+        ],
+        [
+          "Zarodziec",
+          "pasożyt krwinek czerwonych"
+        ]
+      ],
+      "wyjasnienie": "Glony są producentami i źródłem tlenu."
+    }
+  ]
+}

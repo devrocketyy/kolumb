@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 50 · „Komar numer tysiąc”
 Temat: Protisty
 Dział: Mikroorganizmy
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-50-protisty.json
 Uwaga dla lektora: „zarodziec” — za-RO-dziec.
 
@@ -64,6 +64,56 @@ Samica komara widliszka.
 ## Glony
 
 Glony mają chloroplasty i prowadzą fotosyntezę. Bywają jednokomórkowe, kolonijne i wielokomórkowe. Okrzemki mają krzemionkowe pancerzyki. Brunatnice tworzą morskie lasy wodorostów. Glony są podstawą łańcuchów pokarmowych w wodach i dostarczają dużej części tlenu na Ziemi.
+
+## Odżywianie pierwotniaków
+
+Pierwotniaki są cudzożywne. Pokarm pobierają do wodniczek pokarmowych, gdzie trawią go enzymy z lizosomów, a resztki wyrzucają na zewnątrz. Euglena jest wyjątkiem, który psuje proste podziały: w świetle ma chloroplasty i fotosyntezuje, a w ciemności pobiera związki organiczne. To miksotrof. Ma też plamkę oczną, która pozwala jej płynąć w stronę światła.
+
+[pytanie: euglena]
+
+Sprawdź się. Dlaczego euglenę nazywa się miksotrofem?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo w świetle odżywia się samożywnie, prowadząc fotosyntezę, a w ciemności cudzożywnie, pobierając gotowe związki organiczne.
+
+[koniec odpowiedzi]
+
+## Glony bliżej
+
+Okrzemki mają krzemionkowe pancerzyki i tworzą dużą część planktonu. Z ich szczątków powstała ziemia okrzemkowa. Brunatnice, jak listownica, tworzą podwodne lasy przy chłodnych wybrzeżach. Krasnorosty żyją najgłębiej, bo ich czerwone barwniki pochłaniają niebieskie światło, które dociera najdalej w głąb wody. Z krasnorostów pozyskuje się agar, na którym w laboratoriach hoduje się bakterie.
+
+Glony w nadmiarze to problem. Gdy do jeziora spływają nawozy, glony i sinice mnożą się masowo. To zakwit. Po ich obumarciu bakterie zużywają tlen i ryby się duszą. To skutek eutrofizacji.
+
+[pytanie: krasnorosty]
+
+Sprawdź się. Dlaczego krasnorosty mogą żyć głębiej niż zielenice?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo ich barwniki pochłaniają światło niebieskie i zielone, które dociera najgłębiej w wodzie.
+
+[koniec odpowiedzi]
+
+[pytanie: zakwit]
+
+Sprawdź się. Dlaczego masowy zakwit glonów może doprowadzić do śnięcia ryb?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo po obumarciu glonów bakterie rozkładające ich szczątki zużywają tlen rozpuszczony w wodzie.
+
+[koniec odpowiedzi]
+
+## Ochrona przed malarią
+
+Malarii zapobiega się, walcząc z komarem: moskitierami nasączonymi środkiem owadobójczym, osuszaniem rozlewisk, w których żyją larwy, i repelentami. Podróżni przyjmują leki zapobiegawcze. Zarodziec przechodzi rozmnażanie płciowe w komarze, a bezpłciowe w człowieku, więc to komar jest jego żywicielem ostatecznym, a człowiek pośrednim.
 
 ## Co z tego będzie na maturze
 

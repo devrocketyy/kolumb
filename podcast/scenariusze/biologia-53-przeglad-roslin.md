@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 53 · „Przeprowadzka na ląd”
 Temat: Przegląd roślin i przystosowania do życia na lądzie
 Dział: Rośliny
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-53-przeglad-roslin.json
 
 ---
@@ -61,6 +61,56 @@ Sprawdź się. Które rośliny jako pierwsze uniezależniły zapłodnienie od wo
 Nagonasienne, dzięki pyłkowi, który przenosi komórki męskie bez udziału wody.
 
 [koniec odpowiedzi]
+
+## Mszaki i paprotniki bliżej
+
+Mech wchłania wodę całą powierzchnią, jak gąbka. Torfowiec potrafi zatrzymać wody wielokrotnie więcej, niż sam waży, i tworzy torfowiska. Z obumarłych torfowców przez tysiące lat powstaje torf. Paprotniki to nie tylko paprocie. Należą tu też skrzypy, z łodygą wysyconą krzemionką, i widłaki. Ich wielkie, drzewiaste przodki rosły w karbonie i dały nam pokłady węgla kamiennego.
+
+[pytanie: wegiel]
+
+Sprawdź się. Z jakich roślin w dużej mierze powstał węgiel kamienny?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Z drzewiastych paprotników, czyli paproci, skrzypów i widłaków, które rosły w karbonie.
+
+[koniec odpowiedzi]
+
+## Nagonasienne i okrytonasienne
+
+Nagonasienne to głównie drzewa iglaste: sosny, świerki, jodły, modrzewie. Igły z grubą kutykulą i zagłębionymi aparatami szparkowymi pozwalają im przetrwać mroźną, suchą zimę. Modrzew jako jedyny nasz iglak zrzuca igły na zimę. Okrytonasienne to dziewięć na dziesięć gatunków roślin. Dzielą się na jednoliścienne, jak trawy, lilie i storczyki, i dwuliścienne, jak dąb, róża i groch.
+
+[wolniej] Jednoliścienne: jeden liścień, równoległe nerwy, wiązkowe korzenie. Dwuliścienne: dwa liścienie, siateczkowate nerwy, korzeń palowy.
+
+[pytanie: igly]
+
+Sprawdź się. Podaj jedną cechę igieł sosny, która ogranicza utratę wody.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład gruba kutykula, mała powierzchnia albo aparaty szparkowe zagłębione w skórce.
+
+[koniec odpowiedzi]
+
+[pytanie: jednolisc]
+
+Sprawdź się. Liść ma nerwy równoległe, a roślina ma korzenie wiązkowe. Do której grupy należy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do roślin jednoliściennych.
+
+[koniec odpowiedzi]
+
+## Wspólny przodek
+
+Wszystkie rośliny lądowe pochodzą od zielenic. Łączy je chlorofil a i b, skrobia jako materiał zapasowy i celulozowa ściana. To dlatego zielenice są w zadaniach maturalnych grupą, od której zaczyna się drzewo rodowe roślin.
 
 ## Co z tego będzie na maturze
 

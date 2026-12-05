@@ -1,5 +1,90 @@
-{"odcinek": "biologia-58-rozmnazanie-roslin", "pytania": [
- {"id": "pokolenia", "typ": "laczenie", "polecenie": "Połącz roślinę z pokoleniem dominującym.", "pary": [["Mech", "gametofit"], ["Paproć", "sporofit"], ["Sosna", "sporofit"]], "wyjasnienie": "Sporofit jest diploidalny, gametofit haploidalny."},
- {"id": "podwojne", "typ": "abcd", "pytanie": "Co powstaje w podwójnym zapłodnieniu okrytonasiennych?", "odpowiedzi": ["Zarodek i triploidalne bielmo", "Dwa zarodki", "Zarodek i owocnia", "Pyłek i zalążek"], "poprawna": 0, "wyjasnienie": "Druga komórka plemnikowa łączy się z komórką centralną."},
- {"id": "zarodniki", "typ": "abcd", "pytanie": "W wyniku jakiego podziału powstają zarodniki roślin?", "odpowiedzi": ["Mejozy", "Mitozy", "Pączkowania", "Fragmentacji"], "poprawna": 0, "wyjasnienie": "Zarodniki powstają w sporoficie i są haploidalne."}
-]}
+{
+  "odcinek": "biologia-58-rozmnazanie-roslin",
+  "pytania": [
+    {
+      "id": "pokolenia",
+      "typ": "laczenie",
+      "polecenie": "Połącz roślinę z pokoleniem dominującym.",
+      "pary": [
+        [
+          "Mech",
+          "gametofit"
+        ],
+        [
+          "Paproć",
+          "sporofit"
+        ],
+        [
+          "Sosna",
+          "sporofit"
+        ]
+      ],
+      "wyjasnienie": "Sporofit jest diploidalny, gametofit haploidalny."
+    },
+    {
+      "id": "podwojne",
+      "typ": "abcd",
+      "pytanie": "Co powstaje w podwójnym zapłodnieniu okrytonasiennych?",
+      "odpowiedzi": [
+        "Zarodek i triploidalne bielmo",
+        "Dwa zarodki",
+        "Zarodek i owocnia",
+        "Pyłek i zalążek"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Druga komórka plemnikowa łączy się z komórką centralną."
+    },
+    {
+      "id": "kielkowanie",
+      "typ": "abcd",
+      "pytanie": "Do kiełkowania nasion niezbędne są:",
+      "odpowiedzi": [
+        "woda, tlen i odpowiednia temperatura",
+        "światło, CO₂ i gleba",
+        "tylko woda",
+        "nawóz azotowy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Zarodek musi oddychać i mieć uwodnione komórki."
+    },
+    {
+      "id": "rozsiewanie",
+      "typ": "abcd",
+      "pytanie": "Owoce mniszka lekarskiego są rozsiewane przez:",
+      "odpowiedzi": [
+        "wiatr",
+        "wodę",
+        "mrówki",
+        "ptaki zjadające owoce"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Puch działa jak spadochron."
+    },
+    {
+      "id": "szczepienie",
+      "typ": "abcd",
+      "pytanie": "Szczepienie odmian drzew owocowych pozwala:",
+      "odpowiedzi": [
+        "zachować cechy odmiany w potomstwie",
+        "uzyskać nowe kombinacje genów",
+        "przyspieszyć mejozę",
+        "uzyskać rośliny poliploidalne"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Rozmnażanie wegetatywne daje klony."
+    },
+    {
+      "id": "zarodniki",
+      "typ": "abcd",
+      "pytanie": "W wyniku jakiego podziału powstają zarodniki roślin?",
+      "odpowiedzi": [
+        "Mejozy",
+        "Mitozy",
+        "Pączkowania",
+        "Fragmentacji"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Zarodniki powstają w sporoficie i są haploidalne."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 56 · „Sto metrów bez pompy”
 Temat: Gospodarka wodna i transport w roślinie
 Dział: Rośliny
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-56-gospodarka-wodna.json
 Uwaga dla lektora: „gutacja” — gu-TA-cja.
 
@@ -64,6 +64,50 @@ Sprawdź się. Dlaczego przy suszy roślina zamyka aparaty szparkowe i co na tym
 ## Transport cukrów
 
 Cukry płyną łykiem, głównie jako sacharoza, z liści, czyli źródeł, do miejsc, które ich potrzebują: korzeni, owoców i pąków.
+
+## Gutacja i więdnięcie
+
+Rano na brzegach liści truskawki albo trawy widać kropelki, choć nie padało. To nie rosa, tylko gutacja. W nocy transpiracja prawie ustaje, a parcie korzeniowe wypycha wodę przez specjalne otwory na brzegach liści. Odwrotna sytuacja to więdnięcie. Gdy roślina traci więcej wody, niż pobiera, komórki tracą turgor i liście opadają. Po podlaniu turgor wraca, chyba że więdnięcie trwało za długo.
+
+[pytanie: gutacja]
+
+Sprawdź się. Czym jest gutacja i co ją napędza?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To wydzielanie kropel wody przez brzegi liści. Napędza ją parcie korzeniowe, gdy transpiracja jest słaba, na przykład w wilgotną noc.
+
+[koniec odpowiedzi]
+
+## Sole mineralne
+
+Razem z wodą roślina pobiera jony soli mineralnych. Część wchodzi biernie, ale wiele komórki korzenia pobiera aktywnie, zużywając ATP, bo w glebie jest ich mniej niż w komórce. Dlatego korzeń potrzebuje tlenu do oddychania i w zalanej glebie roślina może gnić. Najważniejsze makroelementy to azot do białek i kwasów nukleinowych, fosfor do ATP i DNA, potas do regulacji turgoru i magnez, który jest w środku chlorofilu. Niedobór magnezu lub azotu daje żółknięcie liści, czyli chlorozę.
+
+[pytanie: magnez]
+
+Sprawdź się. Dlaczego niedobór magnezu powoduje żółknięcie liści?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo magnez wchodzi w skład chlorofilu. Bez niego roślina nie wytwarza chlorofilu i liście tracą zieloną barwę.
+
+[koniec odpowiedzi]
+
+[pytanie: zalana]
+
+Sprawdź się. Dlaczego w zalanej glebie korzenie mogą przestać pobierać sole mineralne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo brakuje tlenu do oddychania, a pobieranie wielu jonów jest aktywne i wymaga ATP.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

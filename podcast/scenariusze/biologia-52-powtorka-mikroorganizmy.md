@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 52 · Powtórka działu „Kuchnia i szpital”
 Dział: Mikroorganizmy (odcinki 48–51)
-Długość: ok. 4 minuty (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 290 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-52-powtorka-mikroorganizmy.json
 
 ---
@@ -82,6 +82,46 @@ Sprawdź się. Jaka to może być choroba i co ją wywołuje?
 [odpowiedź]
 
 Malaria. Wywołuje ją protist, zarodziec, przenoszony przez komara widliszka.
+
+[koniec odpowiedzi]
+
+## Wieczór
+
+Wieczorem lekarka idzie do lasu. Na pniach drzew widzi porosty, a pod nogami owocniki grzybów. Wraca do domu i zjada jogurt.
+
+[pytanie: porost-wieczor]
+
+Sprawdź się. Z jakich organizmów składa się porost?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Z grzyba i glonu albo sinicy, które żyją w symbiozie.
+
+[koniec odpowiedzi]
+
+[pytanie: jogurt]
+
+Sprawdź się. Jakie organizmy zrobiły jogurt i jaki proces przeprowadziły?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bakterie fermentacji mlekowej. Przeprowadziły fermentację mlekową, zamieniając cukier mleka w kwas mlekowy.
+
+[koniec odpowiedzi]
+
+[pytanie: grzyby-las]
+
+Sprawdź się. Jaka jest rola grzybów saprotroficznych w lesie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rozkładają martwą materię organiczną i zwracają pierwiastki do gleby. Są destruentami.
 
 [koniec odpowiedzi]
 
