@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 55 · „Artykuł piąty”
 Temat: NATO i inne organizacje międzynarodowe
 Dział: Stosunki międzynarodowe
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 500 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-55-mdz-nato-organizacje.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -54,6 +54,50 @@ Sprawdź się. Jakie państwa tworzą Grupę Wyszehradzką?
 [odpowiedź]
 
 Polska, Czechy, Słowacja i Węgry.
+
+[koniec odpowiedzi]
+
+## Jak działa NATO
+
+Decyzje w NATO zapadają w drodze konsensusu, czyli przy braku sprzeciwu któregokolwiek członka. Najważniejszym organem jest Rada Północnoatlantycka. Siedziba sojuszu znajduje się w Brukseli. Artykuł piąty zastosowano po raz pierwszy i jak dotąd jedyny po zamachach z jedenastego września. Artykuł czwarty pozwala członkowi zażądać konsultacji, gdy czuje się zagrożony.
+
+[pytanie: art4]
+
+Sprawdź się. Czego dotyczy artykuł czwarty traktatu waszyngtońskiego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Konsultacji sojuszników, gdy któryś z nich uzna, że zagrożone jest jego bezpieczeństwo lub integralność terytorialna.
+
+[koniec odpowiedzi]
+
+[pytanie: konsensus-nato]
+
+Sprawdź się. W jaki sposób zapadają decyzje w NATO?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W drodze konsensusu, czyli bez sprzeciwu żadnego państwa członkowskiego.
+
+[koniec odpowiedzi]
+
+## OBWE i organizacje gospodarcze
+
+Organizacja Bezpieczeństwa i Współpracy w Europie wyrosła z konferencji w Helsinkach z 1975 roku. Obserwuje wybory i wspiera rozwiązywanie konfliktów. Międzynarodowy Fundusz Walutowy udziela pożyczek państwom w kryzysie, a Bank Światowy finansuje projekty rozwojowe. Światowa Organizacja Handlu ustala zasady wymiany handlowej i rozstrzyga spory handlowe.
+
+[pytanie: obwe]
+
+Sprawdź się. Z jakiej konferencji wyrosła OBWE?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Z Konferencji Bezpieczeństwa i Współpracy w Europie w Helsinkach w 1975 roku.
 
 [koniec odpowiedzi]
 

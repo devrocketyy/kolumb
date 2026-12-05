@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 23 · „Droga ustawy”
 Temat: Proces ustawodawczy i referendum ogólnokrajowe
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 630 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-23-ustroj-ustawodawstwo.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -92,6 +92,34 @@ Sprawdź się. Kiedy wynik referendum ogólnokrajowego jest wiążący?
 [odpowiedź]
 
 Gdy wzięła w nim udział więcej niż połowa uprawnionych do głosowania.
+
+[koniec odpowiedzi]
+
+## Od podpisu do wejścia w życie
+
+Ustawa podpisana przez prezydenta trafia do Dziennika Ustaw. Dopiero ogłoszenie daje jej moc. Zwykle wchodzi w życie po okresie vacatio legis, czyli spoczywania ustawy, żeby obywatele i urzędy mogli się przygotować. Najczęściej trwa on czternaście dni. Szczególny tryb ma ustawa budżetowa: inicjatywę ma tylko rząd, Senat ma na nią dwadzieścia dni, a prezydent siedem dni i nie może jej zawetować.
+
+[pytanie: vacatio]
+
+Sprawdź się. Czym jest vacatio legis?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Okresem między ogłoszeniem ustawy a jej wejściem w życie.
+
+[koniec odpowiedzi]
+
+[pytanie: budzetowa]
+
+Sprawdź się. Kto ma inicjatywę ustawodawczą w sprawie ustawy budżetowej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wyłącznie Rada Ministrów.
 
 [koniec odpowiedzi]
 

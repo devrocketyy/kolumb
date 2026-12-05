@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 29 · „Gdy przychodzi powódź”
 Temat: Finanse publiczne, NBP i stany nadzwyczajne
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 640 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-29-ustroj-finanse-stany.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,50 @@ I jeszcze. Kto wprowadza stan wyjątkowy i na jak długo?
 [odpowiedź]
 
 Prezydent na wniosek Rady Ministrów, na nie dłużej niż dziewięćdziesiąt dni, z możliwością jednorazowego przedłużenia o sześćdziesiąt dni za zgodą Sejmu.
+
+[koniec odpowiedzi]
+
+## NBP i stopy procentowe
+
+Narodowy Bank Polski jest bankiem centralnym. Ma wyłączne prawo emisji pieniądza oraz ustalania i realizowania polityki pieniężnej. Stopy procentowe ustala Rada Polityki Pieniężnej. Gdy inflacja rośnie, rada zwykle podnosi stopy: kredyty drożeją, ludzie mniej wydają, a wzrost cen słabnie. NBP nie może finansować deficytu budżetowego.
+
+[pytanie: rpp]
+
+Sprawdź się. Który organ ustala stopy procentowe w Polsce?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rada Polityki Pieniężnej.
+
+[koniec odpowiedzi]
+
+[pytanie: stopy]
+
+Sprawdź się. Dlaczego podniesienie stóp procentowych może hamować inflację?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo kredyty drożeją, a oszczędzanie staje się bardziej opłacalne. Ludzie i firmy mniej wydają, więc presja na wzrost cen słabnie.
+
+[koniec odpowiedzi]
+
+## Ograniczenia w stanach nadzwyczajnych
+
+Stan nadzwyczajny nie daje władzy nieograniczonej. W czasie jego trwania i dziewięćdziesiąt dni po nim nie wolno zmienić konstytucji ani ordynacji wyborczych, skrócić kadencji Sejmu ani przeprowadzić wyborów. Niektórych praw nie można ograniczyć nigdy, na przykład godności człowieka i zakazu tortur.
+
+[pytanie: 90-dni]
+
+Sprawdź się. Czego nie wolno robić w czasie stanu nadzwyczajnego i przez dziewięćdziesiąt dni po nim?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład zmieniać konstytucji i ordynacji wyborczych, skracać kadencji Sejmu, przeprowadzać wyborów i referendum ogólnokrajowego.
 
 [koniec odpowiedzi]
 

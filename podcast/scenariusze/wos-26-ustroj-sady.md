@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 26 · „Niezawiśli”
 Temat: Sądy i trybunały
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-26-ustroj-sady.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -86,6 +86,46 @@ Pierwszy Prezes Sądu Najwyższego.
 ## Krajowa Rada Sądownictwa
 
 Krajowa Rada Sądownictwa stoi na straży niezależności sądów i niezawisłości sędziów. Rozpatruje kandydatury na stanowiska sędziowskie i przedstawia prezydentowi wnioski o ich powołanie.
+
+## Jak wygląda postępowanie
+
+Postępowanie sądowe jest co najmniej dwuinstancyjne. Od wyroku sądu pierwszej instancji można się odwołać do sądu drugiej instancji. W części spraw orzekają ławnicy, czyli obywatele wybierani przez rady gmin, którzy wnoszą do sądu doświadczenie życiowe. Sądy administracyjne, wojewódzkie i Naczelny Sąd Administracyjny, kontrolują decyzje urzędów. Krajowa Rada Sądownictwa stoi na straży niezależności sądów i niezawisłości sędziów, a sędziów powołuje prezydent na jej wniosek.
+
+[pytanie: dwuinstancyjnosc]
+
+Sprawdź się. Na czym polega zasada dwuinstancyjności?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Od orzeczenia sądu pierwszej instancji przysługuje odwołanie do sądu drugiej instancji.
+
+[koniec odpowiedzi]
+
+[pytanie: lawnicy]
+
+Sprawdź się. Kim są ławnicy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Obywatelami, którzy razem z sędziami orzekają w niektórych sprawach. Wybierają ich rady gmin.
+
+[koniec odpowiedzi]
+
+[pytanie: wsa]
+
+Sprawdź się. Który sąd kontroluje decyzje administracyjne w pierwszej instancji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wojewódzki sąd administracyjny.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

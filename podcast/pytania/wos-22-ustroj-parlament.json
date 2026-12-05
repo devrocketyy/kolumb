@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-22-ustroj-parlament",
   "pytania": [
-    {"id": "skrocenie", "typ": "abcd", "pytanie": "Sejm może sam skrócić swoją kadencję uchwałą podjętą większością:", "odpowiedzi": ["2/3 ustawowej liczby posłów", "Bezwzględną", "Zwykłą", "3/5"], "poprawna": 0, "wyjasnienie": "Skraca to też kadencję Senatu."},
-    {"id": "mandat", "typ": "abcd", "pytanie": "Mandat wolny oznacza, że poseł:", "odpowiedzi": ["Nie jest związany instrukcjami wyborców", "Może być odwołany przez wyborców", "Reprezentuje tylko swój okręg", "Nie otrzymuje uposażenia"], "poprawna": 0, "wyjasnienie": "Jest przedstawicielem całego narodu."},
-    {"id": "kontrola", "typ": "abcd", "pytanie": "Instrumentem kontroli Sejmu nad rządem jest:", "odpowiedzi": ["Interpelacja poselska", "Weto ustawodawcze", "Prawo łaski", "Kontrasygnata"], "poprawna": 0, "wyjasnienie": "Także wotum nieufności i komisje śledcze."}
+    {
+      "id": "skrocenie",
+      "typ": "abcd",
+      "pytanie": "Sejm może sam skrócić swoją kadencję uchwałą podjętą większością:",
+      "odpowiedzi": [
+        "2/3 ustawowej liczby posłów",
+        "Bezwzględną",
+        "Zwykłą",
+        "3/5"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Skraca to też kadencję Senatu."
+    },
+    {
+      "id": "mandat",
+      "typ": "abcd",
+      "pytanie": "Mandat wolny oznacza, że poseł:",
+      "odpowiedzi": [
+        "Nie jest związany instrukcjami wyborców",
+        "Może być odwołany przez wyborców",
+        "Reprezentuje tylko swój okręg",
+        "Nie otrzymuje uposażenia"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Jest przedstawicielem całego narodu."
+    },
+    {
+      "id": "kontrola",
+      "typ": "abcd",
+      "pytanie": "Instrumentem kontroli Sejmu nad rządem jest:",
+      "odpowiedzi": [
+        "Interpelacja poselska",
+        "Weto ustawodawcze",
+        "Prawo łaski",
+        "Kontrasygnata"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Także wotum nieufności i komisje śledcze."
+    },
+    {
+      "id": "immunitet",
+      "typ": "abcd",
+      "pytanie": "Pociągnięcie posła do odpowiedzialności karnej wymaga co do zasady:",
+      "odpowiedzi": [
+        "zgody Sejmu",
+        "zgody prezydenta",
+        "zgody premiera",
+        "wyroku Trybunału Stanu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Immunitet formalny."
+    },
+    {
+      "id": "incompatibilitas",
+      "typ": "abcd",
+      "pytanie": "Zakaz łączenia mandatu posła z niektórymi stanowiskami to:",
+      "odpowiedzi": [
+        "incompatibilitas",
+        "immunitet",
+        "dyskontynuacja",
+        "kontrasygnata"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. nie można być jednocześnie sędzią."
+    },
+    {
+      "id": "zgromadzenie-narodowe",
+      "typ": "abcd",
+      "pytanie": "Zgromadzeniu Narodowemu przewodniczy:",
+      "odpowiedzi": [
+        "Marszałek Sejmu",
+        "Marszałek Senatu",
+        "Prezydent",
+        "Prezes Rady Ministrów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Sejm i Senat obradują wspólnie."
+    }
   ]
 }

@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 42 · „Ślub w urzędzie i w kościele”
 Temat: Prawo rodzinne i opiekuńcze
 Dział: Prawo w Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 540 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-42-prawo-rodzinne.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,54 @@ Sprawdź się. Kogo przede wszystkim obciąża obowiązek alimentacyjny wobec dz
 Rodziców, dopóki dziecko nie jest w stanie samodzielnie się utrzymać.
 
 [koniec odpowiedzi]
+
+## Pokrewieństwo, powinowactwo, przysposobienie
+
+Pokrewieństwo to więź oparta na pochodzeniu: rodzice, dzieci, rodzeństwo. Powinowactwo powstaje przez małżeństwo i łączy małżonka z krewnymi drugiego małżonka, na przykład teściów z zięciem. Przysposobienie, czyli adopcja, tworzy między przysposabiającym a dzieckiem więź taką jak między rodzicem a dzieckiem. Orzeka je sąd opiekuńczy, który zawsze kieruje się dobrem dziecka.
+
+[pytanie: powinowactwo]
+
+Sprawdź się. Jaki stosunek łączy teściową z synową?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Powinowactwo.
+
+[koniec odpowiedzi]
+
+[pytanie: adopcja]
+
+Sprawdź się. Który sąd orzeka przysposobienie i czym się kieruje?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sąd opiekuńczy, kierując się dobrem dziecka.
+
+[koniec odpowiedzi]
+
+## Separacja i władza rodzicielska
+
+Gdy rozkład pożycia jest zupełny, ale nie trwały, sąd może orzec separację. Małżeństwo trwa, ale powstaje rozdzielność majątkowa i małżonkowie nie mogą zawrzeć nowego związku. Sąd może też ograniczyć, zawiesić albo pozbawić rodzica władzy rodzicielskiej, jeśli zagrożone jest dobro dziecka.
+
+[pytanie: separacja]
+
+Sprawdź się. Czym separacja różni się od rozwodu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Po separacji małżeństwo formalnie trwa i nie można zawrzeć nowego. Rozwód rozwiązuje małżeństwo.
+
+[koniec odpowiedzi]
+
+## Opieka i kuratela
+
+Gdy dziecko nie ma rodziców z władzą rodzicielską, sąd ustanawia opiekę. Opiekun troszczy się o dziecko i jego majątek pod nadzorem sądu. Kuratela to węższa pomoc, na przykład dla osoby częściowo ubezwłasnowolnionej albo do jednej konkretnej sprawy. W sprawach rodzinnych sąd zawsze kieruje się dobrem dziecka, a dziecko, które jest w stanie wyrazić zdanie, powinno zostać wysłuchane.
 
 ## Na koniec
 

@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 53 · „Od Westfalii do świata wielobiegunowego”
 Temat: Ład międzynarodowy i uczestnicy stosunków
 Dział: Stosunki międzynarodowe
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 530 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-53-mdz-lad.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,50 @@ Sprawdź się. Czym zajmuje się konsulat?
 [odpowiedź]
 
 Pomocą obywatelom swojego państwa za granicą, na przykład wydawaniem paszportów i pomocą w razie kłopotów, oraz sprawami wizowymi.
+
+[koniec odpowiedzi]
+
+## Siła twarda i miękka
+
+Państwa wpływają na innych na dwa sposoby. Siła twarda to armia i presja gospodarcza, na przykład sankcje. Siła miękka, czyli soft power, to atrakcyjność kultury, wartości i stylu życia, które sprawiają, że inni chcą naśladować dane państwo. Mocarstwo to państwo o wpływie wykraczającym poza własny region. Ład jednobiegunowy ma jedno dominujące mocarstwo, a wielobiegunowy kilka ośrodków siły.
+
+[pytanie: soft-power]
+
+Sprawdź się. Czym jest siła miękka w stosunkach międzynarodowych?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zdolnością wpływania na innych przez atrakcyjność kultury, wartości i stylu życia, a nie przez przymus.
+
+[koniec odpowiedzi]
+
+## Umowy międzynarodowe
+
+Umowę międzynarodową negocjuje się, podpisuje, a potem ratyfikuje, czyli ostatecznie zatwierdza. W Polsce ratyfikuje ją prezydent, a ważniejsze umowy wymagają wcześniejszej zgody wyrażonej w ustawie. Umowy ratyfikowane za zgodą ustawy mają pierwszeństwo przed ustawą, jeśli nie da się ich pogodzić.
+
+[pytanie: ratyfikacja]
+
+Sprawdź się. Kto w Polsce ratyfikuje umowy międzynarodowe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Prezydent, w ważniejszych sprawach po uzyskaniu zgody wyrażonej w ustawie.
+
+[koniec odpowiedzi]
+
+[pytanie: pierwszenstwo]
+
+Sprawdź się. Co ma pierwszeństwo w razie kolizji: ustawa czy umowa ratyfikowana za zgodą wyrażoną w ustawie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Umowa międzynarodowa ratyfikowana za zgodą wyrażoną w ustawie.
 
 [koniec odpowiedzi]
 

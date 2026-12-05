@@ -1,11 +1,109 @@
 {
   "odcinek": "wos-32-powtorka-ustroj",
   "pytania": [
-    {"id": "inicjatywa", "typ": "abcd", "pytanie": "Obywatelski projekt ustawy wymaga podpisów co najmniej:", "odpowiedzi": ["100 tys. obywateli", "500 tys. obywateli", "50 tys. obywateli", "1 mln obywateli"], "poprawna": 0, "wyjasnienie": "Składa się go marszałkowi Sejmu."},
-    {"id": "senat", "typ": "abcd", "pytanie": "Poprawki Senatu Sejm odrzuca większością:", "odpowiedzi": ["Bezwzględną", "Zwykłą", "3/5", "2/3"], "poprawna": 0, "wyjasnienie": "W obecności połowy ustawowej liczby posłów."},
-    {"id": "prezydent", "typ": "abcd", "pytanie": "Kontrola prewencyjna ustawy przed jej podpisaniem to skierowanie jej przez prezydenta do:", "odpowiedzi": ["Trybunału Konstytucyjnego", "Sądu Najwyższego", "Trybunału Stanu", "NIK"], "poprawna": 0, "wyjasnienie": "Alternatywą jest weto."},
-    {"id": "rzad", "typ": "abcd", "pytanie": "Wniosek o konstruktywne wotum nieufności składa co najmniej:", "odpowiedzi": ["46 posłów", "15 posłów", "69 posłów", "231 posłów"], "poprawna": 0, "wyjasnienie": "Uchwala się je większością ustawowej liczby posłów."},
-    {"id": "samorzad", "typ": "abcd", "pytanie": "Nadzór nad samorządem obejmuje kryterium:", "odpowiedzi": ["Legalności", "Celowości politycznej", "Popularności", "Opłacalności"], "poprawna": 0, "wyjasnienie": "Sprawują go premier, wojewodowie, RIO."},
-    {"id": "nik", "typ": "abcd", "pytanie": "Kryteriami kontroli NIK są legalność, gospodarność, celowość i:", "odpowiedzi": ["Rzetelność", "Jawność", "Skuteczność polityczna", "Równość"], "poprawna": 0, "wyjasnienie": "Cztery kryteria NIK."}
+    {
+      "id": "inicjatywa",
+      "typ": "abcd",
+      "pytanie": "Obywatelski projekt ustawy wymaga podpisów co najmniej:",
+      "odpowiedzi": [
+        "100 tys. obywateli",
+        "500 tys. obywateli",
+        "50 tys. obywateli",
+        "1 mln obywateli"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Składa się go marszałkowi Sejmu."
+    },
+    {
+      "id": "senat",
+      "typ": "abcd",
+      "pytanie": "Poprawki Senatu Sejm odrzuca większością:",
+      "odpowiedzi": [
+        "Bezwzględną",
+        "Zwykłą",
+        "3/5",
+        "2/3"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "W obecności połowy ustawowej liczby posłów."
+    },
+    {
+      "id": "prezydent",
+      "typ": "abcd",
+      "pytanie": "Kontrola prewencyjna ustawy przed jej podpisaniem to skierowanie jej przez prezydenta do:",
+      "odpowiedzi": [
+        "Trybunału Konstytucyjnego",
+        "Sądu Najwyższego",
+        "Trybunału Stanu",
+        "NIK"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Alternatywą jest weto."
+    },
+    {
+      "id": "rzad",
+      "typ": "abcd",
+      "pytanie": "Wniosek o konstruktywne wotum nieufności składa co najmniej:",
+      "odpowiedzi": [
+        "46 posłów",
+        "15 posłów",
+        "69 posłów",
+        "231 posłów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Uchwala się je większością ustawowej liczby posłów."
+    },
+    {
+      "id": "samorzad",
+      "typ": "abcd",
+      "pytanie": "Nadzór nad samorządem obejmuje kryterium:",
+      "odpowiedzi": [
+        "Legalności",
+        "Celowości politycznej",
+        "Popularności",
+        "Opłacalności"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Sprawują go premier, wojewodowie, RIO."
+    },
+    {
+      "id": "nik",
+      "typ": "abcd",
+      "pytanie": "Kryteriami kontroli NIK są legalność, gospodarność, celowość i:",
+      "odpowiedzi": [
+        "Rzetelność",
+        "Jawność",
+        "Skuteczność polityczna",
+        "Równość"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Cztery kryteria NIK."
+    },
+    {
+      "id": "tk-powt",
+      "typ": "abcd",
+      "pytanie": "Prezydent może skierować ustawę przed podpisaniem do:",
+      "odpowiedzi": [
+        "Trybunału Konstytucyjnego",
+        "Trybunału Stanu",
+        "Sądu Najwyższego",
+        "NIK"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Kontrola prewencyjna."
+    },
+    {
+      "id": "weto-powt",
+      "typ": "abcd",
+      "pytanie": "Sejm odrzuca weto prezydenta większością:",
+      "odpowiedzi": [
+        "3/5 głosów",
+        "2/3 głosów",
+        "bezwzględną",
+        "zwykłą"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "W obecności co najmniej połowy posłów."
+    }
   ]
 }

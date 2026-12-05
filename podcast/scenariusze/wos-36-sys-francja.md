@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 36 · „Republika generała”
 Temat: Francja
 Dział: Systemy polityczne państw
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 590 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-36-sys-francja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,50 @@ I jeszcze. Na ile lat wybierany jest obecnie prezydent Francji?
 [odpowiedź]
 
 Na pięć lat, od zmiany z dwa tysiące drugiego roku. Wcześniej kadencja trwała siedem lat.
+
+[koniec odpowiedzi]
+
+## Referendum i stan nadzwyczajny
+
+Prezydent Francji może poddać ustawę pod referendum, z pominięciem parlamentu. Ma też szczególne uprawnienia, gdy instytucje republiki lub niepodległość są poważnie zagrożone: może wtedy podejmować wszelkie środki wymagane przez okoliczności. Może rozwiązać Zgromadzenie Narodowe, ale nie częściej niż raz w roku. Rada Konstytucyjna kontroluje zgodność ustaw z konstytucją, a byli prezydenci są jej członkami z mocy prawa.
+
+[pytanie: rozwiazanie]
+
+Sprawdź się. Jak często prezydent Francji może rozwiązać Zgromadzenie Narodowe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie częściej niż raz w roku.
+
+[koniec odpowiedzi]
+
+[pytanie: rada-konst]
+
+Sprawdź się. Który organ we Francji kontroluje zgodność ustaw z konstytucją?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rada Konstytucyjna.
+
+[koniec odpowiedzi]
+
+## Senat Francji
+
+Senat Francji nie pochodzi z wyborów bezpośrednich. Wybierają go kolegia elektorskie złożone głównie z radnych samorządowych. Dlatego senatorowie reprezentują przede wszystkim wspólnoty terytorialne. W sporze między izbami ostatnie słowo ma zwykle Zgromadzenie Narodowe.
+
+[pytanie: senat-fr]
+
+Sprawdź się. Jak wybierani są senatorowie we Francji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W wyborach pośrednich, przez kolegia elektorskie złożone głównie z przedstawicieli samorządów.
 
 [koniec odpowiedzi]
 

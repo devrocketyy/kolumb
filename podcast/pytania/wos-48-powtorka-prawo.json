@@ -1,10 +1,96 @@
 {
   "odcinek": "wos-48-powtorka-prawo",
   "pytania": [
-    {"id": "telefon", "typ": "abcd", "pytanie": "Na odstąpienie od umowy zawartej przez internet konsument ma:", "odpowiedzi": ["14 dni", "30 dni", "7 dni", "2 lata"], "poprawna": 0, "wyjasnienie": "Bez podania przyczyny."},
-    {"id": "praca", "typ": "abcd", "pytanie": "Młodocianemu pracownikowi NIE wolno:", "odpowiedzi": ["Pracować w nocy", "Mieć umowy o pracę", "Dostawać wynagrodzenia", "Korzystać z urlopu"], "poprawna": 0, "wyjasnienie": "Ani w nadgodzinach."},
-    {"id": "mandat", "typ": "abcd", "pytanie": "Jazda hulajnogą elektryczną po chodniku wbrew przepisom to:", "odpowiedzi": ["Wykroczenie", "Zbrodnia", "Występek", "Delikt konstytucyjny"], "poprawna": 0, "wyjasnienie": "Karą jest najczęściej mandat."},
-    {"id": "garaz", "typ": "abcd", "pytanie": "Od decyzji ostatecznej organu administracji można złożyć skargę do:", "odpowiedzi": ["Wojewódzkiego sądu administracyjnego", "Sądu rodzinnego", "Trybunału Stanu", "Sądu pracy"], "poprawna": 0, "wyjasnienie": "Potem skarga kasacyjna do NSA."},
-    {"id": "zrodla", "typ": "abcd", "pytanie": "Wobec ustawy rozporządzenie jest aktem:", "odpowiedzi": ["Wykonawczym, niższym rangą", "Wyższym rangą", "Równorzędnym", "Niezależnym"], "poprawna": 0, "wyjasnienie": "Wydaje się je na podstawie upoważnienia ustawowego."}
+    {
+      "id": "telefon",
+      "typ": "abcd",
+      "pytanie": "Na odstąpienie od umowy zawartej przez internet konsument ma:",
+      "odpowiedzi": [
+        "14 dni",
+        "30 dni",
+        "7 dni",
+        "2 lata"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Bez podania przyczyny."
+    },
+    {
+      "id": "praca",
+      "typ": "abcd",
+      "pytanie": "Młodocianemu pracownikowi NIE wolno:",
+      "odpowiedzi": [
+        "Pracować w nocy",
+        "Mieć umowy o pracę",
+        "Dostawać wynagrodzenia",
+        "Korzystać z urlopu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ani w nadgodzinach."
+    },
+    {
+      "id": "mandat",
+      "typ": "abcd",
+      "pytanie": "Jazda hulajnogą elektryczną po chodniku wbrew przepisom to:",
+      "odpowiedzi": [
+        "Wykroczenie",
+        "Zbrodnia",
+        "Występek",
+        "Delikt konstytucyjny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Karą jest najczęściej mandat."
+    },
+    {
+      "id": "garaz",
+      "typ": "abcd",
+      "pytanie": "Od decyzji ostatecznej organu administracji można złożyć skargę do:",
+      "odpowiedzi": [
+        "Wojewódzkiego sądu administracyjnego",
+        "Sądu rodzinnego",
+        "Trybunału Stanu",
+        "Sądu pracy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Potem skarga kasacyjna do NSA."
+    },
+    {
+      "id": "zrodla",
+      "typ": "abcd",
+      "pytanie": "Wobec ustawy rozporządzenie jest aktem:",
+      "odpowiedzi": [
+        "Wykonawczym, niższym rangą",
+        "Wyższym rangą",
+        "Równorzędnym",
+        "Niezależnym"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wydaje się je na podstawie upoważnienia ustawowego."
+    },
+    {
+      "id": "obrona-powt",
+      "typ": "abcd",
+      "pytanie": "Współmierne odparcie bezprawnego zamachu na mienie to:",
+      "odpowiedzi": [
+        "obrona konieczna",
+        "wykroczenie",
+        "zbrodnia",
+        "samowola budowlana"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Nie jest przestępstwem."
+    },
+    {
+      "id": "nieletni-powt",
+      "typ": "abcd",
+      "pytanie": "Sprawą 15-latka, który wybił szybę, zajmie się:",
+      "odpowiedzi": [
+        "sąd rodzinny",
+        "sąd okręgowy jako sąd karny dla dorosłych",
+        "Trybunał Stanu",
+        "NIK"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Nieletni do 17 lat."
+    }
   ]
 }

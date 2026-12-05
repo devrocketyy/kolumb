@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-24-ustroj-prezydent",
   "pytania": [
-    {"id": "wybor", "typ": "abcd", "pytanie": "Kandydata na Prezydenta RP zgłasza co najmniej:", "odpowiedzi": ["100 tys. obywateli", "500 tys. obywateli", "15 posłów", "1000 obywateli"], "poprawna": 0, "wyjasnienie": "Wygrywa bezwzględna większość ważnych głosów."},
-    {"id": "kompetencje", "typ": "abcd", "pytanie": "Najwyższym zwierzchnikiem Sił Zbrojnych RP jest:", "odpowiedzi": ["Prezydent", "Minister Obrony Narodowej", "Premier", "Szef Sztabu Generalnego"], "poprawna": 0, "wyjasnienie": "Na czas wojny mianuje Naczelnego Dowódcę."},
-    {"id": "kontrasygnata", "typ": "abcd", "pytanie": "Prerogatywą prezydenta (bez kontrasygnaty) jest:", "odpowiedzi": ["Prawo łaski", "Mianowanie ambasadorów", "Ratyfikacja każdej umowy", "Nadawanie wszystkich orderów"], "poprawna": 0, "wyjasnienie": "Także weto i desygnowanie premiera."}
+    {
+      "id": "wybor",
+      "typ": "abcd",
+      "pytanie": "Kandydata na Prezydenta RP zgłasza co najmniej:",
+      "odpowiedzi": [
+        "100 tys. obywateli",
+        "500 tys. obywateli",
+        "15 posłów",
+        "1000 obywateli"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wygrywa bezwzględna większość ważnych głosów."
+    },
+    {
+      "id": "kompetencje",
+      "typ": "abcd",
+      "pytanie": "Najwyższym zwierzchnikiem Sił Zbrojnych RP jest:",
+      "odpowiedzi": [
+        "Prezydent",
+        "Minister Obrony Narodowej",
+        "Premier",
+        "Szef Sztabu Generalnego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Na czas wojny mianuje Naczelnego Dowódcę."
+    },
+    {
+      "id": "kontrasygnata",
+      "typ": "abcd",
+      "pytanie": "Prerogatywą prezydenta (bez kontrasygnaty) jest:",
+      "odpowiedzi": [
+        "Prawo łaski",
+        "Mianowanie ambasadorów",
+        "Ratyfikacja każdej umowy",
+        "Nadawanie wszystkich orderów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Także weto i desygnowanie premiera."
+    },
+    {
+      "id": "kadencja-prez",
+      "typ": "abcd",
+      "pytanie": "Kadencja Prezydenta RP trwa:",
+      "odpowiedzi": [
+        "5 lat",
+        "4 lata",
+        "6 lat",
+        "7 lat"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Możliwy jeden ponowny wybór."
+    },
+    {
+      "id": "zastepstwo",
+      "typ": "abcd",
+      "pytanie": "Obowiązki Prezydenta RP w razie opróżnienia urzędu przejmuje:",
+      "odpowiedzi": [
+        "Marszałek Sejmu",
+        "Prezes Rady Ministrów",
+        "Pierwszy Prezes Sądu Najwyższego",
+        "Marszałek Senatu w pierwszej kolejności"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Marszałek Senatu dopiero w drugiej kolejności."
+    },
+    {
+      "id": "ts-prezydent",
+      "typ": "abcd",
+      "pytanie": "Odpowiedzialność konstytucyjną Prezydent RP ponosi przed:",
+      "odpowiedzi": [
+        "Trybunałem Stanu",
+        "Trybunałem Konstytucyjnym",
+        "Sądem Najwyższym",
+        "Sejmem"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Oskarżenie stawia Zgromadzenie Narodowe."
+    }
   ]
 }

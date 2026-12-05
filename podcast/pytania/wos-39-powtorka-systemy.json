@@ -1,10 +1,96 @@
 {
   "odcinek": "wos-39-powtorka-systemy",
   "pytania": [
-    {"id": "londyn", "typ": "abcd", "pytanie": "Faktycznie rządzi Wielką Brytanią:", "odpowiedzi": ["Premier", "Monarcha", "Izba Lordów", "Spiker Izby Gmin"], "poprawna": 0, "wyjasnienie": "Lider partii z większością w Izbie Gmin."},
-    {"id": "waszyngton", "typ": "abcd", "pytanie": "Prezydenta USA można usunąć z urzędu przez:", "odpowiedzi": ["Impeachment", "Wotum nieufności", "Decyzję Sądu Najwyższego bez oskarżenia", "Referendum"], "poprawna": 0, "wyjasnienie": "Izba Reprezentantów oskarża, Senat sądzi."},
-    {"id": "paryz", "typ": "abcd", "pytanie": "Kohabitacja jest charakterystyczna dla:", "odpowiedzi": ["Francji", "USA", "Szwajcarii", "Wielkiej Brytanii"], "poprawna": 0, "wyjasnienie": "System semiprezydencki."},
-    {"id": "berlin", "typ": "abcd", "pytanie": "Konstruktywne wotum nieufności Polska przejęła z:", "odpowiedzi": ["Niemiec", "Francji", "USA", "Wielkiej Brytanii"], "poprawna": 0, "wyjasnienie": "System kanclerski."},
-    {"id": "berno", "typ": "abcd", "pytanie": "System kolegialny (dyrektorialny) występuje w:", "odpowiedzi": ["Szwajcarii", "Niemczech", "Francji", "USA"], "poprawna": 0, "wyjasnienie": "Rada Federalna, 7 członków."}
+    {
+      "id": "londyn",
+      "typ": "abcd",
+      "pytanie": "Faktycznie rządzi Wielką Brytanią:",
+      "odpowiedzi": [
+        "Premier",
+        "Monarcha",
+        "Izba Lordów",
+        "Spiker Izby Gmin"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Lider partii z większością w Izbie Gmin."
+    },
+    {
+      "id": "waszyngton",
+      "typ": "abcd",
+      "pytanie": "Prezydenta USA można usunąć z urzędu przez:",
+      "odpowiedzi": [
+        "Impeachment",
+        "Wotum nieufności",
+        "Decyzję Sądu Najwyższego bez oskarżenia",
+        "Referendum"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Izba Reprezentantów oskarża, Senat sądzi."
+    },
+    {
+      "id": "paryz",
+      "typ": "abcd",
+      "pytanie": "Kohabitacja jest charakterystyczna dla:",
+      "odpowiedzi": [
+        "Francji",
+        "USA",
+        "Szwajcarii",
+        "Wielkiej Brytanii"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "System semiprezydencki."
+    },
+    {
+      "id": "berlin",
+      "typ": "abcd",
+      "pytanie": "Konstruktywne wotum nieufności Polska przejęła z:",
+      "odpowiedzi": [
+        "Niemiec",
+        "Francji",
+        "USA",
+        "Wielkiej Brytanii"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "System kanclerski."
+    },
+    {
+      "id": "berno",
+      "typ": "abcd",
+      "pytanie": "System kolegialny (dyrektorialny) występuje w:",
+      "odpowiedzi": [
+        "Szwajcarii",
+        "Niemczech",
+        "Francji",
+        "USA"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Rada Federalna, 7 członków."
+    },
+    {
+      "id": "impeachment-powt",
+      "typ": "abcd",
+      "pytanie": "Procedura impeachmentu prezydenta, w której Senat orzeka o usunięciu, istnieje w:",
+      "odpowiedzi": [
+        "USA",
+        "Wielkiej Brytanii",
+        "Szwajcarii",
+        "Niemczech"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Izba Reprezentantów oskarża, Senat sądzi."
+    },
+    {
+      "id": "polska-powt",
+      "typ": "abcd",
+      "pytanie": "Konstruktywne wotum nieufności występuje w Polsce i w:",
+      "odpowiedzi": [
+        "Niemczech",
+        "USA",
+        "Szwajcarii",
+        "Wielkiej Brytanii"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wzór niemiecki."
+    }
   ]
 }

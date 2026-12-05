@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-41-prawo-cywilne",
   "pytania": [
-    {"id": "zdolnosc", "typ": "abcd", "pytanie": "Osoba w wieku 13–18 lat ma zdolność do czynności prawnych:", "odpowiedzi": ["Ograniczoną", "Pełną", "Brak jej", "Tylko w sprawach spadkowych"], "poprawna": 0, "wyjasnienie": "Pełna od 18 lat lub po zawarciu małżeństwa."},
-    {"id": "umowa", "typ": "abcd", "pytanie": "Konsument może odstąpić od umowy zawartej na odległość w ciągu:", "odpowiedzi": ["14 dni", "7 dni", "30 dni", "2 lat"], "poprawna": 0, "wyjasnienie": "Bez podania przyczyny."},
-    {"id": "spadek", "typ": "abcd", "pytanie": "Przyjęcie spadku z dobrodziejstwem inwentarza oznacza odpowiedzialność za długi:", "odpowiedzi": ["Do wartości spadku", "Bez ograniczeń", "Żadną", "Tylko za podatki"], "poprawna": 0, "wyjasnienie": "Chroni przed długami przewyższającymi spadek."}
+    {
+      "id": "zdolnosc",
+      "typ": "abcd",
+      "pytanie": "Osoba w wieku 13–18 lat ma zdolność do czynności prawnych:",
+      "odpowiedzi": [
+        "Ograniczoną",
+        "Pełną",
+        "Brak jej",
+        "Tylko w sprawach spadkowych"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pełna od 18 lat lub po zawarciu małżeństwa."
+    },
+    {
+      "id": "umowa",
+      "typ": "abcd",
+      "pytanie": "Konsument może odstąpić od umowy zawartej na odległość w ciągu:",
+      "odpowiedzi": [
+        "14 dni",
+        "7 dni",
+        "30 dni",
+        "2 lat"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Bez podania przyczyny."
+    },
+    {
+      "id": "spadek",
+      "typ": "abcd",
+      "pytanie": "Przyjęcie spadku z dobrodziejstwem inwentarza oznacza odpowiedzialność za długi:",
+      "odpowiedzi": [
+        "Do wartości spadku",
+        "Bez ograniczeń",
+        "Żadną",
+        "Tylko za podatki"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Chroni przed długami przewyższającymi spadek."
+    },
+    {
+      "id": "testament",
+      "typ": "abcd",
+      "pytanie": "Testament własnoręczny musi być:",
+      "odpowiedzi": [
+        "w całości napisany ręcznie, podpisany i opatrzony datą",
+        "wydrukowany i podpisany",
+        "sporządzony przy dwóch świadkach",
+        "zarejestrowany w sądzie"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Inaczej jest nieważny."
+    },
+    {
+      "id": "zachowek",
+      "typ": "abcd",
+      "pytanie": "Prawo do zachowku przysługuje m.in.:",
+      "odpowiedzi": [
+        "dzieciom pominiętym w testamencie",
+        "każdemu sąsiadowi",
+        "wyłącznie gminie",
+        "tylko rodzeństwu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Zstępni, małżonek, rodzice."
+    },
+    {
+      "id": "przedawnienie",
+      "typ": "abcd",
+      "pytanie": "Po upływie terminu przedawnienia dłużnik:",
+      "odpowiedzi": [
+        "może odmówić zapłaty",
+        "musi zapłacić podwójnie",
+        "traci zdolność prawną",
+        "odpowiada karnie"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Roszczenie staje się niewymagalne przed sądem."
+    }
   ]
 }

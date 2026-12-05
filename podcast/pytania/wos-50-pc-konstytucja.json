@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-50-pc-konstytucja",
   "pytania": [
-    {"id": "wolnosc", "typ": "abcd", "pytanie": "Wolność zgromadzeń należy do praw i wolności:", "odpowiedzi": ["Politycznych", "Ekonomicznych", "Socjalnych", "Kulturalnych"], "poprawna": 0, "wyjasnienie": "Także zrzeszania się i dostęp do informacji publicznej."},
-    {"id": "ograniczenia", "typ": "abcd", "pytanie": "Ograniczenie konstytucyjnych wolności może nastąpić tylko w:", "odpowiedzi": ["Ustawie", "Rozporządzeniu", "Uchwale gminy", "Zarządzeniu ministra"], "poprawna": 0, "wyjasnienie": "Art. 31 ust. 3 Konstytucji."},
-    {"id": "ochrona", "typ": "abcd", "pytanie": "Krajowym środkiem ochrony wolności jest:", "odpowiedzi": ["Skarga konstytucyjna", "Petycja do ONZ", "Wotum nieufności", "Kontrasygnata"], "poprawna": 0, "wyjasnienie": "Do Trybunału Konstytucyjnego."}
+    {
+      "id": "wolnosc",
+      "typ": "abcd",
+      "pytanie": "Wolność zgromadzeń należy do praw i wolności:",
+      "odpowiedzi": [
+        "Politycznych",
+        "Ekonomicznych",
+        "Socjalnych",
+        "Kulturalnych"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Także zrzeszania się i dostęp do informacji publicznej."
+    },
+    {
+      "id": "ograniczenia",
+      "typ": "abcd",
+      "pytanie": "Ograniczenie konstytucyjnych wolności może nastąpić tylko w:",
+      "odpowiedzi": [
+        "Ustawie",
+        "Rozporządzeniu",
+        "Uchwale gminy",
+        "Zarządzeniu ministra"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Art. 31 ust. 3 Konstytucji."
+    },
+    {
+      "id": "ochrona",
+      "typ": "abcd",
+      "pytanie": "Krajowym środkiem ochrony wolności jest:",
+      "odpowiedzi": [
+        "Skarga konstytucyjna",
+        "Petycja do ONZ",
+        "Wotum nieufności",
+        "Kontrasygnata"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Do Trybunału Konstytucyjnego."
+    },
+    {
+      "id": "skarga-k",
+      "typ": "abcd",
+      "pytanie": "Przedmiotem skargi konstytucyjnej jest:",
+      "odpowiedzi": [
+        "przepis, na podstawie którego wydano ostateczne rozstrzygnięcie",
+        "każdy wyrok sądu",
+        "decyzja wójta bez względu na podstawę",
+        "ustawa przed jej podpisaniem"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "TK bada zgodność przepisu z konstytucją."
+    },
+    {
+      "id": "wolnosci-pol",
+      "typ": "abcd",
+      "pytanie": "Do wolności politycznych należy:",
+      "odpowiedzi": [
+        "wolność zgromadzeń",
+        "prawo do ochrony zdrowia",
+        "prawo do własności",
+        "prawo do nauki"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Rozdział II Konstytucji RP."
+    },
+    {
+      "id": "rownosc",
+      "typ": "abcd",
+      "pytanie": "Zakaz dyskryminacji z jakiejkolwiek przyczyny wynika z zasady:",
+      "odpowiedzi": [
+        "równości",
+        "pomocniczości",
+        "trójpodziału władzy",
+        "legalizmu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Art. 32 Konstytucji RP."
+    }
   ]
 }

@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 43 · „Pierwsza praca w wakacje”
 Temat: Prawo pracy
 Dział: Prawo w Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 540 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-43-prawo-pracy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,46 @@ Sprawdź się. Jaka instytucja kontroluje przestrzeganie prawa pracy?
 [odpowiedź]
 
 Państwowa Inspekcja Pracy.
+
+[koniec odpowiedzi]
+
+## Urlop, wypowiedzenie, mobbing
+
+Pracownik na etacie ma prawo do płatnego urlopu wypoczynkowego: dwudziestu dni w roku przy stażu poniżej dziesięciu lat, dwudziestu sześciu przy dłuższym. Do stażu wlicza się też okres nauki. Umowę o pracę można rozwiązać za wypowiedzeniem, którego długość zależy od stażu u pracodawcy. Kodeks zakazuje dyskryminacji ze względu na płeć, wiek, niepełnosprawność, wyznanie czy pochodzenie. Zakazany jest też mobbing, czyli długotrwałe nękanie i zastraszanie pracownika.
+
+[pytanie: urlop]
+
+Sprawdź się. Ile dni urlopu wypoczynkowego przysługuje pracownikowi ze stażem poniżej dziesięciu lat?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Dwadzieścia dni w roku.
+
+[koniec odpowiedzi]
+
+[pytanie: mobbing]
+
+Sprawdź się. Czym jest mobbing?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Uporczywym i długotrwałym nękaniem lub zastraszaniem pracownika, które wywołuje u niego zaniżoną ocenę przydatności zawodowej lub izoluje go od współpracowników.
+
+[koniec odpowiedzi]
+
+[pytanie: dyskryminacja-praca]
+
+Sprawdź się. Podaj dwie cechy, ze względu na które Kodeks pracy zakazuje dyskryminacji.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład płeć, wiek, niepełnosprawność, wyznanie, pochodzenie etniczne.
 
 [koniec odpowiedzi]
 

@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-36-sys-francja",
   "pytania": [
-    {"id": "prezydent", "typ": "abcd", "pytanie": "Prezydent Francji, w odróżnieniu od prezydenta Polski:", "odpowiedzi": ["Przewodniczy posiedzeniom rządu", "Jest wybierany przez parlament", "Nie może rozwiązać parlamentu", "Pełni wyłącznie funkcje reprezentacyjne"], "poprawna": 0, "wyjasnienie": "Rada Ministrów obraduje pod jego przewodnictwem."},
-    {"id": "kohabitacja", "typ": "abcd", "pytanie": "Kohabitacja we Francji oznacza:", "odpowiedzi": ["Prezydenta i większość parlamentarną z różnych obozów", "Rządy jednej partii", "Wspólne rządy dwóch prezydentów", "Rozwiązanie parlamentu"], "poprawna": 0, "wyjasnienie": "Rośnie wtedy rola premiera."},
-    {"id": "kadencja", "typ": "abcd", "pytanie": "Kadencja prezydenta Francji wynosi obecnie:", "odpowiedzi": ["5 lat", "7 lat", "4 lata", "6 lat"], "poprawna": 0, "wyjasnienie": "Od 2002 r.; wcześniej 7 lat."}
+    {
+      "id": "prezydent",
+      "typ": "abcd",
+      "pytanie": "Prezydent Francji, w odróżnieniu od prezydenta Polski:",
+      "odpowiedzi": [
+        "Przewodniczy posiedzeniom rządu",
+        "Jest wybierany przez parlament",
+        "Nie może rozwiązać parlamentu",
+        "Pełni wyłącznie funkcje reprezentacyjne"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Rada Ministrów obraduje pod jego przewodnictwem."
+    },
+    {
+      "id": "kohabitacja",
+      "typ": "abcd",
+      "pytanie": "Kohabitacja we Francji oznacza:",
+      "odpowiedzi": [
+        "Prezydenta i większość parlamentarną z różnych obozów",
+        "Rządy jednej partii",
+        "Wspólne rządy dwóch prezydentów",
+        "Rozwiązanie parlamentu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Rośnie wtedy rola premiera."
+    },
+    {
+      "id": "kadencja",
+      "typ": "abcd",
+      "pytanie": "Kadencja prezydenta Francji wynosi obecnie:",
+      "odpowiedzi": [
+        "5 lat",
+        "7 lat",
+        "4 lata",
+        "6 lat"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Od 2002 r.; wcześniej 7 lat."
+    },
+    {
+      "id": "rozwiazanie",
+      "typ": "abcd",
+      "pytanie": "Prezydent Francji może rozwiązać Zgromadzenie Narodowe:",
+      "odpowiedzi": [
+        "nie częściej niż raz w roku",
+        "w każdej chwili bez ograniczeń",
+        "tylko za zgodą Senatu",
+        "nigdy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Art. 12 konstytucji Francji."
+    },
+    {
+      "id": "rada-konst",
+      "typ": "abcd",
+      "pytanie": "Kontrolę konstytucyjności ustaw we Francji sprawuje:",
+      "odpowiedzi": [
+        "Rada Konstytucyjna",
+        "Senat",
+        "Rada Stanu",
+        "Trybunał Kasacyjny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Byli prezydenci są jej członkami."
+    },
+    {
+      "id": "senat-fr",
+      "typ": "abcd",
+      "pytanie": "Senatorów we Francji wybierają:",
+      "odpowiedzi": [
+        "kolegia elektorskie złożone głównie z samorządowców",
+        "obywatele w wyborach bezpośrednich",
+        "prezydent",
+        "Zgromadzenie Narodowe"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wybory pośrednie."
+    }
   ]
 }

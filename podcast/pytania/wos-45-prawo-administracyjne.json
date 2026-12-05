@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-45-prawo-administracyjne",
   "pytania": [
-    {"id": "decyzja", "typ": "abcd", "pytanie": "Pozwolenie na budowę wydaje się w formie:", "odpowiedzi": ["Decyzji administracyjnej", "Wyroku sądowego", "Ustawy", "Umowy cywilnej"], "poprawna": 0, "wyjasnienie": "Indywidualne rozstrzygnięcie organu."},
-    {"id": "odwolanie", "typ": "abcd", "pytanie": "Odwołanie od decyzji administracyjnej wnosi się w terminie:", "odpowiedzi": ["14 dni od doręczenia", "7 dni od wydania", "30 dni od doręczenia", "3 miesięcy"], "poprawna": 0, "wyjasnienie": "Za pośrednictwem organu, który wydał decyzję."},
-    {"id": "skarga", "typ": "abcd", "pytanie": "Zarzut opieszałości urzędnika zgłasza się w formie:", "odpowiedzi": ["Skargi", "Wniosku", "Pozwu", "Apelacji"], "poprawna": 0, "wyjasnienie": "Wniosek dotyczy usprawnień."}
+    {
+      "id": "decyzja",
+      "typ": "abcd",
+      "pytanie": "Pozwolenie na budowę wydaje się w formie:",
+      "odpowiedzi": [
+        "Decyzji administracyjnej",
+        "Wyroku sądowego",
+        "Ustawy",
+        "Umowy cywilnej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Indywidualne rozstrzygnięcie organu."
+    },
+    {
+      "id": "odwolanie",
+      "typ": "abcd",
+      "pytanie": "Odwołanie od decyzji administracyjnej wnosi się w terminie:",
+      "odpowiedzi": [
+        "14 dni od doręczenia",
+        "7 dni od wydania",
+        "30 dni od doręczenia",
+        "3 miesięcy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Za pośrednictwem organu, który wydał decyzję."
+    },
+    {
+      "id": "skarga",
+      "typ": "abcd",
+      "pytanie": "Zarzut opieszałości urzędnika zgłasza się w formie:",
+      "odpowiedzi": [
+        "Skargi",
+        "Wniosku",
+        "Pozwu",
+        "Apelacji"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wniosek dotyczy usprawnień."
+    },
+    {
+      "id": "termin-adm",
+      "typ": "abcd",
+      "pytanie": "Sprawę wymagającą postępowania wyjaśniającego urząd powinien załatwić w ciągu:",
+      "odpowiedzi": [
+        "miesiąca",
+        "7 dni",
+        "roku",
+        "3 dni"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Skomplikowaną: 2 miesięcy."
+    },
+    {
+      "id": "ponaglenie",
+      "typ": "abcd",
+      "pytanie": "Na bezczynność organu administracji przysługuje m.in.:",
+      "odpowiedzi": [
+        "ponaglenie",
+        "apelacja",
+        "kasacja",
+        "interpelacja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Potem skarga do WSA."
+    },
+    {
+      "id": "sko",
+      "typ": "abcd",
+      "pytanie": "Odwołania od decyzji wójta rozpatruje najczęściej:",
+      "odpowiedzi": [
+        "samorządowe kolegium odwoławcze",
+        "sąd rejonowy",
+        "Trybunał Konstytucyjny",
+        "Rzecznik Praw Obywatelskich"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Organ drugiej instancji."
+    }
   ]
 }

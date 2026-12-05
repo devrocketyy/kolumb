@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-43-prawo-pracy",
   "pytania": [
-    {"id": "umowa", "typ": "abcd", "pytanie": "Prawo do płatnego urlopu wypoczynkowego daje:", "odpowiedzi": ["Umowa o pracę", "Umowa o dzieło", "Umowa zlecenia", "Umowa darowizny"], "poprawna": 0, "wyjasnienie": "Umowy cywilne podlegają Kodeksowi cywilnemu."},
-    {"id": "mlodociany", "typ": "abcd", "pytanie": "Młodocianym w prawie pracy jest osoba w wieku:", "odpowiedzi": ["15–18 lat", "13–18 lat", "16–21 lat", "18–26 lat"], "poprawna": 0, "wyjasnienie": "Nie może pracować w nocy ani w nadgodzinach."},
-    {"id": "pip", "typ": "abcd", "pytanie": "Przestrzeganie prawa pracy kontroluje:", "odpowiedzi": ["Państwowa Inspekcja Pracy", "Najwyższa Izba Kontroli", "Rzecznik Finansowy", "UOKiK"], "poprawna": 0, "wyjasnienie": "Spory rozpatrują sądy pracy."}
+    {
+      "id": "umowa",
+      "typ": "abcd",
+      "pytanie": "Prawo do płatnego urlopu wypoczynkowego daje:",
+      "odpowiedzi": [
+        "Umowa o pracę",
+        "Umowa o dzieło",
+        "Umowa zlecenia",
+        "Umowa darowizny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Umowy cywilne podlegają Kodeksowi cywilnemu."
+    },
+    {
+      "id": "mlodociany",
+      "typ": "abcd",
+      "pytanie": "Młodocianym w prawie pracy jest osoba w wieku:",
+      "odpowiedzi": [
+        "15–18 lat",
+        "13–18 lat",
+        "16–21 lat",
+        "18–26 lat"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Nie może pracować w nocy ani w nadgodzinach."
+    },
+    {
+      "id": "pip",
+      "typ": "abcd",
+      "pytanie": "Przestrzeganie prawa pracy kontroluje:",
+      "odpowiedzi": [
+        "Państwowa Inspekcja Pracy",
+        "Najwyższa Izba Kontroli",
+        "Rzecznik Finansowy",
+        "UOKiK"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Spory rozpatrują sądy pracy."
+    },
+    {
+      "id": "urlop",
+      "typ": "abcd",
+      "pytanie": "Pracownikowi ze stażem poniżej 10 lat przysługuje rocznie urlop wypoczynkowy w wymiarze:",
+      "odpowiedzi": [
+        "20 dni",
+        "26 dni",
+        "14 dni",
+        "30 dni"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Przy stażu ≥10 lat: 26 dni."
+    },
+    {
+      "id": "mobbing",
+      "typ": "abcd",
+      "pytanie": "Długotrwałe nękanie i zastraszanie pracownika to:",
+      "odpowiedzi": [
+        "mobbing",
+        "dyskryminacja pośrednia",
+        "wypowiedzenie zmieniające",
+        "nadgodziny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Zakazany przez Kodeks pracy."
+    },
+    {
+      "id": "dyskryminacja-praca",
+      "typ": "abcd",
+      "pytanie": "Kodeks pracy zakazuje dyskryminacji m.in. ze względu na:",
+      "odpowiedzi": [
+        "wiek",
+        "staż pracy przy ustalaniu urlopu",
+        "kwalifikacje zawodowe",
+        "wyniki pracy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Kwalifikacje mogą różnicować wynagrodzenie."
+    }
   ]
 }

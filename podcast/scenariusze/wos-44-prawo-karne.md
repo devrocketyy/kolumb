@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 44 · „Wybita szyba”
 Temat: Prawo karne i prawo wykroczeń
 Dział: Prawo w Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-44-prawo-karne.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,50 @@ Sprawdź się. Na czym polega domniemanie niewinności?
 [odpowiedź]
 
 Każdy jest uważany za niewinnego, dopóki jego wina nie zostanie udowodniona i stwierdzona prawomocnym wyrokiem sądu.
+
+[koniec odpowiedzi]
+
+## Kiedy czyn nie jest przestępstwem
+
+Nie popełnia przestępstwa, kto w obronie koniecznej odpiera bezpośredni, bezprawny zamach na jakiekolwiek dobro. Obrona musi być jednak współmierna do niebezpieczeństwa. Podobnie działa stan wyższej konieczności: ratując jedno dobro, poświęcasz inne, mniej cenne, na przykład wybijasz szybę w cudzym samochodzie, żeby uratować dziecko zamknięte w upale.
+
+[pytanie: obrona]
+
+Sprawdź się. Na czym polega obrona konieczna?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na odpieraniu bezpośredniego, bezprawnego zamachu na jakiekolwiek dobro. Czyn w obronie koniecznej nie jest przestępstwem, jeśli obrona jest współmierna.
+
+[koniec odpowiedzi]
+
+[pytanie: wyzsza]
+
+Sprawdź się. Wybicie szyby w cudzym samochodzie, żeby uratować dziecko z upału. Jaka to okoliczność?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Stan wyższej konieczności: poświęca się dobro mniej cenne, żeby ratować cenniejsze.
+
+[koniec odpowiedzi]
+
+## Nieletni
+
+Wobec nieletnich, którzy dopuścili się czynu karalnego przed ukończeniem siedemnastu lat, orzeka sąd rodzinny. Stosuje przede wszystkim środki wychowawcze, na przykład nadzór kuratora, a w poważniejszych sprawach umieszczenie w młodzieżowym ośrodku wychowawczym lub zakładzie poprawczym. Celem jest wychowanie, a nie odwet.
+
+[pytanie: nieletni]
+
+Sprawdź się. Który sąd zajmuje się sprawami nieletnich i jakie środki przede wszystkim stosuje?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sąd rodzinny. Stosuje przede wszystkim środki wychowawcze, na przykład nadzór kuratora.
 
 [koniec odpowiedzi]
 

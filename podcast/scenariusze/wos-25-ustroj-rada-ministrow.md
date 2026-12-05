@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 25 · „Trzy kroki do rządu”
 Temat: Rada Ministrów i administracja rządowa
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 700 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-25-ustroj-rada-ministrow.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -88,6 +88,46 @@ Bo wniosek o nie musi jednocześnie wskazywać nowego kandydata na premiera. Nie
 ## Administracja rządowa w terenie
 
 W województwie przedstawicielem Rady Ministrów jest wojewoda, powoływany przez premiera. Nadzoruje legalność działań samorządu i kieruje administracją rządową w województwie.
+
+## Wotum zaufania i odpowiedzialność ministrów
+
+Premier może w każdej chwili poprosić Sejm o wotum zaufania. Jeśli go nie otrzyma, rząd podaje się do dymisji. Sejm może też wyrazić wotum nieufności pojedynczemu ministrowi. Wniosek zgłasza co najmniej sześćdziesięciu dziewięciu posłów, a uchwala się go większością ustawowej liczby posłów. Ministrowie wydają rozporządzenia, ale tylko na podstawie szczegółowego upoważnienia w ustawie i w celu jej wykonania.
+
+[pytanie: wotum-ministra]
+
+Sprawdź się. Ilu posłów musi złożyć wniosek o wotum nieufności wobec ministra?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Co najmniej sześćdziesięciu dziewięciu.
+
+[koniec odpowiedzi]
+
+[pytanie: rozporzadzenie]
+
+Sprawdź się. Na jakiej podstawie minister wydaje rozporządzenie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na podstawie szczegółowego upoważnienia zawartego w ustawie i w celu jej wykonania.
+
+[koniec odpowiedzi]
+
+[pytanie: wotum-zaufania]
+
+Sprawdź się. Co się stanie, gdy rząd nie otrzyma wotum zaufania, o które poprosił premier?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rada Ministrów podaje się do dymisji.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

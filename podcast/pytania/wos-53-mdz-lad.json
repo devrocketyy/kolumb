@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-53-mdz-lad",
   "pytania": [
-    {"id": "uczestnicy", "typ": "abcd", "pytanie": "Organizacją międzyrządową jest:", "odpowiedzi": ["NATO", "Greenpeace", "Amnesty International", "Lekarze bez Granic"], "poprawna": 0, "wyjasnienie": "Pozostałe to organizacje pozarządowe."},
-    {"id": "lad", "typ": "abcd", "pytanie": "Ład z dwoma supermocarstwami (USA i ZSRR) to ład:", "odpowiedzi": ["Dwubiegunowy", "Jednobiegunowy", "Wielobiegunowy", "Westfalski"], "poprawna": 0, "wyjasnienie": "Ład jałtańsko-poczdamski."},
-    {"id": "konsulat", "typ": "abcd", "pytanie": "Pomocą obywatelom za granicą, np. przy zgubionym paszporcie, zajmuje się:", "odpowiedzi": ["Konsulat", "Parlament Europejski", "Rada Bezpieczeństwa", "Ministerstwo Finansów"], "poprawna": 0, "wyjasnienie": "Ambasada zajmuje się głównie sprawami politycznymi."}
+    {
+      "id": "uczestnicy",
+      "typ": "abcd",
+      "pytanie": "Organizacją międzyrządową jest:",
+      "odpowiedzi": [
+        "NATO",
+        "Greenpeace",
+        "Amnesty International",
+        "Lekarze bez Granic"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pozostałe to organizacje pozarządowe."
+    },
+    {
+      "id": "lad",
+      "typ": "abcd",
+      "pytanie": "Ład z dwoma supermocarstwami (USA i ZSRR) to ład:",
+      "odpowiedzi": [
+        "Dwubiegunowy",
+        "Jednobiegunowy",
+        "Wielobiegunowy",
+        "Westfalski"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ład jałtańsko-poczdamski."
+    },
+    {
+      "id": "konsulat",
+      "typ": "abcd",
+      "pytanie": "Pomocą obywatelom za granicą, np. przy zgubionym paszporcie, zajmuje się:",
+      "odpowiedzi": [
+        "Konsulat",
+        "Parlament Europejski",
+        "Rada Bezpieczeństwa",
+        "Ministerstwo Finansów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ambasada zajmuje się głównie sprawami politycznymi."
+    },
+    {
+      "id": "soft-power",
+      "typ": "abcd",
+      "pytanie": "Wpływanie na inne państwa przez atrakcyjność kultury i wartości to:",
+      "odpowiedzi": [
+        "soft power",
+        "hard power",
+        "izolacjonizm",
+        "embargo"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Siła miękka."
+    },
+    {
+      "id": "ratyfikacja",
+      "typ": "abcd",
+      "pytanie": "Umowy międzynarodowe w Polsce ratyfikuje:",
+      "odpowiedzi": [
+        "Prezydent",
+        "Marszałek Sejmu",
+        "Minister Spraw Zagranicznych",
+        "Trybunał Konstytucyjny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ważniejsze za zgodą ustawy."
+    },
+    {
+      "id": "pierwszenstwo",
+      "typ": "abcd",
+      "pytanie": "Umowa ratyfikowana za zgodą wyrażoną w ustawie ma pierwszeństwo przed:",
+      "odpowiedzi": [
+        "ustawą",
+        "konstytucją",
+        "traktatami UE bez wyjątku",
+        "niczym"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Art. 91 Konstytucji RP."
+    }
   ]
 }

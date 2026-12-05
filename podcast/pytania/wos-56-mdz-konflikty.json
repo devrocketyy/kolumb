@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-56-mdz-konflikty",
   "pytania": [
-    {"id": "hybrydowa", "typ": "abcd", "pytanie": "Element wojny hybrydowej to:", "odpowiedzi": ["Dezinformacja i cyberataki", "Wyłącznie bitwy czołgów", "Formalne wypowiedzenie wojny", "Rozejm pod nadzorem ONZ"], "poprawna": 0, "wyjasnienie": "Np. kryzys na granicy z Białorusią."},
-    {"id": "ukraina", "typ": "abcd", "pytanie": "Rosja zaanektowała Krym w roku:", "odpowiedzi": ["2014", "2022", "2008", "2004"], "poprawna": 0, "wyjasnienie": "Pełnoskalowa inwazja — 24 lutego 2022 r."},
-    {"id": "terroryzm", "typ": "abcd", "pytanie": "Celem terroryzmu jest:", "odpowiedzi": ["Wywołanie strachu, by wymusić cele polityczne lub ideologiczne", "Ochrona ludności cywilnej", "Pokojowe rozwiązanie sporu", "Rozwój handlu"], "poprawna": 0, "wyjasnienie": "Przemoc wobec cywilów."}
+    {
+      "id": "hybrydowa",
+      "typ": "abcd",
+      "pytanie": "Element wojny hybrydowej to:",
+      "odpowiedzi": [
+        "Dezinformacja i cyberataki",
+        "Wyłącznie bitwy czołgów",
+        "Formalne wypowiedzenie wojny",
+        "Rozejm pod nadzorem ONZ"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. kryzys na granicy z Białorusią."
+    },
+    {
+      "id": "ukraina",
+      "typ": "abcd",
+      "pytanie": "Rosja zaanektowała Krym w roku:",
+      "odpowiedzi": [
+        "2014",
+        "2022",
+        "2008",
+        "2004"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pełnoskalowa inwazja — 24 lutego 2022 r."
+    },
+    {
+      "id": "terroryzm",
+      "typ": "abcd",
+      "pytanie": "Celem terroryzmu jest:",
+      "odpowiedzi": [
+        "Wywołanie strachu, by wymusić cele polityczne lub ideologiczne",
+        "Ochrona ludności cywilnej",
+        "Pokojowe rozwiązanie sporu",
+        "Rozwój handlu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Przemoc wobec cywilów."
+    },
+    {
+      "id": "humanitarne",
+      "typ": "abcd",
+      "pytanie": "Podstawą międzynarodowego prawa humanitarnego są:",
+      "odpowiedzi": [
+        "konwencje genewskie",
+        "traktaty rzymskie",
+        "Karta Atlantycka",
+        "układ z Schengen"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ochrona ofiar wojny."
+    },
+    {
+      "id": "mtk-konflikt",
+      "typ": "abcd",
+      "pytanie": "Osoby oskarżone o zbrodnie wojenne może sądzić:",
+      "odpowiedzi": [
+        "Międzynarodowy Trybunał Karny",
+        "Międzynarodowy Trybunał Sprawiedliwości",
+        "Europejski Trybunał Praw Człowieka",
+        "Rada Bezpieczeństwa"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "MTK sądzi osoby fizyczne."
+    },
+    {
+      "id": "asymetryczny",
+      "typ": "abcd",
+      "pytanie": "Konflikt regularnej armii z partyzantką to przykład konfliktu:",
+      "odpowiedzi": [
+        "asymetrycznego",
+        "symetrycznego",
+        "zamrożonego",
+        "dyplomatycznego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Strony o nierównej sile."
+    }
   ]
 }

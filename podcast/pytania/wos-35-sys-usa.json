@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-35-sys-usa",
   "pytania": [
-    {"id": "elektorzy", "typ": "abcd", "pytanie": "Prezydenta USA formalnie wybiera:", "odpowiedzi": ["Kolegium elektorów", "Kongres", "Senat", "Sąd Najwyższy"], "poprawna": 0, "wyjasnienie": "Wybory pośrednie."},
-    {"id": "checks", "typ": "abcd", "pytanie": "Kongres USA odrzuca weto prezydenta większością:", "odpowiedzi": ["2/3 w obu izbach", "Bezwzględną w Senacie", "3/5 w Izbie Reprezentantów", "Zwykłą w obu izbach"], "poprawna": 0, "wyjasnienie": "Przykład checks and balances."},
-    {"id": "senat", "typ": "abcd", "pytanie": "Każdy stan USA ma w Senacie:", "odpowiedzi": ["2 senatorów", "Liczbę zależną od ludności", "1 senatora", "5 senatorów"], "poprawna": 0, "wyjasnienie": "Razem 100 senatorów, kadencja 6 lat."}
+    {
+      "id": "elektorzy",
+      "typ": "abcd",
+      "pytanie": "Prezydenta USA formalnie wybiera:",
+      "odpowiedzi": [
+        "Kolegium elektorów",
+        "Kongres",
+        "Senat",
+        "Sąd Najwyższy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wybory pośrednie."
+    },
+    {
+      "id": "checks",
+      "typ": "abcd",
+      "pytanie": "Kongres USA odrzuca weto prezydenta większością:",
+      "odpowiedzi": [
+        "2/3 w obu izbach",
+        "Bezwzględną w Senacie",
+        "3/5 w Izbie Reprezentantów",
+        "Zwykłą w obu izbach"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Przykład checks and balances."
+    },
+    {
+      "id": "senat",
+      "typ": "abcd",
+      "pytanie": "Każdy stan USA ma w Senacie:",
+      "odpowiedzi": [
+        "2 senatorów",
+        "Liczbę zależną od ludności",
+        "1 senatora",
+        "5 senatorów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Razem 100 senatorów, kadencja 6 lat."
+    },
+    {
+      "id": "impeachment",
+      "typ": "abcd",
+      "pytanie": "W procedurze impeachmentu prezydenta USA sądzi:",
+      "odpowiedzi": [
+        "Senat",
+        "Izba Reprezentantów",
+        "Sąd Najwyższy samodzielnie",
+        "kolegium elektorów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Izba Reprezentantów stawia w stan oskarżenia."
+    },
+    {
+      "id": "kadencje-usa",
+      "typ": "abcd",
+      "pytanie": "Kadencja senatora USA trwa:",
+      "odpowiedzi": [
+        "6 lat",
+        "2 lata",
+        "4 lata",
+        "dożywotnio"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Co 2 lata wymienia się 1/3 Senatu."
+    },
+    {
+      "id": "bill-of-rights",
+      "typ": "abcd",
+      "pytanie": "Bill of Rights to:",
+      "odpowiedzi": [
+        "pierwsze 10 poprawek do Konstytucji USA",
+        "deklaracja niepodległości",
+        "ustawa o wyborach",
+        "regulamin Kongresu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Katalog praw obywatelskich."
+    }
   ]
 }

@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-40-prawo-system",
   "pytania": [
-    {"id": "norma", "typ": "abcd", "pytanie": "Element normy prawnej określający skutek jej złamania to:", "odpowiedzi": ["Sankcja", "Hipoteza", "Dyspozycja", "Preambuła"], "poprawna": 0, "wyjasnienie": "Hipoteza: kogo i kiedy, dyspozycja: jak się zachować."},
-    {"id": "zrodla", "typ": "abcd", "pytanie": "Rozporządzenie wydaje się:", "odpowiedzi": ["Na podstawie upoważnienia ustawowego", "Bez podstawy prawnej", "Wyłącznie przez Sejm", "Na wniosek obywateli"], "poprawna": 0, "wyjasnienie": "Ma charakter wykonawczy wobec ustawy."},
-    {"id": "zasady", "typ": "abcd", "pytanie": "Okres między ogłoszeniem ustawy a jej wejściem w życie to:", "odpowiedzi": ["Vacatio legis", "Lex retro non agit", "Kontrasygnata", "Promulgacja"], "poprawna": 0, "wyjasnienie": "Pozwala obywatelom przygotować się do zmian."}
+    {
+      "id": "norma",
+      "typ": "abcd",
+      "pytanie": "Element normy prawnej określający skutek jej złamania to:",
+      "odpowiedzi": [
+        "Sankcja",
+        "Hipoteza",
+        "Dyspozycja",
+        "Preambuła"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Hipoteza: kogo i kiedy, dyspozycja: jak się zachować."
+    },
+    {
+      "id": "zrodla",
+      "typ": "abcd",
+      "pytanie": "Rozporządzenie wydaje się:",
+      "odpowiedzi": [
+        "Na podstawie upoważnienia ustawowego",
+        "Bez podstawy prawnej",
+        "Wyłącznie przez Sejm",
+        "Na wniosek obywateli"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ma charakter wykonawczy wobec ustawy."
+    },
+    {
+      "id": "zasady",
+      "typ": "abcd",
+      "pytanie": "Okres między ogłoszeniem ustawy a jej wejściem w życie to:",
+      "odpowiedzi": [
+        "Vacatio legis",
+        "Lex retro non agit",
+        "Kontrasygnata",
+        "Promulgacja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pozwala obywatelom przygotować się do zmian."
+    },
+    {
+      "id": "lex-specialis",
+      "typ": "abcd",
+      "pytanie": "Zasada lex specialis derogat legi generali oznacza, że:",
+      "odpowiedzi": [
+        "przepis szczególny ma pierwszeństwo przed ogólnym",
+        "akt nowszy uchyla starszy",
+        "akt wyższy uchyla niższy",
+        "prawo nie działa wstecz"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Reguła kolizyjna."
+    },
+    {
+      "id": "retro",
+      "typ": "abcd",
+      "pytanie": "Zakaz działania prawa wstecz wyraża zasada:",
+      "odpowiedzi": [
+        "lex retro non agit",
+        "lex posterior",
+        "in dubio pro reo",
+        "nullum crimen sine lege"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ochrona zaufania obywateli do państwa."
+    },
+    {
+      "id": "wykladnia",
+      "typ": "abcd",
+      "pytanie": "Ustalanie znaczenia przepisu przez odwołanie do celu ustawodawcy to wykładnia:",
+      "odpowiedzi": [
+        "celowościowa",
+        "językowa",
+        "systemowa",
+        "autentyczna"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pyta o ratio legis."
+    }
   ]
 }

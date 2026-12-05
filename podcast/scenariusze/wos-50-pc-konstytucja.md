@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 50 · „Rozdział drugi”
 Temat: Wolności, prawa i obowiązki w Konstytucji RP
 Dział: Prawa człowieka i ich ochrona
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 550 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-50-pc-konstytucja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,50 @@ Sprawdź się. Wymień dwa krajowe środki ochrony praw i wolności.
 [odpowiedź]
 
 Na przykład: prawo do sądu, skarga konstytucyjna, wniosek do Rzecznika Praw Obywatelskich, odszkodowanie od władzy publicznej.
+
+[koniec odpowiedzi]
+
+## Skarga konstytucyjna i wolności polityczne
+
+Skargę konstytucyjną może złożyć każdy, czyje konstytucyjne wolności lub prawa zostały naruszone, ale tylko po wyczerpaniu drogi prawnej i tylko przeciwko przepisowi, na podstawie którego zapadło ostateczne rozstrzygnięcie. Trybunał bada więc przepis, a nie samą decyzję. Wolności polityczne to między innymi wolność zgromadzeń, zrzeszania się, dostęp do informacji publicznej i prawo do petycji. Prawa ekonomiczne to na przykład prawo do własności, wolność wyboru zawodu, prawo do zabezpieczenia społecznego.
+
+[pytanie: skarga-k]
+
+Sprawdź się. Co jest przedmiotem skargi konstytucyjnej: wyrok sądu czy przepis?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przepis aktu normatywnego, na podstawie którego wydano ostateczne rozstrzygnięcie o prawach skarżącego.
+
+[koniec odpowiedzi]
+
+[pytanie: wolnosci-pol]
+
+Sprawdź się. Podaj dwie wolności polityczne zapisane w Konstytucji RP.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład wolność zgromadzeń, wolność zrzeszania się, prawo dostępu do informacji publicznej, prawo petycji.
+
+[koniec odpowiedzi]
+
+## Zasada równości
+
+Wszyscy są wobec prawa równi i mają prawo do równego traktowania przez władze. Nikt nie może być dyskryminowany z jakiejkolwiek przyczyny. Kobieta i mężczyzna mają równe prawa w życiu rodzinnym, politycznym, społecznym i gospodarczym.
+
+[pytanie: rownosc]
+
+Sprawdź się. Co oznacza zasada równości wobec prawa?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wszyscy mają prawo do równego traktowania przez władze publiczne i nikt nie może być dyskryminowany.
 
 [koniec odpowiedzi]
 
