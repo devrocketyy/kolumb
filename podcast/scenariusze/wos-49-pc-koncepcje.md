@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 49 · „Paryż, grudzień 1948”
 Temat: Koncepcja i historia praw człowieka
 Dział: Prawa człowieka i ich ochrona
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-49-pc-koncepcje.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -66,6 +66,50 @@ Sprawdź się. Do której generacji praw człowieka należy prawo do czystego ś
 [odpowiedź]
 
 Do trzeciej generacji, czyli praw solidarnościowych.
+
+[koniec odpowiedzi]
+
+## Dwie koncepcje praw
+
+Skąd biorą się prawa człowieka? Koncepcja prawnonaturalna mówi, że wynikają z natury człowieka i jego godności, więc państwo ich nie nadaje, tylko uznaje i chroni. Koncepcja pozytywistyczna mówi, że prawa istnieją, bo zapisało je państwo w ustawach. Konstytucja RP przyjmuje pierwsze podejście: godność jest przyrodzona i niezbywalna i stanowi źródło wolności i praw. Ważne dokumenty to też francuska Deklaracja Praw Człowieka i Obywatela z 1789 roku oraz amerykańska Deklaracja Niepodległości z 1776 roku.
+
+[pytanie: naturalne]
+
+Sprawdź się. Czym różni się koncepcja prawnonaturalna od pozytywistycznej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Według prawnonaturalnej prawa wynikają z natury i godności człowieka, a państwo je tylko uznaje. Według pozytywistycznej istnieją dlatego, że ustanowiło je państwo.
+
+[koniec odpowiedzi]
+
+[pytanie: 1789]
+
+Sprawdź się. Jaki dokument przyjęto we Francji w 1789 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Deklarację Praw Człowieka i Obywatela.
+
+[koniec odpowiedzi]
+
+## Pierwsza generacja w praktyce
+
+Prawa pierwszej generacji, osobiste i polityczne, chronią jednostkę przed państwem: wolność słowa, sumienia, prawo do sądu, prawo głosu. Państwo ma tu głównie nie przeszkadzać. Prawa drugiej generacji wymagają od państwa działania, na przykład zapewnienia edukacji i ochrony zdrowia.
+
+[pytanie: pierwsza-gen]
+
+Sprawdź się. Do której generacji należy prawo do wolności słowa?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do pierwszej generacji, czyli praw osobistych i politycznych.
 
 [koniec odpowiedzi]
 

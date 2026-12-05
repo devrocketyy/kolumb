@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 57 · „Telefon z sześciu kontynentów”
 Temat: Globalizacja i problemy globalne
 Dział: Stosunki międzynarodowe
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 470 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-57-mdz-globalne.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -52,6 +52,50 @@ Sprawdź się. Jaki jest cel porozumienia paryskiego?
 [odpowiedź]
 
 Ograniczenie globalnego ocieplenia do znacznie poniżej dwóch stopni Celsjusza w porównaniu z epoką przedprzemysłową, najlepiej do półtora stopnia.
+
+[koniec odpowiedzi]
+
+## Podział Północ–Południe
+
+Świat dzieli się umownie na bogatą Północ i biedniejsze Południe. Kraje słabo rozwinięte zmagają się z ubóstwem, głodem, chorobami i zadłużeniem. Pomoc rozwojowa, sprawiedliwy handel i inwestycje mają zmniejszać te różnice. ONZ przyjęła Cele Zrównoważonego Rozwoju, wśród nich likwidację skrajnego ubóstwa i głodu, dostęp do edukacji i czystej wody.
+
+[pytanie: polnoc-poludnie]
+
+Sprawdź się. Na czym polega podział Północ–Południe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na podziale świata na bogate, wysoko rozwinięte państwa i biedniejsze państwa słabo rozwinięte.
+
+[koniec odpowiedzi]
+
+[pytanie: zrownowazony]
+
+Sprawdź się. Czym jest zrównoważony rozwój?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rozwojem, który zaspokaja potrzeby obecnego pokolenia, nie odbierając możliwości zaspokojenia potrzeb przyszłym pokoleniom.
+
+[koniec odpowiedzi]
+
+## Inne problemy globalne
+
+Do problemów globalnych należą też eksplozja demograficzna w części krajów i starzenie się społeczeństw w innych, kryzysy migracyjne, przestępczość zorganizowana i handel ludźmi, pandemie oraz cyberzagrożenia. Wspólna cecha: żadne państwo nie rozwiąże ich samo.
+
+[pytanie: cecha-globalnych]
+
+Sprawdź się. Jaka cecha łączy wszystkie problemy globalne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Dotyczą całej ludzkości i nie da się ich rozwiązać w pojedynkę, wymagają współpracy międzynarodowej.
 
 [koniec odpowiedzi]
 

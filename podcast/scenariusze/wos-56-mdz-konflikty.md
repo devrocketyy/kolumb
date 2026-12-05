@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 56 · „Dwudziesty czwarty lutego”
 Temat: Konflikty, bezpieczeństwo i terroryzm
 Dział: Stosunki międzynarodowe
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 540 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-56-mdz-konflikty.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,50 @@ Sprawdź się. Jaki jest cel terroryzmu?
 [odpowiedź]
 
 Wywołanie strachu wśród ludności, aby wymusić cele polityczne, religijne lub ideologiczne.
+
+[koniec odpowiedzi]
+
+## Prawo konfliktów zbrojnych
+
+Nawet wojna ma reguły. Międzynarodowe prawo humanitarne, oparte głównie na konwencjach genewskich, chroni rannych, jeńców i ludność cywilną. Zakazuje atakowania cywilów, szpitali i używania niektórych rodzajów broni. Naruszenia to zbrodnie wojenne. Za nie, a także za ludobójstwo i zbrodnie przeciwko ludzkości, może sądzić Międzynarodowy Trybunał Karny w Hadze. Symbolem ochrony jest czerwony krzyż i czerwony półksiężyc.
+
+[pytanie: humanitarne]
+
+Sprawdź się. Kogo chroni międzynarodowe prawo humanitarne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Osoby niebiorące udziału w walce lub wyłączone z niej: ludność cywilną, rannych, chorych i jeńców.
+
+[koniec odpowiedzi]
+
+[pytanie: mtk-konflikt]
+
+Sprawdź się. Który sąd może sądzić osoby oskarżone o zbrodnie wojenne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Międzynarodowy Trybunał Karny w Hadze.
+
+[koniec odpowiedzi]
+
+## Przyczyny konfliktów
+
+Konflikty mają zwykle kilka przyczyn naraz: spory o terytorium i surowce, różnice etniczne i religijne, dążenia narodowe, słabość państwa, rywalizację mocarstw. Konflikt asymetryczny to starcie stron o bardzo nierównej sile, na przykład armii z partyzantką lub grupą terrorystyczną.
+
+[pytanie: asymetryczny]
+
+Sprawdź się. Czym jest konflikt asymetryczny?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Konfliktem stron o bardzo nierównym potencjale, na przykład regularnej armii z partyzantką lub organizacją terrorystyczną.
 
 [koniec odpowiedzi]
 

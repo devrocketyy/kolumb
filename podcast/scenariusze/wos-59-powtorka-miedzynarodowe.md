@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 59 · „Mapa świata w pięciu pytaniach”
 Temat: Powtórka działu: Stosunki międzynarodowe
 Dział: Stosunki międzynarodowe (odcinki 53–58)
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 280 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-59-powtorka-miedzynarodowe.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -86,6 +86,34 @@ Sprawdź się. Dlaczego zmian klimatu nie da się rozwiązać w jednym państwie
 [odpowiedź]
 
 Bo to problem globalny: emisje z jednego kraju wpływają na całą planetę, więc potrzebne są wspólne porozumienia, jak porozumienie paryskie.
+
+[koniec odpowiedzi]
+
+## Genewa
+
+Ostatnia pinezka: Genewa, miasto konwencji genewskich i Czerwonego Krzyża.
+
+[pytanie: genewa-powt]
+
+Sprawdź się. Kogo chronią konwencje genewskie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Ofiary wojny: rannych, chorych, jeńców i ludność cywilną.
+
+[koniec odpowiedzi]
+
+[pytanie: soft-powt]
+
+Sprawdź się. Popularność kultury jednego kraju na całym świecie to przykład jakiego rodzaju siły?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Siły miękkiej, czyli soft power.
 
 [koniec odpowiedzi]
 

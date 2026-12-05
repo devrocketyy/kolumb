@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 52 · „Od godności do Strasburga”
 Temat: Powtórka działu: Prawa człowieka i ich ochrona
 Dział: Prawa człowieka i ich ochrona (odcinki 49–51)
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 270 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-52-powtorka-prawa-czlowieka.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -86,6 +86,34 @@ Sprawdź się. Do jakiego organu w Polsce może się zwrócić każdy, kto uważ
 [odpowiedź]
 
 Do Rzecznika Praw Obywatelskich. To bezpłatne i nie wymaga specjalnej formy.
+
+[koniec odpowiedzi]
+
+## Ostatnie dwa
+
+Na koniec dwa pytania o różnice, które na maturze często się mylą.
+
+[pytanie: rada-europy-powt]
+
+Sprawdź się. Czym różni się Rada Europy od Rady Europejskiej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rada Europy to odrębna organizacja z siedzibą w Strasburgu zajmująca się prawami człowieka. Rada Europejska to instytucja Unii Europejskiej złożona z szefów państw i rządów.
+
+[koniec odpowiedzi]
+
+[pytanie: skarga-powt]
+
+Sprawdź się. Kiedy można złożyć skargę konstytucyjną?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Po wyczerpaniu drogi prawnej, gdy ostateczne rozstrzygnięcie zapadło na podstawie przepisu, który narusza konstytucyjne prawa skarżącego.
 
 [koniec odpowiedzi]
 

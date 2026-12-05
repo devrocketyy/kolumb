@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 58 · „Trzy filary”
 Temat: Polska polityka zagraniczna
 Dział: Stosunki międzynarodowe
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 430 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-58-mdz-polska.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -52,6 +52,62 @@ Sprawdź się. Jakie państwa tworzą Trójkąt Weimarski?
 [odpowiedź]
 
 Polska, Francja i Niemcy.
+
+[koniec odpowiedzi]
+
+## Narzędzia polityki zagranicznej
+
+Politykę zagraniczną kształtują Rada Ministrów i minister spraw zagranicznych. Prezydent reprezentuje państwo, mianuje ambasadorów i ratyfikuje umowy. Polska prowadzi też dyplomację publiczną, czyli promocję kraju za granicą, oraz pomoc rozwojową. Ważną częścią są relacje z Polonią, czyli Polakami i osobami polskiego pochodzenia za granicą.
+
+[pytanie: kto-prowadzi]
+
+Sprawdź się. Kto w Polsce prowadzi politykę zagraniczną według konstytucji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rada Ministrów. Prezydent jest reprezentantem państwa w stosunkach zewnętrznych i współdziała z rządem.
+
+[koniec odpowiedzi]
+
+[pytanie: polonia]
+
+Sprawdź się. Kim jest Polonia?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Polakami i osobami polskiego pochodzenia mieszkającymi za granicą.
+
+[koniec odpowiedzi]
+
+## Współpraca regionalna
+
+Poza Grupą Wyszehradzką i Trójkątem Weimarskim Polska działa w Radzie Państw Morza Bałtyckiego i w inicjatywie Trójmorza, łączącej państwa między Bałtykiem, Adriatykiem i Morzem Czarnym. Jej celem jest rozwój połączeń transportowych, energetycznych i cyfrowych na osi północ–południe.
+
+[pytanie: trojmorze]
+
+Sprawdź się. Jaki jest cel inicjatywy Trójmorza?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rozwój infrastruktury transportowej, energetycznej i cyfrowej państw między Bałtykiem, Adriatykiem i Morzem Czarnym.
+
+[koniec odpowiedzi]
+
+[pytanie: ambasador]
+
+Sprawdź się. Kto mianuje ambasadorów RP?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Prezydent.
 
 [koniec odpowiedzi]
 

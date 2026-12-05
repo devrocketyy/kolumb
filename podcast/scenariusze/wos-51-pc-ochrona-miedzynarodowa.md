@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 51 · „Skarga do Strasburga”
 Temat: Międzynarodowa ochrona praw człowieka
 Dział: Prawa człowieka i ich ochrona
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 580 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-51-pc-ochrona-miedzynarodowa.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,50 @@ Sprawdź się. Czym zajmuje się Międzynarodowy Trybunał Karny?
 [odpowiedź]
 
 Sądzi osoby odpowiedzialne za najcięższe zbrodnie: ludobójstwo, zbrodnie wojenne, zbrodnie przeciwko ludzkości i agresję.
+
+[koniec odpowiedzi]
+
+## Pakty i konwencje
+
+Powszechna Deklaracja nie jest umową, więc nie wiąże prawnie. Dlatego w 1966 roku ONZ przyjęła dwa pakty: o prawach obywatelskich i politycznych oraz o prawach gospodarczych, społecznych i kulturalnych. Razem z deklaracją tworzą Międzynarodową Kartę Praw Człowieka. Są też konwencje szczegółowe, na przykład przeciw torturom czy o likwidacji dyskryminacji kobiet.
+
+[pytanie: pakty]
+
+Sprawdź się. Dlaczego w 1966 roku przyjęto międzynarodowe pakty praw człowieka?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo Powszechna Deklaracja nie wiąże prawnie, a pakty są umowami międzynarodowymi, które państwa muszą przestrzegać po ratyfikacji.
+
+[koniec odpowiedzi]
+
+## Organizacje pozarządowe
+
+Ważną rolę odgrywają organizacje pozarządowe. Amnesty International walczy o więźniów sumienia i przeciw torturom. Human Rights Watch publikuje raporty o naruszeniach praw. Lekarze bez Granic niosą pomoc medyczną w strefach konfliktów i katastrof. Te organizacje nie mają władzy, ale nagłaśniają naruszenia i wywierają presję na rządy.
+
+[pytanie: amnesty]
+
+Sprawdź się. Czym zajmuje się Amnesty International?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Ochroną praw człowieka, między innymi walką o uwolnienie więźniów sumienia i przeciw torturom.
+
+[koniec odpowiedzi]
+
+[pytanie: ets-etpc]
+
+Sprawdź się. Który trybunał czuwa nad przestrzeganiem Europejskiej Konwencji Praw Człowieka i gdzie ma siedzibę?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Europejski Trybunał Praw Człowieka w Strasburgu.
 
 [koniec odpowiedzi]
 
