@@ -10,7 +10,8 @@ window.KALK = {
   przedmioty: [
     ['pol','Język polski'],['mat','Matematyka'],['ang','Język angielski'],['obcy2','Drugi język obcy'],
     ['bio','Biologia'],['chem','Chemia'],['fiz','Fizyka'],['inf','Informatyka'],
-    ['his','Historia'],['wos','WOS'],['geo','Geografia'],['filoz','Filozofia'],['lac','Język łaciński']
+    ['his','Historia'],['wos','WOS'],['geo','Geografia'],['filoz','Filozofia'],['lac','Język łaciński'],
+    ['biz','Biznes i zarządzanie'],['hsz','Historia sztuki'],['hmu','Historia muzyki'],['gre','Język grecki']
   ],
   uczelnie: [
   { id:'uw', nazwa:'Uniwersytet Warszawski', skrot:'UW',
@@ -28,22 +29,36 @@ window.KALK = {
       {n:'Informatyka', progi:[[2022,92.25],[2023,93.65],[2024,91.14],[2025,90.36],[2026,91.1]], suma:'procent', rozne:false, prog:55, s:228, sk:[
         {w:5,t:'PR',p:['pol']},{w:15,t:'R',p:['mat']},{w:10,t:'PR',p:['ang','obcy2']},
         {w:50,t:'R',p:['mat','inf']},
-        {w:20,t:'R',p:['pol','mat','ang','obcy2','bio','chem','fiz','inf','his','wos','geo','filoz','lac']}]},
+        {w:20,t:'R',p:['pol','mat','ang','obcy2','bio','chem','fiz','inf','his','wos','geo','filoz','lac','biz','hsz','hmu','gre']}]},
       {n:'Stosunki międzynarodowe', progi:[[2022,74.08],[2023,73.55],[2024,73.97],[2025,75.66],[2026,77.75]], suma:'procent', rozne:true, prog:50, s:436, sk:[
         {w:25,t:'PR',p:['pol']},{w:20,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},
         {w:35,t:'R',p:['obcy2','his','wos','geo','filoz','lac','bio','chem','fiz','inf']}]},
       {n:'Finanse, biznes i rachunkowość', progi:[[2024,71],[2025,73],[2026,76]], suma:'procent', rozne:true, prog:50, s:172, sk:[
         {w:10,t:'PR',p:['pol']},{w:40,t:'PR',p:['mat']},{w:30,t:'PR',p:['ang','obcy2']},
-        {w:20,t:'R',p:['bio','chem','filoz','fiz','geo','his','inf','obcy2','wos']}]},
+        {w:20,t:'R',p:['bio','chem','filoz','fiz','geo','his','inf','obcy2','wos','biz']}]},
       {n:'Administracja', progi:[[2022,50.02],[2023,50.2],[2024,52.35],[2025,54.68],[2026,61.67]], suma:'procent', rozne:true, prog:50, s:25, sk:[
         {w:35,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:25,t:'PR',p:['ang','obcy2']},
-        {w:25,t:'R',p:['bio','chem','filoz','fiz','geo','his','inf','lac','wos','obcy2']}]},
+        {w:25,t:'R',p:['bio','chem','filoz','fiz','geo','his','inf','lac','wos','obcy2','biz','hsz','hmu']}]},
       {n:'Biotechnologia', progi:[[2022,67.5],[2023,71.67],[2024,68.61],[2025,60.96],[2026,64.54]], suma:'procent', rozne:true, prog:50, s:81, sk:[
         {w:10,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat'],wolny:true},{w:10,t:'PR',p:['ang','obcy2']},
         {w:35,t:'R',p:['bio']},{w:30,t:'R',p:['chem','fiz','inf','mat~0.6']}]},
       {n:'Dziennikarstwo i medioznawstwo', progi:[[2022,64.88],[2023,65.5],[2024,69.2],[2025,66],[2026,71.03]], suma:'procent', rozne:true, prog:50, s:99, sk:[
         {w:35,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},
-        {w:30,t:'R',p:['his','wos','geo','inf','filoz']}]}
+        {w:30,t:'R',p:['his','wos','geo','inf','filoz']}]},
+      {n:'Bezpieczeństwo wewnętrzne', progi:[[2022,56.68],[2023,56.97],[2024,58.59],[2025,59.25],[2026,65.096]], suma:'procent', rozne:true, prog:50, s:65, sk:[
+        {w:25,t:'PR',p:['pol']},{w:20,t:'PR',p:['mat']},{w:20,t:'PR',p:['ang','obcy2']},{w:35,t:'R',p:['obcy2','his','wos','geo','filoz','lac','bio','chem','fiz','inf']}]},
+      {n:'Biologia', progi:[[2022,57.08],[2023,63.14],[2024,62.47],[2025,56.07],[2026,58.62]], suma:'procent', rozne:true, prog:50, s:78, sk:[
+        {w:10,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat'],wolny:true},{w:10,t:'PR',p:['ang','obcy2']},{w:35,t:'R',p:['bio']},{w:30,t:'R',p:['chem','fiz','inf','mat~0.6']}]},
+      {n:'Chemia', progi:[[2022,50.54],[2023,50.58],[2024,50.96],[2025,50.7],[2026,50.179]], suma:'procent', rozne:true, prog:50, s:87, sk:[
+        {w:10,t:'PR',p:['pol']},{w:20,t:'PR',p:['mat'],wolny:true},{w:30,t:'PR',p:['ang','obcy2']},{w:40,t:'R',p:['chem','bio','inf','fiz','mat']}]},
+      {n:'Fizyka', progi:[[2022,67],[2023,69.34],[2024,74.05],[2025,79.11],[2026,81.04]], suma:'procent', rozne:false, prog:65, s:177, sk:[
+        {w:5,t:'PR',p:['pol']},{w:45,t:'R',p:['mat']},{w:5,t:'PR',p:['ang','obcy2']},{w:40,t:'R',p:['mat','fiz','inf','chem']},{w:5,t:'R',p:['fiz']}]},
+      {n:'Historia', progi:[[2022,57.22],[2023,50.4],[2024,50.31],[2025,50.52],[2026,62.4]], suma:'procent', rozne:true, prog:50, s:203, sk:[
+        {w:10,t:'PR',p:['pol']},{w:15,t:'PR',p:['mat']},{w:15,t:'PR',p:['ang','obcy2']},{w:60,t:'R',p:['his','lac','hsz','hmu','gre']}]},
+      {n:'Kognitywistyka', progi:[[2022,67.13],[2023,70.92],[2024,67.2],[2025,65.35],[2026,67.94]], suma:'procent', rozne:true, prog:50, s:236, sk:[
+        {w:20,t:'PR',p:['pol']},{w:35,t:'PR',p:['mat'],wolny:true},{w:15,t:'PR',p:['ang','obcy2']},{w:15,t:'R',p:['bio','chem','filoz','fiz','inf','mat']},{w:15,t:'R',p:['bio','chem','filoz','fiz','inf']}]},
+      {n:'Matematyka', progi:[[2022,84.8],[2023,86.1],[2024,79.79],[2025,80.35],[2026,86.11]], suma:'procent', rozne:false, prog:55, s:321, sk:[
+        {w:5,t:'PR',p:['pol']},{w:65,t:'R',p:['mat']},{w:10,t:'PR',p:['ang','obcy2']},{w:20,t:'R',p:['pol','mat','ang','obcy2','bio','chem','fiz','inf','his','wos','geo','filoz','lac','biz','hsz','hmu','gre']}]}
     ]},
   { id:'uj', nazwa:'Uniwersytet Jagielloński', skrot:'UJ',
     zrodlo:'https://bip.uj.edu.pl/documents/1384597/161027656/zal5uchw62.pdf',
@@ -76,7 +91,29 @@ window.KALK = {
       {n:'Inżynieria biomedyczna', suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']},{w:2,t:'R',p:['inf','bio','ang','obcy2']}]},
       {n:'Budownictwo', suma:'suma', rozne:true, prog:300, sk:[
-        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf']}]}
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf']}]},
+      {n:'Elektronika', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
+      {n:'Elektronika i telekomunikacja', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
+      {n:'Elektrotechnika', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
+      {n:'Informatyka i ekonometria', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf','ang','obcy2']}]},
+      {n:'Cyberbezpieczeństwo', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
+      {n:'Informatyka stosowana', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz']}]},
+      {n:'Informatyka techniczna', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf']}]},
+      {n:'Teleinformatyka', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
+      {n:'Technologia chemiczna', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]},
+      {n:'Geodezja i kartografia', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf','geo']},{w:2,t:'R',p:['mat','fiz','inf','geo','ang','obcy2']}]},
+      {n:'Inżynieria materiałowa', suma:'suma', rozne:true, prog:300, sk:[
+        {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]}
     ]},
   { id:'pwr', nazwa:'Politechnika Wrocławska', skrot:'PWr',
     zrodlo:'https://rekrutacja.pwr.edu.pl/wp-content/uploads/2026/06/WIR-2027_2028-Zalacznik-nr-1-dokument-glowny.pdf',
@@ -95,6 +132,78 @@ window.KALK = {
         {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
       {n:'Cyberbezpieczeństwo', suma:'suma', rozne:false, sk:[
         {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Automatyka przemysłowa', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Biomechanika inżynierska', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['bio','chem','fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Biotechnologia', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['bio','chem','fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Bezpieczeństwo i higiena pracy', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['bio','chem','fiz','geo','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Chemia i analityka przemysłowa', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['chem','fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Chemia i inżynieria materiałów', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['chem','fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Elektronika', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Elektrotechnika', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Geodezja i kartografia', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','geo','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Informatyka algorytmiczna', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Informatyka techniczna', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Inżynieria chemiczna i procesowa', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['chem','fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Inżynieria środowiska', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Inżynieria zarządzania', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Logistyka przemysłowa', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Matematyka i algorytmy sztucznej inteligencji', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Matematyka stosowana i sztuczna inteligencja', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Mechanika i budowa maszyn', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Mechatronika', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Sztuczna inteligencja', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Teleinformatyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Transport', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz','mat'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Zarządzanie', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['biz','fiz','inf'],wolny:true},
+        {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]},
+      {n:'Budownictwo', suma:'suma', rozne:false, sk:[
+        {w:1,t:'PWR',p:['mat'],wolny:true},{w:1,t:'PWR',p:['fiz'],wolny:true},
         {w:.1,t:'PWR',p:['ang','obcy2'],wolny:true},{w:.1,t:'PR1',p:['pol'],wolny:true}]}
     ]},
   { id:'wum', nazwa:'Warszawski Uniwersytet Medyczny', skrot:'WUM',
@@ -119,7 +228,7 @@ window.KALK = {
         {w:1,t:'R',p:['ang~0.8','obcy2~0.8']},{w:1,t:'R',p:['bio','chem','fiz','wos']}],
         progi:[[2022,120.8,324,74],[2023,138,291,74],[2024,50,398,120],[2025,119.8,568,120],[2026,149.8,769,120]]},
       {n:'Pielęgniarstwo', max:200, suma:'suma', rozne:true, zal:12, sk:[
-        {w:1,t:'R',p:['ang~0.8','obcy2~0.8']},{w:1,t:'R',p:['pol','mat','ang','obcy2','bio','chem','fiz','inf','his','wos','geo','filoz','lac']}],
+        {w:1,t:'R',p:['ang~0.8','obcy2~0.8']},{w:1,t:'R',p:['pol','mat','ang','obcy2','bio','chem','fiz','inf','his','wos','geo','filoz','lac','biz','hsz','hmu','gre']}],
         progiUwaga:'W poprzednich latach WUM liczył punkty na pielęgniarstwo inaczej (progi przekraczały dzisiejsze maksimum 200 pkt), więc nie da się ich porównać z nowym wzorem.'}
     ]},
   { id:'umw', nazwa:'Uniwersytet Medyczny we Wrocławiu', skrot:'UMW',
