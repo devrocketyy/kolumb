@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 21 · „Najwyższe prawo”
 Temat: Konstytucja i zasady ustroju
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 610 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-21-ustroj-zasady.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,48 @@ Na zasadzie społecznej gospodarki rynkowej: wolności działalności gospodarcz
 ## Źródła prawa
 
 Konstytucja wymienia źródła prawa powszechnie obowiązującego: konstytucję, ustawy, ratyfikowane umowy międzynarodowe, rozporządzenia, a na obszarze działania organów, które je ustanowiły, akty prawa miejscowego. Ratyfikowana umowa międzynarodowa ratyfikowana za zgodą wyrażoną w ustawie ma pierwszeństwo przed ustawą, jeśli ustawy nie da się z nią pogodzić.
+
+## Hierarchia i historia
+
+Źródła prawa układają się w hierarchię. Na szczycie konstytucja, niżej ratyfikowane umowy międzynarodowe, potem ustawy i rozporządzenia. Akty niższego rzędu nie mogą być sprzeczne z wyższymi. Akty prawa miejscowego, czyli uchwały rad gmin, obowiązują tylko na obszarze danej jednostki.
+
+Obecna konstytucja została uchwalona przez Zgromadzenie Narodowe 2 kwietnia 1997 roku i przyjęta w referendum. Ma preambułę i trzynaście rozdziałów. Preambuła odwołuje się zarówno do wierzących w Boga, jak i do niepodzielających tej wiary.
+
+[pytanie: hierarchia]
+
+Sprawdź się. Ułóż od najwyższego: ustawa, rozporządzenie, konstytucja.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Konstytucja, ustawa, rozporządzenie.
+
+[koniec odpowiedzi]
+
+[pytanie: 1997]
+
+Sprawdź się. Kiedy uchwalono obecną Konstytucję RP i jak ją ostatecznie przyjęto?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Uchwaliło ją Zgromadzenie Narodowe 2 kwietnia 1997 roku, a przyjęto ją w referendum.
+
+[koniec odpowiedzi]
+
+[pytanie: prawo-miejscowe]
+
+Sprawdź się. Gdzie obowiązują akty prawa miejscowego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Tylko na obszarze działania organu, który je wydał, na przykład w danej gminie.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

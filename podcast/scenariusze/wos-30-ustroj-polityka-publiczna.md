@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 30 · „Od problemu do programu”
 Temat: Polityka publiczna w RP
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 530 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-30-ustroj-polityka-publiczna.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -70,6 +70,50 @@ Sprawdź się. Co to jest lobbing?
 [odpowiedź]
 
 Legalne działania grup interesu zmierzające do wpływania na decyzje organów władzy, na przykład na treść ustaw.
+
+[koniec odpowiedzi]
+
+## Rodzaje polityk
+
+Państwo prowadzi wiele polityk publicznych. Polityka fiskalna dotyczy podatków i wydatków budżetu i prowadzi ją rząd. Polityka monetarna dotyczy pieniądza i stóp procentowych i prowadzi ją bank centralny. Są też polityka zdrowotna, edukacyjna, mieszkaniowa, ekologiczna. Ostatni etap cyklu polityki to ewaluacja, czyli ocena, czy osiągnięto zamierzony cel i jakim kosztem.
+
+[pytanie: fiskalna]
+
+Sprawdź się. Czym różni się polityka fiskalna od monetarnej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Fiskalna dotyczy podatków i wydatków publicznych i prowadzi ją rząd. Monetarna dotyczy podaży pieniądza i stóp procentowych i prowadzi ją bank centralny.
+
+[koniec odpowiedzi]
+
+[pytanie: ewaluacja]
+
+Sprawdź się. Czym jest ewaluacja w cyklu polityki publicznej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Oceną skutków polityki: czy osiągnięto cele i jakim kosztem.
+
+[koniec odpowiedzi]
+
+## Dialog społeczny
+
+Ważne decyzje gospodarcze omawia się w Radzie Dialogu Społecznego, gdzie zasiadają przedstawiciele rządu, związków zawodowych i organizacji pracodawców. Projekty ustaw przechodzą też konsultacje społeczne, w których swoje uwagi mogą zgłaszać obywatele i organizacje.
+
+[pytanie: rds]
+
+Sprawdź się. Kto zasiada w Radzie Dialogu Społecznego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przedstawiciele rządu, związków zawodowych i organizacji pracodawców.
 
 [koniec odpowiedzi]
 

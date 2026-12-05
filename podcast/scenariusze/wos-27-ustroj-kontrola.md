@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 27 · „Kto pilnuje pilnujących?”
 Temat: Organy kontroli państwowej i ochrony prawa
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-27-ustroj-kontrola.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -64,6 +64,46 @@ Rzecznik Praw Dziecka stoi na straży praw dziecka. Krajowa Rada Radiofonii i Te
 ## Prokuratura
 
 Prokuratura ściga przestępstwa: prowadzi lub nadzoruje śledztwa i wnosi akty oskarżenia do sądów. Prokuratorem Generalnym jest obecnie z mocy ustawy Minister Sprawiedliwości. To rozwiązanie budzi spory, bo łączy funkcję polityczną z kierowaniem ściganiem przestępstw.
+
+## Inne organy ochrony prawa
+
+Rzecznik Praw Dziecka stoi na straży praw dziecka, a Rzecznik Praw Pacjenta praw pacjentów. Krajowa Rada Radiofonii i Telewizji czuwa nad wolnością słowa w radiu i telewizji oraz interesem publicznym. Prokuratura ściga przestępstwa i wnosi akty oskarżenia do sądów. W rozdziale o organach kontroli państwowej i ochrony prawa konstytucja wymienia NIK, Rzecznika Praw Obywatelskich i KRRiT. Rzecznika Praw Dziecka przewiduje osobny artykuł o prawach dziecka.
+
+[pytanie: rpd]
+
+Sprawdź się. Kto stoi na straży praw dziecka w Polsce?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rzecznik Praw Dziecka.
+
+[koniec odpowiedzi]
+
+[pytanie: krrit]
+
+Sprawdź się. Jakie zadanie ma Krajowa Rada Radiofonii i Telewizji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Stoi na straży wolności słowa w radiu i telewizji, interesu publicznego i prawa do informacji. Między innymi przyznaje koncesje.
+
+[koniec odpowiedzi]
+
+[pytanie: prokuratura]
+
+Sprawdź się. Jaka jest główna rola prokuratury?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Ściganie przestępstw i oskarżanie przed sądem, a także stanie na straży praworządności.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

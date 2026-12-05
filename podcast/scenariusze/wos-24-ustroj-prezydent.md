@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 24 · „Strażnik konstytucji”
 Temat: Prezydent RP
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 670 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-24-ustroj-prezydent.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -82,6 +82,46 @@ Kontrasygnata to podpis premiera pod aktem prezydenta, którym premier przejmuje
 Prezydent nie odpowiada politycznie przed Sejmem. Odpowiada konstytucyjnie przed Trybunałem Stanu za naruszenie konstytucji lub ustawy oraz za przestępstwa. Postawienie go w stan oskarżenia uchwala Zgromadzenie Narodowe większością dwóch trzecich ustawowej liczby członków, na wniosek co najmniej stu czterdziestu członków.
 
 Gdy prezydent nie może sprawować urzędu, jego obowiązki tymczasowo przejmuje marszałek Sejmu, a gdyby i on nie mógł, marszałek Senatu.
+
+## Kadencja i zastępstwo
+
+Prezydenta wybiera się na pięć lat i może być ponownie wybrany tylko raz. Gdy urząd jest opróżniony albo prezydent nie może go tymczasowo sprawować, jego obowiązki przejmuje marszałek Sejmu, a gdyby i on nie mógł, marszałek Senatu. Za naruszenie konstytucji lub ustawy prezydent odpowiada przed Trybunałem Stanu. W stan oskarżenia stawia go Zgromadzenie Narodowe większością dwóch trzecich ustawowej liczby członków.
+
+[pytanie: kadencja-prez]
+
+Sprawdź się. Na ile lat wybierany jest prezydent RP i ile razy może sprawować urząd?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na pięć lat. Może być ponownie wybrany tylko raz, czyli łącznie dwie kadencje.
+
+[koniec odpowiedzi]
+
+[pytanie: zastepstwo]
+
+Sprawdź się. Kto przejmuje obowiązki prezydenta, gdy urząd zostaje opróżniony?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Marszałek Sejmu.
+
+[koniec odpowiedzi]
+
+[pytanie: ts-prezydent]
+
+Sprawdź się. Przed jakim organem prezydent odpowiada konstytucyjnie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przed Trybunałem Stanu.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

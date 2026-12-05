@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 31 · „Z PRL do III RP”
 Temat: Transformacja ustrojowa po 1989 r.
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 620 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-31-ustroj-transformacja.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,50 @@ Sprawdź się. Jakie zadania ma Instytut Pamięci Narodowej?
 [odpowiedź]
 
 Przechowuje akta służb bezpieczeństwa PRL, ściga zbrodnie nazistowskie i komunistyczne, prowadzi edukację historyczną, lustrację i poszukiwania ofiar.
+
+[koniec odpowiedzi]
+
+## Daty transformacji
+
+Kalendarium warto znać na pamięć. Obrady Okrągłego Stołu trwały od lutego do kwietnia 1989 roku. 4 czerwca 1989 roku odbyły się częściowo wolne wybory do Sejmu i wolne do nowo utworzonego Senatu. Pod koniec 1989 roku zmieniono nazwę państwa na Rzeczpospolita Polska i przywrócono orła w koronie. Konstytucja z 1997 roku, NATO w 1999, Unia Europejska w 2004 roku.
+
+[pytanie: 4-czerwca]
+
+Sprawdź się. Dlaczego wybory z 4 czerwca 1989 roku nazywa się częściowo wolnymi?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo w Sejmie większość mandatów zarezerwowano dla PZPR i jej sojuszników, a wolna rywalizacja dotyczyła tylko części miejsc w Sejmie i wszystkich w Senacie.
+
+[koniec odpowiedzi]
+
+[pytanie: nato-ue]
+
+Sprawdź się. W którym roku Polska wstąpiła do NATO, a w którym do Unii Europejskiej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do NATO w 1999 roku, do Unii Europejskiej w 2004 roku.
+
+[koniec odpowiedzi]
+
+## Terapia szokowa
+
+Reforma gospodarcza z przełomu 1989 i 1990 roku, nazywana planem Balcerowicza albo terapią szokową, uwolniła ceny, zrównoważyła budżet i wprowadziła wymienialność złotego. Zahamowała hiperinflację i otworzyła gospodarkę rynkową, ale przyniosła też bezrobocie i upadek wielu państwowych zakładów.
+
+[pytanie: terapia]
+
+Sprawdź się. Podaj jeden pozytywny i jeden negatywny skutek terapii szokowej.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pozytywny: na przykład zahamowanie hiperinflacji i powstanie gospodarki rynkowej. Negatywny: na przykład wzrost bezrobocia i upadek wielu zakładów.
 
 [koniec odpowiedzi]
 

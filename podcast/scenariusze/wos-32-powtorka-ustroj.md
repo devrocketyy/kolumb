@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 32 · Powtórka działu „Jedna ustawa przez całe państwo”
 Temat: Powtórka działu: Ustrój Rzeczypospolitej Polskiej
 Dział: Ustrój Rzeczypospolitej Polskiej (odcinki 21–31)
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 360 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-32-powtorka-ustroj.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -84,6 +84,34 @@ Szóste pytanie. Po roku NIK sprawdza, czy pieniądze z ustawy wydano dobrze. We
 [odpowiedź]
 
 Legalności, gospodarności, celowości i rzetelności.
+
+[koniec odpowiedzi]
+
+## Jeszcze dwa pytania
+
+Na koniec ustawa, która przeszła przez Sejm i Senat, trafia do prezydenta. Prezydent ma wątpliwości, czy jest zgodna z konstytucją.
+
+[pytanie: tk-powt]
+
+Sprawdź się. Do jakiego organu prezydent może skierować ustawę przed podpisaniem, jeśli wątpi w jej zgodność z konstytucją?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do Trybunału Konstytucyjnego.
+
+[koniec odpowiedzi]
+
+[pytanie: weto-powt]
+
+Sprawdź się. Jaką większością Sejm może odrzucić weto prezydenta?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Większością trzech piątych głosów w obecności co najmniej połowy ustawowej liczby posłów.
 
 [koniec odpowiedzi]
 

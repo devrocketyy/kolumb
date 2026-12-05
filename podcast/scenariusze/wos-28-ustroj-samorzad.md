@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 28 · „Trzy piętra władzy lokalnej”
 Temat: Samorząd terytorialny w RP
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 670 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-28-ustroj-samorzad.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -82,6 +82,46 @@ Wojewoda to przedstawiciel rządu w województwie, powoływany przez premiera, k
 Samorządy mają dochody własne, na przykład podatki lokalne i udział w podatkach PIT i CIT, a także subwencje i dotacje z budżetu państwa. Nadzór nad samorządem sprawują premier, wojewodowie i regionalne izby obrachunkowe w zakresie finansów, wyłącznie pod względem legalności, czyli zgodności z prawem.
 
 Mieszkańcy mogą w referendum lokalnym odwołać organy samorządu. Referendum w sprawie odwołania jest ważne, jeśli weźmie w nim udział co najmniej trzy piąte liczby osób, które brały udział w wyborze odwoływanego organu.
+
+## Organy i zadania gminy
+
+W gminie organem stanowiącym, czyli uchwałodawczym, jest rada gminy. Organem wykonawczym jest wójt, w mieście burmistrz, a w dużym mieście prezydent miasta. Gmina wykonuje zadania własne, na przykład prowadzi szkoły podstawowe, wodociągi i drogi gminne, oraz zadania zlecone przez administrację rządową, na przykład prowadzi rejestr mieszkańców. Mieszkańcy mogą w referendum odwołać radę albo wójta przed końcem kadencji.
+
+[pytanie: organy-gminy]
+
+Sprawdź się. Jakie są organy gminy: stanowiący i wykonawczy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Organ stanowiący to rada gminy, a wykonawczy to wójt, burmistrz albo prezydent miasta.
+
+[koniec odpowiedzi]
+
+[pytanie: wlasne-zlecone]
+
+Sprawdź się. Czym różnią się zadania własne gminy od zleconych?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zadania własne służą zaspokajaniu potrzeb wspólnoty i gmina wykonuje je samodzielnie. Zlecone należą do administracji rządowej, która przekazuje je gminie wraz z pieniędzmi.
+
+[koniec odpowiedzi]
+
+[pytanie: odwolanie-wojta]
+
+Sprawdź się. W jaki sposób mieszkańcy mogą odwołać wójta przed końcem kadencji?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W referendum lokalnym.
+
+[koniec odpowiedzi]
 
 ## Na koniec
 

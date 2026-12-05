@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 22 · „Czterystu sześćdziesięciu i stu”
 Temat: Sejm i Senat
 Dział: Ustrój Rzeczypospolitej Polskiej
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 670 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-22-ustroj-parlament.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,50 @@ Sprawdź się. Wymień dwa instrumenty kontroli Sejmu nad rządem.
 [odpowiedź]
 
 Na przykład: wotum nieufności, wotum zaufania, interpelacje i zapytania poselskie, komisje śledcze, absolutorium.
+
+[koniec odpowiedzi]
+
+## Immunitet i zakazy
+
+Poseł i senator mają immunitet formalny: nie można ich pociągnąć do odpowiedzialności karnej bez zgody izby, chyba że sami się na to zgodzą. Immunitet materialny chroni ich za działania wchodzące w zakres mandatu, na przykład wypowiedzi z mównicy. Obowiązuje też incompatibilitas, czyli zakaz łączenia mandatu z niektórymi stanowiskami, na przykład sędziego czy prezesa NIK. Posłowie kontrolują rząd także przez interpelacje i zapytania poselskie, czyli pisemne pytania do ministrów.
+
+[pytanie: immunitet]
+
+Sprawdź się. Czym jest immunitet formalny posła?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zakazem pociągnięcia posła do odpowiedzialności karnej bez zgody Sejmu, chyba że poseł sam wyrazi zgodę.
+
+[koniec odpowiedzi]
+
+[pytanie: incompatibilitas]
+
+Sprawdź się. Co oznacza zasada incompatibilitas?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zakaz łączenia mandatu posła lub senatora z określonymi stanowiskami i funkcjami.
+
+[koniec odpowiedzi]
+
+## Zgromadzenie Narodowe
+
+Gdy Sejm i Senat obradują razem pod przewodnictwem marszałka Sejmu, tworzą Zgromadzenie Narodowe. Zbiera się między innymi, by przyjąć przysięgę prezydenta, uznać jego trwałą niezdolność do sprawowania urzędu albo postawić go w stan oskarżenia przed Trybunałem Stanu.
+
+[pytanie: zgromadzenie-narodowe]
+
+Sprawdź się. Podaj przykład sytuacji, w której zbiera się Zgromadzenie Narodowe.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład przyjęcie przysięgi od nowo wybranego prezydenta.
 
 [koniec odpowiedzi]
 

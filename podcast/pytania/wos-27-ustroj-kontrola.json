@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-27-ustroj-kontrola",
   "pytania": [
-    {"id": "nik", "typ": "abcd", "pytanie": "Kryterium kontroli NIK NIE jest:", "odpowiedzi": ["Popularność", "Legalność", "Gospodarność", "Rzetelność"], "poprawna": 0, "wyjasnienie": "Także celowość."},
-    {"id": "rpo", "typ": "abcd", "pytanie": "Rzecznika Praw Obywatelskich powołuje:", "odpowiedzi": ["Sejm za zgodą Senatu", "Prezydent", "Premier", "Sąd Najwyższy"], "poprawna": 0, "wyjasnienie": "Na 5 lat."},
-    {"id": "podsumowanie", "typ": "abcd", "pytanie": "Najwyższa Izba Kontroli podlega:", "odpowiedzi": ["Sejmowi", "Rządowi", "Prezydentowi", "Sądowi Najwyższemu"], "poprawna": 0, "wyjasnienie": "Prezesa powołuje Sejm za zgodą Senatu na 6 lat."}
+    {
+      "id": "nik",
+      "typ": "abcd",
+      "pytanie": "Kryterium kontroli NIK NIE jest:",
+      "odpowiedzi": [
+        "Popularność",
+        "Legalność",
+        "Gospodarność",
+        "Rzetelność"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Także celowość."
+    },
+    {
+      "id": "rpo",
+      "typ": "abcd",
+      "pytanie": "Rzecznika Praw Obywatelskich powołuje:",
+      "odpowiedzi": [
+        "Sejm za zgodą Senatu",
+        "Prezydent",
+        "Premier",
+        "Sąd Najwyższy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Na 5 lat."
+    },
+    {
+      "id": "rpd",
+      "typ": "abcd",
+      "pytanie": "Prawa dziecka chroni w szczególności:",
+      "odpowiedzi": [
+        "Rzecznik Praw Dziecka",
+        "Trybunał Stanu",
+        "Krajowa Rada Sądownictwa",
+        "Państwowa Komisja Wyborcza"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Organ powoływany przez Sejm za zgodą Senatu."
+    },
+    {
+      "id": "krrit",
+      "typ": "abcd",
+      "pytanie": "Koncesje na nadawanie programów radiowych i telewizyjnych przyznaje:",
+      "odpowiedzi": [
+        "KRRiT",
+        "NIK",
+        "RPO",
+        "NBP"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Organ stojący na straży wolności słowa w mediach."
+    },
+    {
+      "id": "prokuratura",
+      "typ": "abcd",
+      "pytanie": "Akt oskarżenia do sądu w sprawach karnych wnosi zwykle:",
+      "odpowiedzi": [
+        "prokurator",
+        "Rzecznik Praw Obywatelskich",
+        "NIK",
+        "wojewoda"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Prokuratura ściga przestępstwa."
+    },
+    {
+      "id": "podsumowanie",
+      "typ": "abcd",
+      "pytanie": "Najwyższa Izba Kontroli podlega:",
+      "odpowiedzi": [
+        "Sejmowi",
+        "Rządowi",
+        "Prezydentowi",
+        "Sądowi Najwyższemu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Prezesa powołuje Sejm za zgodą Senatu na 6 lat."
+    }
   ]
 }

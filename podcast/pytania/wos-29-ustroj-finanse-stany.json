@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-29-ustroj-finanse-stany",
   "pytania": [
-    {"id": "budzet", "typ": "abcd", "pytanie": "Wobec ustawy budżetowej prezydent:", "odpowiedzi": ["Nie może jej zawetować", "Może ją zawetować", "Ma 21 dni na podpis", "Nie musi jej podpisywać"], "poprawna": 0, "wyjasnienie": "Ma 7 dni i może skierować ją do TK."},
-    {"id": "stany", "typ": "abcd", "pytanie": "Stan klęski żywiołowej wprowadza:", "odpowiedzi": ["Rada Ministrów", "Prezydent", "Sejm", "Wojewoda"], "poprawna": 0, "wyjasnienie": "Na maksymalnie 30 dni."},
-    {"id": "wyjatkowy", "typ": "abcd", "pytanie": "Stan wyjątkowy można wprowadzić na maksymalnie:", "odpowiedzi": ["90 dni", "30 dni", "60 dni", "1 rok"], "poprawna": 0, "wyjasnienie": "Jednorazowo przedłużenie o 60 dni za zgodą Sejmu."}
+    {
+      "id": "budzet",
+      "typ": "abcd",
+      "pytanie": "Wobec ustawy budżetowej prezydent:",
+      "odpowiedzi": [
+        "Nie może jej zawetować",
+        "Może ją zawetować",
+        "Ma 21 dni na podpis",
+        "Nie musi jej podpisywać"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ma 7 dni i może skierować ją do TK."
+    },
+    {
+      "id": "stany",
+      "typ": "abcd",
+      "pytanie": "Stan klęski żywiołowej wprowadza:",
+      "odpowiedzi": [
+        "Rada Ministrów",
+        "Prezydent",
+        "Sejm",
+        "Wojewoda"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Na maksymalnie 30 dni."
+    },
+    {
+      "id": "wyjatkowy",
+      "typ": "abcd",
+      "pytanie": "Stan wyjątkowy można wprowadzić na maksymalnie:",
+      "odpowiedzi": [
+        "90 dni",
+        "30 dni",
+        "60 dni",
+        "1 rok"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Jednorazowo przedłużenie o 60 dni za zgodą Sejmu."
+    },
+    {
+      "id": "rpp",
+      "typ": "abcd",
+      "pytanie": "Stopy procentowe NBP ustala:",
+      "odpowiedzi": [
+        "Rada Polityki Pieniężnej",
+        "Minister Finansów",
+        "Sejm w ustawie budżetowej",
+        "Prezydent"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Organ NBP."
+    },
+    {
+      "id": "stopy",
+      "typ": "abcd",
+      "pytanie": "Podwyższenie stóp procentowych zwykle:",
+      "odpowiedzi": [
+        "ogranicza inflację",
+        "zwiększa inflację",
+        "obniża koszt kredytów",
+        "zwiększa deficyt budżetowy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Droższy kredyt ogranicza popyt."
+    },
+    {
+      "id": "90-dni",
+      "typ": "abcd",
+      "pytanie": "W czasie stanu nadzwyczajnego i 90 dni po nim nie wolno:",
+      "odpowiedzi": [
+        "przeprowadzać wyborów do Sejmu",
+        "wydawać rozporządzeń",
+        "zbierać się Sejmowi",
+        "orzekać sądom"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ochrona przed nadużyciem stanu nadzwyczajnego."
+    }
   ]
 }

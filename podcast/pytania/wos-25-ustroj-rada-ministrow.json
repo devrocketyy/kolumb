@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-25-ustroj-rada-ministrow",
   "pytania": [
-    {"id": "kroki", "typ": "abcd", "pytanie": "W trzecim kroku tworzenia rządu Sejm udziela wotum zaufania większością:", "odpowiedzi": ["Zwykłą", "Bezwzględną", "2/3", "3/5"], "poprawna": 0, "wyjasnienie": "W krokach 1 i 2 — bezwzględną."},
-    {"id": "domniemanie", "typ": "abcd", "pytanie": "Sprawy polityki państwa niezastrzeżone dla innych organów należą do:", "odpowiedzi": ["Rady Ministrów", "Prezydenta", "Sejmu", "Senatu"], "poprawna": 0, "wyjasnienie": "Domniemanie kompetencji rządu."},
-    {"id": "konstruktywne", "typ": "abcd", "pytanie": "Wniosek o konstruktywne wotum nieufności musi zawierać:", "odpowiedzi": ["Nazwisko kandydata na nowego premiera", "Projekt nowej konstytucji", "Zgodę prezydenta", "Podpisy 100 tys. obywateli"], "poprawna": 0, "wyjasnienie": "Składa go co najmniej 46 posłów."}
+    {
+      "id": "kroki",
+      "typ": "abcd",
+      "pytanie": "W trzecim kroku tworzenia rządu Sejm udziela wotum zaufania większością:",
+      "odpowiedzi": [
+        "Zwykłą",
+        "Bezwzględną",
+        "2/3",
+        "3/5"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "W krokach 1 i 2 — bezwzględną."
+    },
+    {
+      "id": "domniemanie",
+      "typ": "abcd",
+      "pytanie": "Sprawy polityki państwa niezastrzeżone dla innych organów należą do:",
+      "odpowiedzi": [
+        "Rady Ministrów",
+        "Prezydenta",
+        "Sejmu",
+        "Senatu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Domniemanie kompetencji rządu."
+    },
+    {
+      "id": "konstruktywne",
+      "typ": "abcd",
+      "pytanie": "Wniosek o konstruktywne wotum nieufności musi zawierać:",
+      "odpowiedzi": [
+        "Nazwisko kandydata na nowego premiera",
+        "Projekt nowej konstytucji",
+        "Zgodę prezydenta",
+        "Podpisy 100 tys. obywateli"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Składa go co najmniej 46 posłów."
+    },
+    {
+      "id": "wotum-ministra",
+      "typ": "abcd",
+      "pytanie": "Wniosek o wotum nieufności wobec ministra może zgłosić co najmniej:",
+      "odpowiedzi": [
+        "69 posłów",
+        "46 posłów",
+        "15 posłów",
+        "100 posłów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Uchwala się go większością ustawowej liczby posłów."
+    },
+    {
+      "id": "rozporzadzenie",
+      "typ": "abcd",
+      "pytanie": "Rozporządzenie wydaje się:",
+      "odpowiedzi": [
+        "na podstawie upoważnienia ustawowego",
+        "w referendum",
+        "na wniosek obywateli",
+        "bez podstawy w ustawie"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ma charakter wykonawczy."
+    },
+    {
+      "id": "wotum-zaufania",
+      "typ": "abcd",
+      "pytanie": "Nieuzyskanie przez rząd wotum zaufania prowadzi do:",
+      "odpowiedzi": [
+        "dymisji rządu",
+        "rozwiązania Senatu",
+        "referendum",
+        "stanu wyjątkowego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Art. 160 Konstytucji."
+    }
   ]
 }
