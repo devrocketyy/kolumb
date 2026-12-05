@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 55 · „Artykuł piąty”
 Temat: NATO i inne organizacje międzynarodowe
 Dział: Stosunki międzynarodowe
-Długość: ok. 5 minut (format 2.0, ok. 500 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 540 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-55-mdz-nato-organizacje.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -98,6 +98,22 @@ Sprawdź się. Z jakiej konferencji wyrosła OBWE?
 [odpowiedź]
 
 Z Konferencji Bezpieczeństwa i Współpracy w Europie w Helsinkach w 1975 roku.
+
+[koniec odpowiedzi]
+
+## Rada Europy
+
+Nie myl Rady Europy z instytucjami Unii. Rada Europy to osobna organizacja z siedzibą w Strasburgu, powstała w 1949 roku. Jej najważniejszym osiągnięciem jest Europejska Konwencja Praw Człowieka.
+
+[pytanie: rada-europy-nato]
+
+Sprawdź się. Z jakiego dokumentu słynie Rada Europy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Z Europejskiej Konwencji Praw Człowieka.
 
 [koniec odpowiedzi]
 

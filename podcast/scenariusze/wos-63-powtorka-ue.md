@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 63 · „Od węgla do euro”
 Temat: Powtórka działu: Integracja europejska. Zakończenie kursu
 Dział: Integracja europejska (odcinki 60–62)
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 290 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-63-powtorka-ue.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -86,6 +86,34 @@ Sprawdź się. Podaj dwie korzyści Polski z członkostwa w Unii.
 [odpowiedź]
 
 Na przykład: fundusze unijne na drogi i infrastrukturę, dopłaty dla rolników, swoboda pracy i studiów w innych krajach, dostęp do jednolitego rynku, strefa Schengen.
+
+[koniec odpowiedzi]
+
+## Dwa ostatnie
+
+Na koniec dwie różnice, które warto mieć w małym palcu.
+
+[pytanie: rozp-powt]
+
+Sprawdź się. Które akty prawa UE nie są wiążące?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zalecenia i opinie.
+
+[koniec odpowiedzi]
+
+[pytanie: schengen-powt]
+
+Sprawdź się. Od którego roku Polska jest w strefie Schengen?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Od 2007 roku.
 
 [koniec odpowiedzi]
 

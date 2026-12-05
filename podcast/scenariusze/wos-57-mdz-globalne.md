@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 57 · „Telefon z sześciu kontynentów”
 Temat: Globalizacja i problemy globalne
 Dział: Stosunki międzynarodowe
-Długość: ok. 5 minut (format 2.0, ok. 470 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 540 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-57-mdz-globalne.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -96,6 +96,22 @@ Sprawdź się. Jaka cecha łączy wszystkie problemy globalne?
 [odpowiedź]
 
 Dotyczą całej ludzkości i nie da się ich rozwiązać w pojedynkę, wymagają współpracy międzynarodowej.
+
+[koniec odpowiedzi]
+
+## Ochrona klimatu
+
+Porozumienie paryskie z 2015 roku zobowiązało państwa do ograniczania emisji gazów cieplarnianych, tak aby wzrost średniej temperatury utrzymać wyraźnie poniżej dwóch stopni względem epoki przedprzemysłowej. Wcześniej obowiązywał protokół z Kioto. Problemem jest to, że koszty redukcji ponoszą państwa dziś, a korzyści widać po latach.
+
+[pytanie: paryz]
+
+Sprawdź się. Czego dotyczy porozumienie paryskie z 2015 roku?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Ograniczania zmian klimatu przez redukcję emisji gazów cieplarnianych.
 
 [koniec odpowiedzi]
 

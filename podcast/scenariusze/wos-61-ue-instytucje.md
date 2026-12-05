@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 61 · „Trzy rady i jeden parlament”
 Temat: Instytucje Unii Europejskiej
 Dział: Integracja europejska
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 570 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-61-ue-instytucje.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -70,6 +70,62 @@ Sprawdź się. Gdzie ma siedzibę Trybunał Sprawiedliwości Unii Europejskiej?
 [odpowiedź]
 
 W Luksemburgu.
+
+[koniec odpowiedzi]
+
+## Kto co robi
+
+Prawo inicjatywy ustawodawczej ma głównie Komisja Europejska. Akty prawne uchwalają wspólnie Parlament Europejski i Rada Unii Europejskiej w zwykłej procedurze ustawodawczej. Parlament wybierany jest w wyborach bezpośrednich co pięć lat, a posłowie zasiadają w grupach politycznych, nie narodowych. Komisarze, po jednym z każdego państwa, mają działać w interesie całej Unii, a nie swojego kraju. Parlament może uchwalić wotum nieufności wobec całej Komisji.
+
+[pytanie: inicjatywa]
+
+Sprawdź się. Która instytucja ma prawo inicjatywy ustawodawczej w UE?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Komisja Europejska.
+
+[koniec odpowiedzi]
+
+[pytanie: procedura]
+
+Sprawdź się. Kto uchwala akty prawne UE w zwykłej procedurze ustawodawczej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Parlament Europejski wspólnie z Radą Unii Europejskiej.
+
+[koniec odpowiedzi]
+
+## Bank i obywatele
+
+Europejski Bank Centralny we Frankfurcie prowadzi politykę pieniężną strefy euro. Europejski Rzecznik Praw Obywatelskich przyjmuje skargi na złe administrowanie w instytucjach Unii. Obywatele mogą też złożyć europejską inicjatywę obywatelską, jeśli zbiorą milion podpisów w kilku państwach.
+
+[pytanie: ebc]
+
+Sprawdź się. Gdzie ma siedzibę Europejski Bank Centralny i czym się zajmuje?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+We Frankfurcie nad Menem. Prowadzi politykę pieniężną strefy euro.
+
+[koniec odpowiedzi]
+
+[pytanie: inicjatywa-obyw]
+
+Sprawdź się. Ile podpisów trzeba zebrać pod europejską inicjatywą obywatelską?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Milion, w co najmniej kilku państwach członkowskich.
 
 [koniec odpowiedzi]
 

@@ -41,7 +41,7 @@ Do NATO w tysiąc dziewięćset dziewięćdziesiątym dziewiątym roku, do Unii 
 
 Polska współpracuje z sąsiadami w Trójkącie Weimarskim z Francją i Niemcami, w Grupie Wyszehradzkiej z Czechami, Słowacją i Węgrami, w Inicjatywie Trójmorza łączącej państwa między Bałtykiem, Adriatykiem i Morzem Czarnym oraz w ramach Partnerstwa Wschodniego Unii.
 
-Po rosyjskiej agresji na Ukrainę Polska stała się jednym z najważniejszych wsparć Ukrainy i znacząco zwiększyła wydatki na obronność, do ponad czterech procent PKB.
+Po rosyjskiej agresji na Ukrainę Polska stała się jednym z najważniejszych wsparć Ukrainy i znacząco zwiększyła wydatki na obronność.
 
 [pytanie: weimar]
 
