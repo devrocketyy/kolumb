@@ -32,8 +32,14 @@
 
 Bez `APP_URLS` funkcje działają dokładnie jak dotąd (tylko `APP_URL`).
 
+## Stan wdrożenia (5.12.2026)
+- Migracja 014, treści OWoPC (21 plików, 2 553 fiszki), funkcje checkout / portal / stripe-webhook i sekrety: wgrane.
+- Storage `kursy/owopc`: Moduł 0, moduły 01–19 (oryginały 11–26 MB), 8 arkuszy i 2 pliki odpowiedzi.
+- Stripe: cena kursu tylko w trybie testowym. Przed premierą trzeba dodać cenę live i podmienić `STRIPE_PRICE_KURS_OWOPC`.
+- Netlify: projekt `indexlab-kursy`, domena kursy.indexlab.pl. Przed premierą: „Make public” i `PRYWATNE.wlaczone = false`.
+
 ## Do zrobienia później
-- PDF-y modułów: kompresja (cel 3–5 MB na moduł, dziś 11–26 MB) i wgranie do Storage.
+- PDF-y modułów: kompresja (cel 3–5 MB na moduł). Wgrane są oryginały 11–26 MB, więc limit transferu na darmowym planie Supabase może się szybko skończyć.
 - Mail powitalny po zakupie (Resend) i maile opieki z docs/26.
 - Filtr „tylko rdzeń ★”, bank pytań ABCD, arkusze interaktywne, arkusze centralne (docs/26).
 - Strona `indexlab.pl`: przycisk „Kup kurs” → `https://kursy.indexlab.pl/#/plany`.
