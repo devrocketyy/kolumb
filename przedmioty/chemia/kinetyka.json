@@ -500,6 +500,60 @@
      "przod": "Rozpoznaj: −286 kJ/mol.",
      "tyl": "Entalpia tworzenia H₂O(c)",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
+    },
+    {
+     "id": "fcfcd6761",
+     "przod": "Znak ΔH a ciepło w równaniu termochemicznym",
+     "tyl": "ΔH < 0 — układ oddaje ciepło (egzotermiczna); ΔH > 0 — układ pobiera ciepło (endotermiczna); ΔH dotyczy liczby moli z równania.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
+    },
+    {
+     "id": "f5d6a93e2",
+     "przod": "Jak obliczyć ciepło wydzielone przy spaleniu danej masy substancji?",
+     "tyl": "Przeliczyć masę na mole (n = m/M) i pomnożyć przez entalpię reakcji przypadającą na mol z równania: Q = n · |ΔH|.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
+    },
+    {
+     "id": "fddfa7218",
+     "przod": "Entalpia reakcji odwrotnej",
+     "tyl": "Ma tę samą wartość bezwzględną i przeciwny znak.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
+    },
+    {
+     "id": "fc2632a26",
+     "przod": "Entalpia reakcji pomnożonej przez współczynnik",
+     "tyl": "Mnoży się ją przez ten sam współczynnik (np. dwa razy więcej moli — dwa razy większe ΔH).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
+    },
+    {
+     "id": "fb4737c57",
+     "przod": "Rozpuszczanie NH₄NO₃ w wodzie — efekt cieplny",
+     "tyl": "Endotermiczne — roztwór się ochładza (zastosowanie w zimnych okładach).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
+    },
+    {
+     "id": "ffc82cb9b",
+     "przod": "Rozpuszczanie NaOH lub stęż. H₂SO₄ w wodzie — efekt cieplny",
+     "tyl": "Silnie egzotermiczne — roztwór się nagrzewa; kwas wlewa się do wody, nie odwrotnie.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
+    },
+    {
+     "id": "f3042dab5",
+     "przod": "Energia wiązania a ΔH — wzór",
+     "tyl": "ΔH = Σ energii wiązań zrywanych (substraty) − Σ energii wiązań tworzonych (produkty).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
+    },
+    {
+     "id": "fb5b9dcd5",
+     "przod": "Dlaczego zrywanie wiązań jest endotermiczne?",
+     "tyl": "Rozerwanie wiązania wymaga dostarczenia energii; tworzenie wiązań energię uwalnia.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
+    },
+    {
+     "id": "fa95f191f",
+     "przod": "Ciepło Q w kalorymetrze — wzór",
+     "tyl": "Q = m · c · ΔT, gdzie m – masa wody, c – ciepło właściwe (4,18 J/(g·K)), ΔT – zmiana temperatury.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.1–4"
     }
    ],
    "pytania": [
@@ -1500,6 +1554,66 @@
      "id": "fe9b07996",
      "przod": "Rozpoznaj: Enzym — białko przyspieszające reakcje w organizmach.",
      "tyl": "Biokatalizator",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "f13c4fce2",
+     "przod": "Szybkość średnia reakcji — wzór",
+     "tyl": "v = Δc / Δt — zmiana stężenia substratu (ze znakiem minus) lub produktu w jednostce czasu.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "f5ae8e4c4",
+     "przod": "Jak zmieni się szybkość reakcji v = k[A]²[B] po dwukrotnym wzroście [A]?",
+     "tyl": "Wzrośnie czterokrotnie (2²).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "f1d072dc1",
+     "przod": "Jak zmieni się szybkość reakcji v = k[A][B] po dwukrotnym zmniejszeniu objętości naczynia (gazy)?",
+     "tyl": "Stężenia obu reagentów wzrosną dwukrotnie, więc szybkość wzrośnie czterokrotnie.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "f22d52cc7",
+     "przod": "Reguła van ’t Hoffa — obliczenie",
+     "tyl": "Wzrost temperatury o 10°C zwiększa szybkość 2–4 razy; o 30°C przy współczynniku 2 — 2³ = 8 razy.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "f8bcfba28",
+     "przod": "Dlaczego wzrost temperatury przyspiesza reakcję (dwa powody)?",
+     "tyl": "Rośnie liczba zderzeń cząsteczek i (głównie) odsetek zderzeń o energii ≥ energii aktywacji, czyli zderzeń skutecznych.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "fd8b20c64",
+     "przod": "Jak katalizator przyspiesza reakcję?",
+     "tyl": "Umożliwia przebieg reakcji inną drogą o niższej energii aktywacji; nie zużywa się i nie zmienia ΔH.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "fcfaab007",
+     "przod": "Wykres energii z katalizatorem i bez",
+     "tyl": "Z katalizatorem „garb” (energia aktywacji) jest niższy; poziom energii substratów i produktów — ten sam.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "fdd598909",
+     "przod": "Jak doświadczalnie zbadać wpływ stężenia na szybkość?",
+     "tyl": "Prowadzić reakcję przy różnych stężeniach jednego reagenta, przy stałej temperaturze i stopniu rozdrobnienia; mierzyć np. czas wydzielenia gazu lub zmętnienia.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "ff758b007",
+     "przod": "Próba kontrolna w doświadczeniu kinetycznym",
+     "tyl": "Zestaw identyczny pod każdym względem poza badanym czynnikiem — pozwala porównać wyniki.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
+    },
+    {
+     "id": "fb765f319",
+     "przod": "Rozkład H₂O₂ — katalizatory",
+     "tyl": "MnO₂ (heterogeniczny), jony Fe³⁺ lub I⁻ (homogeniczny), enzym katalaza; wydziela się tlen.",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.5–7"
     }
    ],
@@ -2543,6 +2657,66 @@
      "id": "f263c0d8c",
      "przod": "Rozpoznaj: Zmiana składu układu w odpowiedzi na zmianę warunków.",
      "tyl": "Przesunięcie równowagi",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "fd4d0f684",
+     "przod": "Jak obliczyć stałą równowagi metodą tabelki?",
+     "tyl": "Zapisać stężenia początkowe, zmiany (wg współczynników) i stężenia równowagowe; podstawić równowagowe do wyrażenia na K.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "f7cc8e68f",
+     "przod": "Q < K — kierunek reakcji",
+     "tyl": "Reakcja przebiega w prawo (w stronę produktów), aż Q = K.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "f478b2307",
+     "przod": "Q > K — kierunek reakcji",
+     "tyl": "Reakcja przebiega w lewo (w stronę substratów).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "f06a0124e",
+     "przod": "Zmiana ciśnienia przy jednakowej liczbie moli gazów po obu stronach",
+     "tyl": "Nie przesuwa równowagi, np. H₂ + I₂ ⇄ 2 HI.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "ffccd8a74",
+     "przod": "Wpływ temperatury na stałą równowagi reakcji egzotermicznej",
+     "tyl": "Wzrost temperatury zmniejsza K (równowaga przesuwa się w lewo).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "fbefc2d99",
+     "przod": "Wpływ temperatury na stałą równowagi reakcji endotermicznej",
+     "tyl": "Wzrost temperatury zwiększa K (równowaga przesuwa się w prawo).",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "f88701f2b",
+     "przod": "Barwa układu 2 NO₂ ⇄ N₂O₄ (ΔH < 0) po ogrzaniu",
+     "tyl": "Ciemnieje — równowaga przesuwa się w lewo, rośnie stężenie brunatnego NO₂.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "f3a607655",
+     "przod": "Chromiany i dichromiany — wpływ pH",
+     "tyl": "2 CrO₄²⁻ (żółty) + 2 H⁺ ⇄ Cr₂O₇²⁻ (pomarańczowy) + H₂O; zakwaszenie — pomarańczowy, alkalizacja — żółty.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "fa57f8bcc",
+     "przod": "Dlaczego w syntezie amoniaku stosuje się ok. 450°C, choć reakcja jest egzotermiczna?",
+     "tyl": "Kompromis — niższa temperatura dałaby większą wydajność, ale reakcja byłaby zbyt wolna; katalizator żelazowy działa w tej temperaturze.",
+     "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
+    },
+    {
+     "id": "f387d54d5",
+     "przod": "Stała dla reakcji o współczynnikach pomnożonych przez n",
+     "tyl": "K′ = Kⁿ.",
      "zrodlo": "Opracowanie IndexLab · Wymagania egzaminacyjne 2027, chemia (zakres rozszerzony), dz. IV.8–11"
     }
    ],
