@@ -11,7 +11,8 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const DIR = join(ROOT, 'przedmioty');
+// Treści leżą poza publicznym repozytorium: TRESCI_DIR albo sąsiedni klon prywatnego repo kolumb-tresci.
+const DIR = process.env.TRESCI_DIR || join(ROOT, '..', 'kolumb-tresci', 'przedmioty');
 const LITERY = ['A', 'B', 'C', 'D'];
 const ID = /^[a-z0-9-]+$/;
 

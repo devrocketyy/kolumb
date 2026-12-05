@@ -49,7 +49,7 @@ edytuj('manifest.webmanifest', (m) => {
 
 let wersja = process.env.COMMIT_REF || '';
 try { wersja ||= execSync('git rev-parse HEAD', { cwd: ROOT }).toString().trim(); } catch { /* bez gita */ }
-edytuj('sw.js', (s) => s.replace("'indexlab-__BUILD__'", `'indexlab-kursy-${(wersja || String(Date.now())).slice(0, 8)}'`).replace("  'css/nowy.css',", "  'css/nowy.css',\n  'css/kursy.css',").replace("  'przedmioty/index.json',\n", ''));
+edytuj('sw.js', (s) => s.replace("'indexlab-__BUILD__'", `'indexlab-kursy-${(wersja || String(Date.now())).slice(0, 8)}'`).replace("  'css/nowy.css',", "  'css/nowy.css',\n  'css/kursy.css',"));
 
 // Netlify: nagłówki (bez indeksowania do premiery, świeży service worker).
 writeFileSync(join(OUT, '_headers'), `/*\n  X-Robots-Tag: noindex, nofollow\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n/sw.js\n  Cache-Control: no-cache\n`);

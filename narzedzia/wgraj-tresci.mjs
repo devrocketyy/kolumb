@@ -13,7 +13,8 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const ROOT = new URL('../przedmioty/', import.meta.url).pathname;
+// Treści leżą poza publicznym repozytorium: TRESCI_DIR albo sąsiedni klon prywatnego repo kolumb-tresci.
+const ROOT = process.env.TRESCI_DIR || new URL('../../kolumb-tresci/przedmioty/', import.meta.url).pathname;
 // Darmowa część: ok. 30% fiszek (pierwsze działy po kolei, aż suma przekroczy 30%) i ok. 30% arkuszy CKE (najnowsze).
 const CZESC_DARMOWA = 0.3;
 const DEMO = {}; // opcjonalnie: ręczna lista działów demo dla przedmiotu, np. { historia: ['umiejetnosci', 'starozytnosc'] }

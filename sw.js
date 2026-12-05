@@ -29,29 +29,12 @@ const SHELL = [
   'ikony/ikona-192.png',
   'ikony/ikona-512.png',
   'ikony/apple-touch-icon.png',
-  'przedmioty/index.json',
 ];
 
 async function precache() {
   const cache = await caches.open(VERSION);
   await cache.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' })));
-  // Wszystkie przedmioty z indeksu — żeby nauka działała bez internetu.
-  try {
-    const res = await cache.match('przedmioty/index.json');
-    const idx = await res.json();
-    const files = Array.isArray(idx) ? idx : idx.przedmioty || [];
-    const extra = [];
-    for (const f of files) {
-      const res = await fetch(`przedmioty/${f}`, { cache: 'reload' });
-      if (!res.ok) continue;
-      await cache.put(`przedmioty/${f}`, res.clone());
-      const subj = await res.json();
-      [...(subj.dzialy || []), ...(subj.arkusze || []), ...(subj.bank || []), subj.aktualnosci].forEach((x) => x && x.plik && extra.push(`przedmioty/${x.plik}`));
-    }
-    await cache.addAll(extra.map((u) => new Request(u, { cache: 'reload' })));
-  } catch (e) {
-    /* przedmioty zostaną zapisane przy pierwszym użyciu */
-  }
+  // Treści przedmiotów nie leżą na serwerze: pochodzą z bazy (js/dostep.js trzyma ich kopię offline w Cache API).
 }
 
 self.addEventListener('install', (event) => {
@@ -116,13 +99,6 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(req).catch(async () => (await caches.match('index.html')) || (await caches.match('./')))
     );
-    return;
-  }
-  // Spis przedmiotów: najpierw sieć (nowe przedmioty widać od razu).
-  // Treści przedmiotów: od razu z pamięci telefonu, aktualizacja w tle — start bez czekania na sieć.
-  // Nowe wdrożenie i tak odświeża całą pamięć (zmiana VERSION), więc poprawki treści docierają przy aktualizacji.
-  if (url.pathname.endsWith('/przedmioty/index.json')) {
-    event.respondWith(networkFirst(req));
     return;
   }
   if (url.pathname.endsWith('.json')) {

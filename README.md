@@ -84,7 +84,7 @@ przedmioty/
   wos/<dział>.json                         działy z poddziałami, fiszkami i pytaniami
   wos/arkusze/<arkusz>.json                zadania maturalne
 narzedzia/zbuduj-indeks.mjs                sprawdza treści i buduje przedmioty/index.json
-narzedzia/dopisz-z-tekstu.py               szybkie dopisywanie fiszek z pliku tekstowego
+(w prywatnym repo kolumb-tresci) dopisz-z-tekstu.py, zbuduj-*.py, nowy-przedmiot.mjs — zob. docs/28-tresci-prywatne.md
 .github/workflows/pages.yml                automatyczne wdrożenie na GitHub Pages
 ```
 
