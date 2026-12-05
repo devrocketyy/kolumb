@@ -146,3 +146,13 @@ button.usun:hover{background:var(--card);color:var(--bad)}
 .leg .lg.dot.ok{border-color:var(--ok)!important}.leg .lg.dot.bad{border-color:var(--bad)!important}
 @media (max-width:520px){.wyk{font-size:17px}.wyk .wv{font-size:17px}.wyk .jl text{font-size:15px}}
 @media (max-width:520px){.tp th:nth-child(5),.tp td:nth-child(5){display:none}.tp{font-size:13px}}
+.dodaj .wiecej{border-style:solid;color:var(--mut);background:none}
+.dodaj .wiecej::before{content:none}
+.udost{width:100%;min-height:46px;margin-top:16px;font-size:15px}
+.zysk{margin:14px 0 6px;padding:16px 18px;border-radius:16px;border:1.5px solid color-mix(in srgb,var(--ok) 35%,var(--line));background:color-mix(in srgb,var(--ok) 6%,var(--card))}
+.zysk h4{font-size:16px;margin-bottom:8px}
+.zysk ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.zysk li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.zysk li span{flex:1 1 auto}
+.zysk li b{color:var(--ok);font-family:"Inter Tight",Inter,sans-serif;font-size:17px}
+.zysk li a{font-size:13px;font-weight:600;color:var(--ink);text-underline-offset:3px}
