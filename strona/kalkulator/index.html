@@ -57,8 +57,9 @@ crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)).then(b=>{const h=[..
 <section class="band klicz" id="licz"><div class="in uklad">
   <section class="karta wejscie" aria-label="Twoje wyniki">
     <div class="naglowek"><h2>Twoje wyniki</h2><button class="wyczysc" id="wyczysc" type="button">Wyczyść</button></div>
-    <p class="mut drobne">Procenty z matury. <b>P</b> to poziom podstawowy, <b>R</b> to rozszerzony.</p>
+    <p class="mut drobne">Wpisz procenty z matury: <b>P</b> — podstawa, <b>R</b> — rozszerzenie. Pozostałe przedmioty dodaj z listy poniżej.</p>
     <div id="pola"></div>
+    <div id="dodajW"><p class="dt">Dodaj przedmiot</p><div class="dodaj" id="dodaj"></div></div>
     <p class="mut drobne">Wyniki zapisują się tylko w tej przeglądarce.</p>
   </section>
   <section class="wyj" aria-label="Wyniki">
