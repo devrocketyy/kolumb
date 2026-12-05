@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """IndexLab — zamienia scenariusz odcinka na MP3 (Google Cloud Text-to-Speech) i plik z czasami pytań.
 
-  python3 narzedzia/podcast-tts.py podcast/scenariusze/biologia-06-woda.md [--glos pl-PL-Chirp3-HD-Charon]
+  python3 narzedzia/podcast-tts.py podcast/scenariusze/biologia-06-woda.md [--glos Sadachbia | pl-PL-Chirp3-HD-Charon]
+
+Domyślnie Gemini TTS (głos Sadachbia, model gemini-2.5-pro-preview-tts); nazwa zaczynająca się od pl-PL = Chirp 3 HD.
 
 Wynik: podcast/mp3/<odcinek>.mp3 oraz podcast/mp3/<odcinek>.json (czasy znaczników [pytanie: id],
 [odpowiedź] i [koniec odpowiedzi] w sekundach — z nich korzysta tryb aktywny odtwarzacza).
@@ -10,7 +12,7 @@ Klucz API nie jest w kodzie: w środowisku Claude dokleja go proxy (nagłówek X
 a lokalnie można go podać w zmiennej GOOGLE_TTS_KEY.
 Wymaga ffmpeg. Chirp 3 HD nie obsługuje SSML, więc pauzy to wstawiona cisza.
 """
-import base64, hashlib, json, os, re, subprocess, sys, tempfile, urllib.request
+import base64, hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.request
 
 PAUZY = {'pauza': 1.2, 'pauza, dłuższa': 6.0, 'muzyka': 2.0}
 TEMPO, TEMPO_WOLNIEJ = 1.0, 0.9  # naturalne tempo; uczeń może zwolnić w odtwarzaczu
@@ -100,6 +102,43 @@ def mow(tekst, glos, tempo, plik):
     open(plik, 'wb').write(base64.b64decode(dane['audioContent']))
 
 
+STYL = ('Przeczytaj po polsku jak ciepły, swobodny nauczyciel nagrywający podcast dla licealistów: naturalnie, '
+        'z zaangażowaniem, w spokojnym tempie. Czytaj dokładnie podany tekst, niczego nie dodawaj ani nie pomijaj')
+
+
+def mow_gemini(tekst, glos, tempo, plik, model='gemini-2.5-pro-preview-tts'):
+    """Gemini TTS (Agent Platform API). Klucz w nagłówku x-goog-api-key dokleja proxy (lokalnie: GEMINI_KEY)."""
+    tekst = wymowa(tekst)
+    styl = STYL + (', wyraźnie wolniej' if tempo < 1 else '') + ':\n\n'
+    body = {'contents': [{'role': 'user', 'parts': [{'text': styl + tekst}]}],
+            'generationConfig': {'responseModalities': ['AUDIO'],
+                                 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': glos}}}}}
+    url = f'https://aiplatform.googleapis.com/v1/publishers/google/models/{model}:generateContent'
+    for proba in range(4):
+        try:
+            req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
+                'Content-Type': 'application/json', 'x-goog-api-key': os.environ.get('GEMINI_KEY', 'x')})
+            dane = json.load(urllib.request.urlopen(req, timeout=600))
+            pcm = base64.b64decode(dane['candidates'][0]['content']['parts'][0]['inlineData']['data'])
+            break
+        except Exception as e:
+            if proba == 3: raise
+            print(f'\n  ponawiam ({e})'); time.sleep(10 * (proba + 1))
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-',
+                    '-c:a', 'pcm_s16le', plik], input=pcm, check=True)
+
+
+def scal(kroki, limit=1800):
+    """Gemini: sąsiednie akapity w jednym wywołaniu (płynniejsza intonacja), do ok. limit znaków."""
+    out = []
+    for k in kroki:
+        if k[0] == 'mow' and out and out[-1][0] == 'mow' and out[-1][2] == k[2] and len(out[-1][1]) + len(k[1]) < limit:
+            out[-1] = ('mow', out[-1][1] + '\n\n' + k[1], k[2])
+        else:
+            out.append(k)
+    return out
+
+
 def cisza(sek, plik):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono',
                     '-t', f'{sek:.2f}', '-c:a', 'pcm_s16le', plik], check=True)
@@ -144,10 +183,13 @@ def segmenty(md):
 
 def main():
     zrodlo = sys.argv[1]
-    glos = sys.argv[sys.argv.index('--glos') + 1] if '--glos' in sys.argv else 'pl-PL-Chirp3-HD-Charon'
+    glos = sys.argv[sys.argv.index('--glos') + 1] if '--glos' in sys.argv else 'Sadachbia'
+    gemini = not glos.startswith('pl-PL')
     nazwa = os.path.splitext(os.path.basename(zrodlo))[0]
     os.makedirs('podcast/mp3', exist_ok=True)
     kroki = segmenty(open(zrodlo, encoding='utf-8').read())
+    if gemini:
+        kroki = scal(kroki)
     t, czesci, znaczniki, pytanie = 0.0, [], [], None
     tmp = tempfile.mkdtemp()
     for i, k in enumerate(kroki):
@@ -165,7 +207,7 @@ def main():
             cisza(k[1], plik)
         else:
             surowy = plik + '.raw.wav'
-            mow(k[1], glos, k[2], surowy)
+            (mow_gemini if gemini else mow)(k[1], glos, k[2], surowy)
             # łagodne wejście i wyjście każdego fragmentu — bez trzasków i „ucięć” na sklejeniach
             d = dlugosc(surowy)
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', surowy, '-af',
