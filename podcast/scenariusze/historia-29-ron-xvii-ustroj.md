@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 29 · „Nie pozwalam!”
 Temat: Ustrój, społeczeństwo i kultura w XVII w.
 Dział: Nowożytność
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 760 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-29-ron-xvii-ustroj.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -104,6 +104,22 @@ Sprawdź się. Wymień dwie cechy sztuki baroku.
 [odpowiedź]
 
 Na przykład: dynamika i ruch, przepych i złocenia, kontrast światła i cienia, iluzja, silne oddziaływanie na emocje.
+
+[koniec odpowiedzi]
+
+## Jeszcze jedno
+
+
+
+[pytanie: 1652]
+
+Sprawdź się. Kiedy po raz pierwszy zerwano sejm za pomocą liberum veto?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1652 roku, posłem był Władysław Siciński.
 
 [koniec odpowiedzi]
 

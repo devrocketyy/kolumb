@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 32 · „Siedmiu więźniów Bastylii”
 Temat: Rewolucje XVIII w.
 Dział: XVIII wiek i epoka napoleońska
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 740 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-32-rewolucje-xviii.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -108,6 +108,22 @@ Sprawdź się. Kto kierował rządami terroru jakobinów?
 [odpowiedź]
 
 Maksymilian Robespierre, w latach tysiąc siedemset dziewięćdziesiąt trzy i dziewięćdziesiąt cztery.
+
+[koniec odpowiedzi]
+
+## Jeszcze jedno
+
+
+
+[pytanie: bastylia]
+
+Sprawdź się. Jakie wydarzenie z czternastego lipca 1789 roku uważa się za symboliczny początek rewolucji francuskiej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zdobycie Bastylii.
 
 [koniec odpowiedzi]
 

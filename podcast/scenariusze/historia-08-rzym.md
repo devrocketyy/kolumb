@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 8 · „Idy marcowe”
 Temat: Społeczeństwo, życie polityczne i kultura starożytnego Rzymu
 Dział: Starożytność
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 8 minut (format 2.0, ok. 880 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane. „Pryncypat” czytamy: pryn-CY-pat.
 Pytania: podcast/pytania/historia-08-rzym.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -82,6 +82,34 @@ W 313 roku cesarz Konstantyn Wielki ogłosił edykt mediolański, który dawał 
 W 395 roku imperium zostało ostatecznie podzielone na część zachodnią i wschodnią. Zachodnia, osłabiona kryzysem gospodarczym, walkami o władzę i najazdami ludów germańskich, rozpadała się. W 476 roku germański wódz Odoaker obalił ostatniego cesarza zachodniego, Romulusa Augustulusa. Tę datę uznajemy za koniec starożytności.
 
 Część wschodnia przetrwała jeszcze prawie tysiąc lat jako Bizancjum.
+
+## Szybki sprawdzian
+
+Dwa szybkie pytania przed maturalnym podsumowaniem.
+
+[pytanie: 476]
+
+Sprawdź się. Jakim wydarzeniem i którym rokiem umownie kończy się starożytność?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Upadkiem cesarstwa zachodniorzymskiego w 476 roku.
+
+[koniec odpowiedzi]
+
+[pytanie: punickie]
+
+Sprawdź się. Z kim Rzym walczył w wojnach punickich?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Z Kartaginą.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

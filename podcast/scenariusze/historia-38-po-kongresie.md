@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 38 · „Wiosna Ludów”
 Temat: Europa po kongresie wiedeńskim
 Dział: Wiek XIX
-Długość: ok. 9 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 730 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-38-po-kongresie.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -112,6 +112,22 @@ Sprawdź się. Jaka była główna przyczyna wojny secesyjnej i jaki był jej sk
 [odpowiedź]
 
 Spór między Północą a Południem, przede wszystkim o niewolnictwo, i secesja stanów południowych. Skutek: zwycięstwo Północy i zniesienie niewolnictwa w Stanach Zjednoczonych.
+
+[koniec odpowiedzi]
+
+## Jeszcze jedno
+
+
+
+[pytanie: garibaldi]
+
+Sprawdź się. Kto poprowadził wyprawę tysiąca czerwonych koszul podczas zjednoczenia Włoch?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Giuseppe Garibaldi.
 
 [koniec odpowiedzi]
 
