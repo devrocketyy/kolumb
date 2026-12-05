@@ -6,8 +6,8 @@ const KOL={bio:'var(--bio)',chem:'var(--che)',his:'var(--his)',wos:'var(--wos)',
 let FILTR='all',wyn={};try{wyn=JSON.parse(localStorage.getItem('ixl-kalk')||'{}')}catch(e){}
 const num=v=>{const x=parseFloat(v);return isFinite(x)?Math.max(0,Math.min(100,x)):null};
 
-function wartosc(t,p){let mP=.6;if(p.includes('~')){[p,mP]=p.split('~');mP=+mP;t='PRx'}
-  const P=wyn[p+'P'],R=wyn[p+'R'];
+function wartosc(t,p){let mP=.6,wp,wr;if(p.includes(':')){[p,wp,wr]=p.split(':');t='W'}else if(p.includes('~')){[p,mP]=p.split('~');mP=+mP;t='PRx'}
+  const P=wyn[p+'P'],R=wyn[p+'R'];if(t==='W'){if(+wp===0&&R==null)return null;if(P==null&&R==null)return null;return Math.max((P??0)*wp,(R??0)*wr)}
   const a=P??0,b=R??0;if(P==null&&R==null)return null;
   if(t==='P')return P;if(t==='R')return R;
   if(t==='PR')return Math.max(a*.6,b);if(t==='PRx')return Math.max(a*mP,b);if(t==='PR1')return Math.max(a,b);
@@ -20,11 +20,11 @@ function licz(k){ // najlepszy przydział przedmiotów do składników
     const s=k.sk[i];let jest=false;
     for(const p of s.p){if(k.rozne&&!s.wolny&&uz.has(p))continue;
       const v=wartosc(s.t,p);if(v==null)continue;jest=true;
-      if(!s.wolny)uz.add(p);wyb.push({p:p.split('~')[0],m:p.split('~')[1],v,s});rek(i+1,uz,sum+s.w*v,wyb);wyb.pop();if(!s.wolny)uz.delete(p);}
+      if(!s.wolny)uz.add(p);wyb.push({p:p.split(/[~:]/)[0],m:p.includes('~')?p.split('~')[1]:null,uw:p.includes(':')?p.split(':').slice(1):null,v,s});rek(i+1,uz,sum+s.w*v,wyb);wyb.pop();if(!s.wolny)uz.delete(p);}
     if(!jest){wyb.push({p:null,v:0,s});rek(i+1,uz,sum,wyb);wyb.pop()}};
   rek(0,new Set(),0,[]);
   const W=k.sk.reduce((a,s)=>a+s.w,0);
-  let pkt=k.suma==='srednia'?best.sum/W:k.suma==='procent'?best.sum/100:best.sum;
+  let pkt=k.W?best.sum/k.W:k.suma==='srednia'?best.sum/W:k.suma==='procent'?best.sum/100:best.sum;
   const brak=best.wyb.filter(x=>!x.p).length;
   const wym=(k.wym||[]).filter(([p,m])=>(wyn[p+'R']??0)<m);
   return {pkt:Math.round(pkt*100)/100,wyb:best.wyb,brak,wym};}
@@ -76,7 +76,7 @@ function render(){
       <span class="pk"><b>${pusty?'—':fmt(r.pkt)}</b><small>/ ${MX}</small>${!pusty&&r.brak?'<em class="nie">brakuje przedmiotu</em>':''}</span>
       <span class="bar"><i class="${r.brak?'sz':stan(k,r.pkt)}" style="width:${pusty?0:pct}%"></i>${k.progi?`<em class="pp" style="left:${k.progi[k.progi.length-1][1]/MX*100}%" title="próg ${k.progi[k.progi.length-1][0]}"></em>`:''}${k.prog!=null?`<em style="left:${k.prog/MX*100}%" title="minimum z uchwały"></em>`:''}</span></summary>
       <div class="det">
-        <table>${r.wyb.map(x=>`<tr><td>${x.p?NAZWA[x.p]:'<span class="mut">brak wyniku — '+x.s.p.map(p=>NAZWA[p]).join(', ')+'</span>'}</td><td class="mut">${x.m?'P×'+String(x.m).replace('.',',')+' lub R':TRYB[x.s.t]}</td><td>× ${fmt(x.s.w)}${k.suma==='procent'?'%':''}</td><td><b>${fmt(Math.round(x.v*100)/100)}</b></td></tr>`).join('')}</table>
+        <table>${r.wyb.map(x=>`<tr><td>${x.p?NAZWA[x.p]:'<span class="mut">brak wyniku — '+x.s.p.map(p=>NAZWA[p]).join(', ')+'</span>'}</td><td class="mut">${x.uw?(+x.uw[0]?'P×'+x.uw[0].replace('.',',')+' lub ':'')+'R×'+x.uw[1].replace('.',','):x.m?'P×'+String(x.m).replace('.',',')+' lub R':TRYB[x.s.t]}</td><td>${x.uw?'':`× ${fmt(x.s.w)}${k.suma==='procent'?'%':''}`}</td><td><b>${fmt(Math.round(x.v*100)/100)}</b></td></tr>`).join('')}</table>
         ${k.prog!=null?`<p class="${ok?'ok':'bad'}">${ok?'✓':'✗'} Minimum z uchwały: ${k.prog} pkt${ok?' — spełnione':''}. To nie jest próg przyjęcia z listy rankingowej.</p>`:''}
         ${r.wym.length?`<p class="bad">✗ Wymagane minimum: ${r.wym.map(([p,m])=>NAZWA[p]+' rozsz. '+m+'%').join(', ')}.</p>`:''}
         ${r.brak?`<p class="mut">Brakuje ${r.brak} ${r.brak>1?'przedmiotów':'przedmiotu'} — wpisz wynik, żeby wynik był pełny.</p>`:''}
