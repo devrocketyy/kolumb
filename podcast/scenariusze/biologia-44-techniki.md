@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 44 · „Pomysł z górskiej drogi”
 Temat: Techniki inżynierii genetycznej
 Dział: Biotechnologia
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 590 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-44-techniki.json
 Uwaga dla lektora: „Mullis” — MA-lis. „restryktaza” — re-stryk-TA-za.
 
@@ -70,6 +70,52 @@ Bo wytrzymuje temperaturę denaturacji, około dziewięćdziesięciu pięciu sto
 Elektroforeza rozdziela fragmenty DNA według długości. DNA ma ładunek ujemny, więc w żelu w polu elektrycznym wędruje do bieguna dodatniego. Krótkie fragmenty przechodzą dalej, długie zostają bliżej startu.
 
 Tak powstaje profil DNA, czyli wzór prążków, używany w kryminalistyce i w testach ojcostwa. Każdy prążek dziecka musi pochodzić od matki albo od ojca.
+
+## Etapy PCR
+
+Jeden cykl PCR ma trzy kroki. Denaturacja w około dziewięćdziesięciu pięciu stopniach rozdziela nici DNA. Przyłączanie starterów, czyli hybrydyzacja, w około pięćdziesięciu do sześćdziesięciu stopni: startery wiążą się z końcami powielanego fragmentu. Wydłużanie w około siedemdziesięciu dwóch stopniach: polimeraza dobudowuje nowe nici. Polimeraza pochodzi z bakterii żyjących w gorących źródłach, stąd jej odporność.
+
+[wolniej] Rozdziel, przyłącz startery, dobuduj. I tak trzydzieści razy.
+
+[pytanie: etapy-pcr]
+
+Sprawdź się. Wymień etapy jednego cyklu PCR w kolejności.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Denaturacja, przyłączanie starterów i wydłużanie, czyli synteza nowych nici.
+
+[koniec odpowiedzi]
+
+[pytanie: kopie]
+
+Sprawdź się. Ile kopii fragmentu DNA powstanie z jednej cząsteczki po trzech cyklach PCR?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Osiem, bo każdy cykl podwaja liczbę kopii: dwa, cztery, osiem.
+
+[koniec odpowiedzi]
+
+## Sekwencjonowanie i sondy
+
+Sekwencjonowanie DNA to odczytanie kolejności nukleotydów. Dzięki niemu poznano cały genom człowieka. Sonda molekularna to krótki, znakowany fragment DNA, który przyłącza się do komplementarnej sekwencji. Pozwala wykryć, czy dany gen albo wirus jest w próbce. Na tej zasadzie działają testy na obecność wirusów i niektóre badania genetyczne.
+
+[pytanie: sonda]
+
+Sprawdź się. Na jakiej zasadzie sonda molekularna rozpoznaje szukany fragment DNA?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na zasadzie komplementarności zasad. Sonda przyłącza się do sekwencji, która jest do niej komplementarna.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

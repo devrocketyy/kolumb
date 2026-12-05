@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 43 · „Hymn do bogini piwa”
 Temat: Biotechnologia tradycyjna
 Dział: Biotechnologia
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 590 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-43-biotech-tradycyjna.json
 Uwaga dla lektora: „Ninkasi” — nin-KA-si.
 
@@ -60,6 +60,56 @@ Ocet: bakterie octowe. Jogurt: bakterie fermentacji mlekowej.
 ## Nie tylko jedzenie
 
 Biotechnologia tradycyjna to też oczyszczalnie ścieków, w których bakterie rozkładają związki organiczne, kompostowanie, biogaz z fermentacji odpadów i antybiotyki z grzybów, jak penicylina.
+
+## Kiszenie krok po kroku
+
+Kiszenie ogórków to doświadczenie, które można zrobić w domu. Ogórki zalewa się solanką z czosnkiem i koprem i zamyka w słoju. Sól hamuje bakterie gnilne, ale nie bakterie mlekowe, które żyją na powierzchni warzyw. Te prowadzą fermentację w warunkach beztlenowych, zakwaszają zalewę i po kilku dniach ogórki są kwaśne. Niskie pH chroni je przed zepsuciem na miesiące. Tak samo powstaje kiszona kapusta i zakwas na żurek.
+
+[wolniej] Sól hamuje gnicie, bakterie mlekowe zakwaszają, niskie pH konserwuje.
+
+[pytanie: sol]
+
+Sprawdź się. Po co do kiszonych ogórków dodaje się sól?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Sól hamuje rozwój bakterii gnilnych, a bakterie fermentacji mlekowej ją tolerują i mogą zakwasić zalewę.
+
+[koniec odpowiedzi]
+
+## Biotechnologia w środowisku
+
+W oczyszczalni ścieków osad czynny to kłaczki bakterii i pierwotniaków, które w napowietrzanych zbiornikach rozkładają związki organiczne. W komorach beztlenowych inne bakterie rozkładają osad i wytwarzają biogaz, głównie metan, który można spalić i odzyskać energię. Kompostowanie to rozkład odpadków przez bakterie i grzyby w obecności tlenu. Bioremediacja to użycie mikroorganizmów do usuwania skażeń, na przykład ropy rozlanej na plaży.
+
+[pytanie: biogaz]
+
+Sprawdź się. Jaki gaz jest głównym składnikiem biogazu i w jakich warunkach powstaje?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Metan. Powstaje w warunkach beztlenowych, gdy bakterie rozkładają materię organiczną.
+
+[koniec odpowiedzi]
+
+[pytanie: bioremediacja]
+
+Sprawdź się. Co to jest bioremediacja?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Wykorzystanie organizmów, głównie mikroorganizmów, do usuwania zanieczyszczeń ze środowiska, na przykład rozkładania ropy naftowej.
+
+[koniec odpowiedzi]
+
+## Stara a nowa biotechnologia
+
+Biotechnologia tradycyjna korzysta z organizmów takich, jakie są, wybierając tylko najlepsze szczepy i warunki. Biotechnologia nowoczesna zmienia ich DNA metodami inżynierii genetycznej. Granica przebiega więc nie w czasie, ale w metodzie. Przemysłowe wytwarzanie kwasu cytrynowego przez kropidlaka czy antybiotyków przez pędzlaki to też biotechnologia tradycyjna, choć w ogromnych zbiornikach, zwanych bioreaktorami lub fermentorami, gdzie pilnuje się temperatury, pH i dostępu tlenu.
 
 ## Co z tego będzie na maturze
 

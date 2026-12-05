@@ -1,5 +1,94 @@
-{"odcinek": "biologia-48-wirusy", "pytania": [
- {"id": "zywe", "typ": "abcd", "pytanie": "Dlaczego wirusy nie namnażają się poza komórką?", "odpowiedzi": ["Nie mają własnego metabolizmu ani rybosomów", "Nie mają materiału genetycznego", "Są za duże", "Rozpadają się na powietrzu"], "poprawna": 0, "wyjasnienie": "Wirusy to bezwzględne pasożyty wewnątrzkomórkowe."},
- {"id": "cykle", "typ": "laczenie", "polecenie": "Połącz pojęcie z opisem.", "pary": [["Cykl lityczny", "komórka produkuje wirusy i pęka"], ["Cykl lizogeniczny", "DNA wirusa wbudowuje się w chromosom gospodarza"], ["Kapsyd", "białkowy płaszcz wirusa"], ["Odwrotna transkryptaza", "przepisuje RNA na DNA"]], "wyjasnienie": "W cyklu lizogenicznym wirus może latami „spać” w genomie."},
- {"id": "antybiotyki", "typ": "abcd", "pytanie": "Dlaczego antybiotyki nie leczą grypy?", "odpowiedzi": ["Działają na struktury bakterii, których wirusy nie mają", "Grypa jest chorobą genetyczną", "Wirusy grypy są za duże", "Antybiotyki działają tylko na grzyby"], "poprawna": 0, "wyjasnienie": "Np. na ścianę komórkową czy rybosomy bakteryjne."}
-]}
+{
+  "odcinek": "biologia-48-wirusy",
+  "pytania": [
+    {
+      "id": "zywe",
+      "typ": "abcd",
+      "pytanie": "Dlaczego wirusy nie namnażają się poza komórką?",
+      "odpowiedzi": [
+        "Nie mają własnego metabolizmu ani rybosomów",
+        "Nie mają materiału genetycznego",
+        "Są za duże",
+        "Rozpadają się na powietrzu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wirusy to bezwzględne pasożyty wewnątrzkomórkowe."
+    },
+    {
+      "id": "cykle",
+      "typ": "laczenie",
+      "polecenie": "Połącz pojęcie z opisem.",
+      "pary": [
+        [
+          "Cykl lityczny",
+          "komórka produkuje wirusy i pęka"
+        ],
+        [
+          "Cykl lizogeniczny",
+          "DNA wirusa wbudowuje się w chromosom gospodarza"
+        ],
+        [
+          "Kapsyd",
+          "białkowy płaszcz wirusa"
+        ],
+        [
+          "Odwrotna transkryptaza",
+          "przepisuje RNA na DNA"
+        ]
+      ],
+      "wyjasnienie": "W cyklu lizogenicznym wirus może latami „spać” w genomie."
+    },
+    {
+      "id": "receptor",
+      "typ": "abcd",
+      "pytanie": "Wirus zakaża tylko określone komórki, ponieważ:",
+      "odpowiedzi": [
+        "jego białka wiążą się ze swoistymi receptorami komórek",
+        "jest większy od innych komórek",
+        "ma własne rybosomy",
+        "wytwarza ścianę komórkową"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Swoistość wynika z dopasowania białek wirusa do receptorów."
+    },
+    {
+      "id": "grypa",
+      "typ": "abcd",
+      "pytanie": "Wirus grypy szybko się zmienia, ponieważ:",
+      "odpowiedzi": [
+        "ma RNA i polimerazę bez korekty błędów",
+        "ma ścianę komórkową",
+        "dzieli się przez mitozę",
+        "zawiera DNA i RNA naraz"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wirusy RNA mają wysoką częstość mutacji."
+    },
+    {
+      "id": "priony",
+      "typ": "abcd",
+      "pytanie": "Priony to:",
+      "odpowiedzi": [
+        "białka o nieprawidłowej konformacji",
+        "koliste cząsteczki RNA",
+        "bakterie bez ściany komórkowej",
+        "wirusy z DNA"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Priony nie zawierają kwasu nukleinowego."
+    },
+    {
+      "id": "antybiotyki",
+      "typ": "abcd",
+      "pytanie": "Dlaczego antybiotyki nie leczą grypy?",
+      "odpowiedzi": [
+        "Działają na struktury bakterii, których wirusy nie mają",
+        "Grypa jest chorobą genetyczną",
+        "Wirusy grypy są za duże",
+        "Antybiotyki działają tylko na grzyby"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. na ścianę komórkową czy rybosomy bakteryjne."
+    }
+  ]
+}

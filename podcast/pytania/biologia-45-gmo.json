@@ -1,5 +1,94 @@
-{"odcinek": "biologia-45-gmo", "pytania": [
- {"id": "introny", "typ": "abcd", "pytanie": "Dlaczego do bakterii wprowadza się ludzki gen bez intronów?", "odpowiedzi": ["Bakterie nie potrafią wycinać intronów", "Introny są toksyczne dla bakterii", "Gen bez intronów jest dłuższy", "Bakterie nie mają rybosomów"], "poprawna": 0, "wyjasnienie": "Bakterie nie przeprowadzają splicingu."},
- {"id": "dolly", "typ": "abcd", "pytanie": "Z którą owcą Dolly była genetycznie identyczna (pod względem DNA jądrowego)?", "odpowiedzi": ["Z dawczynią komórki z wymienia", "Z dawczynią komórki jajowej", "Z matką zastępczą", "Z żadną"], "poprawna": 0, "wyjasnienie": "DNA jądrowe pochodziło z komórki somatycznej, mitochondria z komórki jajowej."},
- {"id": "kroki", "typ": "laczenie", "polecenie": "Połącz przykład GMO z modyfikacją.", "pary": [["Bakterie E. coli", "produkcja ludzkiej insuliny"], ["Kukurydza Bt", "białko toksyczne dla gąsienic"], ["Złoty ryż", "prowitamina A"], ["Kozy transgeniczne", "ludzkie białka w mleku"]], "wyjasnienie": "Selekcję prowadzi się zwykle na pożywce z antybiotykiem."}
-]}
+{
+  "odcinek": "biologia-45-gmo",
+  "pytania": [
+    {
+      "id": "introny",
+      "typ": "abcd",
+      "pytanie": "Dlaczego do bakterii wprowadza się ludzki gen bez intronów?",
+      "odpowiedzi": [
+        "Bakterie nie potrafią wycinać intronów",
+        "Introny są toksyczne dla bakterii",
+        "Gen bez intronów jest dłuższy",
+        "Bakterie nie mają rybosomów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Bakterie nie przeprowadzają splicingu."
+    },
+    {
+      "id": "dolly",
+      "typ": "abcd",
+      "pytanie": "Z którą owcą Dolly była genetycznie identyczna (pod względem DNA jądrowego)?",
+      "odpowiedzi": [
+        "Z dawczynią komórki z wymienia",
+        "Z dawczynią komórki jajowej",
+        "Z matką zastępczą",
+        "Z żadną"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "DNA jądrowe pochodziło z komórki somatycznej, mitochondria z komórki jajowej."
+    },
+    {
+      "id": "agrobacterium",
+      "typ": "abcd",
+      "pytanie": "Agrobacterium wykorzystuje się w inżynierii genetycznej roślin jako:",
+      "odpowiedzi": [
+        "wektor przenoszący gen do komórek roślinnych",
+        "źródło polimerazy do PCR",
+        "enzym tnący DNA",
+        "roślinę transgeniczną"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Plazmid Ti tej bakterii wstawia DNA do genomu rośliny."
+    },
+    {
+      "id": "zloty-ryz",
+      "typ": "abcd",
+      "pytanie": "Złoty ryż zmodyfikowano tak, aby wytwarzał:",
+      "odpowiedzi": [
+        "beta-karoten, prekursor witaminy A",
+        "insulinę",
+        "toksynę Bt",
+        "hormon wzrostu"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Celem było ograniczenie niedoborów witaminy A."
+    },
+    {
+      "id": "klon-roslin",
+      "typ": "abcd",
+      "pytanie": "Przykładem naturalnego klonowania roślin jest rozmnażanie:",
+      "odpowiedzi": [
+        "truskawki przez rozłogi",
+        "grochu z nasion po zapyleniu krzyżowym",
+        "sosny przez nasiona",
+        "paproci przez gamety"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Rozmnażanie wegetatywne daje osobniki identyczne genetycznie."
+    },
+    {
+      "id": "kroki",
+      "typ": "laczenie",
+      "polecenie": "Połącz przykład GMO z modyfikacją.",
+      "pary": [
+        [
+          "Bakterie E. coli",
+          "produkcja ludzkiej insuliny"
+        ],
+        [
+          "Kukurydza Bt",
+          "białko toksyczne dla gąsienic"
+        ],
+        [
+          "Złoty ryż",
+          "prowitamina A"
+        ],
+        [
+          "Kozy transgeniczne",
+          "ludzkie białka w mleku"
+        ]
+      ],
+      "wyjasnienie": "Selekcję prowadzi się zwykle na pożywce z antybiotykiem."
+    }
+  ]
+}

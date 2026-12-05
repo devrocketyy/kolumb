@@ -1,5 +1,90 @@
-{"odcinek": "biologia-44-techniki", "pytania": [
- {"id": "ten-sam-enzym", "typ": "abcd", "pytanie": "Dlaczego gen i plazmid tnie się tym samym enzymem restrykcyjnym?", "odpowiedzi": ["By powstały pasujące lepkie końce, które połączy ligaza", "By plazmid stał się liniowy", "By zniszczyć gen oporności", "By uzyskać więcej kopii"], "poprawna": 0, "wyjasnienie": "Ten sam enzym zostawia komplementarne jednoniciowe końce."},
- {"id": "pcr", "typ": "laczenie", "polecenie": "Połącz etap PCR z temperaturą i przebiegiem.", "pary": [["Denaturacja", "ok. 95°C, rozdzielenie nici"], ["Przyłączanie starterów", "ok. 50–65°C"], ["Wydłużanie", "ok. 72°C, polimeraza dobudowuje nici"]], "wyjasnienie": "Każdy cykl podwaja liczbę kopii."},
- {"id": "elektroforeza", "typ": "abcd", "pytanie": "Które fragmenty DNA przechodzą w elektroforezie najdalej?", "odpowiedzi": ["Najkrótsze", "Najdłuższe", "Najbogatsze w G–C", "Wszystkie tak samo"], "poprawna": 0, "wyjasnienie": "DNA wędruje do bieguna dodatniego, a krótkie fragmenty łatwiej przechodzą przez żel."}
-]}
+{
+  "odcinek": "biologia-44-techniki",
+  "pytania": [
+    {
+      "id": "ten-sam-enzym",
+      "typ": "abcd",
+      "pytanie": "Dlaczego gen i plazmid tnie się tym samym enzymem restrykcyjnym?",
+      "odpowiedzi": [
+        "By powstały pasujące lepkie końce, które połączy ligaza",
+        "By plazmid stał się liniowy",
+        "By zniszczyć gen oporności",
+        "By uzyskać więcej kopii"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ten sam enzym zostawia komplementarne jednoniciowe końce."
+    },
+    {
+      "id": "pcr",
+      "typ": "laczenie",
+      "polecenie": "Połącz etap PCR z temperaturą i przebiegiem.",
+      "pary": [
+        [
+          "Denaturacja",
+          "ok. 95°C, rozdzielenie nici"
+        ],
+        [
+          "Przyłączanie starterów",
+          "ok. 50–65°C"
+        ],
+        [
+          "Wydłużanie",
+          "ok. 72°C, polimeraza dobudowuje nici"
+        ]
+      ],
+      "wyjasnienie": "Każdy cykl podwaja liczbę kopii."
+    },
+    {
+      "id": "etapy-pcr",
+      "typ": "abcd",
+      "pytanie": "Prawidłowa kolejność etapów cyklu PCR to:",
+      "odpowiedzi": [
+        "denaturacja → przyłączanie starterów → wydłużanie",
+        "wydłużanie → denaturacja → przyłączanie starterów",
+        "przyłączanie starterów → denaturacja → wydłużanie",
+        "ligacja → denaturacja → elektroforeza"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Najpierw rozdzielenie nici, potem startery, potem synteza."
+    },
+    {
+      "id": "kopie",
+      "typ": "abcd",
+      "pytanie": "Po 3 cyklach PCR z 1 cząsteczki DNA powstaje:",
+      "odpowiedzi": [
+        "8 cząsteczek",
+        "3 cząsteczki",
+        "6 cząsteczek",
+        "16 cząsteczek"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "2³ = 8."
+    },
+    {
+      "id": "sonda",
+      "typ": "abcd",
+      "pytanie": "Sonda molekularna wiąże się z badanym DNA dzięki:",
+      "odpowiedzi": [
+        "komplementarności zasad",
+        "wiązaniom peptydowym",
+        "ładunkowi dodatniemu",
+        "aktywności restryktazy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Sonda hybrydyzuje z komplementarną sekwencją."
+    },
+    {
+      "id": "elektroforeza",
+      "typ": "abcd",
+      "pytanie": "Które fragmenty DNA przechodzą w elektroforezie najdalej?",
+      "odpowiedzi": [
+        "Najkrótsze",
+        "Najdłuższe",
+        "Najbogatsze w G–C",
+        "Wszystkie tak samo"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "DNA wędruje do bieguna dodatniego, a krótkie fragmenty łatwiej przechodzą przez żel."
+    }
+  ]
+}

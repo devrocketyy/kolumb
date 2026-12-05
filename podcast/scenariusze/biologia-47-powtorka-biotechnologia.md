@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 47 · Powtórka działu „Ślad na miejscu zbrodni”
 Dział: Biotechnologia (odcinki 43–46)
-Długość: ok. 4 minuty (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 310 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-47-powtorka-biotechnologia.json
 
 ---
@@ -84,6 +84,50 @@ Sprawdź się. Jak dziś produkuje się ludzką insulinę?
 [odpowiedź]
 
 W bakteriach transgenicznych, do których wprowadzono ludzki gen insuliny bez intronów, w plazmidzie.
+
+[koniec odpowiedzi]
+
+## Śledztwo dalej
+
+Profil DNA ze śladu zgadza się z jednym z podejrzanych. Ale prokurator pyta, czy w ogóle wolno było pobrać mu próbkę.
+
+[pytanie: profil]
+
+Sprawdź się. Na czym polega porównanie profili DNA?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na porównaniu wzoru prążków po elektroforezie. Jeśli wszystkie prążki śladu pokrywają się z prążkami podejrzanego, ślad prawdopodobnie pochodzi od niego.
+
+[koniec odpowiedzi]
+
+Okazuje się, że podejrzany ma brata bliźniaka.
+
+[pytanie: blizniak]
+
+Sprawdź się. Czy profil DNA odróżni bliźnięta jednojajowe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie, bo mają identyczne DNA. Trzeba szukać innych dowodów, na przykład odcisków palców.
+
+[koniec odpowiedzi]
+
+W piekarni na półce leżał też kefir i ocet.
+
+[pytanie: kefir-ocet]
+
+Sprawdź się. Jakie mikroorganizmy odpowiadają za kefir i ocet?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Kefir: bakterie fermentacji mlekowej, z udziałem drożdży. Ocet: bakterie octowe, które utleniają etanol do kwasu octowego.
 
 [koniec odpowiedzi]
 

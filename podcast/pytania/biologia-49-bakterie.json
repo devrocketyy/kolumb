@@ -1,5 +1,94 @@
-{"odcinek": "biologia-49-bakterie", "pytania": [
- {"id": "odzywianie", "typ": "laczenie", "polecenie": "Połącz sposób odżywiania z przykładem.", "pary": [["Fotosynteza z wydzielaniem tlenu", "sinice"], ["Chemosynteza", "bakterie nitryfikacyjne utleniające amoniak"], ["Saprofityzm", "rozkład martwej materii"], ["Symbioza", "bakterie jelitowe produkujące witaminę K"]], "wyjasnienie": "W chemosyntezie źródłem energii jest utlenianie związków nieorganicznych."},
- {"id": "opornosc", "typ": "abcd", "pytanie": "Dlaczego przerwanie kuracji antybiotykiem sprzyja oporności?", "odpowiedzi": ["Przeżywają bardziej odporne bakterie i się namnażają", "Antybiotyk zamienia się w truciznę", "Bakterie zamieniają się w wirusy", "Organizm przestaje produkować przeciwciała"], "poprawna": 0, "wyjasnienie": "To dobór naturalny w działaniu."},
- {"id": "koniugacja", "typ": "abcd", "pytanie": "Jak bakterie najczęściej przekazują sobie geny oporności?", "odpowiedzi": ["Przez koniugację — przekazanie plazmidu", "Przez mitozę", "Przez mejozę", "Przez przetrwalniki"], "poprawna": 0, "wyjasnienie": "Plazmid przechodzi przez mostek cytoplazmatyczny."}
-]}
+{
+  "odcinek": "biologia-49-bakterie",
+  "pytania": [
+    {
+      "id": "odzywianie",
+      "typ": "laczenie",
+      "polecenie": "Połącz sposób odżywiania z przykładem.",
+      "pary": [
+        [
+          "Fotosynteza z wydzielaniem tlenu",
+          "sinice"
+        ],
+        [
+          "Chemosynteza",
+          "bakterie nitryfikacyjne utleniające amoniak"
+        ],
+        [
+          "Saprofityzm",
+          "rozkład martwej materii"
+        ],
+        [
+          "Symbioza",
+          "bakterie jelitowe produkujące witaminę K"
+        ]
+      ],
+      "wyjasnienie": "W chemosyntezie źródłem energii jest utlenianie związków nieorganicznych."
+    },
+    {
+      "id": "opornosc",
+      "typ": "abcd",
+      "pytanie": "Dlaczego przerwanie kuracji antybiotykiem sprzyja oporności?",
+      "odpowiedzi": [
+        "Przeżywają bardziej odporne bakterie i się namnażają",
+        "Antybiotyk zamienia się w truciznę",
+        "Bakterie zamieniają się w wirusy",
+        "Organizm przestaje produkować przeciwciała"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To dobór naturalny w działaniu."
+    },
+    {
+      "id": "brodawkowe",
+      "typ": "abcd",
+      "pytanie": "Bakterie brodawkowe żyjące w korzeniach roślin motylkowych:",
+      "odpowiedzi": [
+        "wiążą azot atmosferyczny",
+        "prowadzą fotosyntezę",
+        "rozkładają celulozę w ścianie korzenia",
+        "wytwarzają antybiotyki dla rośliny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ich symbioza z roślinami zwiększa dostępność azotu."
+    },
+    {
+      "id": "flora",
+      "typ": "abcd",
+      "pytanie": "Bakterie jelita grubego człowieka wytwarzają m.in.:",
+      "odpowiedzi": [
+        "witaminę K",
+        "insulinę",
+        "hemoglobinę",
+        "pepsynę"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Flora jelitowa syntetyzuje witaminę K i część witamin B."
+    },
+    {
+      "id": "borelioza",
+      "typ": "abcd",
+      "pytanie": "Boreliozę przenosi:",
+      "odpowiedzi": [
+        "kleszcz",
+        "komar widliszek",
+        "mucha domowa",
+        "pchła szczurza"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Bakterie Borrelia przenoszą kleszcze."
+    },
+    {
+      "id": "koniugacja",
+      "typ": "abcd",
+      "pytanie": "Jak bakterie najczęściej przekazują sobie geny oporności?",
+      "odpowiedzi": [
+        "Przez koniugację — przekazanie plazmidu",
+        "Przez mitozę",
+        "Przez mejozę",
+        "Przez przetrwalniki"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Plazmid przechodzi przez mostek cytoplazmatyczny."
+    }
+  ]
+}

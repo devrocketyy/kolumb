@@ -1,7 +1,109 @@
-{"odcinek": "biologia-47-powtorka-biotechnologia", "pytania": [
- {"id": "pcr", "typ": "abcd", "pytanie": "Jaką metodą powiela się DNA z małego śladu?", "odpowiedzi": ["PCR", "Elektroforeza", "Amniopunkcja", "Klonowanie"], "poprawna": 0, "wyjasnienie": "PCR to łańcuchowa reakcja polimerazy."},
- {"id": "denaturacja", "typ": "abcd", "pytanie": "Co zachodzi w PCR w ok. 95°C?", "odpowiedzi": ["Rozdzielenie nici DNA", "Przyłączanie starterów", "Wydłużanie nici", "Cięcie DNA restryktazą"], "poprawna": 0, "wyjasnienie": "To denaturacja."},
- {"id": "elektroforeza", "typ": "abcd", "pytanie": "Według czego elektroforeza rozdziela fragmenty DNA?", "odpowiedzi": ["Według długości", "Według zawartości uracylu", "Według koloru", "Według gatunku"], "poprawna": 0, "wyjasnienie": "Krótsze fragmenty wędrują dalej."},
- {"id": "drozdze", "typ": "abcd", "pytanie": "Co spulchnia ciasto drożdżowe?", "odpowiedzi": ["Dwutlenek węgla", "Etanol", "Tlen", "Kwas mlekowy"], "poprawna": 0, "wyjasnienie": "To produkt fermentacji alkoholowej."},
- {"id": "insulina", "typ": "abcd", "pytanie": "Jak produkuje się dziś ludzką insulinę?", "odpowiedzi": ["W bakteriach transgenicznych z ludzkim genem", "Z trzustek świń", "Syntezą chemiczną z glukozy", "W drożdżach piekarskich bez modyfikacji"], "poprawna": 0, "wyjasnienie": "Gen wprowadza się bez intronów, w plazmidzie."}
-]}
+{
+  "odcinek": "biologia-47-powtorka-biotechnologia",
+  "pytania": [
+    {
+      "id": "pcr",
+      "typ": "abcd",
+      "pytanie": "Jaką metodą powiela się DNA z małego śladu?",
+      "odpowiedzi": [
+        "PCR",
+        "Elektroforeza",
+        "Amniopunkcja",
+        "Klonowanie"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "PCR to łańcuchowa reakcja polimerazy."
+    },
+    {
+      "id": "denaturacja",
+      "typ": "abcd",
+      "pytanie": "Co zachodzi w PCR w ok. 95°C?",
+      "odpowiedzi": [
+        "Rozdzielenie nici DNA",
+        "Przyłączanie starterów",
+        "Wydłużanie nici",
+        "Cięcie DNA restryktazą"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To denaturacja."
+    },
+    {
+      "id": "elektroforeza",
+      "typ": "abcd",
+      "pytanie": "Według czego elektroforeza rozdziela fragmenty DNA?",
+      "odpowiedzi": [
+        "Według długości",
+        "Według zawartości uracylu",
+        "Według koloru",
+        "Według gatunku"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Krótsze fragmenty wędrują dalej."
+    },
+    {
+      "id": "drozdze",
+      "typ": "abcd",
+      "pytanie": "Co spulchnia ciasto drożdżowe?",
+      "odpowiedzi": [
+        "Dwutlenek węgla",
+        "Etanol",
+        "Tlen",
+        "Kwas mlekowy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To produkt fermentacji alkoholowej."
+    },
+    {
+      "id": "insulina",
+      "typ": "abcd",
+      "pytanie": "Jak produkuje się dziś ludzką insulinę?",
+      "odpowiedzi": [
+        "W bakteriach transgenicznych z ludzkim genem",
+        "Z trzustek świń",
+        "Syntezą chemiczną z glukozy",
+        "W drożdżach piekarskich bez modyfikacji"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Gen wprowadza się bez intronów, w plazmidzie."
+    },
+    {
+      "id": "profil",
+      "typ": "abcd",
+      "pytanie": "Profil genetyczny w kryminalistyce uzyskuje się, rozdzielając fragmenty DNA metodą:",
+      "odpowiedzi": [
+        "elektroforezy",
+        "fermentacji",
+        "chromatografii bibułowej barwników",
+        "klonowania"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wzór prążków jest indywidualny."
+    },
+    {
+      "id": "blizniak",
+      "typ": "abcd",
+      "pytanie": "Profilem DNA nie da się odróżnić:",
+      "odpowiedzi": [
+        "bliźniąt jednojajowych",
+        "rodzeństwa",
+        "ojca i syna",
+        "bliźniąt dwujajowych"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Bliźnięta jednojajowe mają identyczne DNA."
+    },
+    {
+      "id": "kefir-ocet",
+      "typ": "abcd",
+      "pytanie": "Ocet powstaje dzięki:",
+      "odpowiedzi": [
+        "bakteriom octowym utleniającym etanol",
+        "drożdżom w fermentacji alkoholowej",
+        "pleśniom z rodzaju pędzlak",
+        "bakteriom metanogennym"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Bakterie octowe wymagają tlenu."
+    }
+  ]
+}
