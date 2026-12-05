@@ -293,7 +293,6 @@ textarea{width:100%;min-height:120px;resize:vertical;border-radius:18px;border:1
 .erow .btn.pri{background:#f2f2f1;color:#0c0c0c;border-color:#f2f2f1;min-height:54px}
 .erow .btn[disabled]{opacity:.6;cursor:wait}
 .ezgoda{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#a3a5a1;cursor:pointer}
-.ezgoda em{font-style:normal;color:#c9cbc7}
 .ezgoda input{width:20px;height:20px;margin:1px 0 0;accent-color:#f2f2f1;flex:none}
 .einfo{font-size:15px;min-height:0}
 .einfo:empty{display:none}

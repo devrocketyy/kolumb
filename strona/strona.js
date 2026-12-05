@@ -47,6 +47,7 @@ const odlicz = () => {
   if (ms <= 0) return;
   const d = Math.floor(ms / 864e5), h = Math.floor((ms % 864e5) / 36e5);
   $('#cd').textContent = `${d} dni ${h} h`;
+  const dk = $('#dni-koniec'); if (dk) dk.textContent = d;
 };
 odlicz(); setInterval(odlicz, 6e4);
 
