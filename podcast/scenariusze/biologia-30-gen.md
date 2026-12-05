@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 30 · „Przepis z zeszytu babci”
 Temat: Budowa genu
 Dział: Genetyka molekularna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 670 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-30-gen.json
 Uwaga dla lektora: „splicing” czytamy: SPLAJ-sing.
 
@@ -70,6 +70,58 @@ Gen bakterii zwykle nie ma intronów, a gen człowieka ma. U bakterii geny częs
 Gen jest przepisywany tylko z jednej nici DNA. Tę, którą czyta polimeraza, nazywamy matrycową.
 
 [wolniej] Druga to nić kodująca. Ma taką samą sekwencję jak powstałe mRNA, tylko z tyminą zamiast uracylu. Pułapka: czyta się z matrycowej, a nie z kodującej.
+
+## Gen a allel
+
+Gen to miejsce na chromosomie z instrukcją, na przykład gen barwy oczu. Allel to konkretna wersja tego genu, różniąca się sekwencją nukleotydów. Ty masz dwa allele każdego genu autosomalnego, jeden od matki, drugi od ojca, w tym samym miejscu, czyli locus, na chromosomach homologicznych. Mogą być takie same albo różne. To pojęcie będzie podstawą genetyki klasycznej.
+
+[pytanie: allel]
+
+Sprawdź się. Czym różni się gen od allelu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Gen to odcinek DNA z informacją o danej cesze, w określonym miejscu na chromosomie. Allel to jedna z wersji tego genu, różniąca się sekwencją nukleotydów.
+
+[koniec odpowiedzi]
+
+## Nie każdy gen koduje białko
+
+Część genów koduje tylko RNA, które nigdy nie zostaje przetłumaczone. Geny tRNA i rRNA są niezbędne, bo bez nich nie byłoby translacji. Są też geny drobnych RNA, które regulują pracę innych genów, na przykład blokując ich mRNA. Dlatego dziś definiuje się gen szerzej: jako odcinek DNA, który zawiera informację o funkcjonalnym produkcie, białku albo RNA.
+
+[wolniej] Gen to przepis na białko albo na RNA.
+
+[pytanie: geny-rna]
+
+Sprawdź się. Podaj przykład genu, którego produktem nie jest białko.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład gen tRNA albo rRNA. Ich produktem jest RNA, które nie ulega translacji.
+
+[koniec odpowiedzi]
+
+## Mutacja w intronie i w eksonie
+
+Zmiana jednego nukleotydu w intronie zwykle nic nie zmienia, bo intron i tak zostanie wycięty. Zmiana w eksonie może zmienić kodon, a więc aminokwas w białku. Wyjątek: mutacja na granicy intronu i eksonu może zepsuć splicing i wtedy w mRNA zostaje intron albo wypada ekson.
+
+[pytanie: intron-mutacja]
+
+Sprawdź się. Zmiana jednego nukleotydu nastąpiła w środku intronu. Czy zmieni się białko? Uzasadnij.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zwykle nie, bo intron jest wycinany w splicingu i nie trafia do dojrzałego mRNA.
+
+[koniec odpowiedzi]
+
+Ten sam gen może więc dać różne białka przez alternatywny splicing, a różne mutacje w nim mogą mieć zupełnie różne skutki. Zawsze pytaj: w której części genu nastąpiła zmiana i czy ta część trafia do mRNA.
 
 ## Co z tego będzie na maturze
 

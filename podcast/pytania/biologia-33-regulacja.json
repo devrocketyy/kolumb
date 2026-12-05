@@ -1,5 +1,94 @@
-{"odcinek": "biologia-33-regulacja", "pytania": [
- {"id": "laktoza", "typ": "laczenie", "polecenie": "Połącz element operonu laktozowego z rolą.", "pary": [["Represor", "blokuje operator, gdy nie ma laktozy"], ["Operator", "przełącznik między promotorem a genami"], ["Promotor", "miejsce przyłączenia polimerazy RNA"], ["Geny struktury", "kodują enzymy rozkładu laktozy"]], "wyjasnienie": "Laktoza zmienia kształt represora, który odpada od operatora."},
- {"id": "mutacja-represora", "typ": "abcd", "pytanie": "Mutacja sprawiła, że represor operonu laktozowego nie powstaje. Co się stanie?", "odpowiedzi": ["Geny struktury będą przepisywane cały czas", "Geny struktury nigdy nie będą przepisywane", "Bakteria przestanie pobierać laktozę", "Nic się nie zmieni"], "poprawna": 0, "wyjasnienie": "Bez szlabanu polimeraza zawsze przejeżdża przez operator."},
- {"id": "roznicowanie", "typ": "abcd", "pytanie": "Dlaczego komórki oka i wątroby różnią się, choć mają to samo DNA?", "odpowiedzi": ["Mają włączone różne geny", "Mają różne geny", "Komórka oka utraciła część DNA", "Wątroba ma więcej chromosomów"], "poprawna": 0, "wyjasnienie": "O różnicowaniu decyduje regulacja ekspresji genów."}
-]}
+{
+  "odcinek": "biologia-33-regulacja",
+  "pytania": [
+    {
+      "id": "laktoza",
+      "typ": "laczenie",
+      "polecenie": "Połącz element operonu laktozowego z rolą.",
+      "pary": [
+        [
+          "Represor",
+          "blokuje operator, gdy nie ma laktozy"
+        ],
+        [
+          "Operator",
+          "przełącznik między promotorem a genami"
+        ],
+        [
+          "Promotor",
+          "miejsce przyłączenia polimerazy RNA"
+        ],
+        [
+          "Geny struktury",
+          "kodują enzymy rozkładu laktozy"
+        ]
+      ],
+      "wyjasnienie": "Laktoza zmienia kształt represora, który odpada od operatora."
+    },
+    {
+      "id": "mutacja-represora",
+      "typ": "abcd",
+      "pytanie": "Mutacja sprawiła, że represor operonu laktozowego nie powstaje. Co się stanie?",
+      "odpowiedzi": [
+        "Geny struktury będą przepisywane cały czas",
+        "Geny struktury nigdy nie będą przepisywane",
+        "Bakteria przestanie pobierać laktozę",
+        "Nic się nie zmieni"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Bez szlabanu polimeraza zawsze przejeżdża przez operator."
+    },
+    {
+      "id": "trp",
+      "typ": "abcd",
+      "pytanie": "Operon tryptofanowy jest wyłączany, gdy:",
+      "odpowiedzi": [
+        "w komórce jest dużo tryptofanu",
+        "w komórce brakuje tryptofanu",
+        "pojawia się laktoza",
+        "polimeraza RNA przyłączy się do promotora"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "To operon represyjny: tryptofan aktywuje represor."
+    },
+    {
+      "id": "steroidy",
+      "typ": "abcd",
+      "pytanie": "Hormony steroidowe wpływają na komórkę głównie poprzez:",
+      "odpowiedzi": [
+        "regulację transkrypcji określonych genów",
+        "otwieranie kanałów jonowych w błonie",
+        "rozkład ATP na zewnątrz komórki",
+        "bezpośrednią syntezę białek w krwi"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Kompleks hormon-receptor działa jak czynnik transkrypcyjny."
+    },
+    {
+      "id": "epigenetyka",
+      "typ": "abcd",
+      "pytanie": "Metylacja DNA to przykład:",
+      "odpowiedzi": [
+        "zmiany epigenetycznej wyciszającej gen",
+        "mutacji punktowej",
+        "crossing-over",
+        "translacji"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Zmiany epigenetyczne nie zmieniają sekwencji DNA."
+    },
+    {
+      "id": "roznicowanie",
+      "typ": "abcd",
+      "pytanie": "Dlaczego komórki oka i wątroby różnią się, choć mają to samo DNA?",
+      "odpowiedzi": [
+        "Mają włączone różne geny",
+        "Mają różne geny",
+        "Komórka oka utraciła część DNA",
+        "Wątroba ma więcej chromosomów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "O różnicowaniu decyduje regulacja ekspresji genów."
+    }
+  ]
+}

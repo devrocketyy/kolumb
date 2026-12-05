@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 33 · „To samo DNA, inne komórki”
 Temat: Regulacja ekspresji genów
 Dział: Genetyka molekularna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 660 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-33-regulacja.json
 Uwaga dla lektora: „Jacob” — ża-KOB. „Monod” — mo-NO.
 
@@ -72,6 +72,58 @@ Transkrypcja: polimeraza potrzebuje czynników transkrypcyjnych. Różne komórk
 Obróbka RNA: alternatywny splicing daje różne białka z jednego genu.
 
 Translacja i trwałość białek: komórka może też regulować, jak długo żyje mRNA i białko.
+
+## Operon tryptofanowy
+
+Operon laktozowy jest normalnie wyłączony i włącza się, gdy pojawi się laktoza. To operon indukowany. Operon tryptofanowy działa odwrotnie. Jego geny kodują enzymy syntezy aminokwasu tryptofanu i normalnie są włączone. Gdy tryptofanu jest dużo, przyłącza się on do represora i dopiero wtedy represor blokuje operator. To operon represyjny. Bakteria nie produkuje tego, co już ma.
+
+[pytanie: trp]
+
+Sprawdź się. Co dzieje się z operonem tryptofanowym, gdy w środowisku jest dużo tryptofanu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Tryptofan łączy się z represorem, który przyłącza się do operatora i blokuje transkrypcję. Synteza enzymów zostaje wyłączona.
+
+[koniec odpowiedzi]
+
+## Hormony włączają geny
+
+U ludzi niektóre hormony działają właśnie na geny. Hormony steroidowe, jak testosteron czy kortyzol, przechodzą przez błonę, wiążą się z receptorem w komórce i razem z nim działają jako czynnik transkrypcyjny. Włączają określone geny, więc ich efekt pojawia się wolniej, ale trwa dłużej niż efekt adrenaliny.
+
+[wolniej] Komórki różnią się nie genami, ale tym, które z nich są włączone.
+
+[pytanie: steroidy]
+
+Sprawdź się. Dlaczego działanie hormonów steroidowych pojawia się wolniej niż działanie adrenaliny?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo hormony steroidowe włączają geny. Efekt wymaga transkrypcji i translacji, więc trwa dłużej.
+
+[koniec odpowiedzi]
+
+## Epigenetyka
+
+Metylacja DNA i modyfikacje histonów mogą się utrzymywać przez kolejne podziały. Komórka skóry dzieli się na komórki skóry, a nie wątroby, bo przekazuje potomnym wzór włączonych i wyłączonych genów. To dziedziczenie epigenetyczne: zmiana aktywności genów bez zmiany sekwencji DNA.
+
+[pytanie: epigenetyka]
+
+Sprawdź się. Czym jest zmiana epigenetyczna?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+To zmiana aktywności genów, na przykład przez metylację DNA lub modyfikacje histonów, bez zmiany sekwencji nukleotydów. Może być przekazywana komórkom potomnym.
+
+[koniec odpowiedzi]
+
+Regulacja to powód, dla którego ta sama instrukcja daje setki typów komórek. Geny są jak klawisze fortepianu. Melodię tworzy to, które z nich naciśniesz.
 
 ## Co z tego będzie na maturze
 

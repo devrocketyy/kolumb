@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 31 · „Jedyna księga w czytelni”
 Temat: Transkrypcja i obróbka RNA
 Dział: Genetyka molekularna
-Długość: ok. 6 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 640 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-31-transkrypcja.json
 Uwaga dla lektora: „poli-A” — po-li a. „pre-mRNA” — pre em-er-en-a.
 
@@ -70,6 +70,58 @@ Dodanie czapeczki, dodanie ogona poli-A i wycięcie intronów, czyli splicing.
 ## Nie tylko mRNA
 
 Z niektórych genów powstaje tRNA, które przynosi aminokwasy, a z innych rRNA, które buduje rybosomy.
+
+## Gdzie i ile razy
+
+U eukariontów transkrypcja zachodzi w jądrze, a translacja w cytoplazmie, więc są rozdzielone w czasie i przestrzeni. U bakterii zachodzą jednocześnie: rybosom czyta mRNA, zanim polimeraza skończy je syntetyzować. Transkrypcja nie zachodzi raz w cyklu, jak replikacja. Ten sam gen może być przepisany setki razy, gdy komórka potrzebuje dużo białka, albo wcale.
+
+[pytanie: gdzie]
+
+Sprawdź się. Dlaczego u bakterii translacja może się zacząć, zanim zakończy się transkrypcja, a u człowieka nie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo bakterie nie mają jądra, więc mRNA od razu jest w cytoplazmie z rybosomami. U człowieka transkrypcja zachodzi w jądrze, a translacja w cytoplazmie.
+
+[koniec odpowiedzi]
+
+## Przepisanie krok po kroku
+
+Weźmy przykład z matury. Nić matrycowa DNA ma fragment trzy prim, T, A, C, G, G, A, pięć prim. mRNA jest komplementarne i antyrównoległe, więc piszemy je od pięć prim: A, U, G, C, C, U. Sprawdź się zawsze na dwa sposoby. Po pierwsze: w RNA nie ma T. Po drugie: mRNA powinno wyglądać jak nić kodująca DNA, tylko z U zamiast T.
+
+[wolniej] Matrycowa: komplementarna. Kodująca: taka sama, z U zamiast T.
+
+[pytanie: przepisz]
+
+Sprawdź się. Nić kodująca DNA ma sekwencję A, T, G, T, T, C. Jak wygląda mRNA?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+A, U, G, U, U, C. mRNA ma tę samą sekwencję co nić kodująca, tylko z uracylem zamiast tyminy.
+
+[koniec odpowiedzi]
+
+## Leki i trucizny
+
+Niektóre substancje blokują transkrypcję. Amanityna z muchomora sromotnikowego hamuje polimerazę RNA. Komórki wątroby przestają wytwarzać białka i obumierają. Dlatego zatrucie jest tak groźne, a objawy pojawiają się z opóźnieniem.
+
+[pytanie: amanityna]
+
+Sprawdź się. Dlaczego zatrucie muchomorem sromotnikowym niszczy komórki wątroby?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo amanityna blokuje polimerazę RNA. Komórki przestają przeprowadzać transkrypcję, nie wytwarzają białek i obumierają.
+
+[koniec odpowiedzi]
+
+Zapamiętaj też porównanie z replikacją. Replikacja kopiuje cały genom raz w cyklu, obie nici, z użyciem polimerazy DNA i startera. Transkrypcja przepisuje wybrane geny, wielokrotnie, z jednej nici, bez startera, a produktem jest RNA z uracylem.
 
 ## Co z tego będzie na maturze
 

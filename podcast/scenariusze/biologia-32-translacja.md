@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 32 · „U, U, U”
 Temat: Kod genetyczny i translacja
 Dział: Genetyka molekularna
-Długość: ok. 7 minut (format 2.0), jeden narrator.
+Długość: ok. 6 minut (format 2.0, ok. 580 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-32-translacja.json
 Uwaga dla lektora: „Matthaei” — ma-TEJ. „Nirenberga” — NI-ren-ber-ga. Sekwencje nukleotydów czytamy literami, z pauzami między kodonami.
 
@@ -68,6 +68,40 @@ Sprawdź się. Kodon w mRNA to G, C, U. Jaki jest antykodon tRNA?
 [odpowiedź]
 
 C, G, A.
+
+[koniec odpowiedzi]
+
+## Po translacji
+
+Łańcuch aminokwasów to jeszcze nie gotowe białko. Musi się zwinąć w odpowiednią strukturę przestrzenną. Często jest też modyfikowany: odcinane są fragmenty, dołączane cukry albo grupy fosforanowe. Insulina powstaje jako dłuższy łańcuch, z którego wycinany jest środkowy fragment. Białka do wydzielania wędrują z siateczki szorstkiej do aparatu Golgiego, tam są dojrzewane i pakowane w pęcherzyki.
+
+[pytanie: modyfikacje]
+
+Sprawdź się. Gdzie dojrzewają i są pakowane białka przeznaczone do wydzielenia z komórki?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W aparacie Golgiego, dokąd trafiają z siateczki śródplazmatycznej szorstkiej.
+
+[koniec odpowiedzi]
+
+## Mutacje w kodzie
+
+Kod zdegenerowany chroni przed częścią mutacji. Zmiana trzeciej litery kodonu często daje ten sam aminokwas. To mutacja cicha. Zmiana na kodon innego aminokwasu to mutacja zmiany sensu, jak w anemii sierpowatej, gdzie jedna zamiana w hemoglobinie zmienia kształt krwinek. Najgroźniejsza bywa zmiana w kodon stop, bo białko urywa się w połowie. Wstawienie albo wypadnięcie jednego nukleotydu przesuwa ramkę odczytu i zmienia wszystkie dalsze kodony.
+
+[wolniej] Cicha, zmiany sensu, nonsens i przesunięcie ramki.
+
+[pytanie: cicha]
+
+Sprawdź się. Dlaczego niektóre mutacje punktowe nie zmieniają białka?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo kod jest zdegenerowany. Nowy kodon może kodować ten sam aminokwas. To mutacja cicha.
 
 [koniec odpowiedzi]
 
