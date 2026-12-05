@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 72 · Powtórka działu „Jedna rodzina, sześćdziesiąt lat”
 Temat: Powtórka działu: Polska po 1945 r. Zakończenie kursu
 Dział: Polska po 1945 r. (odcinki 67–71)
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-72-powtorka-polska-po-1945.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -100,6 +100,22 @@ Szóste pytanie. Jakie dwa wydarzenia trwale związały Polskę z Zachodem?
 [odpowiedź]
 
 Wejście do NATO w tysiąc dziewięćset dziewięćdziesiątym dziewiątym roku i do Unii Europejskiej w dwa tysiące czwartym.
+
+[koniec odpowiedzi]
+
+## Ostatnie pytanie
+
+Jeszcze jedno na utrwalenie.
+
+[pytanie: nato99-powt]
+
+Sprawdź się. W którym roku Polska wstąpiła do NATO, a w którym do Unii Europejskiej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do NATO w 1999 roku, do Unii w 2004 roku.
 
 [koniec odpowiedzi]
 
