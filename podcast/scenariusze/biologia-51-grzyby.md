@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 51 · „Największy organizm na Ziemi”
 Temat: Grzyby i porosty
 Dział: Mikroorganizmy
-Długość: ok. 8 minut (format 2.0, ok. 800 słów), jeden narrator.
+Długość: ok. 7 minut (format 2.0, ok. 720 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-51-grzyby.json
 Uwaga dla lektora: „opieńka” — o-PIEŃ-ka. „mikoryza” — mi-ko-RY-za. „Penicillium” — pe-ni-CIL-ljum.
 
@@ -86,6 +86,22 @@ Bo są bardzo wrażliwe na zanieczyszczenia, zwłaszcza dwutlenek siarki. W zani
 ## Grzyby i człowiek
 
 Drożdże w fermentacji alkoholowej dają chleb i piwo. Pędzlak, Penicillium, dał ludzkości penicylinę, a jego krewni dojrzewają w serach pleśniowych. Ale grzyby niosą też zagrożenia: muchomor sromotnikowy niszczy wątrobę, a niektóre pleśnie na zbożu i orzechach wytwarzają rakotwórcze mykotoksyny.
+
+## Drożdże
+
+Drożdże to jednokomórkowe grzyby. W warunkach beztlenowych prowadzą fermentację alkoholową, rozkładając cukier do etanolu i dwutlenku węgla. Dzięki temu rośnie ciasto i powstaje wino czy piwo.
+
+[pytanie: drozdze]
+
+Sprawdź się. Jaki proces prowadzą drożdże w warunkach beztlenowych i jakie są jego produkty?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Fermentację alkoholową. Produktami są etanol i dwutlenek węgla.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

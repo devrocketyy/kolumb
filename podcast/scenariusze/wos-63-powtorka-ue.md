@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 63 · „Od węgla do euro”
 Temat: Powtórka działu: Integracja europejska. Zakończenie kursu
 Dział: Integracja europejska (odcinki 60–62)
-Długość: ok. 5 minut (format 2.0, ok. 290 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 390 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-63-powtorka-ue.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -116,6 +116,10 @@ Sprawdź się. Od którego roku Polska jest w strefie Schengen?
 Od 2007 roku.
 
 [koniec odpowiedzi]
+
+## Ściąga z pojęć
+
+Zbierzmy całość. Integracja zaczęła się od deklaracji Schumana i Europejskiej Wspólnoty Węgla i Stali, potem przyszły traktaty rzymskie, Maastricht, które utworzyło Unię, i Lizbona, które nadało jej osobowość prawną. Rada Europejska wyznacza kierunki, Komisja proponuje prawo i pilnuje traktatów, a Parlament i Rada Unii wspólnie je uchwalają. Trybunał Sprawiedliwości w Luksemburgu dba o jednolitą wykładnię prawa. Rozporządzenie obowiązuje bezpośrednio, dyrektywa wiąże co do celu, a zalecenia i opinie nie wiążą. Polska jest w Unii od 2004 roku, w strefie Schengen od 2007 roku i korzysta z polityki spójności. Na maturze najczęściej myli się nazwy podobnych instytucji, więc warto je powtórzyć.
 
 ## Na koniec
 

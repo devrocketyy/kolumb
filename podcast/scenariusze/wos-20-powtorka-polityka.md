@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 20 · Powtórka działu „Wieczór wyborczy”
 Temat: Powtórka działu: Państwo, ideologie i rywalizacja o władzę
 Dział: Państwo, ideologie i rywalizacja o władzę (odcinki 15–19)
-Długość: ok. 5 minut (format 2.0, ok. 340 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 440 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-20-powtorka-polityka.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -106,6 +106,10 @@ Sprawdź się. Kampania obiecuje proste rozwiązania i atakuje elity. Jak nazywa
 Populizm.
 
 [koniec odpowiedzi]
+
+## Ściąga z pojęć
+
+Zbierzmy najważniejsze pojęcia. Państwo ma trzy elementy: terytorium, ludność i suwerenną władzę. Legitymizacja to uznanie władzy za prawowitą, a Max Weber wyróżnił legitymizację tradycyjną, charyzmatyczną i legalną. Ideologie dzielimy na liberalizm, konserwatyzm i socjalizm, a w gospodarce na lewicę i prawicę. Ordynacja proporcjonalna daje mandaty według odsetka głosów i zwykle prowadzi do koalicji, a większościowa sprzyja systemowi dwupartyjnemu. Metoda D'Hondta nieco premiuje duże ugrupowania. Próg wyborczy chroni parlament przed rozdrobnieniem. Demokracja liberalna łączy rządy większości z ochroną praw mniejszości, a populizm przeciwstawia „lud” „elitom”. Na maturze warto umieć policzyć mandaty i rozpoznać ideologię po fragmencie programu.
 
 ## Wielki obraz
 

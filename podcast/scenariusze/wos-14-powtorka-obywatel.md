@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 14 · Powtórka działu „Rok jednej inicjatywy”
 Temat: Powtórka działu: Społeczeństwo obywatelskie i partycypacja
 Dział: Społeczeństwo obywatelskie i partycypacja (odcinki 10–13)
-Długość: ok. 5 minut (format 2.0, ok. 320 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 440 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-14-powtorka-obywatel.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -110,6 +110,10 @@ Sprawdź się. Jak sprawdzić, czy zdjęcie krążące w sieci nie jest fałszyw
 Sprawdzić źródło i datę zdjęcia, porównać informację z kilkoma niezależnymi mediami.
 
 [koniec odpowiedzi]
+
+## Ściąga z pojęć
+
+Zbierzmy pojęcia, które przewinęły się w tej historii. Społeczeństwo obywatelskie to ludzie, którzy oddolnie i dobrowolnie organizują się, by działać na rzecz wspólnego dobra, niezależnie od państwa. Partycypacja to udział obywateli w życiu publicznym: od głosowania, przez konsultacje i budżet obywatelski, po petycje. Stowarzyszenie zakłada się dla celów niezarobkowych i opiera na pracy członków, a fundacja powstaje z majątku przeznaczonego na określony cel. Organizacja pożytku publicznego może otrzymywać odpis części podatku. Media nazywa się czwartą władzą, bo kontrolują rządzących. Kultura polityczna może być uczestnicząca, podporządkowana albo zaściankowa. Obywatelskie nieposłuszeństwo to jawne i pokojowe złamanie prawa uznanego za niesprawiedliwe, z gotowością poniesienia kary. Na maturze najczęściej trzeba rozpoznać formę aktywności w tekście i ją nazwać.
 
 ## Wielki obraz
 

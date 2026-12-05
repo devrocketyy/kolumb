@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 52 · „Od godności do Strasburga”
 Temat: Powtórka działu: Prawa człowieka i ich ochrona
 Dział: Prawa człowieka i ich ochrona (odcinki 49–51)
-Długość: ok. 5 minut (format 2.0, ok. 270 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 380 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-52-powtorka-prawa-czlowieka.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -116,6 +116,10 @@ Sprawdź się. Kiedy można złożyć skargę konstytucyjną?
 Po wyczerpaniu drogi prawnej, gdy ostateczne rozstrzygnięcie zapadło na podstawie przepisu, który narusza konstytucyjne prawa skarżącego.
 
 [koniec odpowiedzi]
+
+## Ściąga z pojęć
+
+Zbierzmy całość. Prawa człowieka są przyrodzone, powszechne, niezbywalne i nienaruszalne, a ich źródłem jest godność. Dzielimy je na trzy generacje: osobiste i polityczne, ekonomiczne, socjalne i kulturalne oraz prawa solidarnościowe. Konstytucja pozwala ograniczać wolności tylko ustawą, gdy jest to konieczne w demokratycznym państwie, i nigdy nie może naruszać ich istoty. W Polsce praw strzegą sądy, Trybunał Konstytucyjny i Rzecznik Praw Obywatelskich. Na świecie: system ONZ z Powszechną Deklaracją, Rada Europy z Europejskim Trybunałem Praw Człowieka w Strasburgu i Międzynarodowy Trybunał Karny. Na maturze pułapką są podobne nazwy instytucji, dlatego warto zapamiętać, kto sądzi państwa, a kto ludzi.
 
 ## Na koniec
 

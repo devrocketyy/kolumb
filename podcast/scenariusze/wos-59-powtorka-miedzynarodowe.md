@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 59 · „Mapa świata w pięciu pytaniach”
 Temat: Powtórka działu: Stosunki międzynarodowe
 Dział: Stosunki międzynarodowe (odcinki 53–58)
-Długość: ok. 5 minut (format 2.0, ok. 280 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 380 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-59-powtorka-miedzynarodowe.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -116,6 +116,10 @@ Sprawdź się. Popularność kultury jednego kraju na całym świecie to przykł
 Siły miękkiej, czyli soft power.
 
 [koniec odpowiedzi]
+
+## Ściąga z pojęć
+
+Zbierzmy pinezki z mapy. Nowy Jork to ONZ: Zgromadzenie Ogólne i Rada Bezpieczeństwa z pięcioma stałymi członkami z prawem weta. Bruksela to NATO, w którym decyzje zapadają w drodze konsensusu, a artykuł piąty oznacza wspólną obronę. Haga to Międzynarodowy Trybunał Sprawiedliwości, sądzący spory państw, oraz Międzynarodowy Trybunał Karny, sądzący ludzi. Strasburg to Rada Europy i Europejski Trybunał Praw Człowieka. Genewa to konwencje genewskie i Czerwony Krzyż. Polska politykę bezpieczeństwa opiera na trzech filarach: NATO, Unii Europejskiej i dobrych relacjach z sąsiadami. Na maturze najczęściej trzeba przypisać organizację do jej siedziby i zadań.
 
 ## Na koniec
 
