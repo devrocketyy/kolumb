@@ -45,3 +45,10 @@ Bez `APP_URLS` funkcje działają dokładnie jak dotąd (tylko `APP_URL`).
 - Strona `indexlab.pl`: przycisk „Kup kurs” → `https://kursy.indexlab.pl/#/plany`.
 - Regulamin: dopisać kurs (cena, dostęp do 31.05.2028, natychmiastowy dostęp).
 - Stare `fiszki.indexlab.pl/prawa-czlowieka`: po uruchomieniu kursów przekierowanie na `kursy.indexlab.pl`.
+
+## Bank pytań ABCD (od 5.12.2026)
+- **Zasada praw autorskich:** pytania piszemy od zera na podstawie własnych fiszek i modułów IndexLab. Nie przepisujemy ani nie parafrazujemy pytań z testów olimpiady (organizator, archiwa CEO/COPTiOSH) ani z innych zbiorów. Fakty mogą się pokrywać, bo wiedza jest wspólna, ale treść polecenia, dobór odpowiedzi i wyjaśnienia są nasze.
+- Format: jedna poprawna odpowiedź, trzy wiarygodne błędne i wyjaśnienie ze źródłem (artykuł Konstytucji albo „Kurs OWoPC, moduł N”).
+- Gdzie są: w `kurs_tresci` (pole `pytania` w poddziałach). Kopia źródłowa i dokument do przeglądu leżą na Dysku w folderze „StrukturaKursu - Prawa Człowieka” (`owopc-abcd-NN.json` + „bank ABCD – Moduł N (do przeglądu)”).
+- Stan: moduł 1, 62 pytania. Cel to ok. 75 pytań na moduł. Każda porcja przechodzi przegląd właściciela.
+- Później: typ pytania olimpijskiego „1–4 poprawne, komplet albo zero” (wymaga rozbudowy silnika testów).
