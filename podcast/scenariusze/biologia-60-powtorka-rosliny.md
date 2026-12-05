@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 60 · Powtórka działu „Rok w ogrodzie”
 Dział: Rośliny (odcinki 53–59)
-Długość: ok. 4 minuty (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 300 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-60-powtorka-rosliny.json
 
 ---
@@ -86,6 +86,46 @@ Sprawdź się. Dlaczego jedno psujące się jabłko przyspiesza dojrzewanie pozo
 [odpowiedź]
 
 Bo wydziela etylen, hormon przyspieszający dojrzewanie owoców.
+
+[koniec odpowiedzi]
+
+## Zima
+
+Ogród zasypia. Liście opadły, a w pniu jabłoni kambium odpoczywa. Pod korą brzozy widać kreski przetchlinek. W piwnicy leżą bulwy ziemniaka, a w szufladzie torebka nasion pszenicy ozimej, którą ktoś zapomniał wysiać jesienią.
+
+[pytanie: kambium-zima]
+
+Sprawdź się. Co zostanie w pniu jabłoni po tym roku, dzięki pracy kambium?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Kolejny słój drewna. Wiosną kambium odłożyło duże naczynia, a późnym latem drobne, więc granica roczna jest widoczna.
+
+[koniec odpowiedzi]
+
+[pytanie: ozima]
+
+Sprawdź się. Czy pszenica ozima wysiana wiosną zakwitnie normalnie? Uzasadnij.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie, bo do zakwitnięcia potrzebuje okresu chłodu, czyli wernalizacji, którą przechodzi zimą.
+
+[koniec odpowiedzi]
+
+[pytanie: przetchlinki-zima]
+
+Sprawdź się. Do czego służą przetchlinki na korze brzozy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do wymiany gazowej żywych tkanek pod nieprzepuszczalnym korkiem.
 
 [koniec odpowiedzi]
 

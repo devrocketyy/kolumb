@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 66 · „Okno do żołądka”
 Temat: Układ pokarmowy i trawienie
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 460 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-66-trawienie.json
 Uwaga dla lektora: „St. Martin” — sent MAR-tin. „Beaumont” — BO-mont.
 
@@ -62,6 +62,52 @@ Fałdy, kosmki i mikrokosmki ogromnie zwiększają powierzchnię, dzięki czemu 
 ## Jelito grube
 
 W jelicie grubym wchłania się woda. Żyją tu bakterie, które rozkładają resztki i wytwarzają witaminę K.
+
+## Co się trawi i gdzie
+
+Zróbmy bilans. Węglowodany: start w jamie ustnej amylazą ślinową, dokończenie w jelicie cienkim amylazą trzustkową i enzymami ściany jelita, do glukozy i innych cukrów prostych. Białka: start w żołądku pepsyną, dalej w jelicie trypsyną i peptydazami, do aminokwasów. Tłuszcze: prawie wyłącznie w jelicie cienkim, lipazą po emulgacji żółcią, do glicerolu i kwasów tłuszczowych.
+
+[wolniej] Cukry od ust, białka od żołądka, tłuszcze dopiero w jelicie.
+
+[pytanie: bialka-start]
+
+Sprawdź się. W którym odcinku przewodu pokarmowego zaczyna się trawienie białek i jaki enzym je rozpoczyna?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W żołądku. Rozpoczyna je pepsyna.
+
+[koniec odpowiedzi]
+
+[pytanie: produkty]
+
+Sprawdź się. Do jakich związków trawione są tłuszcze?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do glicerolu i kwasów tłuszczowych.
+
+[koniec odpowiedzi]
+
+## Wchłanianie i wątroba
+
+Cukry proste i aminokwasy wchłaniają się do naczyń krwionośnych kosmków i płyną żyłą wrotną prosto do wątroby. Wątroba pierwsza decyduje, co z nimi zrobić: magazynuje glukozę jako glikogen, unieszkodliwia toksyny. Produkty trawienia tłuszczów trafiają do naczyń chłonnych kosmków, a dopiero potem do krwi.
+
+[pytanie: wrotna]
+
+Sprawdź się. Dokąd trafiają w pierwszej kolejności aminokwasy wchłonięte w jelicie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Żyłą wrotną do wątroby.
+
+[koniec odpowiedzi]
 
 ## Co z tego będzie na maturze
 

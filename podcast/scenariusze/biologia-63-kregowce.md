@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 63 · „Ryba z szyją”
 Temat: Kręgowce
 Dział: Zwierzęta
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-63-kregowce.json
 Uwaga dla lektora: „Tiktaalik” — tik-TA-lik. „Shubin” — SZU-bin. „owodniowce” — o-wod-NIOW-ce.
 
@@ -64,6 +64,52 @@ Sprawdź się. Dlaczego czterodziałowe serce sprzyja stałocieplności?
 [odpowiedź]
 
 Bo krew utlenowana nie miesza się z odtlenowaną, więc tkanki dostają dużo tlenu, który pozwala na intensywny metabolizm i wytwarzanie ciepła.
+
+[koniec odpowiedzi]
+
+## Termoregulacja
+
+Zmiennocieplne ryby, płazy i gady mają temperaturę zależną od otoczenia. Dlatego jaszczurka rano wygrzewa się na kamieniu, a zimą płazy i gady zapadają w odrętwienie. Stałocieplne ptaki i ssaki same wytwarzają ciepło w oddychaniu i utrzymują stałą temperaturę. Kosztuje to dużo pokarmu, ale pozwala być aktywnym w zimnie i w nocy. Izolacją są pióra, sierść i tłuszcz.
+
+[pytanie: stalocieplnosc]
+
+Sprawdź się. Jaka jest zaleta i jaki koszt stałocieplności?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zaleta: aktywność niezależna od temperatury otoczenia. Koszt: duże zapotrzebowanie na pokarm i energię.
+
+[koniec odpowiedzi]
+
+## Przystosowania ptaków do lotu
+
+Ptak to maszyna latająca. Ma puste w środku kości, bezzębny, lekki dziób, mostek z grzebieniem, do którego przyczepiają się silne mięśnie lotne, i pióra tworzące powierzchnię skrzydła. Worki powietrzne sprawiają, że powietrze płynie przez płuca jednokierunkowo i przy wdechu, i przy wydechu. Ptaki nie mają pęcherza moczowego, a wydalają kwas moczowy, co też odciąża ciało.
+
+[wolniej] Lekko, sztywno, z ogromną ilością tlenu.
+
+[pytanie: grzebien]
+
+Sprawdź się. Do czego służy grzebień na mostku ptaka?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przyczepiają się do niego silne mięśnie poruszające skrzydłami.
+
+[koniec odpowiedzi]
+
+[pytanie: worki]
+
+Sprawdź się. Jaką korzyść dają ptakom worki powietrzne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Zapewniają jednokierunkowy przepływ powietrza przez płuca podczas wdechu i wydechu, dzięki czemu wymiana gazowa jest bardzo wydajna.
 
 [koniec odpowiedzi]
 

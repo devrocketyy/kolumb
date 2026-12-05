@@ -1,6 +1,6 @@
 # IndexLab · Biologia · Odcinek 64 · Powtórka działu „Wycieczka do zoo”
 Dział: Zwierzęta (odcinki 61–63)
-Długość: ok. 4 minuty (format 2.0, powtórka z pytań), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 310 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-64-powtorka-zwierzeta.json
 
 ---
@@ -90,6 +90,50 @@ Sprawdź się. Jak oddycha kijanka, a jak dorosła żaba?
 [odpowiedź]
 
 Kijanka skrzelami. Dorosła żaba płucami i wilgotną skórą.
+
+[koniec odpowiedzi]
+
+## Pawilon motyli
+
+W ciepłym pawilonie fruwają motyle. Na liściach siedzą gąsienice, a na gałązce wisi poczwarka.
+
+[pytanie: motyl]
+
+Sprawdź się. Jaki typ rozwoju ma motyl?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rozwój z przeobrażeniem zupełnym: jajo, larwa, czyli gąsienica, poczwarka i postać dorosła.
+
+[koniec odpowiedzi]
+
+## Pingwiny i wybieg dla foki
+
+Pingwiny pływają w zimnej wodzie, a foka wygrzewa się na skale. Opiekun mówi, że pingwin, choć nie lata, ma takie same pióra i stałą temperaturę jak inne ptaki.
+
+[pytanie: pingwin]
+
+Sprawdź się. Jak pingwin i foka chronią się przed utratą ciepła w zimnej wodzie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Mają grubą warstwę tłuszczu, a pingwin także gęste pióra. Oba są stałocieplne.
+
+[koniec odpowiedzi]
+
+[pytanie: wieloryb-ryba]
+
+Sprawdź się. Wieloryb i rekin mają podobny opływowy kształt. Czy to cecha homologiczna?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie. To cecha analogiczna, wynik przystosowania do pływania, bo wieloryb to ssak, a rekin to ryba.
 
 [koniec odpowiedzi]
 

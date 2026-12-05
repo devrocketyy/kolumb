@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 62 · „Trzy serca ośmiornicy”
 Temat: Bezkręgowce
 Dział: Zwierzęta
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-62-bezkregowce.json
 
 ---
@@ -59,6 +59,50 @@ Sprawdź się. Podaj dwa przystosowania tasiemca do pasożytnictwa.
 [odpowiedź]
 
 Na przykład haczyki i przyssawki do przyczepiania się, brak przewodu pokarmowego i wchłanianie pokarmu całym ciałem, ogromna liczba jaj.
+
+[koniec odpowiedzi]
+
+## Owady
+
+Owady to najliczniejsza grupa zwierząt. Mają ciało z głowy, tułowia i odwłoka, trzy pary odnóży i zwykle dwie pary skrzydeł. Oddychają tchawkami, czyli siecią rurek, które doprowadzają powietrze wprost do tkanek. Dlatego ich krew nie przenosi tlenu. Rozwój bywa złożony: z przeobrażeniem zupełnym, z jaja, larwy, poczwarki i postaci dorosłej, jak u motyla, albo niezupełnym, bez poczwarki, jak u konika polnego.
+
+[pytanie: tchawki]
+
+Sprawdź się. Dlaczego krew owadów nie musi przenosić tlenu?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bo owady oddychają tchawkami, które doprowadzają powietrze bezpośrednio do tkanek.
+
+[koniec odpowiedzi]
+
+[pytanie: przeobrazenie]
+
+Sprawdź się. Czym różni się przeobrażenie zupełne od niezupełnego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W przeobrażeniu zupełnym występuje stadium poczwarki, a w niezupełnym nie ma poczwarki.
+
+[koniec odpowiedzi]
+
+## Pierścienice i znaczenie bezkręgowców
+
+Dżdżownica, pierścienica, ma ciało z powtarzających się segmentów i oddycha całą wilgotną skórą. Drążąc korytarze, spulchnia i napowietrza glebę oraz miesza ją z resztkami roślin. Pijawki to też pierścienice, a pijawka lekarska wydziela hirudynę, która hamuje krzepnięcie krwi. Owady zapylają większość roślin uprawnych, a małże filtrują i oczyszczają wodę.
+
+[pytanie: dzdzownica]
+
+Sprawdź się. Jakie znaczenie mają dżdżownice dla gleby?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Spulchniają i napowietrzają glebę, mieszają ją z materią organiczną i przyspieszają rozkład resztek.
 
 [koniec odpowiedzi]
 

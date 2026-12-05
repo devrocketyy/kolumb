@@ -1,5 +1,94 @@
-{"odcinek": "biologia-66-trawienie", "pytania": [
- {"id": "zolc", "typ": "abcd", "pytanie": "Jaka jest rola żółci?", "odpowiedzi": ["Emulguje tłuszcze, zwiększając powierzchnię działania lipazy", "Rozkłada białka", "Trawi skrobię", "Zabija bakterie w żołądku"], "poprawna": 0, "wyjasnienie": "Żółć nie zawiera enzymów trawiennych."},
- {"id": "kosmki", "typ": "abcd", "pytanie": "Po co jelito cienkie ma kosmki i mikrokosmki?", "odpowiedzi": ["Zwiększają powierzchnię wchłaniania", "Wytwarzają żółć", "Przesuwają pokarm", "Produkują kwas solny"], "poprawna": 0, "wyjasnienie": "Większa powierzchnia = wydajniejsze wchłanianie."},
- {"id": "enzymy", "typ": "laczenie", "polecenie": "Połącz enzym z substratem i miejscem działania.", "pary": [["Amylaza ślinowa", "skrobia w jamie ustnej"], ["Pepsyna", "białka w żołądku"], ["Lipaza trzustkowa", "tłuszcze w jelicie cienkim"], ["Trypsyna", "białka w jelicie cienkim"]], "wyjasnienie": "Trawienie białek zaczyna się w żołądku."}
-]}
+{
+  "odcinek": "biologia-66-trawienie",
+  "pytania": [
+    {
+      "id": "zolc",
+      "typ": "abcd",
+      "pytanie": "Jaka jest rola żółci?",
+      "odpowiedzi": [
+        "Emulguje tłuszcze, zwiększając powierzchnię działania lipazy",
+        "Rozkłada białka",
+        "Trawi skrobię",
+        "Zabija bakterie w żołądku"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Żółć nie zawiera enzymów trawiennych."
+    },
+    {
+      "id": "kosmki",
+      "typ": "abcd",
+      "pytanie": "Po co jelito cienkie ma kosmki i mikrokosmki?",
+      "odpowiedzi": [
+        "Zwiększają powierzchnię wchłaniania",
+        "Wytwarzają żółć",
+        "Przesuwają pokarm",
+        "Produkują kwas solny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Większa powierzchnia = wydajniejsze wchłanianie."
+    },
+    {
+      "id": "bialka-start",
+      "typ": "abcd",
+      "pytanie": "Trawienie białek rozpoczyna się w:",
+      "odpowiedzi": [
+        "żołądku pod wpływem pepsyny",
+        "jamie ustnej pod wpływem amylazy",
+        "jelicie grubym",
+        "wątrobie"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pepsyna działa w kwaśnym pH."
+    },
+    {
+      "id": "produkty",
+      "typ": "abcd",
+      "pytanie": "Końcowymi produktami trawienia tłuszczów są:",
+      "odpowiedzi": [
+        "glicerol i kwasy tłuszczowe",
+        "aminokwasy",
+        "glukoza i fruktoza",
+        "nukleotydy"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Lipaza hydrolizuje wiązania estrowe."
+    },
+    {
+      "id": "wrotna",
+      "typ": "abcd",
+      "pytanie": "Krew z jelita cienkiego, bogata we wchłonięte związki, płynie najpierw do:",
+      "odpowiedzi": [
+        "wątroby żyłą wrotną",
+        "serca żyłą główną górną",
+        "nerek",
+        "płuc tętnicą płucną"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wątroba kontroluje skład krwi z jelit."
+    },
+    {
+      "id": "enzymy",
+      "typ": "laczenie",
+      "polecenie": "Połącz enzym z substratem i miejscem działania.",
+      "pary": [
+        [
+          "Amylaza ślinowa",
+          "skrobia w jamie ustnej"
+        ],
+        [
+          "Pepsyna",
+          "białka w żołądku"
+        ],
+        [
+          "Lipaza trzustkowa",
+          "tłuszcze w jelicie cienkim"
+        ],
+        [
+          "Trypsyna",
+          "białka w jelicie cienkim"
+        ]
+      ],
+      "wyjasnienie": "Trawienie białek zaczyna się w żołądku."
+    }
+  ]
+}

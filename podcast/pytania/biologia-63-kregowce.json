@@ -1,5 +1,90 @@
-{"odcinek": "biologia-63-kregowce", "pytania": [
- {"id": "owodnia", "typ": "abcd", "pytanie": "Co umożliwiło owodniowcom rozmnażanie się z dala od wody?", "odpowiedzi": ["Jajo z błonami płodowymi, w tym owodnią", "Skrzela", "Linia boczna", "Pęcherz pławny"], "poprawna": 0, "wyjasnienie": "Owodnia otacza zarodek własnym wodnym środowiskiem."},
- {"id": "serce", "typ": "laczenie", "polecenie": "Połącz gromadę z budową serca.", "pary": [["Ryby", "jeden przedsionek i jedna komora"], ["Płazy", "dwa przedsionki i jedna komora"], ["Ptaki", "dwa przedsionki i dwie komory"]], "wyjasnienie": "Czterodziałowe serce oddziela krew utlenowaną od odtlenowanej."},
- {"id": "plazy", "typ": "abcd", "pytanie": "Dlaczego płazy wracają do wody, by się rozmnażać?", "odpowiedzi": ["Ich jaja nie są chronione przed wysychaniem", "Dorosłe płazy oddychają skrzelami", "Płazy nie mają płuc", "W wodzie jest cieplej"], "poprawna": 0, "wyjasnienie": "Larwy płazów oddychają skrzelami."}
-]}
+{
+  "odcinek": "biologia-63-kregowce",
+  "pytania": [
+    {
+      "id": "owodnia",
+      "typ": "abcd",
+      "pytanie": "Co umożliwiło owodniowcom rozmnażanie się z dala od wody?",
+      "odpowiedzi": [
+        "Jajo z błonami płodowymi, w tym owodnią",
+        "Skrzela",
+        "Linia boczna",
+        "Pęcherz pławny"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Owodnia otacza zarodek własnym wodnym środowiskiem."
+    },
+    {
+      "id": "serce",
+      "typ": "laczenie",
+      "polecenie": "Połącz gromadę z budową serca.",
+      "pary": [
+        [
+          "Ryby",
+          "jeden przedsionek i jedna komora"
+        ],
+        [
+          "Płazy",
+          "dwa przedsionki i jedna komora"
+        ],
+        [
+          "Ptaki",
+          "dwa przedsionki i dwie komory"
+        ]
+      ],
+      "wyjasnienie": "Czterodziałowe serce oddziela krew utlenowaną od odtlenowanej."
+    },
+    {
+      "id": "stalocieplnosc",
+      "typ": "abcd",
+      "pytanie": "Stałocieplne są:",
+      "odpowiedzi": [
+        "ptaki i ssaki",
+        "gady i płazy",
+        "ryby i ptaki",
+        "płazy i ssaki"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Ptaki i ssaki utrzymują stałą temperaturę ciała."
+    },
+    {
+      "id": "grzebien",
+      "typ": "abcd",
+      "pytanie": "Grzebień mostka u ptaków jest miejscem przyczepu:",
+      "odpowiedzi": [
+        "mięśni lotnych",
+        "worków powietrznych",
+        "piór lotek",
+        "żołądka mięśniowego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Silne mięśnie poruszają skrzydłami."
+    },
+    {
+      "id": "worki",
+      "typ": "abcd",
+      "pytanie": "Worki powietrzne ptaków umożliwiają:",
+      "odpowiedzi": [
+        "jednokierunkowy przepływ powietrza przez płuca",
+        "oddychanie skórą",
+        "magazynowanie pokarmu",
+        "wydalanie mocznika"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Tlen jest pobierany przy wdechu i wydechu."
+    },
+    {
+      "id": "plazy",
+      "typ": "abcd",
+      "pytanie": "Dlaczego płazy wracają do wody, by się rozmnażać?",
+      "odpowiedzi": [
+        "Ich jaja nie są chronione przed wysychaniem",
+        "Dorosłe płazy oddychają skrzelami",
+        "Płazy nie mają płuc",
+        "W wodzie jest cieplej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Larwy płazów oddychają skrzelami."
+    }
+  ]
+}

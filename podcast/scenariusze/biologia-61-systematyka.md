@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 61 · „Krokodyl, jaszczurka i kura”
 Temat: Systematyka i drzewa filogenetyczne
 Dział: Zwierzęta
-Długość: ok. 5 minut (format 2.0), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 490 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-61-systematyka.json
 Uwaga dla lektora: „Linneusz” — lin-NE-usz. „kladogram” — kla-DO-gram.
 
@@ -56,6 +56,52 @@ Sprawdź się. Skrzydło ptaka i skrzydło motyla to narządy homologiczne czy a
 [odpowiedź]
 
 Analogiczne. Pełnią podobną funkcję, ale mają różne pochodzenie i budowę.
+
+[koniec odpowiedzi]
+
+## Pięć królestw i trzy domeny
+
+Długo dzielono organizmy na pięć królestw: bakterie, protisty, grzyby, rośliny i zwierzęta. Badania DNA pokazały, że wśród prokariontów są dwie bardzo różne grupy. Dlatego nad królestwami wprowadzono trzy domeny: bakterie, archeony i eukarionty. Archeony wyglądają jak bakterie, ale pod względem budowy błon i genów są w niektórych cechach bliżej nas. Żyją często w ekstremalnych miejscach: gorących źródłach, słonych jeziorach.
+
+[pytanie: domeny]
+
+Sprawdź się. Wymień trzy domeny organizmów.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Bakterie, archeony i eukarionty.
+
+[koniec odpowiedzi]
+
+## Jak czytać kladogram
+
+Kladogram czytaj od korzenia. Każdy węzeł to wspólny przodek wszystkiego, co jest na prawo od niego. Grupa, która obejmuje przodka i wszystkich jego potomków, to grupa monofiletyczna, czyli klad. Ptaki z krokodylami tworzą klad. Gady w tradycyjnym rozumieniu, bez ptaków, kladem nie są, bo pomijają część potomków wspólnego przodka. Kolejność końcówek gałęzi nic nie znaczy, liczą się tylko węzły.
+
+[wolniej] Pokrewieństwo czytasz z węzłów, nie z odległości końcówek.
+
+[pytanie: monofilet]
+
+Sprawdź się. Co to jest grupa monofiletyczna?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Grupa obejmująca wspólnego przodka i wszystkich jego potomków.
+
+[koniec odpowiedzi]
+
+[pytanie: wezly]
+
+Sprawdź się. Dwa gatunki leżą obok siebie na końcach gałęzi kladogramu. Czy to znaczy, że są najbliżej spokrewnione?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Niekoniecznie. O pokrewieństwie decyduje najbliższy wspólny węzeł, a kolejność końcówek można obracać.
 
 [koniec odpowiedzi]
 

@@ -1,5 +1,94 @@
-{"odcinek": "biologia-62-bezkregowce", "pytania": [
- {"id": "owady", "typ": "laczenie", "polecenie": "Połącz grupę z cechą.", "pary": [["Owady", "trzy pary odnóży"], ["Pajęczaki", "cztery pary odnóży"], ["Pierścienice", "ciało z segmentów"], ["Parzydełkowce", "komórki parzydełkowe"]], "wyjasnienie": "Owady i pajęczaki to stawonogi."},
- {"id": "tasiemiec", "typ": "abcd", "pytanie": "Które cechy tasiemca są przystosowaniem do pasożytnictwa?", "odpowiedzi": ["Haczyki, przyssawki i brak przewodu pokarmowego", "Skrzela i płetwy", "Szkielet zewnętrzny z chityny", "Oczy złożone"], "poprawna": 0, "wyjasnienie": "Tasiemiec wchłania pokarm całą powierzchnią ciała."},
- {"id": "linienie", "typ": "abcd", "pytanie": "Dlaczego stawonogi linieją?", "odpowiedzi": ["Ich szkielet zewnętrzny nie rośnie razem z ciałem", "By pozbyć się pasożytów", "By zmienić kolor", "By oddychać skórą"], "poprawna": 0, "wyjasnienie": "Pancerz z chityny jest sztywny."}
-]}
+{
+  "odcinek": "biologia-62-bezkregowce",
+  "pytania": [
+    {
+      "id": "owady",
+      "typ": "laczenie",
+      "polecenie": "Połącz grupę z cechą.",
+      "pary": [
+        [
+          "Owady",
+          "trzy pary odnóży"
+        ],
+        [
+          "Pajęczaki",
+          "cztery pary odnóży"
+        ],
+        [
+          "Pierścienice",
+          "ciało z segmentów"
+        ],
+        [
+          "Parzydełkowce",
+          "komórki parzydełkowe"
+        ]
+      ],
+      "wyjasnienie": "Owady i pajęczaki to stawonogi."
+    },
+    {
+      "id": "tasiemiec",
+      "typ": "abcd",
+      "pytanie": "Które cechy tasiemca są przystosowaniem do pasożytnictwa?",
+      "odpowiedzi": [
+        "Haczyki, przyssawki i brak przewodu pokarmowego",
+        "Skrzela i płetwy",
+        "Szkielet zewnętrzny z chityny",
+        "Oczy złożone"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Tasiemiec wchłania pokarm całą powierzchnią ciała."
+    },
+    {
+      "id": "tchawki",
+      "typ": "abcd",
+      "pytanie": "Owady oddychają za pomocą:",
+      "odpowiedzi": [
+        "tchawek",
+        "skrzeli",
+        "płuc z pęcherzykami",
+        "worków powietrznych"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Tchawki dostarczają powietrze do tkanek."
+    },
+    {
+      "id": "przeobrazenie",
+      "typ": "abcd",
+      "pytanie": "Stadium poczwarki występuje w rozwoju:",
+      "odpowiedzi": [
+        "z przeobrażeniem zupełnym",
+        "z przeobrażeniem niezupełnym",
+        "prostym",
+        "wszystkich pajęczaków"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. motyl, chrząszcz, mucha."
+    },
+    {
+      "id": "dzdzownica",
+      "typ": "abcd",
+      "pytanie": "Dżdżownice w glebie:",
+      "odpowiedzi": [
+        "spulchniają ją i napowietrzają",
+        "wiążą azot atmosferyczny",
+        "prowadzą fotosyntezę",
+        "są głównymi producentami"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Korytarze napowietrzają glebę."
+    },
+    {
+      "id": "linienie",
+      "typ": "abcd",
+      "pytanie": "Dlaczego stawonogi linieją?",
+      "odpowiedzi": [
+        "Ich szkielet zewnętrzny nie rośnie razem z ciałem",
+        "By pozbyć się pasożytów",
+        "By zmienić kolor",
+        "By oddychać skórą"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pancerz z chityny jest sztywny."
+    }
+  ]
+}
