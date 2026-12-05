@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 39 · Powtórka działu „Pięć stolic”
 Temat: Powtórka działu: Systemy polityczne państw
 Dział: Systemy polityczne państw (odcinki 33–38)
-Długość: ok. 5 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 320 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-39-powtorka-systemy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -72,6 +72,34 @@ Piąte pytanie. Berno. Kto sprawuje władzę wykonawczą w Szwajcarii?
 [odpowiedź]
 
 Siedmioosobowa Rada Federalna, wybierana przez parlament. To system kolegialny, czyli dyrektorialny.
+
+[koniec odpowiedzi]
+
+## Powrót do domu
+
+W samolocie do Warszawy przeglądasz notatki i porównujesz.
+
+[pytanie: impeachment-powt]
+
+Sprawdź się. W którym z odwiedzonych państw istnieje procedura impeachmentu, w której Senat sądzi prezydenta?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W Stanach Zjednoczonych.
+
+[koniec odpowiedzi]
+
+[pytanie: polska-powt]
+
+Sprawdź się. Do którego z odwiedzonych modeli najbardziej podobny jest polski system?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do systemu parlamentarno-gabinetowego, z elementami prezydenckimi, na przykład prezydentem wybieranym w wyborach powszechnych. Konstruktywne wotum nieufności przypomina model niemiecki.
 
 [koniec odpowiedzi]
 

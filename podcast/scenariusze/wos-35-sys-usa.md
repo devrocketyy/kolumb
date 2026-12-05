@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 35 · „Hamulce i równowaga”
 Temat: Stany Zjednoczone
 Dział: Systemy polityczne państw
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 7 minut (format 2.0, ok. 700 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-35-sys-usa.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -74,6 +74,50 @@ I jeszcze. Ilu senatorów wybiera każdy stan?
 [odpowiedź]
 
 Dwóch, niezależnie od liczby ludności. Razem jest stu senatorów.
+
+[koniec odpowiedzi]
+
+## Impeachment
+
+Prezydent nie odpowiada politycznie przed Kongresem, ale może zostać usunięty w procedurze impeachmentu za zdradę, przekupstwo lub inne poważne przestępstwa. Izba Reprezentantów stawia go w stan oskarżenia zwykłą większością, a Senat sądzi. Do usunięcia z urzędu potrzeba dwóch trzecich głosów senatorów. W historii żaden prezydent nie został w ten sposób usunięty.
+
+[pytanie: impeachment]
+
+Sprawdź się. Jak przebiega impeachment prezydenta USA?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Izba Reprezentantów stawia prezydenta w stan oskarżenia, a Senat go sądzi. Do usunięcia z urzędu potrzeba dwóch trzecich głosów senatorów.
+
+[koniec odpowiedzi]
+
+## Kadencje i poprawki
+
+Prezydent jest wybierany na cztery lata i może sprawować urząd najwyżej przez dwie kadencje. Izbę Reprezentantów wybiera się co dwa lata, a senatorów na sześć lat, przy czym co dwa lata wymienia się jedną trzecią Senatu. Konstytucję zmienia się poprawkami. Pierwsze dziesięć poprawek to Bill of Rights, katalog praw obywatelskich. Zmiana wymaga dwóch trzecich głosów w obu izbach Kongresu i ratyfikacji przez trzy czwarte stanów, dlatego zdarza się rzadko.
+
+[pytanie: kadencje-usa]
+
+Sprawdź się. Na ile lat wybierani są członkowie Izby Reprezentantów i senatorowie USA?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Członkowie Izby Reprezentantów na dwa lata, senatorowie na sześć lat.
+
+[koniec odpowiedzi]
+
+[pytanie: bill-of-rights]
+
+Sprawdź się. Czym jest Bill of Rights w USA?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pierwszymi dziesięcioma poprawkami do konstytucji, które gwarantują podstawowe prawa obywatelskie.
 
 [koniec odpowiedzi]
 

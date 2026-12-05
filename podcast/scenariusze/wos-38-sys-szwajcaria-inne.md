@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 38 · „Siedmiu radnych i miliony głosujących”
 Temat: Szwajcaria i inne państwa
 Dział: Systemy polityczne państw
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-38-sys-szwajcaria-inne.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -68,6 +68,50 @@ Sprawdź się. Podaj przykład współczesnej monarchii absolutnej.
 [odpowiedź]
 
 Na przykład Arabia Saudyjska. Absolutnymi monarchiami są też między innymi Oman i Watykan, gdzie władzę absolutną sprawuje papież.
+
+[koniec odpowiedzi]
+
+## Neutralność i konsensus
+
+Szwajcaria jest państwem trwale neutralnym, nie należy do NATO ani do Unii Europejskiej. Jej system nazywa się demokracją konsensualną: największe partie od dziesięcioleci wspólnie zasiadają w Radzie Federalnej według niepisanej formuły podziału miejsc. Przewodniczący Konfederacji zmienia się co roku i jest tylko pierwszym wśród równych.
+
+[pytanie: rotacja]
+
+Sprawdź się. Jak długo pełni funkcję przewodniczący Konfederacji Szwajcarskiej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Rok. Funkcja rotuje między członkami Rady Federalnej.
+
+[koniec odpowiedzi]
+
+[pytanie: neutralnosc]
+
+Sprawdź się. Do jakich organizacji nie należy trwale neutralna Szwajcaria?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Do NATO i Unii Europejskiej.
+
+[koniec odpowiedzi]
+
+## Monarchie konstytucyjne
+
+W Europie wiele państw to monarchie konstytucyjne, jak Szwecja, Norwegia, Dania, Hiszpania czy Holandia. Monarcha pełni głównie funkcje reprezentacyjne, a rządzi gabinet odpowiedzialny przed parlamentem. Ustrojowo są to więc systemy parlamentarne, takie jak w republikach parlamentarnych, tylko z dziedziczną głową państwa.
+
+[pytanie: monarchia-konst]
+
+Sprawdź się. Czym różni się monarchia konstytucyjna od absolutnej?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W konstytucyjnej władzę monarchy ogranicza konstytucja i rządzi gabinet odpowiedzialny przed parlamentem. W absolutnej monarcha sprawuje pełnię władzy.
 
 [koniec odpowiedzi]
 

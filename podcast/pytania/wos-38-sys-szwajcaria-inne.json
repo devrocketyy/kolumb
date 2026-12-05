@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-38-sys-szwajcaria-inne",
   "pytania": [
-    {"id": "szwajcaria", "typ": "abcd", "pytanie": "Rada Federalna Szwajcarii liczy:", "odpowiedzi": ["7 równych członków", "1 prezydenta", "26 przedstawicieli kantonów", "9 sędziów"], "poprawna": 0, "wyjasnienie": "System kolegialny."},
-    {"id": "referendum", "typ": "abcd", "pytanie": "Weto ludowe w Szwajcarii to:", "odpowiedzi": ["Referendum fakultatywne wobec ustawy", "Prawo prezydenta do odrzucenia ustawy", "Głosowanie w Radzie Kantonów", "Wotum nieufności"], "poprawna": 0, "wyjasnienie": "Wymaga 50 tys. podpisów."},
-    {"id": "inne", "typ": "abcd", "pytanie": "Współczesną monarchią absolutną jest:", "odpowiedzi": ["Arabia Saudyjska", "Hiszpania", "Szwecja", "Wielka Brytania"], "poprawna": 0, "wyjasnienie": "Pozostałe to monarchie parlamentarne."}
+    {
+      "id": "szwajcaria",
+      "typ": "abcd",
+      "pytanie": "Rada Federalna Szwajcarii liczy:",
+      "odpowiedzi": [
+        "7 równych członków",
+        "1 prezydenta",
+        "26 przedstawicieli kantonów",
+        "9 sędziów"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "System kolegialny."
+    },
+    {
+      "id": "referendum",
+      "typ": "abcd",
+      "pytanie": "Weto ludowe w Szwajcarii to:",
+      "odpowiedzi": [
+        "Referendum fakultatywne wobec ustawy",
+        "Prawo prezydenta do odrzucenia ustawy",
+        "Głosowanie w Radzie Kantonów",
+        "Wotum nieufności"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Wymaga 50 tys. podpisów."
+    },
+    {
+      "id": "inne",
+      "typ": "abcd",
+      "pytanie": "Współczesną monarchią absolutną jest:",
+      "odpowiedzi": [
+        "Arabia Saudyjska",
+        "Hiszpania",
+        "Szwecja",
+        "Wielka Brytania"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Pozostałe to monarchie parlamentarne."
+    },
+    {
+      "id": "rotacja",
+      "typ": "abcd",
+      "pytanie": "Przewodniczący Konfederacji Szwajcarskiej pełni funkcję przez:",
+      "odpowiedzi": [
+        "1 rok",
+        "4 lata",
+        "7 lat",
+        "dożywotnio"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Funkcja rotacyjna."
+    },
+    {
+      "id": "neutralnosc",
+      "typ": "abcd",
+      "pytanie": "Szwajcaria nie jest członkiem:",
+      "odpowiedzi": [
+        "Unii Europejskiej",
+        "ONZ",
+        "Rady Europy",
+        "żadnej organizacji międzynarodowej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Należy do ONZ i Rady Europy."
+    },
+    {
+      "id": "monarchia-konst",
+      "typ": "abcd",
+      "pytanie": "Przykładem monarchii konstytucyjnej jest:",
+      "odpowiedzi": [
+        "Szwecja",
+        "Arabia Saudyjska",
+        "USA",
+        "Francja"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Monarcha panuje, ale nie rządzi."
+    }
   ]
 }

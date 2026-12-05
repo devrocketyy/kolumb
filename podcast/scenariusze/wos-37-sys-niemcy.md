@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 37 · „Lekcja z Weimaru”
 Temat: Niemcy
 Dział: Systemy polityczne państw
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 610 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-37-sys-niemcy.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -76,6 +76,50 @@ Sprawdź się. Kto wybiera prezydenta Niemiec?
 [odpowiedź]
 
 Zgromadzenie Federalne, złożone z członków Bundestagu i takiej samej liczby przedstawicieli wybranych przez parlamenty krajów związkowych.
+
+[koniec odpowiedzi]
+
+## Próg i mandaty
+
+W wyborach do Bundestagu obowiązuje próg pięciu procent drugich głosów. O liczbie mandatów partii decydują głównie drugie głosy, oddawane na listy partyjne. Dlatego system nazywa się mieszanym, ale w praktyce działa jak proporcjonalny.
+
+[pytanie: drugi-glos]
+
+Sprawdź się. Który głos w wyborach do Bundestagu decyduje głównie o liczbie mandatów partii?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Drugi głos, oddawany na listę partyjną.
+
+[koniec odpowiedzi]
+
+## Federalizm współpracy
+
+Kraje związkowe mają własne konstytucje, parlamenty i rządy. Odpowiadają między innymi za szkolnictwo, policję i kulturę. Przez Bundesrat współdecydują o ustawach, które dotyczą ich interesów. Ten model, w którym federacja i kraje dzielą się zadaniami i współpracują, nazywa się federalizmem kooperacyjnym. Ustawę Zasadniczą zmienia się większością dwóch trzecich w Bundestagu i w Bundesracie, ale zasady federalizmu i godności człowieka nie mogą zostać zniesione.
+
+[pytanie: kraje]
+
+Sprawdź się. Podaj dwa obszary, za które odpowiadają przede wszystkim niemieckie kraje związkowe.
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Na przykład szkolnictwo, policja, kultura.
+
+[koniec odpowiedzi]
+
+[pytanie: klauzula]
+
+Sprawdź się. Których zasad Ustawy Zasadniczej Niemiec nie można zmienić?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Między innymi zasady godności człowieka i federalnej struktury państwa. To tak zwana klauzula wieczysta.
 
 [koniec odpowiedzi]
 

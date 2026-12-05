@@ -1,8 +1,83 @@
 {
   "odcinek": "wos-33-sys-typologia",
   "pytania": [
-    {"id": "parlamentarny", "typ": "abcd", "pytanie": "W systemie parlamentarnym rząd:", "odpowiedzi": ["Odpowiada politycznie przed parlamentem", "Nie może zostać odwołany przez parlament", "Jest kierowany przez prezydenta wybranego w wyborach", "Składa się z siedmiu równych członków"], "poprawna": 0, "wyjasnienie": "Parlament może uchwalić wotum nieufności."},
-    {"id": "monistyczna", "typ": "abcd", "pytanie": "Monistyczna władza wykonawcza występuje w:", "odpowiedzi": ["USA", "Wielkiej Brytanii", "Niemczech", "Polsce"], "poprawna": 0, "wyjasnienie": "Prezydent jest głową państwa i szefem rządu."},
-    {"id": "polska", "typ": "abcd", "pytanie": "Kohabitacja to sytuacja typowa dla systemu:", "odpowiedzi": ["Semiprezydenckiego", "Kolegialnego", "Prezydenckiego", "Monarchii absolutnej"], "poprawna": 0, "wyjasnienie": "Prezydent i większość parlamentarna z różnych obozów."}
+    {
+      "id": "parlamentarny",
+      "typ": "abcd",
+      "pytanie": "W systemie parlamentarnym rząd:",
+      "odpowiedzi": [
+        "Odpowiada politycznie przed parlamentem",
+        "Nie może zostać odwołany przez parlament",
+        "Jest kierowany przez prezydenta wybranego w wyborach",
+        "Składa się z siedmiu równych członków"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Parlament może uchwalić wotum nieufności."
+    },
+    {
+      "id": "monistyczna",
+      "typ": "abcd",
+      "pytanie": "Monistyczna władza wykonawcza występuje w:",
+      "odpowiedzi": [
+        "USA",
+        "Wielkiej Brytanii",
+        "Niemczech",
+        "Polsce"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Prezydent jest głową państwa i szefem rządu."
+    },
+    {
+      "id": "polska",
+      "typ": "abcd",
+      "pytanie": "Kohabitacja to sytuacja typowa dla systemu:",
+      "odpowiedzi": [
+        "Semiprezydenckiego",
+        "Kolegialnego",
+        "Prezydenckiego",
+        "Monarchii absolutnej"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Prezydent i większość parlamentarna z różnych obozów."
+    },
+    {
+      "id": "opis-panstwa",
+      "typ": "abcd",
+      "pytanie": "Brak odpowiedzialności politycznej rządu przed parlamentem jest cechą systemu:",
+      "odpowiedzi": [
+        "prezydenckiego",
+        "parlamentarno-gabinetowego",
+        "parlamentarno-komitetowego",
+        "semiprezydenckiego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. USA."
+    },
+    {
+      "id": "dualizm",
+      "typ": "abcd",
+      "pytanie": "Dualizm władzy wykonawczej oznacza istnienie:",
+      "odpowiedzi": [
+        "głowy państwa i rządu",
+        "dwóch izb parlamentu",
+        "dwóch partii",
+        "dwóch sądów najwyższych"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Typowy dla systemów parlamentarnych."
+    },
+    {
+      "id": "komitetowy",
+      "typ": "abcd",
+      "pytanie": "Dominacja parlamentu nad słabym rządem to cecha systemu:",
+      "odpowiedzi": [
+        "parlamentarno-komitetowego",
+        "gabinetowego",
+        "prezydenckiego",
+        "kolegialnego"
+      ],
+      "poprawna": 0,
+      "wyjasnienie": "Np. III i IV Republika Francuska."
+    }
   ]
 }

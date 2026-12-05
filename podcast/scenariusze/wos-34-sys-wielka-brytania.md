@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 34 · „Kraj bez spisanej konstytucji”
 Temat: Wielka Brytania
 Dział: Systemy polityczne państw
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 610 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-34-sys-wielka-brytania.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -74,6 +74,50 @@ Sprawdź się. Czym jest gabinet cieni?
 [odpowiedź]
 
 Zespołem polityków największej partii opozycyjnej, którzy przypisani są do poszczególnych ministerstw, kontrolują pracę ministrów i przygotowują się do przejęcia władzy.
+
+[koniec odpowiedzi]
+
+## Sądy i regiony
+
+Od 2009 roku najwyższym sądem jest Sąd Najwyższy Zjednoczonego Królestwa. Wcześniej funkcję tę pełnili lordowie w Izbie Lordów. Sądy nie mogą jednak uchylić ustawy parlamentu, bo obowiązuje suwerenność parlamentu. Zjednoczone Królestwo składa się z Anglii, Szkocji, Walii i Irlandii Północnej. Trzy ostatnie mają własne parlamenty lub zgromadzenia z częścią uprawnień. To dewolucja, czyli przekazanie kompetencji regionom, choć państwo pozostaje unitarne.
+
+[pytanie: dewolucja]
+
+Sprawdź się. Czym jest dewolucja w Wielkiej Brytanii?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Przekazaniem części kompetencji ustawodawczych i wykonawczych parlamentom i rządom Szkocji, Walii i Irlandii Północnej.
+
+[koniec odpowiedzi]
+
+[pytanie: sady-uk]
+
+Sprawdź się. Czy brytyjski sąd może uchylić ustawę parlamentu jako niezgodną z konstytucją?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Nie, bo obowiązuje zasada suwerenności parlamentu.
+
+[koniec odpowiedzi]
+
+## Konwenanse
+
+Wiele zasad brytyjskiego ustroju to konwenanse, czyli niepisane zwyczaje przestrzegane przez polityków. Na przykład monarcha zawsze podpisuje ustawy przyjęte przez parlament i mianuje premierem lidera zwycięskiej partii. Nikt go do tego nie zmusza przepisem, ale złamanie zwyczaju byłoby kryzysem ustrojowym.
+
+[pytanie: konwenans]
+
+Sprawdź się. Czym są konwenanse konstytucyjne?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Niepisanymi zwyczajami ustrojowymi, które są przestrzegane, choć nie wynikają z ustaw.
 
 [koniec odpowiedzi]
 

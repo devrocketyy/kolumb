@@ -1,7 +1,7 @@
 # IndexLab · WOS · Odcinek 33 · „Kto może obalić rząd?”
 Temat: Typy systemów rządów
 Dział: Systemy polityczne państw
-Długość: ok. 6 minut, jeden narrator, spokojnie.
+Długość: ok. 6 minut (format 2.0, ok. 620 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/wos-33-sys-typologia.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -74,6 +74,48 @@ Sprawdź się. Jaki system rządów obowiązuje w Polsce?
 [odpowiedź]
 
 Parlamentarno-gabinetowy, zracjonalizowany, z pewnymi elementami prezydenckimi, jak powszechny wybór prezydenta i jego weto.
+
+[koniec odpowiedzi]
+
+## Jak rozpoznać system w zadaniu
+
+Na maturze często dostajesz opis anonimowego państwa i masz rozpoznać system. Zadaj trzy pytania. Czy rząd może zostać odwołany przez parlament? Jeśli nie, to system prezydencki. Czy głowa państwa i szef rządu to dwie osoby? Jeśli tak, egzekutywa jest dualistyczna. Kto wybiera prezydenta? Wybór powszechny przy silnym prezydencie i rządzie odpowiedzialnym przed parlamentem wskazuje na system semiprezydencki.
+
+Pamiętaj też o różnicy między systemem parlamentarno-gabinetowym, w którym dominuje premier z jednopartyjnym rządem, a parlamentarno-komitetowym, w którym przewagę ma parlament, a rządy są słabe i często się zmieniają.
+
+[pytanie: opis-panstwa]
+
+Sprawdź się. Prezydent wybierany w wyborach powszechnych jest szefem rządu, a parlament nie może odwołać ministrów. Jaki to system?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+System prezydencki.
+
+[koniec odpowiedzi]
+
+[pytanie: dualizm]
+
+Sprawdź się. Co oznacza dualizm egzekutywy?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Władzę wykonawczą sprawują dwa organy: głowa państwa i rząd z premierem na czele.
+
+[koniec odpowiedzi]
+
+[pytanie: komitetowy]
+
+Sprawdź się. Czym system parlamentarno-komitetowy różni się od gabinetowego?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W komitetowym dominuje parlament, a rządy są słabe i niestabilne. W gabinetowym dominuje premier i rząd mający oparcie w większości.
 
 [koniec odpowiedzi]
 
