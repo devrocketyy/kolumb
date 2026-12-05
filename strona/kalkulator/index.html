@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Kalkulator punktów — IndexLab</title>
+<meta name="description" content="Policz punkty rekrutacyjne na studia 2027/2028 według uchwał uczelni.">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<!-- FUNKCJA TESTOWA: cały kalkulator to folder strona/kalkulator/ + bloki KALKULATOR w ../index.html. Usunięcie: patrz README w tym folderze. -->
+<script>
+(()=>{const PRYWATNA=true,SHA='980fb41d7bfee5062b0862055bffccf56fc39d360a05fdb17c7d2782cfd0ed1c';
+if(!PRYWATNA)return;const d=document.documentElement;d.classList.add('zamk');
+const m=location.search.match(/[?&]klucz=([^&#]+)/);
+if(m){try{localStorage.setItem('ixl-klucz',decodeURIComponent(m[1]))}catch(e){}history.replaceState(null,'',location.pathname+location.hash)}
+let k='';try{k=localStorage.getItem('ixl-klucz')||''}catch(e){}
+if(!k||!crypto.subtle)return;
+crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)).then(b=>{const h=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');if(h===SHA)d.classList.remove('zamk')});})();
+</script>
+<style>.wkrotce{display:none}html.zamk body>*:not(.wkrotce){display:none!important}html.zamk .wkrotce{display:grid;min-height:100svh;place-items:center;text-align:center;background:#f2f2f1;color:#0c0c0c;padding:24px}</style>
+<link rel="stylesheet" href="../styl.css">
+<link rel="stylesheet" href="kalk.css">
+</head>
+<body>
+<div class="wkrotce"><div><b>IndexLab</b><p>Wkrótce.</p></div></div>
+<header class="kh"><a href="../" class="logo">← IndexLab</a><span class="tag">wersja testowa</span></header>
+<main class="band">
+<div class="in">
+  <p class="eyebrow">Rekrutacja 2027/2028</p>
+  <h1>Ile punktów masz na wymarzony kierunek?</h1>
+  <p class="sub">Wpisz wyniki matur w procentach. Liczymy według wzorów z uchwał uczelni na rok 2027/2028 i od razu wybieramy dla Ciebie najkorzystniejsze przedmioty.</p>
+  <div class="uklad">
+    <section class="karta wejscie" aria-label="Twoje wyniki">
+      <div class="naglowek"><h2>Twoje wyniki</h2><span class="mut">% · P podstawa · R rozszerzenie</span></div>
+      <div id="pola"></div>
+      <div class="akcje"><button class="btn" id="przyklad" type="button">Przykładowe wyniki</button><button class="btn" id="wyczysc" type="button">Wyczyść</button></div>
+      <p class="mut drobne">Wyniki zostają tylko w tej przeglądarce.</p>
+    </section>
+    <section class="wyj" aria-label="Wyniki">
+      <div class="filtry"><label>Uczelnia <select id="filtr"><option value="all">Wszystkie</option></select></label>
+        <label>Kolejność <select id="sort"><option value="ucz">wg uczelni</option><option value="pct">najlepiej dla mnie</option></select></label></div>
+      <div id="wyniki" aria-live="polite"></div>
+      <div class="karta info">
+        <p><b>Skąd te liczby?</b> <span id="ile"></span> kierunków przepisanych z oficjalnych uchwał rekrutacyjnych na 2027/2028 (stan na <span id="stan"></span>). Każdy wynik ma link do źródła — kliknij kierunek.</p>
+        <p class="mut">Kalkulator jest pomocą, nie decyzją uczelni. Nie uwzględnia olimpiad, matur międzynarodowych, dwujęzycznych ani egzaminów wstępnych. Progi z ostatniej rekrutacji nie gwarantują przyjęcia w kolejnej. Przed złożeniem dokumentów sprawdź uchwałę i stronę rekrutacji uczelni.</p>
+        <p class="mut">W przygotowaniu: <span id="wkr"></span>.</p>
+      </div>
+    </section>
+  </div>
+</div>
+</main>
+<script src="dane.js" defer></script>
+<script src="kalk.js" defer></script>
+</body>
+</html>
