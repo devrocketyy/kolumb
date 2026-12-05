@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 62 · „Trzy serca ośmiornicy”
 Temat: Bezkręgowce
 Dział: Zwierzęta
-Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-62-bezkregowce.json
 
 ---
@@ -105,6 +105,10 @@ Sprawdź się. Jakie znaczenie mają dżdżownice dla gleby?
 Spulchniają i napowietrzają glebę, mieszają ją z materią organiczną i przyspieszają rozkład resztek.
 
 [koniec odpowiedzi]
+
+## Skorupiaki
+
+Rak, krab i krewetka to skorupiaki. Oddychają skrzelami, mają dwie pary czułków i pancerz wysycony węglanem wapnia. Do skorupiaków należy też kryl i drobne widłonogi, które są podstawą morskich łańcuchów pokarmowych i pokarmem wielorybów.
 
 ## Co z tego będzie na maturze
 

@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 61 · „Krokodyl, jaszczurka i kura”
 Temat: Systematyka i drzewa filogenetyczne
 Dział: Zwierzęta
-Długość: ok. 5 minut (format 2.0, ok. 490 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 550 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-61-systematyka.json
 Uwaga dla lektora: „Linneusz” — lin-NE-usz. „kladogram” — kla-DO-gram.
 
@@ -104,6 +104,10 @@ Sprawdź się. Dwa gatunki leżą obok siebie na końcach gałęzi kladogramu. C
 Niekoniecznie. O pokrewieństwie decyduje najbliższy wspólny węzeł, a kolejność końcówek można obracać.
 
 [koniec odpowiedzi]
+
+## Klucz do oznaczania
+
+W terenie gatunek rozpoznaje się kluczem dwudzielnym. Każdy krok to para przeciwstawnych opisów, na przykład „liście igłowate” albo „liście szerokie”. Wybierasz pasujący i przechodzisz do wskazanego kroku, aż dojdziesz do nazwy. Na maturze klucz bywa podany, a ty musisz ścieżką kroków oznaczyć organizm z rysunku. Czytaj każdą parę do końca, bo różnica często kryje się w jednym słowie.
 
 ## Co z tego będzie na maturze
 

@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 66 · „Okno do żołądka”
 Temat: Układ pokarmowy i trawienie
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0, ok. 460 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 520 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-66-trawienie.json
 Uwaga dla lektora: „St. Martin” — sent MAR-tin. „Beaumont” — BO-mont.
 
@@ -108,6 +108,10 @@ Sprawdź się. Dokąd trafiają w pierwszej kolejności aminokwasy wchłonięte 
 Żyłą wrotną do wątroby.
 
 [koniec odpowiedzi]
+
+## Regulacja trawienia
+
+Trawienie nie dzieje się samo. Na widok i zapach jedzenia ślinianki i żołądek zaczynają wydzielać sok, zanim pokarm trafi do ust. Gdy kwaśna treść żołądka dociera do dwunastnicy, ściana jelita wydziela hormony, które pobudzają trzustkę do wydzielania soku z wodorowęglanami. Wodorowęglany zobojętniają kwas, bo enzymy jelitowe działają w lekko zasadowym pH. Pęcherzyk żółciowy kurczy się, gdy w dwunastnicy pojawia się tłuszcz.
 
 ## Co z tego będzie na maturze
 

@@ -1,7 +1,7 @@
 # IndexLab · Biologia · Odcinek 65 · „Termostat”
 Temat: Tkanki zwierzęce i homeostaza
 Dział: Fizjologia człowieka
-Długość: ok. 5 minut (format 2.0, ok. 470 słów), jeden narrator.
+Długość: ok. 5 minut (format 2.0, ok. 530 słów), jeden narrator.
 Pytania: podcast/pytania/biologia-65-tkanki-homeostaza.json
 
 ---
@@ -105,6 +105,10 @@ Sprawdź się. Jak organizm reaguje na spadek glukozy we krwi między posiłkami
 Trzustka wydziela glukagon, który pobudza rozkład glikogenu w wątrobie, więc glukoza wraca do krwi.
 
 [koniec odpowiedzi]
+
+## Termoregulacja na co dzień
+
+Gdy jest gorąco, naczynia skóry się rozszerzają, więcej krwi płynie przy powierzchni i oddaje ciepło, a gruczoły wydzielają pot, który parując chłodzi skórę. Gdy jest zimno, naczynia się zwężają, pojawia się gęsia skórka i drżenie mięśni, które wytwarza ciepło. Ośrodek termoregulacji leży w podwzgórzu. To on porównuje temperaturę krwi z wartością docelową, jak termostat.
 
 ## Co z tego będzie na maturze
 
