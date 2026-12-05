@@ -73,7 +73,7 @@ function render(){
     const MX=k.max||u.max, pct=r.pkt/MX*100, el=document.createElement('details');el.className='kier'+(!pusty&&r.brak?' niep':'');
     const ok=k.prog!=null?(r.pkt>=k.prog):null;
     el.innerHTML=`<summary><span class="u">${u.skrot}</span><span class="n">${k.n}<small>${u.nazwa}</small></span>
-      <span class="pk"><b>${pusty?'—':fmt(r.pkt)}</b>${!pusty&&r.brak?'<em class="nie">niepełny</em>':''}<small>/ ${MX}</small></span>
+      <span class="pk"><b>${pusty?'—':fmt(r.pkt)}</b><small>/ ${MX}</small>${!pusty&&r.brak?'<em class="nie">brakuje przedmiotu</em>':''}</span>
       <span class="bar"><i class="${r.brak?'sz':stan(k,r.pkt)}" style="width:${pusty?0:pct}%"></i>${k.progi?`<em class="pp" style="left:${k.progi[k.progi.length-1][1]/MX*100}%" title="próg ${k.progi[k.progi.length-1][0]}"></em>`:''}${k.prog!=null?`<em style="left:${k.prog/MX*100}%" title="minimum z uchwały"></em>`:''}</span></summary>
       <div class="det">
         <table>${r.wyb.map(x=>`<tr><td>${x.p?NAZWA[x.p]:'<span class="mut">brak wyniku — '+x.s.p.map(p=>NAZWA[p]).join(', ')+'</span>'}</td><td class="mut">${x.m?'P×'+String(x.m).replace('.',',')+' lub R':TRYB[x.s.t]}</td><td>× ${fmt(x.s.w)}${k.suma==='procent'?'%':''}</td><td><b>${fmt(Math.round(x.v*100)/100)}</b></td></tr>`).join('')}</table>
