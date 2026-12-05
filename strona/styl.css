@@ -354,3 +354,12 @@ footer .in{grid-template-columns:repeat(2,minmax(0,1fr))}footer .in>div:first-ch
 .mob a.l{font:700 32px "Inter Tight",sans-serif;letter-spacing:-.03em;text-decoration:none;padding-block:8px;border-bottom:1px solid var(--line)}
 .mob .btn{margin-top:12px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* liczniki: bębenki */
+#nums b{display:flex;align-items:flex-start}
+#nums b i{font-style:normal}
+#nums .bb{display:block;height:1em;overflow:hidden}
+#nums .bbs{display:flex;flex-direction:column;transform:translateY(0);transition:transform calc(1.5s + var(--i)*.13s) cubic-bezier(.16,.84,.25,1.02)}
+#nums .bbs>i{display:block;height:1em;line-height:1}
+#nums .bsep{display:block;width:.24em}
+#nums b.kreci .bbs{transform:translateY(calc((var(--c) + 10) * -1em))}
