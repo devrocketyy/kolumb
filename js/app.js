@@ -1082,6 +1082,32 @@ function bindSubjSwitch() {
 }
 
 // ---------- zakładka „Nauka” ----------
+// Kursy: tryb „tylko rdzeń ★” — zostają fiszki oznaczone jako rdzeń na etap szkolny (ustawienie per uczeń).
+const trybRdzen = () => APL.tryb === 'kurs' && !!store.get().settings.rdzen;
+const maRdzen = (s) => s.dzialy.some((d) => d.poddzialy.some((u) => u.fiszki.some((f) => f.rdzen)));
+function tylkoRdzen(s) {
+  if (!trybRdzen() || !maRdzen(s)) return s;
+  s.dzialy.forEach((d) => d.poddzialy.forEach((u) => { u.fiszki = u.fiszki.filter((f) => f.rdzen); }));
+  return s;
+}
+function rdzenSwitch(s) {
+  if (APL.tryb !== 'kurs' || !maRdzen(s) && !trybRdzen()) return '';
+  const on = trybRdzen();
+  return `<div class="segmented seg-2 rdzen-switch" role="radiogroup" aria-label="Zakres fiszek">
+    <button type="button" role="radio" aria-checked="${!on}" class="${on ? '' : 'active'}" data-rdzen="0">Wszystkie fiszki</button>
+    <button type="button" role="radio" aria-checked="${on}" class="${on ? 'active' : ''}" data-rdzen="1">★ Tylko rdzeń</button></div>
+    <p class="muted small rdzen-opis">${on ? 'Uczysz się tylko najważniejszych fiszek na etap szkolny (1 131).' : 'Rdzeń ★ to 1 131 najważniejszych fiszek na etap szkolny — dobry start, gdy masz mało czasu.'}</p>`;
+}
+function podepnijRdzen() {
+  app.querySelectorAll('[data-rdzen]').forEach((b) => b.addEventListener('click', async () => {
+    const on = b.dataset.rdzen === '1';
+    if (on === trybRdzen()) return;
+    store.get().settings.rdzen = on; store.save();
+    toast(on ? 'Tryb: tylko rdzeń ★' : 'Tryb: wszystkie fiszki');
+    await zaladujTresci(); route();
+  }));
+}
+
 function viewNauka() {
   const s = currentSubject();
   if (!s) return notFound();
@@ -1099,6 +1125,9 @@ function viewNauka() {
     <header class="today-head">
       <h1>Nauka</h1>
       <a class="icon-btn" href="#/szukaj" aria-label="Szukaj pojęć">${ICONS.search}</a>
+    </header>
+    ${rdzenSwitch(s)}
+    <header hidden>
     </header>
     ${subjSwitch()}
     ${u ? `<section class="nauka-hero">
@@ -1122,6 +1151,7 @@ function viewNauka() {
     ${APL.tryb === 'kurs' ? '' : `<a class="card rev-link" href="#/podcast"><span class="quest-icon">${ICONS.play}</span><span class="plan-text"><strong>Podcast IndexLab</strong><small>Słuchaj tematów w drodze do szkoły</small></span>${ICONS.next}</a>`}
     <div class="route" data-sid="${esc(s.id)}">${pathHtml(s, rec)}</div>`;
   bindSubjSwitch(viewNauka);
+  podepnijRdzen();
   const wrap = app.querySelector('.route');
   wrap.addEventListener('click', (e) => {
     const b = e.target.closest('.stop-body[data-unit]');
@@ -3585,11 +3615,17 @@ function viewModuly() {
   app.innerHTML = `${pageHead('Moduły', null, s ? s.nazwa : '')}
     ${!grupy.length ? '<section class="card"><p class="muted">Materiały tego kursu pojawią się wkrótce.</p></section>' : grupy.map((g) => `<section class="card">
       <h2 class="card-title">${esc(g.nazwa)}</h2>${g.opis ? `<p class="muted small">${esc(g.opis)}</p>` : ''}
-      <div class="dzial-list">${(g.pliki || []).map((f) => {
+      <div class="mod-list">${(g.pliki || []).map((f) => {
         const wolny = f.demo || ma;
-        return `<button type="button" class="dzial-row" data-plik="${esc(f.plik)}" ${wolny ? '' : 'data-zamek="1"'}>
-          <span class="dzial-name">${esc(f.nazwa)}${f.opis ? `<small class="muted">${esc(f.opis)}</small>` : ''}</span>${wolny ? ICONS.next : ICONS.lock}</button>`;
-      }).join('')}</div></section>`).join('')}`;
+        const m = f.nazwa.match(/^(?:Moduł|Arkusz \S+) (\d+)/);
+        const nr = m ? m[1] : /Odpowiedzi/.test(f.nazwa) ? '✓' : '•';
+        const nazwa = f.nazwa.replace(/^Moduł \d+[.—\s-]*/, '').replace(/^— /, '');
+        return `<button type="button" class="mod-row ${wolny ? '' : 'mod-lock'}" data-plik="${esc(f.plik)}" ${wolny ? '' : 'data-zamek="1"'}>
+          <span class="mod-nr">${esc(nr)}</span>
+          <span class="mod-name"><b>${esc(duza(nazwa || f.nazwa))}</b>${f.opis ? `<small>${esc(f.opis)}</small>` : ''}${f.demo && !ma ? '<em class="mod-free">za darmo</em>' : ''}</span>
+          <span class="mod-ico">${wolny ? ICONS.next : ICONS.lock}</span></button>`;
+      }).join('')}</div></section>`).join('')}
+    ${ma ? '' : `<a class="card plan-card premium-cta" href="#/plany"><span class="quest-icon">${ICONS.lock}</span><span class="plan-text"><strong>Odblokuj wszystkie moduły i arkusze</strong><small>Pełny kurs: 20 modułów, 10 plików z arkuszami i odpowiedziami, 2 553 fiszki</small></span>${ICONS.next}</a>`}`;
   podepnijPdf('[data-plik]', 'plik');
 }
 
@@ -4394,7 +4430,7 @@ async function startTresci() {
   for (const w of kolej) {
     const p = prev.then(() => loadFull(w)).then((full) => {
       const i = subjects.findIndex((x) => x.id === full.id);
-      if (i >= 0) subjects[i] = full;
+      if (i >= 0) subjects[i] = tylkoRdzen(full);
     }).catch((e) => { loadErrors.push(`${w.file}: ${e.message}`); });
     gotowe[w.stub.id] = p;
     prev = p;
