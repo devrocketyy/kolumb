@@ -19,6 +19,9 @@ KLUCZ = os.environ.get('GOOGLE_TTS_KEY', 'x')  # 'x' — w środowisku Claude pr
 
 # Wymowa: skróty i trudne słowa zapisujemy tak, jak ma je przeczytać lektor (tylko w tekście wysyłanym do TTS).
 WYMOWA = [
+    (r'\bAB0\b', 'a-be-zero'), (r'\bAB\b', 'a-be'), (r'\bG0\b', 'gie zero'), (r'\bG1\b', 'gie jeden'), (r'\bG2\b', 'gie dwa'),
+    (r'\bFAD\b', 'fad'), (r'\bHPV\b', 'ha-pe-fau'), (r'\bLDL\b', 'el-de-el'), (r'\bHDL\b', 'ha-de-el'), (r'\bUSG\b', 'u-es-gie'),
+    (r'\bXXY\b', 'iks iks igrek'), (r'\bZZ\b', 'zet zet'), (r'\bZW\b', 'zet wu'), (r'\bSRY\b', 'es-er-igrek'),
     (r'\bmRNA\b', 'em-er-en-a'), (r'\btRNA\b', 'te-er-en-a'), (r'\brRNA\b', 'er-er-en-a'),
     (r'\bDNA\b', 'de-en-a'), (r'\bRNA\b', 'er-en-a'), (r'\bATP\b', 'a-te-pe'), (r'\bADP\b', 'a-de-pe'),
     (r'\bNADPH\b', 'en-a-de-pe-ha'), (r'\bNADH\b', 'en-a-de-ha'), (r'\bFADH2\b', 'fad-ha-dwa'), (r'\bBt\b', 'be-te'), (r'\bADH\b', 'a-de-ha'), (r'\bTSH\b', 'te-es-ha'), (r'\bFSH\b', 'ef-es-ha'), (r'\bLH\b', 'el-ha'), (r'\bhCG\b', 'ha-ce-gie'), (r'\bC3\b', 'ce trzy'), (r'\bC4\b', 'ce cztery'), (r'\bCAM\b', 'kam'), (r'\bXX\b', 'iks iks'), (r'\bXY\b', 'iks igrek'), (r'\bp53\b', 'pe pięćdziesiąt trzy'), (r'\bNADP\b', 'en-a-de-pe'), (r'\bFADH\b', 'fad-ha'), (r'\bRuBP\b', 'ru-be-pe'),
@@ -178,7 +181,7 @@ def main():
     # wyrównana głośność (standard podcastów: -16 LUFS), łagodne wyciszenie na końcu, lepsza jakość MP3
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lista,
                     '-af', f'loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=out:st={max(0, t - 1.5):.2f}:d=1.5',
-                    '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '96k', '-ac', '1', mp3], check=True)
+                    '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k', '-ac', '1', mp3], check=True)
     json.dump({'odcinek': nazwa, 'glos': glos, 'dlugosc': round(t, 1), 'pytania': znaczniki},
               open(f'podcast/mp3/{nazwa}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'\n{mp3}: {t / 60:.1f} min, pytań: {len(znaczniki)}')

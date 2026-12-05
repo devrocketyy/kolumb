@@ -64,7 +64,9 @@ const TRYB={PRx:'',P:'podst.',R:'rozsz.',PR:'P×0,6 lub R',PR1:'P lub R',PWR:'ma
 function render(){
   const f=FILTR, lista=$('#wyniki');lista.innerHTML='';
   const wiersze=[];
-  K.uczelnie.forEach(u=>{if(f!=='all'&&f!==u.id)return;u.kierunki.forEach(k=>{wiersze.push({u,k,r:licz(k)})})});
+  const q=($('#szukaj').value||'').trim().toLowerCase();
+  K.uczelnie.forEach(u=>{if(f!=='all'&&f!==u.id)return;u.kierunki.forEach(k=>{if(q&&!(k.n+' '+u.nazwa+' '+u.skrot).toLowerCase().includes(q))return;wiersze.push({u,k,r:licz(k)})})});
+  if(!wiersze.length)lista.innerHTML='<p class="mut" style="padding:20px">Nie znaleziono kierunku. Spróbuj innej nazwy albo uczelni.</p>';
   const pusty=!Object.values(wyn).some(v=>v!=null);
   if($('#sort').value==='pct')wiersze.sort((a,b)=>b.r.pkt/(b.k.max||b.u.max)-a.r.pkt/(a.k.max||a.u.max));
   podium(pusty);
@@ -81,7 +83,7 @@ function render(){
         ${r.wym.length?`<p class="bad">✗ Wymagane minimum: ${r.wym.map(([p,m])=>NAZWA[p]+' rozsz. '+m+'%').join(', ')}.</p>`:''}
         ${r.brak?`<p class="mut">Brakuje ${r.brak} ${r.brak>1?'przedmiotów':'przedmiotu'} — wpisz wynik, żeby wynik był pełny.</p>`:''}
         ${analiza(k,u,r.pkt,pusty)}
-        <p class="src">${u.akt}${k.s?`, s. ${k.s}`:''}${k.zal?` · <a href="https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_${k.zal}.pdf" target="_blank" rel="noopener">zał. ${k.zal} (ten kierunek)</a>`:''} · <a href="${u.zrodlo}" target="_blank" rel="noopener">${u.zrodloNazwa||'uchwała (PDF)'}</a>${u.zrodlo2?` · <a href="${u.zrodlo2}" target="_blank" rel="noopener">zał. z przedmiotami</a>`:''}${u.uwaga?`<br>${u.uwaga}`:''}</p>
+        <p class="src">${u.akt}${k.s?`, s. ${k.s}`:''}${k.zal?` · <a href="https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_${k.zal}.pdf" target="_blank" rel="noopener">zał. ${k.zal} (ten kierunek)</a>`:''} · <a href="${u.zrodlo}" target="_blank" rel="noopener">${u.zrodloNazwa||'uchwała (PDF)'}</a>${k.url?` · <a href="${k.url}" target="_blank" rel="noopener">strona kierunku</a>`:''}${u.zrodlo2?` · <a href="${u.zrodlo2}" target="_blank" rel="noopener">zał. z przedmiotami</a>`:''}${u.uwaga?`<br>${u.uwaga}`:''}</p>
       </div>`;
     lista.append(el);});
 }
@@ -106,7 +108,7 @@ $('#przyklad').onclick=()=>{setTimeout(()=>$('#top').scrollIntoView({behavior:'s
   wybrane=[...OBOW,'bio','chem','fiz','inf','his','wos'];zapisz();pola();render()};
 pola();
 const ch=$('#chipy');[['all','Wszystkie'],...K.uczelnie.map(u=>[u.id,u.skrot])].forEach(([id,n])=>{const b=document.createElement('button');b.type='button';b.role='tab';b.textContent=n;b.dataset.id=id;b.setAttribute('aria-selected',id===FILTR);if(id!=='all')b.title=K.uczelnie.find(u=>u.id===id).nazwa;ch.append(b)});
-ch.onclick=e=>{const b=e.target.closest('button');if(!b)return;FILTR=b.dataset.id;ch.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));render()};$('#sort').onchange=render;
+ch.onclick=e=>{const b=e.target.closest('button');if(!b)return;FILTR=b.dataset.id;ch.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));render()};$('#sort').onchange=render;let tq;$('#szukaj').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(render,120)});
 $('#stan').textContent=K.stan;$('#ile').textContent=K.uczelnie.reduce((a,u)=>a+u.kierunki.length,0);
 $('#wkr').textContent=K.wkrotce.join(', ');$('#ileU').textContent=K.uczelnie.length;
 const nav=$('#nav'),mob=$('#mob');addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>8),{passive:true});
