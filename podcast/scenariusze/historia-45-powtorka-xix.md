@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 45 · Powtórka działu „Sto lat bez państwa”
 Temat: Powtórka działu: Wiek XIX
 Dział: Wiek XIX (odcinki 38–44)
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 560 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-45-powtorka-xix.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -108,6 +108,22 @@ Szóste pytanie. Jak kultura pomagała Polakom przetrwać bez własnego państwa
 [odpowiedź]
 
 Podtrzymywała pamięć o historii i tożsamość narodową, na przykład Trylogia Sienkiewicza i obrazy Matejki pokazywały dawną potęgę Rzeczypospolitej, a tajne nauczanie przekazywało język i historię kolejnym pokoleniom.
+
+[koniec odpowiedzi]
+
+## Ostatnie pytanie
+
+Jeszcze jedno na utrwalenie.
+
+[pytanie: 1863-powt]
+
+Sprawdź się. W którym roku wybuchło powstanie styczniowe?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+W 1863 roku.
 
 [koniec odpowiedzi]
 

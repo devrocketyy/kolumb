@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 61 · Powtórka działu „Rok licealisty”
 Temat: Powtórka działu: II wojna światowa
 Dział: II wojna światowa (odcinki 55–60)
-Długość: ok. 7 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 460 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-61-powtorka-ii-wojna.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -100,6 +100,22 @@ Szóste pytanie. Dlaczego powstanie warszawskie nie otrzymało pomocy od Armii C
 [odpowiedź]
 
 Bo Stalin chciał, by Niemcy zniszczyli Armię Krajową i polskie elity niepodległościowe, co ułatwiało przejęcie władzy w Polsce przez komunistów zależnych od Moskwy.
+
+[koniec odpowiedzi]
+
+## Ostatnie pytanie
+
+Jeszcze jedno na utrwalenie.
+
+[pytanie: 1sierpnia-powt]
+
+Sprawdź się. Kiedy wybuchło powstanie warszawskie?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Pierwszego sierpnia 1944 roku.
 
 [koniec odpowiedzi]
 

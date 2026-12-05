@@ -1,7 +1,7 @@
 # IndexLab · Historia · Odcinek 37 · Powtórka działu „Od Lizbony do Wiednia”
 Temat: Powtórka działu: XVIII wiek i epoka napoleońska
 Dział: XVIII wiek i epoka napoleońska (odcinki 31–36)
-Długość: ok. 8 minut, jeden narrator, spokojnie.
+Długość: ok. 5 minut (format 2.0, ok. 500 słów), jeden narrator.
 Uwaga dla lektora: nagłówki „##” nie są czytane.
 Pytania: podcast/pytania/historia-37-powtorka-xviii.json. [pytanie: id] to miejsce zatrzymania w trybie aktywnym (nie jest czytane). [odpowiedź] … [koniec odpowiedzi] to fragment pomijany w trybie aktywnym, bo uczeń widzi odpowiedź na karcie.
 
@@ -108,6 +108,22 @@ Szóste pytanie. Na jakiej zasadzie opierał się kongres wiedeński?
 [odpowiedź]
 
 Na zasadzie legitymizmu, czyli przywrócenia władzy prawowitym dynastiom, i na zasadzie równowagi sił między mocarstwami.
+
+[koniec odpowiedzi]
+
+## Ostatnie pytanie
+
+Jeszcze jedno na utrwalenie.
+
+[pytanie: 3maja-powt]
+
+Sprawdź się. Którego dnia i roku uchwalono Konstytucję?
+
+[pauza, dłuższa]
+
+[odpowiedź]
+
+Trzeciego maja 1791 roku.
 
 [koniec odpowiedzi]
 
