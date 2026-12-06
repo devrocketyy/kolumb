@@ -1079,5 +1079,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-34-sys-wielka-brytania.json",
   "pytania": "podcast/pytania/wos-34-sys-wielka-brytania.json"
+ },
+ "wos/d/sys-usa": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-35-sys-usa.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-35-sys-usa.json",
+  "pytania": "podcast/pytania/wos-35-sys-usa.json"
  }
 };
