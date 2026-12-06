@@ -821,5 +821,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-63-dekolonizacja.json",
   "pytania": "podcast/pytania/historia-63-dekolonizacja.json"
+ },
+ "historia/p/h-przemiany-cywilizacyjne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-64-przemiany-cywilizacyjne.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-64-przemiany-cywilizacyjne.json",
+  "pytania": "podcast/pytania/historia-64-przemiany-cywilizacyjne.json"
  }
 };
