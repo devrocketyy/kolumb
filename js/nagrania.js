@@ -1031,5 +1031,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/wos-26-ustroj-sady.json",
   "pytania": "podcast/pytania/wos-26-ustroj-sady.json"
+ },
+ "wos/d/ustroj-kontrola": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-27-ustroj-kontrola.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-27-ustroj-kontrola.json",
+  "pytania": "podcast/pytania/wos-27-ustroj-kontrola.json"
  }
 };
