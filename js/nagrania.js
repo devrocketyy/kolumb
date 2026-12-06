@@ -971,5 +971,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/wos-16-pol-demokracja.json",
   "pytania": "podcast/pytania/wos-16-pol-demokracja.json"
+ },
+ "wos/d/pol-ideologie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-17-pol-ideologie.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/wos-17-pol-ideologie.json",
+  "pytania": "podcast/pytania/wos-17-pol-ideologie.json"
  }
 };
