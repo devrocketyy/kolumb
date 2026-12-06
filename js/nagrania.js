@@ -515,5 +515,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-12-krucjaty.json",
   "pytania": "podcast/pytania/historia-12-krucjaty.json"
+ },
+ "historia/p/h-realia-sredniowiecza": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-13-realia-sredniowiecza.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-13-realia-sredniowiecza.json",
+  "pytania": "podcast/pytania/historia-13-realia-sredniowiecza.json"
  }
 };
