@@ -545,5 +545,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-17-polska-xiv-xv.json",
   "pytania": "podcast/pytania/historia-17-polska-xiv-xv.json"
+ },
+ "historia/p/h-kultura-sredniowiecza": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-18-kultura-sredniowiecza.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-18-kultura-sredniowiecza.json",
+  "pytania": "podcast/pytania/historia-18-kultura-sredniowiecza.json"
  }
 };
