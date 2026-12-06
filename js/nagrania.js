@@ -1157,5 +1157,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/wos-47-prawo-pisma.json",
   "pytania": "podcast/pytania/wos-47-prawo-pisma.json"
+ },
+ "wos/d/prawo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-48-powtorka-prawo.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-48-powtorka-prawo.json",
+  "pytania": "podcast/pytania/wos-48-powtorka-prawo.json"
  }
 };
