@@ -1055,5 +1055,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/wos-30-ustroj-polityka-publiczna.json",
   "pytania": "podcast/pytania/wos-30-ustroj-polityka-publiczna.json"
+ },
+ "wos/d/ustroj-transformacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-31-ustroj-transformacja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-31-ustroj-transformacja.json",
+  "pytania": "podcast/pytania/wos-31-ustroj-transformacja.json"
  }
 };
