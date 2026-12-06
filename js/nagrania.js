@@ -875,5 +875,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/historia-72-powtorka-polska-po-1945.json",
   "pytania": "podcast/pytania/historia-72-powtorka-polska-po-1945.json"
+ },
+ "wos/d/spol-socjalizacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-01-socjalizacja.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/wos-01-socjalizacja.json",
+  "pytania": "podcast/pytania/wos-01-socjalizacja.json"
  }
 };
