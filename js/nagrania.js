@@ -935,5 +935,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-10-obyw-spoleczenstwo.json",
   "pytania": "podcast/pytania/wos-10-obyw-spoleczenstwo.json"
+ },
+ "wos/d/obyw-organizacje": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-11-obyw-organizacje.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-11-obyw-organizacje.json",
+  "pytania": "podcast/pytania/wos-11-obyw-organizacje.json"
  }
 };
