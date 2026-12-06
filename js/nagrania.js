@@ -785,5 +785,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-57-ii-wojna.json",
   "pytania": "podcast/pytania/historia-57-ii-wojna.json"
+ },
+ "historia/p/h-okupacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-58-okupacja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-58-okupacja.json",
+  "pytania": "podcast/pytania/historia-58-okupacja.json"
  }
 };
