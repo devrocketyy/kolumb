@@ -1139,5 +1139,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-44-prawo-karne.json",
   "pytania": "podcast/pytania/wos-44-prawo-karne.json"
+ },
+ "wos/d/prawo-administracyjne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-45-prawo-administracyjne.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-45-prawo-administracyjne.json",
+  "pytania": "podcast/pytania/wos-45-prawo-administracyjne.json"
  }
 };
