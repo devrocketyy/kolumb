@@ -1109,5 +1109,11 @@ export const NAGRANIA_AUTO = {
   "min": 4,
   "czasy": "podcast/mp3/wos-39-powtorka-systemy.json",
   "pytania": "podcast/pytania/wos-39-powtorka-systemy.json"
+ },
+ "wos/d/prawo-system": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-40-prawo-system.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-40-prawo-system.json",
+  "pytania": "podcast/pytania/wos-40-prawo-system.json"
  }
 };
