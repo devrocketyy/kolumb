@@ -713,5 +713,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-45-powtorka-xix.json",
   "pytania": "podcast/pytania/historia-45-powtorka-xix.json"
+ },
+ "historia/p/h-i-wojna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-46-i-wojna.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-46-i-wojna.json",
+  "pytania": "podcast/pytania/historia-46-i-wojna.json"
  }
 };
