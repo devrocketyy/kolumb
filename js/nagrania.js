@@ -491,5 +491,89 @@ export const NAGRANIA_AUTO = {
   "min": 8,
   "czasy": "podcast/mp3/historia-08-rzym.json",
   "pytania": "podcast/pytania/historia-08-rzym.json"
+ },
+ "historia/d/starozytnosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-09-powtorka-starozytnosc.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/historia-09-powtorka-starozytnosc.json",
+  "pytania": "podcast/pytania/historia-09-powtorka-starozytnosc.json"
+ },
+ "historia/p/h-bizancjum": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-10-bizancjum.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-10-bizancjum.json",
+  "pytania": "podcast/pytania/historia-10-bizancjum.json"
+ },
+ "historia/p/h-wczesne-sredniowiecze": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-11-wczesne-sredniowiecze.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-11-wczesne-sredniowiecze.json",
+  "pytania": "podcast/pytania/historia-11-wczesne-sredniowiecze.json"
+ },
+ "historia/p/h-krucjaty": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-12-krucjaty.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-12-krucjaty.json",
+  "pytania": "podcast/pytania/historia-12-krucjaty.json"
+ },
+ "historia/p/h-realia-sredniowiecza": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-13-realia-sredniowiecza.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-13-realia-sredniowiecza.json",
+  "pytania": "podcast/pytania/historia-13-realia-sredniowiecza.json"
+ },
+ "historia/p/h-piastowie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-14-piastowie.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-14-piastowie.json",
+  "pytania": "podcast/pytania/historia-14-piastowie.json"
+ },
+ "historia/p/h-rozbicie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-15-rozbicie.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-15-rozbicie.json",
+  "pytania": "podcast/pytania/historia-15-rozbicie.json"
+ },
+ "historia/p/h-pozne-sredniowiecze": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-16-pozne-sredniowiecze.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-16-pozne-sredniowiecze.json",
+  "pytania": "podcast/pytania/historia-16-pozne-sredniowiecze.json"
+ },
+ "historia/p/h-polska-xiv-xv": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-17-polska-xiv-xv.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-17-polska-xiv-xv.json",
+  "pytania": "podcast/pytania/historia-17-polska-xiv-xv.json"
+ },
+ "historia/p/h-kultura-sredniowiecza": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-18-kultura-sredniowiecza.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-18-kultura-sredniowiecza.json",
+  "pytania": "podcast/pytania/historia-18-kultura-sredniowiecza.json"
+ },
+ "historia/d/sredniowiecze": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-19-powtorka-sredniowiecze.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-19-powtorka-sredniowiecze.json",
+  "pytania": "podcast/pytania/historia-19-powtorka-sredniowiecze.json"
+ },
+ "historia/p/h-odkrycia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-20-odkrycia.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-20-odkrycia.json",
+  "pytania": "podcast/pytania/historia-20-odkrycia.json"
+ },
+ "historia/p/h-renesans": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-21-renesans.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-21-renesans.json",
+  "pytania": "podcast/pytania/historia-21-renesans.json"
+ },
+ "historia/p/h-reformacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-22-reformacja.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-22-reformacja.json",
+  "pytania": "podcast/pytania/historia-22-reformacja.json"
  }
 };
