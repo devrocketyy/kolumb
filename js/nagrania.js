@@ -593,5 +593,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-25-unia-lubelska.json",
   "pytania": "podcast/pytania/historia-25-unia-lubelska.json"
+ },
+ "historia/p/h-wolne-elekcje": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-26-wolne-elekcje.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-26-wolne-elekcje.json",
+  "pytania": "podcast/pytania/historia-26-wolne-elekcje.json"
  }
 };
