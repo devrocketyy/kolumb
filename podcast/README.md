@@ -18,3 +18,9 @@ Wskazówki dla lektora (Google Cloud TTS, `narzedzia/podcast-tts.py`) w nawiasac
 - Pytania do odcinka: `podcast/pytania/<odcinek>.json` (typy: `abcd`, `laczenie`). Poprawna odpowiedź jest pierwsza, a odtwarzacz losuje kolejność.
 - Tryb pasywny odtwarza całe nagranie bez zatrzymań.
 - Pilot: `biologia-06-woda`.
+
+## Nagrania i hosting
+
+- Nagrywanie: `python3 narzedzia/podcast-tts.py podcast/scenariusze/<odcinek>.md` (domyślnie Gemini TTS, głos Sadachbia, mp3 128 kb/s).
+- Pliki MP3 aplikacja odtwarza z **Cloudflare R2** (`https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/…`), nie z Netlify — duże pliki nie zużywają kredytów Netlify. Po nagraniu: `narzedzia/r2-wyslij.sh podcast/mp3/<odcinek>.mp3`, potem `python3 narzedzia/spis-podcastu.py`.
+- Netlify liczy kredyty za każde wdrożenie produkcyjne — na `main` wypychamy zmiany zbiorczo, najwyżej raz dziennie.
