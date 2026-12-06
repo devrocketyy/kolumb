@@ -491,5 +491,11 @@ export const NAGRANIA_AUTO = {
   "min": 8,
   "czasy": "podcast/mp3/historia-08-rzym.json",
   "pytania": "podcast/pytania/historia-08-rzym.json"
+ },
+ "historia/d/starozytnosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-09-powtorka-starozytnosc.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/historia-09-powtorka-starozytnosc.json",
+  "pytania": "podcast/pytania/historia-09-powtorka-starozytnosc.json"
  }
 };
