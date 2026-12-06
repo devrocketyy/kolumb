@@ -569,5 +569,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-21-renesans.json",
   "pytania": "podcast/pytania/historia-21-renesans.json"
+ },
+ "historia/p/h-reformacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-22-reformacja.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-22-reformacja.json",
+  "pytania": "podcast/pytania/historia-22-reformacja.json"
  }
 };
