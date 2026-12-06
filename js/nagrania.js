@@ -743,5 +743,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-50-odrodzenie.json",
   "pytania": "podcast/pytania/historia-50-odrodzenie.json"
+ },
+ "historia/p/h-ii-rp-polityka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-51-ii-rp-polityka.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-51-ii-rp-polityka.json",
+  "pytania": "podcast/pytania/historia-51-ii-rp-polityka.json"
  }
 };
