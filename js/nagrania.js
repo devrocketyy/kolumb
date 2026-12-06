@@ -1175,5 +1175,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-50-pc-konstytucja.json",
   "pytania": "podcast/pytania/wos-50-pc-konstytucja.json"
+ },
+ "wos/d/pc-ochrona-miedzynarodowa": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-51-pc-ochrona-miedzynarodowa.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-51-pc-ochrona-miedzynarodowa.json",
+  "pytania": "podcast/pytania/wos-51-pc-ochrona-miedzynarodowa.json"
  }
 };
