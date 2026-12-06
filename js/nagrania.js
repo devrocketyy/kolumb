@@ -1019,5 +1019,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-24-ustroj-prezydent.json",
   "pytania": "podcast/pytania/wos-24-ustroj-prezydent.json"
+ },
+ "wos/d/ustroj-rada-ministrow": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-25-ustroj-rada-ministrow.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-25-ustroj-rada-ministrow.json",
+  "pytania": "podcast/pytania/wos-25-ustroj-rada-ministrow.json"
  }
 };
