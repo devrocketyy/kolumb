@@ -809,5 +809,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/historia-61-powtorka-ii-wojna.json",
   "pytania": "podcast/pytania/historia-61-powtorka-ii-wojna.json"
+ },
+ "historia/p/h-zimna-wojna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-62-zimna-wojna.mp3",
+  "min": 14,
+  "czasy": "podcast/mp3/historia-62-zimna-wojna.json",
+  "pytania": "podcast/pytania/historia-62-zimna-wojna.json"
  }
 };
