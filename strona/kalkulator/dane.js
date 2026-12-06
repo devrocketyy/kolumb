@@ -361,147 +361,148 @@ window.KALK = {
   { id:'agh', nazwa:'AGH w Krakowie', skrot:'AGH',
     zrodlo:'https://rekrutacja.agh.edu.pl/wp-content/uploads/2026/06/uchwala_2027_2028_warunki_rekrutacji.pdf',
     akt:'Uchwała Senatu AGH — warunki rekrutacji 2027/2028, tabela 1', skala:'0–1000 pkt', max:1000,
+    progiZrodlo:'https://rekrutacja.agh.edu.pl/kierunki-studiow/#progi-punktowe',
     uwaga:'WR = 2·M + 6·P1 + 2·P2 (M — matematyka podstawowa; P1, P2 — różne przedmioty rozszerzone). Bez dodatku D za olimpiady.',
     kierunki:[
-      {n:'Informatyka', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Informatyka', progi:[[2024,900,720,250],[2025,884,719,200],[2026,800]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf']}]},
-      {n:'Automatyka i robotyka', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Automatyka i robotyka', progi:[[2024,960,706,150],[2025,959,882,150],[2026,936]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Informatyka i systemy inteligentne', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Informatyka i systemy inteligentne', progi:[[2024,992,844,105],[2025,971,696,120],[2026,946]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Inżynieria biomedyczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria biomedyczna', progi:[[2024,750,351,120],[2025,825,509,120],[2026,950]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']},{w:2,t:'R',p:['inf','bio','ang','obcy2']}]},
-      {n:'Budownictwo', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Budownictwo', progi:[[2024,504,583,120],[2025,469,675,150],[2026,600]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf']}]},
-      {n:'Elektronika', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Elektronika', progi:[[2024,624,222,60],[2025,730,262,60],[2026,830]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Elektronika i telekomunikacja', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Elektronika i telekomunikacja', progi:[[2024,652,354,120],[2025,701,386,120],[2026,790]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Elektrotechnika', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Elektrotechnika', progi:[[2024,600,413,120],[2025,600,436,120],[2026,920]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Informatyka i ekonometria', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Informatyka i ekonometria', progi:[[2024,901,343,90],[2025,901,315,90],[2026,900]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf','ang','obcy2']}]},
-      {n:'Cyberbezpieczeństwo', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Cyberbezpieczeństwo', progi:[[2024,950,466,45],[2025,978,737,45],[2026,982]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Informatyka stosowana', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Informatyka stosowana', progi:[[2024,960,536,72],[2025,905,381,60],[2026,790]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz']}]},
-      {n:'Informatyka techniczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Informatyka techniczna', progi:[[2024,752,401,120],[2025,502,332,120],[2026,684]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf']}]},
-      {n:'Teleinformatyka', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Teleinformatyka', progi:[[2024,920,281,90],[2025,744,207,75],[2026,810]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Technologia chemiczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Technologia chemiczna', progi:[[2024,367,219,180],[2025,408,195,160],[2026,444]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]},
-      {n:'Geodezja i kartografia', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Geodezja i kartografia', progi:[[2024,700,367,150],[2025,600,456,150],[2026,770]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf','geo']},{w:2,t:'R',p:['mat','fiz','inf','geo','ang','obcy2']}]},
-      {n:'Inżynieria materiałowa', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria materiałowa', progi:[[2024,401,127,80],[2025,507,176,60],[2026,600]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]},
-      {n:'Mikroelektronika w technice i medycynie', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Mikroelektronika w technice i medycynie', progi:[[2024,656,184,60],[2025,770,199,60],[2026,942]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Technologie przemysłu 4.0', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Technologie przemysłu 4.0', progi:[[2024,314,165,60],[2025,368,182,60],[2026,514]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
       {n:'Informatyka – zarządzanie bezpieczeństwem informacji', suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf']}]},
-      {n:'Inżynieria obliczeniowa', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria obliczeniowa', progi:[[2024,750,236,60],[2025,506,159,60],[2026,640]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf']}]},
-      {n:'Nowoczesne technologie w kryminalistyce', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Nowoczesne technologie w kryminalistyce', progi:[[2024,800,250,60],[2025,751,285,60],[2026,818]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf','ang','obcy2']}]},
-      {n:'Tworzenie przestrzeni wirtualnych i gier', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Tworzenie przestrzeni wirtualnych i gier', progi:[[2025,876,398,40],[2026,768]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf','hsz','pol']},{w:2,t:'R',p:['mat','fiz','inf','hsz','pol']}]},
-      {n:'Informatyka medyczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Informatyka medyczna', progi:[[2024,910,192,60],[2025,770,170,60],[2026,877]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','chem']}]},
-      {n:'Ceramika', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Ceramika', progi:[[2024,306,70,24],[2025,377,75,24],[2026,400]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]},
-      {n:'Komputerowo wspomagana inżynieria materiałów budowlanych', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Komputerowo wspomagana inżynieria materiałów budowlanych', progi:[[2024,314,12,30]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]},
-      {n:'Nowoczesne technologie paliwowe', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Nowoczesne technologie paliwowe', progi:[[2024,400,95,30],[2025,417,49,30],[2026,464]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]},
-      {n:'Informatyka geoprzestrzenna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Informatyka geoprzestrzenna', progi:[[2024,700,160,90],[2025,451,137,90],[2026,850]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf','geo','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','inf','geo','ang','obcy2']}]},
-      {n:'Rewitalizacja terenów zdegradowanych', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Rewitalizacja terenów zdegradowanych', progi:[[2024,320,106,15],[2025,323,71,30],[2026,416]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Edukacja techniczno-informatyczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Edukacja techniczno-informatyczna', progi:[[2024,400,108,48],[2025,314,89,48],[2026,308]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]},
-      {n:'Ekoprojektowanie i cyfryzacja technologii materiałowych', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Ekoprojektowanie i cyfryzacja technologii materiałowych', progi:[[2024,508,67,30],[2025,417,47,30],[2026,503]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Inżynieria metali', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria metali', progi:[[2024,326,47,48],[2025,308,54,48],[2026,306]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]},
-      {n:'Inżynieria metali nieżelaznych', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria metali nieżelaznych', progi:[[2024,328,42,20],[2025,341,31,20],[2026,374]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Inżynieria procesów przemysłowych', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria procesów przemysłowych', progi:[[2024,322,71,36],[2025,307,88,36],[2026,310]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']}]},
-      {n:'Inżynieria produkcji i jakości', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria produkcji i jakości', progi:[[2024,300,164,75],[2025,316,203,75],[2026,416]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Inżynieria wzornictwa i jubilerstwo', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria wzornictwa i jubilerstwo', progi:[[2026,734]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Komputerowe wspomaganie procesów inżynierskich', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Komputerowe wspomaganie procesów inżynierskich', progi:[[2024,310,120,60],[2025,300,100,60],[2026,472]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']}]},
       {n:'Recycling i metalurgia', suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Tworzywa i technologie motoryzacyjne', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Tworzywa i technologie motoryzacyjne', progi:[[2024,305,165,60],[2025,339,176,60],[2026,408]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']}]},
-      {n:'Automatyka przemysłowa i robotyka', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Automatyka przemysłowa i robotyka', progi:[[2024,854,445,96],[2025,890,464,96],[2026,868]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Cyfryzacja przemysłu', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Cyfryzacja przemysłu', progi:[[2025,701,142,30],[2026,820]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Inżynieria akustyczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria akustyczna', progi:[[2024,506,219,72],[2025,654,263,72],[2026,740]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Inżynieria mechaniczna i materiałowa', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria mechaniczna i materiałowa', progi:[[2024,430,153,36],[2025,550,209,36],[2026,700]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf','ang','obcy2']}]},
-      {n:'Inżynieria mechatroniczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria mechatroniczna', progi:[[2024,780,456,72],[2025,842,486,72],[2026,880]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Mechanika i budowa maszyn', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Mechanika i budowa maszyn', progi:[[2024,400,612,216],[2025,450,747,228],[2026,640]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Energetyka', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Energetyka', progi:[[2024,400,439,90],[2025,500,486,90],[2026,700]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf','ang','obcy2']}]},
-      {n:'Energetyka odnawialna i zarządzanie energią', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Energetyka odnawialna i zarządzanie energią', progi:[[2024,905,277,60],[2025,701,317,60],[2026,750]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf','ang','obcy2']}]},
-      {n:'Geotechnologie otworowe', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Geotechnologie otworowe', progi:[[2025,420,138,45],[2026,408]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']}]},
-      {n:'Inżynieria górnicza', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria górnicza', progi:[[2024,311,27,15],[2025,323,44,15],[2026,432]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']}]},
-      {n:'Inżynieria i monitoring środowiska', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria i monitoring środowiska', progi:[[2024,336,74,60],[2025,300,82,60],[2026,760]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Inżynieria i ochrona środowiska', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria i ochrona środowiska', progi:[[2024,600,159,45],[2025,630,168,45],[2026,770]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Inżynieria i zarządzanie procesami przemysłowymi', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria i zarządzanie procesami przemysłowymi', progi:[[2024,300,306,90],[2025,353,360,120],[2026,570]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']}]},
-      {n:'Inżynieria kształtowania środowiska', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria kształtowania środowiska', progi:[[2024,300,102,45],[2025,308,130,60],[2026,508]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Inżynieria naftowa i gazownicza', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria naftowa i gazownicza', progi:[[2024,326,79,45],[2025,306,216,45],[2026,528]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']}]},
       {n:'Edukacja matematyczna', suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat']},{w:2,t:'R',p:['fiz','inf','ang','obcy2']}]},
-      {n:'Matematyka', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Matematyka', progi:[[2024,552,475,200],[2025,450,506,240],[2026,546]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat']},{w:2,t:'R',p:['fiz','inf','ang','obcy2']}]},
-      {n:'Fizyka medyczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Fizyka medyczna', progi:[[2024,644,106,36],[2025,594,128,60],[2026,702]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz']}]},
-      {n:'Fizyka techniczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Fizyka techniczna', progi:[[2024,930,223,48],[2025,875,269,120],[2026,860]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz']}]},
-      {n:'Mikro- i nanotechnologie w biofizyce', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Mikro- i nanotechnologie w biofizyce', progi:[[2024,626,77,24],[2025,715,93,30],[2026,682]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio']},{w:2,t:'R',p:['mat','fiz']}]},
-      {n:'Nanoinżynieria materiałów', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Nanoinżynieria materiałów', progi:[[2024,840,105,24],[2025,826,147,30],[2026,742]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz']}]},
-      {n:'Kulturoznawstwo', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Kulturoznawstwo', progi:[[2024,778,116,60],[2025,507,94,72],[2026,602]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','inf','filoz','his','pol','wos']},{w:2,t:'R',p:['mat','inf','filoz','his','ang','obcy2','pol','wos']}]},
-      {n:'Zarządzanie', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Zarządzanie', progi:[[2024,301,298,180],[2025,751,952,180],[2026,850]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']},{w:2,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']}]},
-      {n:'Zarządzanie i inżynieria produkcji', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Zarządzanie i inżynieria produkcji', progi:[[2024,301,313,150],[2025,501,467,180],[2026,650]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf']},{w:2,t:'R',p:['mat','fiz','chem','inf','geo','ang','obcy2']}]},
-      {n:'Ekologiczne źródła energii', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Ekologiczne źródła energii', progi:[[2024,655,159,45],[2025,700,175,45],[2026,784]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Geofizyka', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Geofizyka', progi:[[2024,600,34,15],[2025,535,47,15],[2026,870]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Geoinformatyka', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Geoinformatyka', progi:[[2024,700,128,45],[2025,845,189,45],[2026,924]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Geologia stosowana', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Geologia stosowana', progi:[[2024,660,99,45],[2025,806,156,45],[2026,848]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Geoturystyka', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Geoturystyka', progi:[[2024,612,101,45],[2025,549,101,45],[2026,728]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Inżynieria i analiza danych', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Inżynieria i analiza danych', progi:[[2024,957,546,60],[2025,978,565,60],[2026,1000]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','chem','inf','bio','geo']},{w:2,t:'R',p:['mat','fiz','chem','inf','bio','geo','ang','obcy2']}]},
-      {n:'Informatyka społeczna', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Informatyka społeczna', progi:[[2024,976,489,72],[2025,807,196,72],[2026,802]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','fiz','inf','pol','wos']},{w:2,t:'R',p:['mat','fiz','inf','ang','obcy2']}]},
-      {n:'Socjologia', suma:'suma', rozne:true, prog:300, sk:[
+      {n:'Socjologia', progi:[[2024,750,192,72],[2025,608,137,72],[2026,700]], suma:'suma', rozne:true, prog:300, sk:[
         {w:2,t:'P',p:['mat'],wolny:true},{w:6,t:'R',p:['mat','inf','geo','filoz','his','pol','wos']},{w:2,t:'R',p:['mat','inf','geo','filoz','his','ang','obcy2','pol','wos']}]}
     ]},
   { id:'pw', nazwa:'Politechnika Warszawska', skrot:'PW',
