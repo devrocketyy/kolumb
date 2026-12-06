@@ -485,5 +485,11 @@ export const NAGRANIA_AUTO = {
   "min": 9,
   "czasy": "podcast/mp3/historia-07-grecja.json",
   "pytania": "podcast/pytania/historia-07-grecja.json"
+ },
+ "historia/p/h-rzym": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-08-rzym.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/historia-08-rzym.json",
+  "pytania": "podcast/pytania/historia-08-rzym.json"
  }
 };
