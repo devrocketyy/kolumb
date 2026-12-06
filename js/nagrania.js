@@ -563,5 +563,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-20-odkrycia.json",
   "pytania": "podcast/pytania/historia-20-odkrycia.json"
+ },
+ "historia/p/h-renesans": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-21-renesans.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-21-renesans.json",
+  "pytania": "podcast/pytania/historia-21-renesans.json"
  }
 };
