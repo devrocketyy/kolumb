@@ -1235,5 +1235,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-60-ue-historia.json",
   "pytania": "podcast/pytania/wos-60-ue-historia.json"
+ },
+ "wos/d/ue-instytucje": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-61-ue-instytucje.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-61-ue-instytucje.json",
+  "pytania": "podcast/pytania/wos-61-ue-instytucje.json"
  }
 };
