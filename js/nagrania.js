@@ -953,5 +953,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-13-obyw-kultura-polityczna.json",
   "pytania": "podcast/pytania/wos-13-obyw-kultura-polityczna.json"
+ },
+ "wos/d/obywatel": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-14-powtorka-obywatel.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-14-powtorka-obywatel.json",
+  "pytania": "podcast/pytania/wos-14-powtorka-obywatel.json"
  }
 };
