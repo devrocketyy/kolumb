@@ -845,5 +845,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-67-przejecie-wladzy.json",
   "pytania": "podcast/pytania/historia-67-przejecie-wladzy.json"
+ },
+ "historia/p/h-stalinizm": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-68-stalinizm.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-68-stalinizm.json",
+  "pytania": "podcast/pytania/historia-68-stalinizm.json"
  }
 };
