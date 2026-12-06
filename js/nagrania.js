@@ -773,5 +773,11 @@ export const NAGRANIA_AUTO = {
   "min": 8,
   "czasy": "podcast/mp3/historia-55-droga-do-wojny.json",
   "pytania": "podcast/pytania/historia-55-droga-do-wojny.json"
+ },
+ "historia/p/h-wrzesien-1939": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-56-wrzesien-1939.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-56-wrzesien-1939.json",
+  "pytania": "podcast/pytania/historia-56-wrzesien-1939.json"
  }
 };
