@@ -977,5 +977,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/wos-17-pol-ideologie.json",
   "pytania": "podcast/pytania/wos-17-pol-ideologie.json"
+ },
+ "wos/d/pol-partie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-18-pol-partie.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-18-pol-partie.json",
+  "pytania": "podcast/pytania/wos-18-pol-partie.json"
  }
 };
