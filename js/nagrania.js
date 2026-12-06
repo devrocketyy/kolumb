@@ -1241,5 +1241,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/wos-61-ue-instytucje.json",
   "pytania": "podcast/pytania/wos-61-ue-instytucje.json"
+ },
+ "wos/d/ue-prawo-polityki": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-62-ue-prawo-polityki.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-62-ue-prawo-polityki.json",
+  "pytania": "podcast/pytania/wos-62-ue-prawo-polityki.json"
  }
 };
