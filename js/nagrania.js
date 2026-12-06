@@ -887,5 +887,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/wos-02-normy-postawy.json",
   "pytania": "podcast/pytania/wos-02-normy-postawy.json"
+ },
+ "wos/d/spol-grupy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-03-grupy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-03-grupy.json",
+  "pytania": "podcast/pytania/wos-03-grupy.json"
  }
 };
