@@ -869,5 +869,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-71-iii-rp.json",
   "pytania": "podcast/pytania/historia-71-iii-rp.json"
+ },
+ "historia/d/polska-po-1945": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-72-powtorka-polska-po-1945.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-72-powtorka-polska-po-1945.json",
+  "pytania": "podcast/pytania/historia-72-powtorka-polska-po-1945.json"
  }
 };
