@@ -803,5 +803,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-60-panstwo-podziemne.json",
   "pytania": "podcast/pytania/historia-60-panstwo-podziemne.json"
+ },
+ "historia/d/ii-wojna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-61-powtorka-ii-wojna.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-61-powtorka-ii-wojna.json",
+  "pytania": "podcast/pytania/historia-61-powtorka-ii-wojna.json"
  }
 };
