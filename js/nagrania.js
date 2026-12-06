@@ -659,5 +659,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-36-napoleon.json",
   "pytania": "podcast/pytania/historia-36-napoleon.json"
+ },
+ "historia/d/xviii-wiek": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-37-powtorka-xviii.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-37-powtorka-xviii.json",
+  "pytania": "podcast/pytania/historia-37-powtorka-xviii.json"
  }
 };
