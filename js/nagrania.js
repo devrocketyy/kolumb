@@ -857,5 +857,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-69-prl-1957-1981.json",
   "pytania": "podcast/pytania/historia-69-prl-1957-1981.json"
+ },
+ "historia/p/h-dekada-80": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-70-dekada-80.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-70-dekada-80.json",
+  "pytania": "podcast/pytania/historia-70-dekada-80.json"
  }
 };
