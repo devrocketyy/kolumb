@@ -767,5 +767,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-54-powtorka-1914-1939.json",
   "pytania": "podcast/pytania/historia-54-powtorka-1914-1939.json"
+ },
+ "historia/p/h-droga-do-wojny": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-55-droga-do-wojny.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/historia-55-droga-do-wojny.json",
+  "pytania": "podcast/pytania/historia-55-droga-do-wojny.json"
  }
 };
