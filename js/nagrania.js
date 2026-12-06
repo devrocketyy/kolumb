@@ -1103,5 +1103,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-38-sys-szwajcaria-inne.json",
   "pytania": "podcast/pytania/wos-38-sys-szwajcaria-inne.json"
+ },
+ "wos/d/systemy-panstw": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-39-powtorka-systemy.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-39-powtorka-systemy.json",
+  "pytania": "podcast/pytania/wos-39-powtorka-systemy.json"
  }
 };
