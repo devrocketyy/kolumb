@@ -473,5 +473,11 @@ export const NAGRANIA_AUTO = {
   "min": 4,
   "czasy": "podcast/mp3/biologia-84-powtorka-ewolucja-ekologia.json",
   "pytania": "podcast/pytania/biologia-84-powtorka-ewolucja-ekologia.json"
+ },
+ "historia/p/h-wschod": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/historia-06-wschod.json",
+  "pytania": "podcast/pytania/historia-06-wschod.json"
  }
 };
