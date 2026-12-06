@@ -1223,5 +1223,11 @@ export const NAGRANIA_AUTO = {
   "min": 4,
   "czasy": "podcast/mp3/wos-58-mdz-polska.json",
   "pytania": "podcast/pytania/wos-58-mdz-polska.json"
+ },
+ "wos/d/miedzynarodowe": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-59-powtorka-miedzynarodowe.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-59-powtorka-miedzynarodowe.json",
+  "pytania": "podcast/pytania/wos-59-powtorka-miedzynarodowe.json"
  }
 };
