@@ -1211,5 +1211,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/wos-56-mdz-konflikty.json",
   "pytania": "podcast/pytania/wos-56-mdz-konflikty.json"
+ },
+ "wos/d/mdz-globalne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-57-mdz-globalne.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-57-mdz-globalne.json",
+  "pytania": "podcast/pytania/wos-57-mdz-globalne.json"
  }
 };
