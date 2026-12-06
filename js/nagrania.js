@@ -509,5 +509,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-11-wczesne-sredniowiecze.json",
   "pytania": "podcast/pytania/historia-11-wczesne-sredniowiecze.json"
+ },
+ "historia/p/h-krucjaty": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-12-krucjaty.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-12-krucjaty.json",
+  "pytania": "podcast/pytania/historia-12-krucjaty.json"
  }
 };
