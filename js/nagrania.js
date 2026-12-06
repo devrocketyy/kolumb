@@ -749,5 +749,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-51-ii-rp-polityka.json",
   "pytania": "podcast/pytania/historia-51-ii-rp-polityka.json"
+ },
+ "historia/p/h-ii-rp-spoleczenstwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-52-ii-rp-spoleczenstwo.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-52-ii-rp-spoleczenstwo.json",
+  "pytania": "podcast/pytania/historia-52-ii-rp-spoleczenstwo.json"
  }
 };
