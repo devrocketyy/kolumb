@@ -635,5 +635,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-32-rewolucje-xviii.json",
   "pytania": "podcast/pytania/historia-32-rewolucje-xviii.json"
+ },
+ "historia/p/h-rp-xviii": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-33-rp-xviii.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-33-rp-xviii.json",
+  "pytania": "podcast/pytania/historia-33-rp-xviii.json"
  }
 };
