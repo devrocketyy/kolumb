@@ -1145,5 +1145,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/wos-45-prawo-administracyjne.json",
   "pytania": "podcast/pytania/wos-45-prawo-administracyjne.json"
+ },
+ "wos/d/prawo-postepowania": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-46-prawo-postepowania.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-46-prawo-postepowania.json",
+  "pytania": "podcast/pytania/wos-46-prawo-postepowania.json"
  }
 };
