@@ -497,5 +497,11 @@ export const NAGRANIA_AUTO = {
   "min": 8,
   "czasy": "podcast/mp3/historia-09-powtorka-starozytnosc.json",
   "pytania": "podcast/pytania/historia-09-powtorka-starozytnosc.json"
+ },
+ "historia/p/h-bizancjum": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-10-bizancjum.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-10-bizancjum.json",
+  "pytania": "podcast/pytania/historia-10-bizancjum.json"
  }
 };
