@@ -1061,5 +1061,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-31-ustroj-transformacja.json",
   "pytania": "podcast/pytania/wos-31-ustroj-transformacja.json"
+ },
+ "wos/d/ustroj-rp": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-32-powtorka-ustroj.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-32-powtorka-ustroj.json",
+  "pytania": "podcast/pytania/wos-32-powtorka-ustroj.json"
  }
 };
