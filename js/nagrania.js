@@ -725,5 +725,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-47-sprawa-polska-iws.json",
   "pytania": "podcast/pytania/historia-47-sprawa-polska-iws.json"
+ },
+ "historia/p/h-europa-po-iws": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-48-europa-po-iws.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-48-europa-po-iws.json",
+  "pytania": "podcast/pytania/historia-48-europa-po-iws.json"
  }
 };
