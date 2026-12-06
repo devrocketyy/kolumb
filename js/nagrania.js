@@ -1181,5 +1181,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/wos-51-pc-ochrona-miedzynarodowa.json",
   "pytania": "podcast/pytania/wos-51-pc-ochrona-miedzynarodowa.json"
+ },
+ "wos/d/prawa-czlowieka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-52-powtorka-prawa-czlowieka.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-52-powtorka-prawa-czlowieka.json",
+  "pytania": "podcast/pytania/wos-52-powtorka-prawa-czlowieka.json"
  }
 };
