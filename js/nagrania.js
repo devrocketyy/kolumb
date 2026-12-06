@@ -1043,5 +1043,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-28-ustroj-samorzad.json",
   "pytania": "podcast/pytania/wos-28-ustroj-samorzad.json"
+ },
+ "wos/d/ustroj-finanse-stany": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-29-ustroj-finanse-stany.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-29-ustroj-finanse-stany.json",
+  "pytania": "podcast/pytania/wos-29-ustroj-finanse-stany.json"
  }
 };
