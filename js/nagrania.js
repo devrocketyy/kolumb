@@ -923,5 +923,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-08-badania.json",
   "pytania": "podcast/pytania/wos-08-badania.json"
+ },
+ "wos/d/spoleczenstwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-09-powtorka-spoleczenstwo.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-09-powtorka-spoleczenstwo.json",
+  "pytania": "podcast/pytania/wos-09-powtorka-spoleczenstwo.json"
  }
 };
