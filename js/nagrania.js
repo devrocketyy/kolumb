@@ -581,5 +581,11 @@ export const NAGRANIA_AUTO = {
   "min": 8,
   "czasy": "podcast/mp3/historia-23-europa-xvi-xvii.json",
   "pytania": "podcast/pytania/historia-23-europa-xvi-xvii.json"
+ },
+ "historia/p/h-ostatni-jagiellonowie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-24-ostatni-jagiellonowie.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-24-ostatni-jagiellonowie.json",
+  "pytania": "podcast/pytania/historia-24-ostatni-jagiellonowie.json"
  }
 };
