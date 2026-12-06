@@ -839,5 +839,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/historia-66-powtorka-swiat-po-1945.json",
   "pytania": "podcast/pytania/historia-66-powtorka-swiat-po-1945.json"
+ },
+ "historia/p/h-przejecie-wladzy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-67-przejecie-wladzy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-67-przejecie-wladzy.json",
+  "pytania": "podcast/pytania/historia-67-przejecie-wladzy.json"
  }
 };
