@@ -1169,5 +1169,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-49-pc-koncepcje.json",
   "pytania": "podcast/pytania/wos-49-pc-koncepcje.json"
+ },
+ "wos/d/pc-konstytucja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-50-pc-konstytucja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-50-pc-konstytucja.json",
+  "pytania": "podcast/pytania/wos-50-pc-konstytucja.json"
  }
 };
