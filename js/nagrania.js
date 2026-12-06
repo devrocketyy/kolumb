@@ -599,5 +599,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-26-wolne-elekcje.json",
   "pytania": "podcast/pytania/historia-26-wolne-elekcje.json"
+ },
+ "historia/p/h-renesans-polska": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-27-renesans-polska.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-27-renesans-polska.json",
+  "pytania": "podcast/pytania/historia-27-renesans-polska.json"
  }
 };
