@@ -118,7 +118,7 @@ function render(){
         ${r.brak?`<p class="mut">Brakuje ${r.brak} ${r.brak>1?'przedmiotów':'przedmiotu'} — wpisz wynik, żeby wynik był pełny.</p>`:''}
         <div class="zslot"></div>
         ${analiza(k,u,r.pkt,pusty)}
-        <p class="src">${u.akt}${k.s?`, s. ${k.s}`:''}${k.zal?` · <a href="https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_${k.zal}.pdf" target="_blank" rel="noopener">zał. ${k.zal} (ten kierunek)</a>`:''} · <a href="${u.zrodlo}" target="_blank" rel="noopener">${u.zrodloNazwa||'uchwała (PDF)'}</a>${k.url?` · <a href="${k.url}" target="_blank" rel="noopener">strona kierunku</a>`:''}${u.zrodlo2?` · <a href="${u.zrodlo2}" target="_blank" rel="noopener">zał. z przedmiotami</a>`:''}${u.uwaga?`<br>${u.uwaga}`:''}</p>
+        <p class="src">${u.akt}${k.s?`, s. ${k.s}`:''}${k.zal?` · <a href="${u.zalUrl?u.zalUrl.replace('{z}',k.zal):`https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_${k.zal}.pdf`}" target="_blank" rel="noopener">${u.zalUrl?'zasady tego kierunku':'zał. '+k.zal+' (ten kierunek)'}</a>`:''} · <a href="${u.zrodlo}" target="_blank" rel="noopener">${u.zrodloNazwa||'uchwała (PDF)'}</a>${k.url?` · <a href="${k.url}" target="_blank" rel="noopener">strona kierunku</a>`:''}${u.zrodlo2?` · <a href="${u.zrodlo2}" target="_blank" rel="noopener">zał. z przedmiotami</a>`:''}${u.uwaga?`<br>${u.uwaga}`:''}</p>
       </div>`;
     el.addEventListener('toggle',()=>{const z=el.querySelector('.zslot');if(el.open&&z&&!z.dataset.ok&&Object.keys(wyn).length){z.dataset.ok=1;const rr=licz(k);z.innerHTML=ile(k,u,rr)+zysk(k,u,rr)}});
     lista.append(el);});

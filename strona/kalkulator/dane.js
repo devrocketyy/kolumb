@@ -1333,6 +1333,29 @@ window.KALK = {
       {n:'Fizjoterapia', max:150, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['bio:1:1.5','chem:1:1.5','fiz:1:1.5','mat:1:1.5']}]}
     ]},
+  { id:'pum', nazwa:'Pomorski Uniwersytet Medyczny', skrot:'PUM',
+    zrodlo:'https://api-rekrutacja.pum.edu.pl/storage/media/2026/06/400/original.pdf', zrodloNazwa:'uchwała 33/2026 (PDF)',
+    zalUrl:'https://api-rekrutacja.pum.edu.pl/storage/media/2026/06/{z}/original.pdf',
+    akt:'Uchwała nr 33/2026 Senatu PUM z 24.06.2026, zał. 1–16', skala:'punkty', max:200,
+    uwaga:'Wynik z matury: podstawa ×0,8, rozszerzenie ×1 (zał. 16). Lekarski i lekarsko-dentystyczny: 2 z 4 przedmiotów rozszerzonych (biologia, chemia, fizyka, matematyka). Psychologia i pielęgniarstwo: liczy się lepszy z dwóch dowolnych przedmiotów.',
+    kierunki:[
+      {n:'Kierunek lekarski', max:200, zal:'402', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Kierunek lekarsko-dentystyczny', max:200, zal:'403', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Farmacja', max:200, zal:'406', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0.8:1']}]},
+      {n:'Analityka medyczna', max:200, zal:'404', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']},{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']}]},
+      {n:'Biotechnologia medyczna', max:200, zal:'405', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']},{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']}]},
+      {n:'Fizjoterapia', max:100, zal:'408', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']}]},
+      {n:'Psychologia', max:100, zal:'414', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['pol:0.8:1','mat:0.8:1','ang:0.8:1','obcy2:0.8:1','bio:0.8:1','chem:0.8:1','fiz:0.8:1','inf:0.8:1','his:0.8:1','wos:0.8:1','geo:0.8:1','filoz:0.8:1','lac:0.8:1','biz:0.8:1','hsz:0.8:1','hmu:0.8:1','gre:0.8:1']}]},
+      {n:'Pielęgniarstwo', max:100, zal:'412', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['pol:0.8:1','mat:0.8:1','ang:0.8:1','obcy2:0.8:1','bio:0.8:1','chem:0.8:1','fiz:0.8:1','inf:0.8:1','his:0.8:1','wos:0.8:1','geo:0.8:1','filoz:0.8:1','lac:0.8:1','biz:0.8:1','hsz:0.8:1','hmu:0.8:1','gre:0.8:1']}]}
+    ]},
+  { id:'cmumk', nazwa:'UMK — Collegium Medicum w Bydgoszczy', skrot:'CM UMK',
+    zrodlo:'https://bip.umk.pl/attachments/7603/download/rekrutacja%2520na%2520Wydziale%2520Lekarskim', zrodloNazwa:'zasady Wydziału Lekarskiego 2027/28 (PDF)',
+    akt:'UMK, Wydział Lekarski CM — zasady rekrutacji 2027/2028', skala:'0–100 pkt', max:100,
+    uwaga:'W = 0,55 · (biologia albo matematyka) + 0,45 · (chemia, fizyka, matematyka albo biologia) — dwa różne przedmioty, tylko poziom rozszerzony.',
+    kierunki:[
+      {n:'Kierunek lekarski', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:0.55','mat:0:0.55']},{w:1,t:'W',p:['chem:0:0.45','fiz:0:0.45','mat:0:0.45','bio:0:0.45']}]},
+      {n:'Kierunek lekarsko-dentystyczny', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:0.55','mat:0:0.55']},{w:1,t:'W',p:['chem:0:0.45','fiz:0:0.45','mat:0:0.45','bio:0:0.45']}]}
+    ]},
   { id:'wum', nazwa:'Warszawski Uniwersytet Medyczny', skrot:'WUM',
     zrodlo:'https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik.pdf',
     akt:'Uchwała nr 42/2026 Senatu WUM, załączniki 6–14 (każdy kierunek osobno)',
