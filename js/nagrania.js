@@ -605,5 +605,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-27-renesans-polska.json",
   "pytania": "podcast/pytania/historia-27-renesans-polska.json"
+ },
+ "historia/p/h-ron-xvii-polityka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-28-ron-xvii-polityka.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/historia-28-ron-xvii-polityka.json",
+  "pytania": "podcast/pytania/historia-28-ron-xvii-polityka.json"
  }
 };
