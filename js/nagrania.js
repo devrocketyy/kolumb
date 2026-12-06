@@ -797,5 +797,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-59-eksterminacja.json",
   "pytania": "podcast/pytania/historia-59-eksterminacja.json"
+ },
+ "historia/p/h-panstwo-podziemne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-60-panstwo-podziemne.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-60-panstwo-podziemne.json",
+  "pytania": "podcast/pytania/historia-60-panstwo-podziemne.json"
  }
 };
