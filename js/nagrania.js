@@ -959,5 +959,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/wos-14-powtorka-obywatel.json",
   "pytania": "podcast/pytania/wos-14-powtorka-obywatel.json"
+ },
+ "wos/d/pol-panstwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-15-pol-panstwo.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/wos-15-pol-panstwo.json",
+  "pytania": "podcast/pytania/wos-15-pol-panstwo.json"
  }
 };
