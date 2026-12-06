@@ -665,5 +665,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/historia-37-powtorka-xviii.json",
   "pytania": "podcast/pytania/historia-37-powtorka-xviii.json"
+ },
+ "historia/p/h-po-kongresie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-38-po-kongresie.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-38-po-kongresie.json",
+  "pytania": "podcast/pytania/historia-38-po-kongresie.json"
  }
 };
