@@ -98,6 +98,9 @@ function render(){
   K.uczelnie.forEach(u=>{if(f!=='all'&&f!==u.id)return;u.kierunki.forEach(k=>{if(q&&!(k.n+' '+u.nazwa+' '+u.skrot).toLowerCase().includes(q))return;wiersze.push({u,k,r:licz(k)})})});
   if(!wiersze.length)lista.innerHTML='<p class="mut" style="padding:20px">Nie znaleziono kierunku. Spróbuj innej nazwy albo uczelni.</p>';
   const pusty=!Object.values(wyn).some(v=>v!=null);
+  if($('#sort').value==='zapas'){const zp=x=>(x.r.pkt-x.k.progi[x.k.progi.length-1][1])/(x.k.max||x.u.max);
+    for(let i=wiersze.length-1;i>=0;i--){const x=wiersze[i];if(!x.k.progi||x.r.brak)wiersze.splice(i,1)}const tr=x=>x.k.progi[x.k.progi.length-1][1]/(x.k.max||x.u.max);wiersze.sort((a,b)=>{const pa=zp(a)>=0,pb=zp(b)>=0;if(pa!==pb)return pb-pa;return pa?tr(b)-tr(a):zp(b)-zp(a)});
+    const ile=wiersze.filter(x=>zp(x)>=0).length;lista.insertAdjacentHTML('beforeend',`<p class="zapasinfo">${pusty?'Wpisz wyniki, żeby zobaczyć, gdzie się dostajesz.':`Twój wynik przekracza ostatni próg na <b>${ile}</b> z ${wiersze.length} kierunków z progami. Na górze najtrudniejsze kierunki, na które się dostajesz, niżej te, do których brakuje najmniej. Kierunki, do których brakuje Ci przedmiotu, są ukryte.`}</p>`)}
   if($('#sort').value==='pct')wiersze.sort((a,b)=>b.r.pkt/(b.k.max||b.u.max)-a.r.pkt/(a.k.max||a.u.max));
   podium(pusty);porownaj(pusty);
   if(!pusty)wiersze.sort((a,b)=>(a.r.brak>0)-(b.r.brak>0));
@@ -106,7 +109,7 @@ function render(){
     const ok=k.prog!=null?(r.pkt>=k.prog):null;
     const kid=u.id+'|'+k.n,ul=ULUB.includes(kid);
     el.innerHTML=`<summary><span class="u">${u.skrot}<button type="button" class="gw${ul?' on':''}" data-kid="${kid}" aria-label="${ul?'Usuń z porównania':'Dodaj do porównania'}" title="Porównaj">${ul?'★':'☆'}</button></span><span class="n">${k.n}<small>${u.nazwa}</small></span>
-      <span class="pk"><b>${pusty?'—':fmt(r.pkt)}</b><small>/ ${MX}</small>${!pusty&&r.brak?'<em class="nie">brakuje przedmiotu</em>':''}</span>
+      <span class="pk"><b>${pusty?'—':fmt(r.pkt)}</b><small>/ ${MX}</small>${!pusty&&r.brak?'<em class="nie">brakuje przedmiotu</em>':''}${!pusty&&!r.brak&&k.progi?(()=>{const pp=k.progi[k.progi.length-1],d=Math.round((r.pkt-pp[1])*10)/10;return `<em class="zp ${d>=0?'ok':'bad'}">${d>=0?'+'+fmt(d)+' nad progiem':fmt(d)+' do progu'} ${pp[0]}</em>`})():''}</span>
       <span class="bar"><i class="${r.brak?'sz':stan(k,r.pkt)}" style="width:${pusty?0:pct}%"></i>${k.progi?`<em class="pp" style="left:${k.progi[k.progi.length-1][1]/MX*100}%" title="próg ${k.progi[k.progi.length-1][0]}"></em>`:''}${k.prog!=null?`<em style="left:${k.prog/MX*100}%" title="minimum z uchwały"></em>`:''}</span></summary>
       <div class="det">
         <table>${r.wyb.map(x=>`<tr><td>${x.p?NAZWA[x.p]:'<span class="mut">brak wyniku — '+x.s.p.map(p=>NAZWA[p]).join(', ')+'</span>'}</td><td class="mut">${x.uw?(x.uw[2]==='s'?'P×'+x.uw[0].replace('.',',')+' + R×'+x.uw[1].replace('.',','):x.uw[2]==='r'?'R×'+x.uw[1].replace('.',',')+' (bez R: P×'+x.uw[0].replace('.',',')+')':(+x.uw[0]?'P×'+x.uw[0].replace('.',',')+' lub ':'')+'R×'+x.uw[1].replace('.',',')):x.m?'P×'+String(x.m).replace('.',',')+' lub R':TRYB[x.s.t]}</td><td>${x.uw?'':`× ${fmt(x.s.w)}${k.suma==='procent'?'%':''}`}</td><td><b>${fmt(Math.round(x.v*100)/100)}</b></td></tr>`).join('')}</table>
