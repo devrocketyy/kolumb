@@ -1205,5 +1205,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/wos-55-mdz-nato-organizacje.json",
   "pytania": "podcast/pytania/wos-55-mdz-nato-organizacje.json"
+ },
+ "wos/d/mdz-konflikty": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-56-mdz-konflikty.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-56-mdz-konflikty.json",
+  "pytania": "podcast/pytania/wos-56-mdz-konflikty.json"
  }
 };
