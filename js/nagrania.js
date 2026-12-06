@@ -719,5 +719,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-46-i-wojna.json",
   "pytania": "podcast/pytania/historia-46-i-wojna.json"
+ },
+ "historia/p/h-sprawa-polska-iws": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-47-sprawa-polska-iws.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-47-sprawa-polska-iws.json",
+  "pytania": "podcast/pytania/historia-47-sprawa-polska-iws.json"
  }
 };
