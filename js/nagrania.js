@@ -689,5 +689,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-41-swiat-xix-xx.json",
   "pytania": "podcast/pytania/historia-41-swiat-xix-xx.json"
+ },
+ "historia/p/h-przemiany-xix": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-42-przemiany-xix.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-42-przemiany-xix.json",
+  "pytania": "podcast/pytania/historia-42-przemiany-xix.json"
  }
 };
