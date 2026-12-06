@@ -833,5 +833,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-65-przelom-tysiacleci.json",
   "pytania": "podcast/pytania/historia-65-przelom-tysiacleci.json"
+ },
+ "historia/d/swiat-po-1945": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-66-powtorka-swiat-po-1945.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-66-powtorka-swiat-po-1945.json",
+  "pytania": "podcast/pytania/historia-66-powtorka-swiat-po-1945.json"
  }
 };
