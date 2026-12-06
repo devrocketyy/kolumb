@@ -551,5 +551,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-18-kultura-sredniowiecza.json",
   "pytania": "podcast/pytania/historia-18-kultura-sredniowiecza.json"
+ },
+ "historia/d/sredniowiecze": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-19-powtorka-sredniowiecze.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-19-powtorka-sredniowiecze.json",
+  "pytania": "podcast/pytania/historia-19-powtorka-sredniowiecze.json"
  }
 };
