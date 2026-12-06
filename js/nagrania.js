@@ -1007,5 +1007,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/wos-22-ustroj-parlament.json",
   "pytania": "podcast/pytania/wos-22-ustroj-parlament.json"
+ },
+ "wos/d/ustroj-ustawodawstwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-23-ustroj-ustawodawstwo.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-23-ustroj-ustawodawstwo.json",
+  "pytania": "podcast/pytania/wos-23-ustroj-ustawodawstwo.json"
  }
 };
