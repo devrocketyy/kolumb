@@ -701,5 +701,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-43-zabory-xix-xx.json",
   "pytania": "podcast/pytania/historia-43-zabory-xix-xx.json"
+ },
+ "historia/p/h-kultura-xix": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-44-kultura-xix.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-44-kultura-xix.json",
+  "pytania": "podcast/pytania/historia-44-kultura-xix.json"
  }
 };
