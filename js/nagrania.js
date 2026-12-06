@@ -1187,5 +1187,11 @@ export const NAGRANIA_AUTO = {
   "min": 4,
   "czasy": "podcast/mp3/wos-52-powtorka-prawa-czlowieka.json",
   "pytania": "podcast/pytania/wos-52-powtorka-prawa-czlowieka.json"
+ },
+ "wos/d/mdz-lad": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-53-mdz-lad.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-53-mdz-lad.json",
+  "pytania": "podcast/pytania/wos-53-mdz-lad.json"
  }
 };
