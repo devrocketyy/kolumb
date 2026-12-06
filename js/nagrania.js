@@ -683,5 +683,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-40-powstanie-styczniowe.json",
   "pytania": "podcast/pytania/historia-40-powstanie-styczniowe.json"
+ },
+ "historia/p/h-swiat-xix-xx": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-41-swiat-xix-xx.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-41-swiat-xix-xx.json",
+  "pytania": "podcast/pytania/historia-41-swiat-xix-xx.json"
  }
 };
