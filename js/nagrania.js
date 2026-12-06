@@ -863,5 +863,11 @@ export const NAGRANIA_AUTO = {
   "min": 6,
   "czasy": "podcast/mp3/historia-70-dekada-80.json",
   "pytania": "podcast/pytania/historia-70-dekada-80.json"
+ },
+ "historia/p/h-iii-rp": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-71-iii-rp.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-71-iii-rp.json",
+  "pytania": "podcast/pytania/historia-71-iii-rp.json"
  }
 };
