@@ -905,5 +905,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/wos-05-kultura.json",
   "pytania": "podcast/pytania/wos-05-kultura.json"
+ },
+ "wos/d/spol-struktura": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-06-struktura.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-06-struktura.json",
+  "pytania": "podcast/pytania/wos-06-struktura.json"
  }
 };
