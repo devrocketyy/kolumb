@@ -503,5 +503,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-10-bizancjum.json",
   "pytania": "podcast/pytania/historia-10-bizancjum.json"
+ },
+ "historia/p/h-wczesne-sredniowiecze": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-11-wczesne-sredniowiecze.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-11-wczesne-sredniowiecze.json",
+  "pytania": "podcast/pytania/historia-11-wczesne-sredniowiecze.json"
  }
 };
