@@ -761,5 +761,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/historia-53-ii-rp-kultura.json",
   "pytania": "podcast/pytania/historia-53-ii-rp-kultura.json"
+ },
+ "historia/d/lata-1914-1939": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-54-powtorka-1914-1939.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-54-powtorka-1914-1939.json",
+  "pytania": "podcast/pytania/historia-54-powtorka-1914-1939.json"
  }
 };
