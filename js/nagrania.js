@@ -587,5 +587,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-24-ostatni-jagiellonowie.json",
   "pytania": "podcast/pytania/historia-24-ostatni-jagiellonowie.json"
+ },
+ "historia/p/h-unia-lubelska": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-25-unia-lubelska.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-25-unia-lubelska.json",
+  "pytania": "podcast/pytania/historia-25-unia-lubelska.json"
  }
 };
