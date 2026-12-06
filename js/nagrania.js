@@ -671,5 +671,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-38-po-kongresie.json",
   "pytania": "podcast/pytania/historia-38-po-kongresie.json"
+ },
+ "historia/p/h-ziemie-1815-1848": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-39-ziemie-1815-1848.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-39-ziemie-1815-1848.json",
+  "pytania": "podcast/pytania/historia-39-ziemie-1815-1848.json"
  }
 };
