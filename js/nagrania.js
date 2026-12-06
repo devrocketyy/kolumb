@@ -827,5 +827,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/historia-64-przemiany-cywilizacyjne.json",
   "pytania": "podcast/pytania/historia-64-przemiany-cywilizacyjne.json"
+ },
+ "historia/p/h-przelom-tysiacleci": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-65-przelom-tysiacleci.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-65-przelom-tysiacleci.json",
+  "pytania": "podcast/pytania/historia-65-przelom-tysiacleci.json"
  }
 };
