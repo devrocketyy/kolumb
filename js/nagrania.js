@@ -815,5 +815,11 @@ export const NAGRANIA_AUTO = {
   "min": 14,
   "czasy": "podcast/mp3/historia-62-zimna-wojna.json",
   "pytania": "podcast/pytania/historia-62-zimna-wojna.json"
+ },
+ "historia/p/h-dekolonizacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-63-dekolonizacja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-63-dekolonizacja.json",
+  "pytania": "podcast/pytania/historia-63-dekolonizacja.json"
  }
 };
