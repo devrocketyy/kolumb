@@ -1121,5 +1121,11 @@ export const NAGRANIA_AUTO = {
   "min": 5,
   "czasy": "podcast/mp3/wos-41-prawo-cywilne.json",
   "pytania": "podcast/pytania/wos-41-prawo-cywilne.json"
+ },
+ "wos/d/prawo-rodzinne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-42-prawo-rodzinne.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-42-prawo-rodzinne.json",
+  "pytania": "podcast/pytania/wos-42-prawo-rodzinne.json"
  }
 };
