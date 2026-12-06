@@ -617,5 +617,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/historia-29-ron-xvii-ustroj.json",
   "pytania": "podcast/pytania/historia-29-ron-xvii-ustroj.json"
+ },
+ "historia/d/nowozytnosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-30-powtorka-nowozytnosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-30-powtorka-nowozytnosc.json",
+  "pytania": "podcast/pytania/historia-30-powtorka-nowozytnosc.json"
  }
 };
