@@ -965,5 +965,11 @@ export const NAGRANIA_AUTO = {
   "min": 7,
   "czasy": "podcast/mp3/wos-15-pol-panstwo.json",
   "pytania": "podcast/pytania/wos-15-pol-panstwo.json"
+ },
+ "wos/d/pol-demokracja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-16-pol-demokracja.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/wos-16-pol-demokracja.json",
+  "pytania": "podcast/pytania/wos-16-pol-demokracja.json"
  }
 };
