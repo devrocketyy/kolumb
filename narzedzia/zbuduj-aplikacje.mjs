@@ -50,8 +50,11 @@ edytuj('manifest.webmanifest', (m) => {
 // Ekran „Wkrótce” w aplikacji kursowej: true = ukryta (jak matura), false = widoczna dla wszystkich (bez klucza).
 // Wyszukiwarki i tak jej nie indeksują (nagłówek noindex niżej).
 const KURSY_UKRYTE = true;
+// Osobny klucz wejścia do aplikacji kursowej (w repo tylko skrót SHA-256; sam klucz zna właściciel).
+const KURSY_KLUCZ_SHA256 = 'beda938b3166e1e4197a9a3cf0450d59c60c27b8d28047dbfcf424c09f196f69';
 edytuj('js/config.js', (c) => {
-  const out = c.replace(/(export const PRYWATNE = \{\s*wlaczone: )(true|false)/, `$1${KURSY_UKRYTE}`);
+  const out = c.replace(/(export const PRYWATNE = \{\s*wlaczone: )(true|false)/, `$1${KURSY_UKRYTE}`)
+    .replace(/kluczSha256: '[0-9a-f]{64}'/, `kluczSha256: '${KURSY_KLUCZ_SHA256}'`);
   if (!/export const PRYWATNE = \{\s*wlaczone: (true|false)/.test(out)) throw new Error('Nie znaleziono PRYWATNE w js/config.js');
   return out;
 });
