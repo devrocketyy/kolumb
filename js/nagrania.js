@@ -684,6 +684,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-39-ogniwa.json",
   "pytania": "podcast/pytania/chemia-39-ogniwa.json"
  },
+ "chemia/p/c-elektroliza": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-40-elektroliza.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-40-elektroliza.json",
+  "pytania": "podcast/pytania/chemia-40-elektroliza.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
