@@ -1,20 +1,9 @@
-# Dane motywów 03–07 → HTML (ten sam układ co 01–02)
-H='<section class="s"><div class="hd">Motywy literackie w pigułce<b>IndexLab</b></div>\n'
-def motyw(n,kat,nazwa,defin,lektury,konteksty,tezy,pulapki,pokrewne):
-    st=6+2*(n-1); nn=f'{n:02d}'
-    a=H+f'<div class="kar"><div class="k">Motyw {nn} · {kat}</div><h1>{nazwa}</h1><div class="num">{nn}</div>\n<p class="def">{defin}</p></div>\n<h2>Lektury obowiązkowe: sceny do wykorzystania</h2>\n<table class="tab">\n'
-    a+=''.join(f'<tr><td>{t}<small>{au}</small></td><td>{sc}<small>Wniosek: {w}</small></td></tr>\n' for t,au,sc,w in lektury)
-    a+=f'</table>\n<div class="nr">{st}</div></section>\n\n'
-    b=H+'<h2>Konteksty</h2>\n<ul class="p">\n'+''.join(f'<li><b>{k}:</b> {t}</li>\n' for k,t in konteksty)+'</ul>\n<h2>Przykładowe tezy</h2>\n'
-    b+=''.join(f'<div class="teza"><b>Temat: {t}</b>{z}</div>\n' for t,z in tezy)
-    b+='<h2>Pułapki</h2>\n<ul class="p">\n'+''.join(f'<li>{p}</li>\n' for p in pulapki)+'</ul>\n'
-    b+=f'<div class="uw"><b>Motywy pokrewne</b>{pokrewne}</div>\n<div class="nr">{st+1}</div></section>\n\n'
-    return f'<!-- {nn} -->\n'+a+b
+# Motywy 03–07
 
-M=[]
 M.append(motyw(3,'człowiek wobec losu','Cierpienie',
 'Doświadczenie bólu fizycznego, psychicznego lub duchowego, które w literaturze pełni funkcję próby: weryfikuje wiarę, wartości i człowieczeństwo bohatera. Kluczowe pytanie brzmi, czy cierpienie ma sens, a jeśli tak, to jaki.',
-[('Księga Hioba','Biblia','Bogobojny Hiob traci majątek, dzieci i zdrowie, choć nie zawinił. Odrzuca wyjaśnienia przyjaciół, według których cierpienie jest karą za grzech, i domaga się odpowiedzi od Boga. Ostatecznie przyjmuje, że ludzki rozum nie obejmuje Bożego zamysłu.','cierpienie niezawinione nie musi być karą. Jest próbą wiary i granicą ludzkiego poznania.'),
+[('Lament świętokrzyski','autor nieznany, XV w.','Matka Boża stoi pod krzyżem i zwraca się do wiernych: „Posłuchajcie, bracia miła”. Prosi Syna, by przemówił do niej, i opisuje swoją bezradność wobec Jego męki.','cierpienie matki patrzącej na śmierć dziecka ma wymiar uniwersalny. Średniowieczny utwór ukazuje Maryję przede wszystkim jako człowieka.'),
+ ('Księga Hioba','Biblia','Bogobojny Hiob traci majątek, dzieci i zdrowie, choć nie zawinił. Odrzuca wyjaśnienia przyjaciół, według których cierpienie jest karą za grzech, i domaga się odpowiedzi od Boga. Ostatecznie przyjmuje, że ludzki rozum nie obejmuje Bożego zamysłu.','cierpienie niezawinione nie musi być karą. Jest próbą wiary i granicą ludzkiego poznania.'),
  ('Treny','J. Kochanowski','Po śmierci Urszulki podmiot liryczny podważa wartości, którym dotąd ufał. W Trenie IX odrzuca Mądrość, która nie uchroniła go przed rozpaczą, a w Trenie XI stwierdza: „Fraszka cnota!”. Ukojenie przynosi dopiero Tren XIX, w którym matka we śnie przypomina mu o rozumnym przyjęciu losu.','cierpienie prowadzi do kryzysu światopoglądowego, ale może zakończyć się dojrzalszą postawą wobec życia.'),
  ('Dziady cz. III','A. Mickiewicz','W Wielkiej Improwizacji Konrad mówi: „Nazywam się Milion — bo za miliony / Kocham i cierpię katusze”. Cierpienie jednostki utożsamia się z cierpieniem narodu pod zaborami.','cierpienie zbiorowe nadaje jednostce poczucie misji, ale może też rodzić pychę.'),
  ('Inny świat','G. Herling-Grudziński','Więźniowie sowieckiego łagru celowo okaleczają się, aby uniknąć zabójczej pracy. Kostylew regularnie przypala sobie rękę w ogniu, co prowadzi go ostatecznie do samobójstwa.','system totalitarny sprowadza człowieka do walki o przetrwanie, w której cierpienie staje się jedyną formą sprzeciwu.'),
@@ -88,7 +77,8 @@ M.append(motyw(7,'człowiek wobec wspólnoty','Rodzina',
 'Podstawowa wspólnota, w której kształtuje się tożsamość człowieka. Literatura przedstawia rodzinę jako źródło oparcia i wartości, ale również jako miejsce konfliktów pokoleniowych, rywalizacji o majątek i dziedziczenia winy.',
 [('Antygona','Sofokles','Antygona przedkłada obowiązek wobec zmarłego brata nad nakaz państwa. Ismena odmawia udziału w pochówku, lecz później pragnie podzielić los siostry. Wcześniej bracia Eteokles i Polinejkes zginęli w walce ze sobą.','więź rodzinna jest dla Antygony wartością świętą, ale ród Labdakidów pozostaje naznaczony tragicznym fatum.'),
  ('Treny','J. Kochanowski','Ojciec opłakuje córkę, a cały dom staje się pusty. Tren VIII mówi o tym, że Urszulka swoim odejściem „wielkie pustki” uczyniła w domu.','rodzina jest fundamentem szczęścia, a utrata jej członka narusza sens codziennego życia.'),
- ('Chłopi, t. I Jesień','W. S. Reymont','Maciej Boryna, najbogatszy gospodarz w Lipcach, żeni się z młodą Jagną i zapisuje jej ziemię. Prowadzi to do konfliktu z synem Antkiem, który jest związany z Jagną uczuciem.','w społeczności wiejskiej rodzina opiera się na ziemi, a spór o nią niszczy więzi między ojcem a synem.'),
+ ('Chłopi','W. S. Reymont','Maciej Boryna, najbogatszy gospodarz w Lipcach, żeni się z młodą Jagną i zapisuje jej ziemię. Prowadzi to do konfliktu z synem Antkiem, który jest związany z Jagną uczuciem.','w społeczności wiejskiej rodzina opiera się na ziemi, a spór o nią niszczy więzi między ojcem a synem.'),
+ ('Skąpiec','Molier','Harpagon zamierza poślubić Marianę, w której zakochany jest jego syn Kleant, a córkę Elizę chce wydać za starszego Anzelma, ponieważ ten zgadza się wziąć ją „bez posagu”. Kradzież szkatułki z pieniędzmi przeraża go bardziej niż utrata zaufania dzieci.','chciwość niszczy więzi rodzinne. Ojciec traktuje dzieci jak środek do pomnażania majątku.'),
  ('Zbrodnia i kara','F. Dostojewski','Sonia Marmieładowa, by utrzymać macochę i rodzeństwo, decyduje się na prostytucję. Jej ojciec, pijący urzędnik, opowiada o tym Raskolnikowowi w karczmie.','poświęcenie dla rodziny może przybrać formę najwyższej ofiary, wymuszonej przez nędzę.'),
  ('Tango','S. Mrożek','W domu Stomila i Eleonory nie obowiązują żadne zasady: babcia gra w karty, a Eleonora otwarcie romansuje z Edkiem. Artur próbuje przywrócić porządek, organizując tradycyjny ślub.','rozpad rodziny jest metaforą kryzysu wartości w kulturze współczesnej.')],
 [('Socjologiczny','rodzina jako podstawowa komórka społeczna, w której zachodzi socjalizacja pierwotna, czyli przekazywanie norm i wartości kolejnemu pokoleniu.'),
@@ -101,7 +91,3 @@ M.append(motyw(7,'człowiek wobec wspólnoty','Rodzina',
  'Sonia jest córką Marmieładowa z pierwszego małżeństwa. Utrzymuje Katarzynę Iwanownę, macochę, i jej dzieci.',
  'W <i>Tangu</i> Eleonora jest matką Artura, a Eugenia jego babką. Pomylenie ról postaci osłabia wywód.'],
 'Miłość (02) · Dom (17) · Poświęcenie (19) · Śmierć (04)'))
-exec(open('_motywy_08_12.py').read())
-exec(open('_motywy_13_17.py').read())
-exec(open('_motywy_18_20.py').read())
-open('_motywy_gen.html','w').write(''.join(M))

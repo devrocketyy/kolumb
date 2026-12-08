@@ -1,5 +1,4 @@
 # E-book „Motywy literackie w pigułce” (IndexLab)
 
-- `ebook.html` + `styl.css`: treść i wygląd; `node zbuduj.js` składa PDF `motywy-literackie-IndexLab.pdf` (A4).
-- Motywy 03–20 są generowane z danych w `_motywy*.py` (`python3 _motywy.py` → `_motywy_gen.html`), tabele zbiorcze i wstępy z `_koniec.py`. Motywy 01–02 i wstęp są wpisane bezpośrednio w `ebook.html`.
+- `python3 zbuduj_html.py` składa `ebook.html` (strony wstępne `_wstep.html`, motywy `_motywy_*.py`, wstępy `_wstepy_zakonczenia.html`); `node zbuduj.js` robi z niego PDF `motywy-literackie-IndexLab.pdf` (A4).
 - Przed publikacją: recenzja polonisty (zwłaszcza obecność lektur w aktualnym wykazie CKE i dosłowne cytaty).
