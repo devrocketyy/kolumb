@@ -2180,7 +2180,7 @@
      "tytul": "Krzywa miareczkowania mocnego kwasu mocną zasadą",
      "opis": "pH roztworu HCl w zależności od objętości dodanego NaOH.",
      "uwaga": "Objętość w punkcie równoważnikowym: n(HCl) = n(NaOH). Szeroki skok pH — pasuje zarówno oranż metylowy, jak i fenoloftaleina.",
-     "svg": "<path class=\"s\" d=\"M50 35 V255 H370\"/><path class=\"d\" d=\"M46 41 l4 -8 l4 8 z\"/><path class=\"d\" d=\"M364 251 l8 4 l-8 4 z\"/><text class=\"t\" x=\"310\" y=\"273\">V titranta</text><text class=\"t\" x=\"6\" y=\"29\">pH</text><path class=\"s\" d=\"M50 210 C120 205 175 200 195 190 C205 185 208 170 210 130 C212 90 215 75 225 70 C260 62 320 60 370 58\"/><path class=\"dash\" d=\"M210 130 V255 M50 130 H210\"/><text class=\"t\" x=\"20\" y=\"134\">7</text><text class=\"t\" x=\"200\" y=\"270\">Vₑ</text><text class=\"t\" x=\"20\" y=\"214\">1</text><text class=\"t\" x=\"20\" y=\"62\">13</text>",
+     "svg": "<path data-z=\"2\" class=\"s\" d=\"M50 35 V255 H370\"/><path class=\"d\" d=\"M46 41 l4 -8 l4 8 z\"/><path class=\"d\" d=\"M364 251 l8 4 l-8 4 z\"/><text class=\"t\" x=\"310\" y=\"273\">V titranta</text><text class=\"t\" x=\"6\" y=\"29\">pH</text><path class=\"s\" d=\"M50 210 C120 205 175 200 195 190 C205 185 208 170 210 130 C212 90 215 75 225 70 C260 62 320 60 370 58\"/><path data-z=\"1\" class=\"dash\" d=\"M210 130 V255 M50 130 H210\"/><text class=\"t\" x=\"20\" y=\"134\">7</text><text class=\"t\" x=\"200\" y=\"270\">Vₑ</text><text class=\"t\" x=\"20\" y=\"214\">1</text><text class=\"t\" x=\"20\" y=\"62\">13</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -2223,7 +2223,7 @@
      "tytul": "Krzywa miareczkowania słabego kwasu mocną zasadą",
      "opis": "pH roztworu CH₃COOH w zależności od objętości dodanego NaOH.",
      "uwaga": "Punkt równoważnikowy przy pH > 7 — wskaźnikiem jest fenoloftaleina, nie oranż metylowy.",
-     "svg": "<path class=\"s\" d=\"M50 35 V255 H370\"/><path class=\"d\" d=\"M46 41 l4 -8 l4 8 z\"/><path class=\"d\" d=\"M364 251 l8 4 l-8 4 z\"/><text class=\"t\" x=\"310\" y=\"273\">V NaOH</text><text class=\"t\" x=\"6\" y=\"29\">pH</text><path class=\"s\" d=\"M50 190 C70 160 90 150 130 145 C170 140 200 130 215 115 C222 100 224 80 230 70 C260 62 320 60 370 58\"/><path class=\"dash\" d=\"M130 145 V255 M50 145 H130 M220 92 V255\"/><text class=\"t\" x=\"16\" y=\"149\">pKa</text><text class=\"t\" x=\"118\" y=\"270\">½Vₑ</text><text class=\"t\" x=\"212\" y=\"270\">Vₑ</text>",
+     "svg": "<path class=\"s\" d=\"M50 35 V255 H370\"/><path class=\"d\" d=\"M46 41 l4 -8 l4 8 z\"/><path class=\"d\" d=\"M364 251 l8 4 l-8 4 z\"/><text class=\"t\" x=\"310\" y=\"273\">V NaOH</text><text class=\"t\" x=\"6\" y=\"29\">pH</text><path data-z=\"3\" class=\"s\" d=\"M50 190 C70 160 90 150 130 145 C170 140 200 130 215 115 C222 100 224 80 230 70 C260 62 320 60 370 58\"/><path class=\"dash\" d=\"M130 145 V255 M50 145 H130 M220 92 V255\"/><text class=\"t\" x=\"16\" y=\"149\">pKa</text><text class=\"t\" x=\"118\" y=\"270\">½Vₑ</text><text class=\"t\" x=\"212\" y=\"270\">Vₑ</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {

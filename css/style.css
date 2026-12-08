@@ -1539,7 +1539,10 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 @media (prefers-reduced-motion: reduce) { .schem-fig *, .schem-combo, .schem-fb { animation: none !important; } }
 /* struktury klikalne (data-z): podświetlenie całego elementu, przepływ krwi */
 .schem-fig [data-z] { cursor: pointer; transition: opacity .2s, filter .2s; }
-.schem-fig svg.has-sel [data-z]:not(.sel) { opacity: .3; }
+.schem-fig svg.has-sel > :not(.sel):not(.pin):not(defs):not(:has(.sel)) { opacity: .28; }
+.schem-fig svg.has-sel > :has(.sel) > :not(.sel):not(:has(.sel)) { opacity: .28; }
+.schem-fig :is(path, ellipse, circle, rect, polygon, polyline, line)[data-z].sel { stroke-width: 3px; stroke: var(--k, var(--text)); }
+.schem-fig :is(path, ellipse, circle, rect, polygon, polyline, line)[data-z].zok { stroke: var(--sch-zie); stroke-width: 2.6px; }
 .schem-fig [data-z].sel .w, .schem-fig [data-z].sel .l:first-child { stroke-width: 3.2px; }
 .schem-fig [data-z].sel { filter: drop-shadow(0 0 5px color-mix(in srgb, var(--k, var(--text)) 70%, transparent)); }
 .is-hot [data-z]:hover { filter: drop-shadow(0 0 4px color-mix(in srgb, var(--text) 45%, transparent)); }
