@@ -1019,7 +1019,7 @@
      "typ": "rysunek",
      "tytul": "Wykres energetyczny reakcji egzotermicznej",
      "opis": "Zmiana energii układu w trakcie reakcji.",
-     "svg": "<path class=\"s\" d=\"M50 35 V255 H370\"/><path class=\"d\" d=\"M46 41 l4 -8 l4 8 z\"/><path class=\"d\" d=\"M364 251 l8 4 l-8 4 z\"/><text class=\"t\" x=\"310\" y=\"273\">przebieg reakcji</text><text class=\"t\" x=\"6\" y=\"29\">energia</text><path class=\"s\" d=\"M60 110 H110 C150 110 160 50 190 50 C220 50 230 170 270 170 H360\"/><path class=\"s2\" d=\"M85 110 V50 M85 54 l-3 6 h6 z\"/><path class=\"s2\" d=\"M330 110 V170 M330 166 l-3 -6 h6 z\"/><path class=\"dash\" d=\"M110 110 H340\"/>",
+     "svg": "<path class=\"s\" d=\"M50 35 V255 H370\"/><path class=\"d\" d=\"M46 41 l4 -8 l4 8 z\"/><path class=\"d\" d=\"M364 251 l8 4 l-8 4 z\"/><text class=\"t\" x=\"310\" y=\"273\">przebieg reakcji</text><text class=\"t\" x=\"6\" y=\"29\">energia</text><path class=\"s\" d=\"M60 110 H110 C150 110 160 50 190 50 C220 50 230 170 270 170 H360\"/><path data-z=\"2\" class=\"s2\" d=\"M85 110 V50 M85 54 l-3 6 h6 z\"/><path data-z=\"4\" class=\"s2\" d=\"M330 110 V170 M330 166 l-3 -6 h6 z\"/><path class=\"dash\" d=\"M110 110 H340\"/>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -2094,7 +2094,7 @@
      "tytul": "Działanie katalizatora na wykresie energetycznym",
      "opis": "Reakcja endotermiczna z katalizatorem i bez niego.",
      "uwaga": "Katalizator nie zmienia ΔH ani stałej równowagi — przyspiesza osiągnięcie stanu równowagi.",
-     "svg": "<path class=\"s\" d=\"M50 35 V255 H370\"/><path class=\"d\" d=\"M46 41 l4 -8 l4 8 z\"/><path class=\"d\" d=\"M364 251 l8 4 l-8 4 z\"/><text class=\"t\" x=\"310\" y=\"273\">przebieg reakcji</text><text class=\"t\" x=\"6\" y=\"29\">energia</text><path class=\"s\" d=\"M60 190 H110 C150 190 160 60 190 60 C220 60 230 120 270 120 H360\"/><path class=\"dash\" d=\"M60 190 C150 190 170 110 190 110 C215 110 235 120 270 120\"/><path class=\"dash\" d=\"M110 190 H340\"/><path class=\"s2\" d=\"M330 190 V120 M330 124 l-3 6 h6 z\"/>",
+     "svg": "<path class=\"s\" d=\"M50 35 V255 H370\"/><path class=\"d\" d=\"M46 41 l4 -8 l4 8 z\"/><path class=\"d\" d=\"M364 251 l8 4 l-8 4 z\"/><text class=\"t\" x=\"310\" y=\"273\">przebieg reakcji</text><text class=\"t\" x=\"6\" y=\"29\">energia</text><path class=\"s\" d=\"M60 190 H110 C150 190 160 60 190 60 C220 60 230 120 270 120 H360\"/><path class=\"dash\" d=\"M60 190 C150 190 170 110 190 110 C215 110 235 120 270 120\"/><path class=\"dash\" d=\"M110 190 H340\"/><path data-z=\"4\" class=\"s2\" d=\"M330 190 V120 M330 124 l-3 6 h6 z\"/>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -3344,7 +3344,7 @@
      "tytul": "Dochodzenie do stanu równowagi",
      "opis": "Zmiany stężeń substratu i produktu w czasie reakcji odwracalnej.",
      "uwaga": "W stanie równowagi stężenia nie muszą być równe — są tylko stałe w czasie.",
-     "svg": "<path class=\"s\" d=\"M50 35 V255 H370\"/><text class=\"t\" x=\"310\" y=\"273\">czas</text><text class=\"t\" x=\"6\" y=\"29\">stężenie</text><path class=\"s\" d=\"M50 50 C110 120 150 150 220 160 H370\"/><path class=\"s2\" d=\"M50 255 C110 200 150 185 220 180 H370\"/><path class=\"dash\" d=\"M220 40 V255\"/>",
+     "svg": "<path data-z=\"1\" class=\"s\" d=\"M50 35 V255 H370\"/><text class=\"t\" x=\"310\" y=\"273\">czas</text><text class=\"t\" x=\"6\" y=\"29\">stężenie</text><path class=\"s\" d=\"M50 50 C110 120 150 150 220 160 H370\"/><path class=\"s2\" d=\"M50 255 C110 200 150 185 220 180 H370\"/><path data-z=\"2\" class=\"dash\" d=\"M220 40 V255\"/>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
