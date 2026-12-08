@@ -274,7 +274,7 @@ if (ef) ef.addEventListener('submit', async (e) => {
     const r = await fetch(`${SUPABASE}/functions/v1/ebook`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', apikey: KLUCZ_PUBLICZNY },
-      body: JSON.stringify({ email, zgoda: $('#e-zgoda').checked, www: $('#e-www').value }),
+      body: JSON.stringify({ email, ebook: $('#e-ebook')?.value || 'olimpiady', zgoda: $('#e-zgoda').checked, www: $('#e-www').value }),
     });
     const d = await r.json().catch(() => ({}));
     if (!r.ok || !d.ok) throw new Error(d.error || 'Nie udało się wysłać e-booka. Spróbuj za chwilę.');
@@ -285,6 +285,30 @@ if (ef) ef.addEventListener('submit', async (e) => {
     info.classList.add('zle');
   } finally { btn.disabled = false; }
 });
+
+// ---------- karuzela e-booków (gotowy: true → można pobrać; plik ustawia funkcja „ebook”) ----------
+const EBOOKI = [
+  { id: 'olimpiady', tytul: '20 najlepszych olimpiad 2026/2027', opis: 'Uprawnienia na 31 uczelniach, kalendarz etapów i ocena trudności każdej olimpiady.', okladka: 'img/ebook-okladka.webp', gotowy: true },
+  { id: 'polski-jawne', tytul: 'Pytania jawne z polskiego', okl: 'Pytania jawne<br>Matura z polskiego', opis: 'Autorskie opracowania pytań jawnych do matury podstawowej: teza, argumenty, konteksty.', gotowy: false },
+  { id: 'motywy', tytul: 'Motywy literackie w pigułce', okl: 'Motywy<br>literackie', opis: 'Najważniejsze motywy z lektur obowiązkowych z przykładami gotowymi do wypracowania.', gotowy: false },
+  { id: 'epoki', tytul: 'Epoki literackie w pigułce', okl: 'Epoki<br>literackie', opis: 'Od antyku po współczesność: daty, idee, twórcy i dzieła na jednej osi czasu.', gotowy: false },
+];
+const GW_OKL = '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2Q55 45 98 50Q55 55 50 98Q45 55 2 50Q45 45 50 2Z" fill="none" stroke="currentColor" stroke-width="1"/></svg>';
+const kar = $('#ekar'), ebWyb = $('#e-ebook');
+if (kar) {
+  kar.innerHTML = EBOOKI.map((e) => `<li class="ek"><div class="okl">${e.okladka ? `<img src="${e.okladka}" width="707" height="1000" alt="Okładka e-booka „${esc(e.tytul)}”" loading="lazy">` : `${GW_OKL}<b>${e.okl}</b><i></i><small>INDEXLAB</small>`}</div><h4>${esc(e.tytul)}</h4><p>${esc(e.opis)}</p>${e.gotowy ? `<button type="button" class="btn" data-eb="${e.id}">Pobierz za darmo <span class="str">→</span></button>` : '<span class="wk">Wkrótce</span>'}</li>`).join('');
+  ebWyb.innerHTML = EBOOKI.filter((e) => e.gotowy).map((e) => `<option value="${e.id}">${esc(e.tytul)}</option>`).join('');
+  kar.onclick = (ev) => { const b = ev.target.closest('[data-eb]'); if (!b) return; ebWyb.value = b.dataset.eb; $('#eform').scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(() => $('#e-mail').focus({ preventScroll: true }), 450); };
+  const krok = () => kar.querySelector('.ek').offsetWidth + 16;
+  $('#ekar-l').onclick = () => kar.scrollBy({ left: -krok(), behavior: 'smooth' });
+  $('#ekar-p').onclick = () => kar.scrollBy({ left: krok(), behavior: 'smooth' });
+  // powolne automatyczne przesuwanie: co 5 s o jedną kartę, stop przy najechaniu/dotyku/fokusie i przy „ogranicz ruch”
+  let stop = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const pauza = () => { stop = true; };
+  ['pointerenter', 'touchstart', 'focusin'].forEach((t) => kar.addEventListener(t, pauza, { passive: true }));
+  kar.addEventListener('pointerleave', () => { stop = false; });
+  setInterval(() => { if (stop || document.hidden || kar.scrollWidth <= kar.clientWidth + 4) return; const k = kar.scrollLeft + kar.clientWidth >= kar.scrollWidth - 4; kar.scrollTo({ left: k ? 0 : kar.scrollLeft + krok(), behavior: 'smooth' }); }, 5000);
+}
 
 // ---------- start ----------
 setAcc(cur); rysujWybor(); karta(); pokazPrzedmiot('bio'); cennik(); ebook();

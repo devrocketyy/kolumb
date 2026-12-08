@@ -210,12 +210,18 @@ crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)).then(b=>{const h=[..
     <form class="eform" id="eform" novalidate>
       <label class="sr" for="e-mail">Twój adres e-mail</label>
       <div class="erow"><input id="e-mail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Twój adres e-mail" required><button class="btn pri" type="submit" id="e-wyslij">Wyślij mi e-book <span class="str">→</span></button></div>
+      <label class="ewybor"><span>E-book:</span><select id="e-ebook" name="ebook"></select></label>
       <input class="sr" type="text" name="www" id="e-www" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="ezgoda"><input type="checkbox" id="e-zgoda"><span>Chcę dostawać od IndexLab maile o nowych kursach, materiałach i olimpiadach (ok. 2 w miesiącu). Mam co najmniej 16 lat albo zgodę rodzica. Mogę wypisać się w każdej chwili.</span></label>
       <p class="einfo" id="e-info" role="status" aria-live="polite"></p>
       <small class="enota">PDF, 169 stron · wyślemy link do pobrania na podany adres · zapis na newsletter potwierdzasz osobnym przyciskiem w mailu · stan danych: grudzień 2026 · <a href="https://app.indexlab.pl/prawne/prywatnosc.html">polityka prywatności</a></small>
     </form>
   </div>
+</div>
+<div class="in ekar">
+  <div class="ekar-h"><div><span class="k" style="color:#a3a5a1">Biblioteka IndexLab</span><h3>Więcej darmowych e-booków</h3></div>
+    <div class="ekar-n"><button type="button" class="ekar-b" id="ekar-l" aria-label="Poprzednie e-booki">←</button><button type="button" class="ekar-b" id="ekar-p" aria-label="Następne e-booki">→</button></div></div>
+  <ul class="ekar-t" id="ekar" aria-label="Darmowe e-booki IndexLab" tabindex="0"></ul>
 </div></section>
 
 <section class="band" id="faq"><div class="in faq">
