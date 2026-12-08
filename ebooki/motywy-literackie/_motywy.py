@@ -102,4 +102,5 @@ M.append(motyw(7,'człowiek wobec wspólnoty','Rodzina',
  'W <i>Tangu</i> Eleonora jest matką Artura, a Eugenia jego babką. Pomylenie ról postaci osłabia wywód.'],
 'Miłość (02) · Dom (17) · Poświęcenie (19) · Śmierć (04)'))
 exec(open('_motywy_08_12.py').read())
+exec(open('_motywy_13_17.py').read())
 open('_motywy_gen.html','w').write(''.join(M))
