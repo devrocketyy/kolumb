@@ -786,6 +786,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-56-chemia-zycia.json",
   "pytania": "podcast/pytania/chemia-56-chemia-zycia.json"
  },
+ "chemia/p/c-srodowisko": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-57-srodowisko.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-57-srodowisko.json",
+  "pytania": "podcast/pytania/chemia-57-srodowisko.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
