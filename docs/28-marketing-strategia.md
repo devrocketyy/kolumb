@@ -4,7 +4,8 @@ Stan: grudzień 2026. Premiera płatna: ok. połowa stycznia 2027.
 Zasady: bez zmyślonych opinii i liczb użytkowników; obiecujemy tylko to, co aplikacja robi dziś.
 
 ## Przewagi, na których budujemy przekaz (zgodne z produktem)
-1. Głębia zamiast szerokości: 5 przedmiotów rozszerzonych, treść sprawdzana ręcznie.
+1. Głębia zamiast szerokości: 5 przedmiotów rozszerzonych, tysiące fiszek i zadań z kluczem i omówieniem.
+   **Nie używać hasła „sprawdzone ręcznie”** — nie każde zadanie było weryfikowane ręcznie. Jeśli kiedyś przejdzie audyt, mówić konkretnie, co i jak sprawdzono.
 2. Fiszki z powtórkami + seria dni — „zapamiętujesz, a nie tylko rozwiązujesz”.
 3. Ocena AI odpowiedzi otwartych **na naszym kluczu** (nie „z głowy”).
 4. Arkusze CKE z omówieniem, prognoza wyniku.
