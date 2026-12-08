@@ -486,6 +486,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-06-konfiguracja.json",
   "pytania": "podcast/pytania/chemia-06-konfiguracja.json"
  },
+ "chemia/p/c-okresowosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-07-okresowosc.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/chemia-07-okresowosc.json",
+  "pytania": "podcast/pytania/chemia-07-okresowosc.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
