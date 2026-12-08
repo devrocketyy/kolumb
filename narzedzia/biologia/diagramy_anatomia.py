@@ -337,3 +337,157 @@ NOWE['Budowa skóry'] = dict(svg=_sk, znaczniki=zn(
     (50, 170, 'Naczynie krwionośne', 'termoregulacja przez zwężanie i rozszerzanie'),
     (80, 248, 'Ciałko blaszkowate', 'receptor ucisku i wibracji'),
     (250, 52, 'Ciałko dotykowe', 'receptor dotyku')))
+
+
+# =================== porcja 3: komórka ===================
+def chl(cx, cy, rx=22, ry=10, rot=0):
+    st = ''.join(f'<rect class="p" x="{cx - rx + 7 + i * 9}" y="{cy - 4}" width="5" height="8" rx="1.5"/>' for i in range(int((2 * rx - 10) / 9)))
+    return f'<g transform="rotate({rot} {cx} {cy})"><ellipse class="w" cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}"/><line class="l" style="stroke-width:1" x1="{cx - rx + 5}" y1="{cy}" x2="{cx + rx - 5}" y2="{cy}"/>{st}</g>'
+
+
+def mt(cx, cy, rx=20, ry=9, rot=0):
+    n = int((2 * rx - 12) / 6)
+    d = f'M{cx - rx + 6} {cy}' + ''.join(f' l3 {(-1) ** i * (ry - 3)} l3 {(-1) ** (i + 1) * (ry - 3)}' for i in range(n))
+    return f'<g transform="rotate({rot} {cx} {cy})"><ellipse class="w" cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}"/><path class="l" style="stroke-width:1.1" d="{d}"/></g>'
+
+
+def gol(x, y, n=4, w=40):
+    return ''.join(f'<path class="l" style="stroke-width:5" d="M{x - w / 2 + i * 3} {y + i * 8} Q{x} {y - 10 + i * 8} {x + w / 2 - i * 3} {y + i * 8}"/>' for i in range(n))
+
+
+# ---------- komórka roślinna ----------
+_ro = (
+    z(0, 'zie', '<rect class="w" x="16" y="16" width="368" height="268" rx="14"/>')
+    + k('neu', '<rect class="c" x="30" y="30" width="340" height="240" rx="8"/>')
+    + z(1, 'neu', '<rect class="l" style="stroke-width:1.6;fill:none" x="32" y="32" width="336" height="236" rx="7"/>')
+    + z(6, 'neu', *(f'<path class="l" style="stroke-width:2.2" d="M{x} 12 L{x} 34"/>' for x in (214, 226)), '<rect x="206" y="10" width="28" height="26" style="fill:transparent"/>')
+    + z(2, 'nie', '<rect class="w" x="118" y="70" width="214" height="158" rx="42"/>')
+    + z(3, 'fio', '<circle class="w" cx="74" cy="214" r="30"/>', '<circle class="p" cx="80" cy="208" r="9"/>')
+    + z(4, 'zie', chl(80, 58), chl(198, 48), chl(296, 48), chl(352, 150, rot=90), chl(222, 254), chl(300, 254), chl(52, 104, rot=90))
+    + z(5, 'pom', mt(78, 150, rot=80))
+    + z(7, 'zol', gol(142, 250))
+)
+NOWE['Komórka roślinna'] = dict(svg=_ro, znaczniki=zn(
+    (100, 23, 'Ściana komórkowa', 'celulozowa, nadaje kształt i chroni przed pęknięciem'),
+    (32, 180, 'Błona komórkowa', 'przylega do ściany, wybiórczo przepuszczalna'),
+    (225, 150, 'Wakuola', 'magazyn wody i substancji, utrzymuje turgor'),
+    (66, 222, 'Jądro komórkowe', 'zawiera DNA, steruje życiem komórki'),
+    (198, 48, 'Chloroplast', 'fotosynteza'),
+    (78, 150, 'Mitochondrium', 'oddychanie komórkowe, produkcja ATP'),
+    (220, 22, 'Plazmodesmy', 'połączenia cytoplazmy sąsiednich komórek'),
+    (142, 254, 'Aparat Golgiego', 'pakowanie substancji, m.in. do budowy ściany')))
+
+# ---------- komórka bakteryjna ----------
+_rr = lambda i: f'x="{60 + i}" y="{60 + i}" width="{270 - 2 * i}" height="{140 - 2 * i}" rx="{70 - i}"'
+_fimb = ''.join(f'<path class="l" style="stroke-width:1.2" d="M{x} {y0} L{x + dx} {y0 + dy}"/>' for x, y0, dx, dy in
+                ((120, 66, -4, -16), (150, 61, 0, -16), (180, 60, 2, -16), (210, 60, 4, -16), (240, 61, 4, -16), (130, 194, -4, 16), (170, 200, 0, 16), (210, 200, 2, 16), (250, 198, 4, 16)))
+_bak = (
+    z(7, 'neu', _fimb)
+    + z(6, 'neu', '<path class="l" style="stroke-width:2.4" d="M328 130 Q340 114 352 130 T376 130 T398 128"/>')
+    + z(0, 'zol', f'<rect class="w" {_rr(0)}/>')
+    + z(1, 'zie', f'<rect class="w" {_rr(10)}/>')
+    + k('neu', f'<rect class="c" {_rr(18)}/>')
+    + z(2, 'nie', f'<rect class="l" style="stroke-width:2;fill:none" {_rr(18)}/>')
+    + z(3, 'fio', '<path class="l" style="stroke-width:2" d="M140 120 C150 96 190 100 200 116 C212 136 172 148 160 136 C146 122 196 112 214 126 C230 140 200 160 180 152 C160 146 130 150 140 120 Z"/>')
+    + z(4, 'fio', '<circle class="l" style="stroke-width:2" cx="262" cy="156" r="10"/>')
+    + z(5, 'neu', *(f'<circle class="p" cx="{x}" cy="{y}" r="2.4"/>' for x, y in ((236, 104), (248, 98), (256, 112), (110, 160), (124, 170), (226, 172), (290, 118), (300, 132))))
+)
+NOWE['Komórka bakteryjna'] = dict(viewBox='0 0 400 260', svg=_bak, znaczniki=zn(
+    (65, 130, 'Otoczka śluzowa', 'ochrona przed wysychaniem i fagocytozą'),
+    (190, 194, 'Ściana komórkowa', 'z mureiny (peptydoglikanu)'),
+    (190, 78, 'Błona komórkowa', 'tu zachodzi m.in. oddychanie u bakterii'),
+    (176, 128, 'Nukleoid', 'koliste DNA, brak otoczki jądrowej'),
+    (262, 156, 'Plazmid', 'małe koliste DNA, np. geny oporności'),
+    (248, 98, 'Rybosomy 70S', 'synteza białek'),
+    (372, 128, 'Rzęska (wić)', 'ruch'),
+    (150, 52, 'Fimbrie (pile)', 'przyczepianie się, koniugacja')))
+
+# ---------- jądro komórkowe ----------
+J = (168, 150)
+_pory = [0, 45, 90, 135, 180, 225, 270, 315]
+_otoczka = ''.join(f'<path class="l" style="stroke-width:2.4" d="{arc(*J, r, a + 5, a + 40)}"/>' for r in (95, 87) for a in _pory)
+_er = ''
+for r in (106, 118, 130):
+    _er += f'<path class="l" style="stroke-width:3" d="{arc(*J, r, -45, 45)}"/>'
+_rib = ''.join(f'<circle class="p" cx="{pt(*J, r + 4, a)[0]}" cy="{pt(*J, r + 4, a)[1]}" r="1.8"/>' for r in (106, 118, 130) for a in range(-40, 44, 9))
+_jad = (
+    z(5, 'nie', _er) + k('neu', _rib)
+    + z(4, 'fio', f'<circle class="w" style="stroke:none;opacity:.6" cx="{J[0]}" cy="{J[1]}" r="86"/>')
+    + z(0, 'fio', _otoczka)
+    + z(1, 'fio', *(f'<path class="l" style="stroke-width:1.4" d="M{pt(*J, 85, a - 5)[0]} {pt(*J, 85, a - 5)[1]} L{pt(*J, 97, a - 5)[0]} {pt(*J, 97, a - 5)[1]} M{pt(*J, 85, a + 5)[0]} {pt(*J, 85, a + 5)[1]} L{pt(*J, 97, a + 5)[0]} {pt(*J, 97, a + 5)[1]}"/>' for a in _pory))
+    + z(3, 'fio', *(f'<path class="l" style="stroke-width:2.2;opacity:.85" d="M{x} {y} q6 -8 12 0 t12 0 t12 0"/>' for x, y in ((112, 118), (120, 196), (196, 196), (100, 156), (210, 100))))
+    + z(2, 'fio', '<circle class="p" cx="186" cy="142" r="22"/>')
+)
+NOWE['Jądro komórkowe'] = dict(svg=_jad, znaczniki=zn(
+    (*pt(*J, 91, -70), 'Otoczka jądrowa', 'podwójna błona'),
+    (*pt(*J, 91, 135), 'Por jądrowy', 'transport mRNA i białek'),
+    (186, 142, 'Jąderko', 'synteza rRNA, składanie podjednostek rybosomów'),
+    (124, 118, 'Chromatyna', 'DNA z białkami histonowymi'),
+    (150, 170, 'Kariolimfa (nukleoplazma)', 'wypełnia wnętrze jądra'),
+    (*pt(*J, 118, 0), 'Siateczka śródplazmatyczna szorstka', 'łączy się z otoczką jądrową')))
+
+# ---------- mitochondrium ----------
+_kr = ''.join(f'<path class="w" style="stroke-width:1.8" d="M{x} 80 L{x} 138 Q{x + 6} 148 {x + 12} 138 L{x + 12} 80"/>' for x in (82, 142, 202, 262, 316)) \
+    + ''.join(f'<path class="w" style="stroke-width:1.8" d="M{x} 220 L{x} 162 Q{x + 6} 152 {x + 12} 162 L{x + 12} 220"/>' for x in (112, 172, 232, 290))
+_mit = (
+    z(4, 'pom', '<rect class="w" style="stroke:none" x="30" y="70" width="340" height="160" rx="80"/>')
+    + z(3, 'neu', '<rect class="c" x="42" y="82" width="316" height="136" rx="68"/>')
+    + z(2, 'pom', _kr)
+    + z(1, 'pom', '<rect class="l" style="stroke-width:1.8;fill:none" x="42" y="82" width="316" height="136" rx="68"/>')
+    + z(0, 'pom', '<rect class="l" style="stroke-width:2.6;fill:none" x="30" y="70" width="340" height="160" rx="80"/>')
+    + z(5, 'fio', '<path class="l" style="stroke-width:1.8" d="M70 160 c0 -10 16 -12 18 -2 c2 10 -6 16 -12 12 c-6 -4 -6 -6 -6 -10 Z"/>')
+    + z(6, 'neu', *(f'<circle class="p" cx="{x}" cy="{y}" r="2.2"/>' for x, y in ((256, 190), (266, 198), (262, 182), (206, 108), (196, 116))))
+)
+NOWE['Mitochondrium'] = dict(svg=_mit, znaczniki=zn(
+    (250, 70, 'Błona zewnętrzna', 'gładka, przepuszczalna dla małych cząsteczek'),
+    (300, 82, 'Błona wewnętrzna', 'łańcuch oddechowy i syntaza ATP'),
+    (148, 112, 'Grzebień mitochondrialny', 'fałd błony wewnętrznej — większa powierzchnia'),
+    (200, 196, 'Macierz (matriks)', 'cykl Krebsa, reakcja pomostowa'),
+    (150, 76, 'Przestrzeń międzybłonowa', 'gromadzą się tu protony (H⁺)'),
+    (79, 160, 'DNA mitochondrialne', 'koliste, dziedziczone po matce'),
+    (262, 190, 'Rybosomy 70S', 'synteza części białek mitochondrium')))
+
+# ---------- chloroplast ----------
+_gr = ''.join(f'<rect class="p" x="{x - 15}" y="{110 + i * 13}" width="30" height="9" rx="4.5"/>' for x in (90, 160, 240, 310) for i in range(6))
+_lam = ''.join(f'<path class="l" style="stroke-width:2" d="M{a + 15} {y} L{b - 15} {y}"/>' for a, b in ((90, 160), (160, 240), (240, 310)) for y in (127, 153, 166))
+_chl = (
+    z(4, 'zie', '<ellipse class="w" style="stroke:none;opacity:.7" cx="200" cy="150" rx="168" ry="98"/>')
+    + z(0, 'zie', '<ellipse class="l" style="stroke-width:2.6;fill:none" cx="200" cy="150" rx="176" ry="106"/>')
+    + z(1, 'zie', '<ellipse class="l" style="stroke-width:1.6;fill:none" cx="200" cy="150" rx="168" ry="98"/>')
+    + z(3, 'zie', _lam) + z(2, 'zie', _gr)
+    + z(5, 'neu', '<ellipse class="w" style="fill:var(--surface)" cx="200" cy="214" rx="22" ry="12"/>')
+    + z(6, 'fio', '<path class="l" style="stroke-width:1.8" d="M126 212 c0 -10 16 -12 18 -2 c2 10 -6 16 -12 12 c-6 -4 -6 -6 -6 -10 Z"/>')
+    + z(7, 'neu', *(f'<circle class="p" cx="{x}" cy="{y}" r="2.2"/>' for x, y in ((276, 208), (286, 214), (280, 222), (200, 84), (212, 90))))
+)
+NOWE['Chloroplast'] = dict(svg=_chl, znaczniki=zn(
+    (26, 150, 'Błona zewnętrzna', 'gładka, otacza cały chloroplast'),
+    (200, 52, 'Błona wewnętrzna', 'kontroluje transport do stromy'),
+    (90, 136, 'Granum', 'stos tylakoidów — faza zależna od światła'),
+    (125, 153, 'Tylakoid stromy', 'łączy grana'),
+    (150, 230, 'Stroma', 'cykl Calvina (faza niezależna od światła)'),
+    (200, 214, 'Ziarno skrobi', 'materiał zapasowy'),
+    (134, 212, 'DNA chloroplastowe', 'koliste'),
+    (280, 214, 'Rybosomy 70S', 'synteza części białek chloroplastu')))
+
+# ---------- model płynnej mozaiki ----------
+_bialka = [(92, 148), (222, 300)]  # zakresy x zajęte przez białka przezbłonowe
+_wolne = lambda x: not any(a <= x <= b for a, b in _bialka)
+_glowy = ''.join(f'<circle class="w" cx="{x}" cy="{y}" r="6"/>' for x in range(10, 400, 14) if _wolne(x) for y in (110, 190))
+_ogony = ''.join(f'<path class="l" style="stroke-width:1.4" d="M{x - 2} {y + s * 6} L{x - 3} {y + s * 34} M{x + 2} {y + s * 6} L{x + 3} {y + s * 32}"/>' for x in range(10, 400, 14) if _wolne(x) for y, s in ((110, 1), (190, -1)))
+_bl = (
+    z(1, 'zol', _ogony) + z(0, 'pom', _glowy)
+    + z(6, 'fio', *(f'<rect class="p" x="{x - 2.5}" y="{y}" width="5" height="22" rx="2"/>' for x, y in ((185, 118), (339, 118), (73, 160))))
+    + z(2, 'nie', '<path class="w" d="M96 100 C96 84 144 84 144 100 L148 196 C148 216 94 216 94 196 Z"/>')
+    + z(4, 'zie', '<rect class="w" x="226" y="94" width="26" height="112" rx="12"/>', '<rect class="w" x="270" y="94" width="26" height="112" rx="12"/>')
+    + z(3, 'pom', '<ellipse class="w" style="fill:var(--sch-pom-s)" cx="346" cy="212" rx="28" ry="14"/>')
+    + z(5, 'zol', '<path class="l" style="stroke-width:1.6" d="M120 88 L120 74 L130 62 L126 48 L138 36 M130 62 L146 58"/>',
+        *(f'<polygon class="w" points="{x},{y - 5} {x + 5},{y - 2} {x + 5},{y + 3} {x},{y + 6} {x - 5},{y + 3} {x - 5},{y - 2}"/>' for x, y in ((120, 74), (130, 62), (126, 48), (138, 36), (146, 58))))
+)
+NOWE['Model płynnej mozaiki'] = dict(svg=_bl, znaczniki=zn(
+    (38, 110, 'Hydrofilowa główka fosfolipidu', 'zwrócona do wody'),
+    (38, 140, 'Hydrofobowe ogony kwasów tłuszczowych', 'wnętrze dwuwarstwy'),
+    (120, 160, 'Białko integralne (przezbłonowe)', 'przechodzi przez całą błonę'),
+    (346, 212, 'Białko powierzchniowe', 'związane z powierzchnią błony'),
+    (261, 150, 'Białko kanałowe', 'transport jonów i wody'),
+    (138, 36, 'Glikokaliks (łańcuch cukrowy)', 'rozpoznawanie komórek'),
+    (185, 129, 'Cholesterol', 'reguluje płynność błony')))
