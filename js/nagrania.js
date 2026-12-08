@@ -834,6 +834,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-06-powtorka-mapa.json",
   "pytania": "podcast/pytania/geografia-06-powtorka-mapa.json"
  },
+ "geografia/d/g-obrotowy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-07-obrotowy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-07-obrotowy.json",
+  "pytania": "podcast/pytania/geografia-07-obrotowy.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
