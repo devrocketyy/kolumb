@@ -581,5 +581,677 @@ export const NAGRANIA_AUTO = {
   "min": 8,
   "czasy": "podcast/mp3/historia-23-europa-xvi-xvii.json",
   "pytania": "podcast/pytania/historia-23-europa-xvi-xvii.json"
+ },
+ "historia/p/h-ostatni-jagiellonowie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-24-ostatni-jagiellonowie.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-24-ostatni-jagiellonowie.json",
+  "pytania": "podcast/pytania/historia-24-ostatni-jagiellonowie.json"
+ },
+ "historia/p/h-unia-lubelska": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-25-unia-lubelska.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-25-unia-lubelska.json",
+  "pytania": "podcast/pytania/historia-25-unia-lubelska.json"
+ },
+ "historia/p/h-wolne-elekcje": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-26-wolne-elekcje.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-26-wolne-elekcje.json",
+  "pytania": "podcast/pytania/historia-26-wolne-elekcje.json"
+ },
+ "historia/p/h-renesans-polska": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-27-renesans-polska.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-27-renesans-polska.json",
+  "pytania": "podcast/pytania/historia-27-renesans-polska.json"
+ },
+ "historia/p/h-ron-xvii-polityka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-28-ron-xvii-polityka.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/historia-28-ron-xvii-polityka.json",
+  "pytania": "podcast/pytania/historia-28-ron-xvii-polityka.json"
+ },
+ "historia/p/h-ron-xvii-ustroj": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-29-ron-xvii-ustroj.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-29-ron-xvii-ustroj.json",
+  "pytania": "podcast/pytania/historia-29-ron-xvii-ustroj.json"
+ },
+ "historia/d/nowozytnosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-30-powtorka-nowozytnosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-30-powtorka-nowozytnosc.json",
+  "pytania": "podcast/pytania/historia-30-powtorka-nowozytnosc.json"
+ },
+ "historia/p/h-oswiecenie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-31-oswiecenie.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-31-oswiecenie.json",
+  "pytania": "podcast/pytania/historia-31-oswiecenie.json"
+ },
+ "historia/p/h-rewolucje-xviii": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-32-rewolucje-xviii.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-32-rewolucje-xviii.json",
+  "pytania": "podcast/pytania/historia-32-rewolucje-xviii.json"
+ },
+ "historia/p/h-rp-xviii": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-33-rp-xviii.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-33-rp-xviii.json",
+  "pytania": "podcast/pytania/historia-33-rp-xviii.json"
+ },
+ "historia/p/h-upadek-rp": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-34-upadek-rp.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-34-upadek-rp.json",
+  "pytania": "podcast/pytania/historia-34-upadek-rp.json"
+ },
+ "historia/p/h-kultura-oswiecenia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-35-kultura-oswiecenia.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-35-kultura-oswiecenia.json",
+  "pytania": "podcast/pytania/historia-35-kultura-oswiecenia.json"
+ },
+ "historia/p/h-napoleon": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-36-napoleon.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-36-napoleon.json",
+  "pytania": "podcast/pytania/historia-36-napoleon.json"
+ },
+ "historia/d/xviii-wiek": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-37-powtorka-xviii.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-37-powtorka-xviii.json",
+  "pytania": "podcast/pytania/historia-37-powtorka-xviii.json"
+ },
+ "historia/p/h-po-kongresie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-38-po-kongresie.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-38-po-kongresie.json",
+  "pytania": "podcast/pytania/historia-38-po-kongresie.json"
+ },
+ "historia/p/h-ziemie-1815-1848": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-39-ziemie-1815-1848.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-39-ziemie-1815-1848.json",
+  "pytania": "podcast/pytania/historia-39-ziemie-1815-1848.json"
+ },
+ "historia/p/h-powstanie-styczniowe": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-40-powstanie-styczniowe.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-40-powstanie-styczniowe.json",
+  "pytania": "podcast/pytania/historia-40-powstanie-styczniowe.json"
+ },
+ "historia/p/h-swiat-xix-xx": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-41-swiat-xix-xx.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-41-swiat-xix-xx.json",
+  "pytania": "podcast/pytania/historia-41-swiat-xix-xx.json"
+ },
+ "historia/p/h-przemiany-xix": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-42-przemiany-xix.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-42-przemiany-xix.json",
+  "pytania": "podcast/pytania/historia-42-przemiany-xix.json"
+ },
+ "historia/p/h-zabory-xix-xx": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-43-zabory-xix-xx.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-43-zabory-xix-xx.json",
+  "pytania": "podcast/pytania/historia-43-zabory-xix-xx.json"
+ },
+ "historia/p/h-kultura-xix": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-44-kultura-xix.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-44-kultura-xix.json",
+  "pytania": "podcast/pytania/historia-44-kultura-xix.json"
+ },
+ "historia/d/xix-wiek": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-45-powtorka-xix.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-45-powtorka-xix.json",
+  "pytania": "podcast/pytania/historia-45-powtorka-xix.json"
+ },
+ "historia/p/h-i-wojna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-46-i-wojna.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-46-i-wojna.json",
+  "pytania": "podcast/pytania/historia-46-i-wojna.json"
+ },
+ "historia/p/h-sprawa-polska-iws": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-47-sprawa-polska-iws.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-47-sprawa-polska-iws.json",
+  "pytania": "podcast/pytania/historia-47-sprawa-polska-iws.json"
+ },
+ "historia/p/h-europa-po-iws": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-48-europa-po-iws.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-48-europa-po-iws.json",
+  "pytania": "podcast/pytania/historia-48-europa-po-iws.json"
+ },
+ "historia/p/h-totalitaryzmy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-49-totalitaryzmy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-49-totalitaryzmy.json",
+  "pytania": "podcast/pytania/historia-49-totalitaryzmy.json"
+ },
+ "historia/p/h-odrodzenie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-50-odrodzenie.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-50-odrodzenie.json",
+  "pytania": "podcast/pytania/historia-50-odrodzenie.json"
+ },
+ "historia/p/h-ii-rp-polityka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-51-ii-rp-polityka.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-51-ii-rp-polityka.json",
+  "pytania": "podcast/pytania/historia-51-ii-rp-polityka.json"
+ },
+ "historia/p/h-ii-rp-spoleczenstwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-52-ii-rp-spoleczenstwo.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-52-ii-rp-spoleczenstwo.json",
+  "pytania": "podcast/pytania/historia-52-ii-rp-spoleczenstwo.json"
+ },
+ "historia/p/h-ii-rp-kultura": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-53-ii-rp-kultura.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-53-ii-rp-kultura.json",
+  "pytania": "podcast/pytania/historia-53-ii-rp-kultura.json"
+ },
+ "historia/d/lata-1914-1939": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-54-powtorka-1914-1939.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-54-powtorka-1914-1939.json",
+  "pytania": "podcast/pytania/historia-54-powtorka-1914-1939.json"
+ },
+ "historia/p/h-droga-do-wojny": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-55-droga-do-wojny.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/historia-55-droga-do-wojny.json",
+  "pytania": "podcast/pytania/historia-55-droga-do-wojny.json"
+ },
+ "historia/p/h-wrzesien-1939": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-56-wrzesien-1939.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-56-wrzesien-1939.json",
+  "pytania": "podcast/pytania/historia-56-wrzesien-1939.json"
+ },
+ "historia/p/h-ii-wojna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-57-ii-wojna.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-57-ii-wojna.json",
+  "pytania": "podcast/pytania/historia-57-ii-wojna.json"
+ },
+ "historia/p/h-okupacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-58-okupacja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-58-okupacja.json",
+  "pytania": "podcast/pytania/historia-58-okupacja.json"
+ },
+ "historia/p/h-eksterminacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-59-eksterminacja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-59-eksterminacja.json",
+  "pytania": "podcast/pytania/historia-59-eksterminacja.json"
+ },
+ "historia/p/h-panstwo-podziemne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-60-panstwo-podziemne.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/historia-60-panstwo-podziemne.json",
+  "pytania": "podcast/pytania/historia-60-panstwo-podziemne.json"
+ },
+ "historia/d/ii-wojna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-61-powtorka-ii-wojna.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-61-powtorka-ii-wojna.json",
+  "pytania": "podcast/pytania/historia-61-powtorka-ii-wojna.json"
+ },
+ "historia/p/h-zimna-wojna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-62-zimna-wojna.mp3",
+  "min": 14,
+  "czasy": "podcast/mp3/historia-62-zimna-wojna.json",
+  "pytania": "podcast/pytania/historia-62-zimna-wojna.json"
+ },
+ "historia/p/h-dekolonizacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-63-dekolonizacja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-63-dekolonizacja.json",
+  "pytania": "podcast/pytania/historia-63-dekolonizacja.json"
+ },
+ "historia/p/h-przemiany-cywilizacyjne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-64-przemiany-cywilizacyjne.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-64-przemiany-cywilizacyjne.json",
+  "pytania": "podcast/pytania/historia-64-przemiany-cywilizacyjne.json"
+ },
+ "historia/p/h-przelom-tysiacleci": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-65-przelom-tysiacleci.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-65-przelom-tysiacleci.json",
+  "pytania": "podcast/pytania/historia-65-przelom-tysiacleci.json"
+ },
+ "historia/d/swiat-po-1945": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-66-powtorka-swiat-po-1945.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-66-powtorka-swiat-po-1945.json",
+  "pytania": "podcast/pytania/historia-66-powtorka-swiat-po-1945.json"
+ },
+ "historia/p/h-przejecie-wladzy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-67-przejecie-wladzy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-67-przejecie-wladzy.json",
+  "pytania": "podcast/pytania/historia-67-przejecie-wladzy.json"
+ },
+ "historia/p/h-stalinizm": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-68-stalinizm.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-68-stalinizm.json",
+  "pytania": "podcast/pytania/historia-68-stalinizm.json"
+ },
+ "historia/p/h-prl-1957-1981": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-69-prl-1957-1981.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-69-prl-1957-1981.json",
+  "pytania": "podcast/pytania/historia-69-prl-1957-1981.json"
+ },
+ "historia/p/h-dekada-80": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-70-dekada-80.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-70-dekada-80.json",
+  "pytania": "podcast/pytania/historia-70-dekada-80.json"
+ },
+ "historia/p/h-iii-rp": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-71-iii-rp.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/historia-71-iii-rp.json",
+  "pytania": "podcast/pytania/historia-71-iii-rp.json"
+ },
+ "historia/d/polska-po-1945": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-72-powtorka-polska-po-1945.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/historia-72-powtorka-polska-po-1945.json",
+  "pytania": "podcast/pytania/historia-72-powtorka-polska-po-1945.json"
+ },
+ "wos/d/spol-socjalizacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-01-socjalizacja.mp3",
+  "min": 8,
+  "czasy": "podcast/mp3/wos-01-socjalizacja.json",
+  "pytania": "podcast/pytania/wos-01-socjalizacja.json"
+ },
+ "wos/d/spol-normy-postawy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-02-normy-postawy.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/wos-02-normy-postawy.json",
+  "pytania": "podcast/pytania/wos-02-normy-postawy.json"
+ },
+ "wos/d/spol-grupy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-03-grupy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-03-grupy.json",
+  "pytania": "podcast/pytania/wos-03-grupy.json"
+ },
+ "wos/d/spol-konflikt": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-04-konflikt.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-04-konflikt.json",
+  "pytania": "podcast/pytania/wos-04-konflikt.json"
+ },
+ "wos/d/spol-kultura": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-05-kultura.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/wos-05-kultura.json",
+  "pytania": "podcast/pytania/wos-05-kultura.json"
+ },
+ "wos/d/spol-struktura": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-06-struktura.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-06-struktura.json",
+  "pytania": "podcast/pytania/wos-06-struktura.json"
+ },
+ "wos/d/spol-narod": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-07-narod.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-07-narod.json",
+  "pytania": "podcast/pytania/wos-07-narod.json"
+ },
+ "wos/d/spol-badania": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-08-badania.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-08-badania.json",
+  "pytania": "podcast/pytania/wos-08-badania.json"
+ },
+ "wos/d/spoleczenstwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-09-powtorka-spoleczenstwo.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-09-powtorka-spoleczenstwo.json",
+  "pytania": "podcast/pytania/wos-09-powtorka-spoleczenstwo.json"
+ },
+ "wos/d/obyw-spoleczenstwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-10-obyw-spoleczenstwo.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-10-obyw-spoleczenstwo.json",
+  "pytania": "podcast/pytania/wos-10-obyw-spoleczenstwo.json"
+ },
+ "wos/d/obyw-organizacje": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-11-obyw-organizacje.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-11-obyw-organizacje.json",
+  "pytania": "podcast/pytania/wos-11-obyw-organizacje.json"
+ },
+ "wos/d/obyw-media": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-12-obyw-media.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-12-obyw-media.json",
+  "pytania": "podcast/pytania/wos-12-obyw-media.json"
+ },
+ "wos/d/obyw-kultura-polityczna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-13-obyw-kultura-polityczna.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-13-obyw-kultura-polityczna.json",
+  "pytania": "podcast/pytania/wos-13-obyw-kultura-polityczna.json"
+ },
+ "wos/d/obywatel": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-14-powtorka-obywatel.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-14-powtorka-obywatel.json",
+  "pytania": "podcast/pytania/wos-14-powtorka-obywatel.json"
+ },
+ "wos/d/pol-panstwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-15-pol-panstwo.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/wos-15-pol-panstwo.json",
+  "pytania": "podcast/pytania/wos-15-pol-panstwo.json"
+ },
+ "wos/d/pol-demokracja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-16-pol-demokracja.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/wos-16-pol-demokracja.json",
+  "pytania": "podcast/pytania/wos-16-pol-demokracja.json"
+ },
+ "wos/d/pol-ideologie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-17-pol-ideologie.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/wos-17-pol-ideologie.json",
+  "pytania": "podcast/pytania/wos-17-pol-ideologie.json"
+ },
+ "wos/d/pol-partie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-18-pol-partie.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-18-pol-partie.json",
+  "pytania": "podcast/pytania/wos-18-pol-partie.json"
+ },
+ "wos/d/pol-wybory": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-19-pol-wybory.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-19-pol-wybory.json",
+  "pytania": "podcast/pytania/wos-19-pol-wybory.json"
+ },
+ "wos/d/polityka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-20-powtorka-polityka.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-20-powtorka-polityka.json",
+  "pytania": "podcast/pytania/wos-20-powtorka-polityka.json"
+ },
+ "wos/d/ustroj-zasady": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-21-ustroj-zasady.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-21-ustroj-zasady.json",
+  "pytania": "podcast/pytania/wos-21-ustroj-zasady.json"
+ },
+ "wos/d/ustroj-parlament": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-22-ustroj-parlament.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-22-ustroj-parlament.json",
+  "pytania": "podcast/pytania/wos-22-ustroj-parlament.json"
+ },
+ "wos/d/ustroj-ustawodawstwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-23-ustroj-ustawodawstwo.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-23-ustroj-ustawodawstwo.json",
+  "pytania": "podcast/pytania/wos-23-ustroj-ustawodawstwo.json"
+ },
+ "wos/d/ustroj-prezydent": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-24-ustroj-prezydent.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-24-ustroj-prezydent.json",
+  "pytania": "podcast/pytania/wos-24-ustroj-prezydent.json"
+ },
+ "wos/d/ustroj-rada-ministrow": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-25-ustroj-rada-ministrow.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-25-ustroj-rada-ministrow.json",
+  "pytania": "podcast/pytania/wos-25-ustroj-rada-ministrow.json"
+ },
+ "wos/d/ustroj-sady": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-26-ustroj-sady.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/wos-26-ustroj-sady.json",
+  "pytania": "podcast/pytania/wos-26-ustroj-sady.json"
+ },
+ "wos/d/ustroj-kontrola": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-27-ustroj-kontrola.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-27-ustroj-kontrola.json",
+  "pytania": "podcast/pytania/wos-27-ustroj-kontrola.json"
+ },
+ "wos/d/ustroj-samorzad": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-28-ustroj-samorzad.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-28-ustroj-samorzad.json",
+  "pytania": "podcast/pytania/wos-28-ustroj-samorzad.json"
+ },
+ "wos/d/ustroj-finanse-stany": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-29-ustroj-finanse-stany.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-29-ustroj-finanse-stany.json",
+  "pytania": "podcast/pytania/wos-29-ustroj-finanse-stany.json"
+ },
+ "wos/d/ustroj-polityka-publiczna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-30-ustroj-polityka-publiczna.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-30-ustroj-polityka-publiczna.json",
+  "pytania": "podcast/pytania/wos-30-ustroj-polityka-publiczna.json"
+ },
+ "wos/d/ustroj-transformacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-31-ustroj-transformacja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-31-ustroj-transformacja.json",
+  "pytania": "podcast/pytania/wos-31-ustroj-transformacja.json"
+ },
+ "wos/d/ustroj-rp": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-32-powtorka-ustroj.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-32-powtorka-ustroj.json",
+  "pytania": "podcast/pytania/wos-32-powtorka-ustroj.json"
+ },
+ "wos/d/sys-typologia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-33-sys-typologia.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-33-sys-typologia.json",
+  "pytania": "podcast/pytania/wos-33-sys-typologia.json"
+ },
+ "wos/d/sys-wielka-brytania": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-34-sys-wielka-brytania.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-34-sys-wielka-brytania.json",
+  "pytania": "podcast/pytania/wos-34-sys-wielka-brytania.json"
+ },
+ "wos/d/sys-usa": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-35-sys-usa.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-35-sys-usa.json",
+  "pytania": "podcast/pytania/wos-35-sys-usa.json"
+ },
+ "wos/d/sys-francja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-36-sys-francja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-36-sys-francja.json",
+  "pytania": "podcast/pytania/wos-36-sys-francja.json"
+ },
+ "wos/d/sys-niemcy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-37-sys-niemcy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-37-sys-niemcy.json",
+  "pytania": "podcast/pytania/wos-37-sys-niemcy.json"
+ },
+ "wos/d/sys-szwajcaria-inne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-38-sys-szwajcaria-inne.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-38-sys-szwajcaria-inne.json",
+  "pytania": "podcast/pytania/wos-38-sys-szwajcaria-inne.json"
+ },
+ "wos/d/systemy-panstw": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-39-powtorka-systemy.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-39-powtorka-systemy.json",
+  "pytania": "podcast/pytania/wos-39-powtorka-systemy.json"
+ },
+ "wos/d/prawo-system": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-40-prawo-system.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-40-prawo-system.json",
+  "pytania": "podcast/pytania/wos-40-prawo-system.json"
+ },
+ "wos/d/prawo-cywilne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-41-prawo-cywilne.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-41-prawo-cywilne.json",
+  "pytania": "podcast/pytania/wos-41-prawo-cywilne.json"
+ },
+ "wos/d/prawo-rodzinne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-42-prawo-rodzinne.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-42-prawo-rodzinne.json",
+  "pytania": "podcast/pytania/wos-42-prawo-rodzinne.json"
+ },
+ "wos/d/prawo-pracy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-43-prawo-pracy.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-43-prawo-pracy.json",
+  "pytania": "podcast/pytania/wos-43-prawo-pracy.json"
+ },
+ "wos/d/prawo-karne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-44-prawo-karne.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-44-prawo-karne.json",
+  "pytania": "podcast/pytania/wos-44-prawo-karne.json"
+ },
+ "wos/d/prawo-administracyjne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-45-prawo-administracyjne.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-45-prawo-administracyjne.json",
+  "pytania": "podcast/pytania/wos-45-prawo-administracyjne.json"
+ },
+ "wos/d/prawo-postepowania": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-46-prawo-postepowania.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-46-prawo-postepowania.json",
+  "pytania": "podcast/pytania/wos-46-prawo-postepowania.json"
+ },
+ "wos/d/prawo-pisma": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-47-prawo-pisma.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-47-prawo-pisma.json",
+  "pytania": "podcast/pytania/wos-47-prawo-pisma.json"
+ },
+ "wos/d/prawo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-48-powtorka-prawo.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-48-powtorka-prawo.json",
+  "pytania": "podcast/pytania/wos-48-powtorka-prawo.json"
+ },
+ "wos/d/pc-koncepcje": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-49-pc-koncepcje.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-49-pc-koncepcje.json",
+  "pytania": "podcast/pytania/wos-49-pc-koncepcje.json"
+ },
+ "wos/d/pc-konstytucja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-50-pc-konstytucja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-50-pc-konstytucja.json",
+  "pytania": "podcast/pytania/wos-50-pc-konstytucja.json"
+ },
+ "wos/d/pc-ochrona-miedzynarodowa": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-51-pc-ochrona-miedzynarodowa.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-51-pc-ochrona-miedzynarodowa.json",
+  "pytania": "podcast/pytania/wos-51-pc-ochrona-miedzynarodowa.json"
+ },
+ "wos/d/prawa-czlowieka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-52-powtorka-prawa-czlowieka.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-52-powtorka-prawa-czlowieka.json",
+  "pytania": "podcast/pytania/wos-52-powtorka-prawa-czlowieka.json"
+ },
+ "wos/d/mdz-lad": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-53-mdz-lad.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-53-mdz-lad.json",
+  "pytania": "podcast/pytania/wos-53-mdz-lad.json"
+ },
+ "wos/d/mdz-onz": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-54-mdz-onz.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-54-mdz-onz.json",
+  "pytania": "podcast/pytania/wos-54-mdz-onz.json"
+ },
+ "wos/d/mdz-nato-organizacje": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-55-mdz-nato-organizacje.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-55-mdz-nato-organizacje.json",
+  "pytania": "podcast/pytania/wos-55-mdz-nato-organizacje.json"
+ },
+ "wos/d/mdz-konflikty": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-56-mdz-konflikty.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-56-mdz-konflikty.json",
+  "pytania": "podcast/pytania/wos-56-mdz-konflikty.json"
+ },
+ "wos/d/mdz-globalne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-57-mdz-globalne.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-57-mdz-globalne.json",
+  "pytania": "podcast/pytania/wos-57-mdz-globalne.json"
+ },
+ "wos/d/mdz-polska": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-58-mdz-polska.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-58-mdz-polska.json",
+  "pytania": "podcast/pytania/wos-58-mdz-polska.json"
+ },
+ "wos/d/miedzynarodowe": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-59-powtorka-miedzynarodowe.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-59-powtorka-miedzynarodowe.json",
+  "pytania": "podcast/pytania/wos-59-powtorka-miedzynarodowe.json"
+ },
+ "wos/d/ue-historia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-60-ue-historia.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-60-ue-historia.json",
+  "pytania": "podcast/pytania/wos-60-ue-historia.json"
+ },
+ "wos/d/ue-instytucje": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-61-ue-instytucje.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/wos-61-ue-instytucje.json",
+  "pytania": "podcast/pytania/wos-61-ue-instytucje.json"
+ },
+ "wos/d/ue-prawo-polityki": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-62-ue-prawo-polityki.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/wos-62-ue-prawo-polityki.json",
+  "pytania": "podcast/pytania/wos-62-ue-prawo-polityki.json"
+ },
+ "wos/d/ue": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/wos-63-powtorka-ue.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/wos-63-powtorka-ue.json",
+  "pytania": "podcast/pytania/wos-63-powtorka-ue.json"
  }
 };
