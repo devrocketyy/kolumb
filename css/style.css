@@ -1554,6 +1554,16 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 .schem-fig .flow { fill: none; stroke: var(--surface); stroke-width: 2.6; stroke-dasharray: 3 13; stroke-linecap: round; opacity: .9; animation: przeplyw 1.2s linear infinite; pointer-events: none; }
 .schem-fig .flow.thin { stroke: var(--k); stroke-width: 6; stroke-dasharray: 2 18; opacity: .55; }
 @keyframes przeplyw { to { stroke-dashoffset: -16; } }
+/* numerki na elementach, dymek z nazwą, obwódka napisów */
+.schem-fig { position: relative; }
+.schem-fig text { paint-order: stroke; stroke: var(--surface); stroke-width: 3.5px; stroke-linejoin: round; }
+.schem-fig .pin .pin-dot { r: 10px; stroke-width: 2px; filter: drop-shadow(0 1px 1.5px rgb(0 0 0 / .35)); }
+.schem-fig .pin text { font-size: 11.5px; stroke: none; }
+.schem-fig .pin line { stroke-width: 1.4px; }
+.schem-fig .ring circle { fill: none; stroke: var(--sch-cze, #C0392B); stroke-width: 3px; }
+.schem-fig .ring { animation: zMiga 1.2s ease-in-out infinite; }
+.schem-fig .ring .ring-c { fill: var(--sch-cze, #C0392B); stroke: var(--surface); stroke-width: 1.5px; }
+.schem-pop { position: absolute; z-index: 2; max-width: 70%; padding: 6px 10px; border-radius: 10px; background: var(--text); color: var(--surface); font-size: 14px; font-weight: 700; line-height: 1.25; pointer-events: none; box-shadow: 0 4px 14px rgb(0 0 0 / .25); animation: comboPop .2s; }
 .schem-legend { display: grid; gap: 6px; padding-left: 26px; margin: 8px 0 16px; }
 .schem-legend li { line-height: 1.45; }
 .schem-steps { list-style: none; padding: 0; margin: 10px 0 14px; display: grid; gap: 0; }
