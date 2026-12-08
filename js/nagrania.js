@@ -618,6 +618,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-28-hydroliza.json",
   "pytania": "podcast/pytania/chemia-28-hydroliza.json"
  },
+ "chemia/p/c-jonowe": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-29-jonowe.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-29-jonowe.json",
+  "pytania": "podcast/pytania/chemia-29-jonowe.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
