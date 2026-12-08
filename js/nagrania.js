@@ -558,6 +558,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-18-energetyka.json",
   "pytania": "podcast/pytania/chemia-18-energetyka.json"
  },
+ "chemia/p/c-szybkosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-19-szybkosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-19-szybkosc.json",
+  "pytania": "podcast/pytania/chemia-19-szybkosc.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
