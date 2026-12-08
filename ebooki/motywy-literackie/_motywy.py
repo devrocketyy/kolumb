@@ -101,4 +101,5 @@ M.append(motyw(7,'człowiek wobec wspólnoty','Rodzina',
  'Sonia jest córką Marmieładowa z pierwszego małżeństwa. Utrzymuje Katarzynę Iwanownę, macochę, i jej dzieci.',
  'W <i>Tangu</i> Eleonora jest matką Artura, a Eugenia jego babką. Pomylenie ról postaci osłabia wywód.'],
 'Miłość (02) · Dom (17) · Poświęcenie (19) · Śmierć (04)'))
-open('_motywy_03_07.html','w').write(''.join(M))
+exec(open('_motywy_08_12.py').read())
+open('_motywy_gen.html','w').write(''.join(M))
