@@ -492,6 +492,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-07-okresowosc.json",
   "pytania": "podcast/pytania/chemia-07-okresowosc.json"
  },
+ "chemia/p/c-promieniotworczosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-08-promieniotworczosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-08-promieniotworczosc.json",
+  "pytania": "podcast/pytania/chemia-08-promieniotworczosc.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
