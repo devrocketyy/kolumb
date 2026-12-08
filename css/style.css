@@ -1460,6 +1460,47 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 .schem-fig .pin.on text { fill: var(--surface); }
 .schem-fig .pin.on line { stroke: var(--text); stroke-width: 1.6; }
 .schem-fig .pin.ok .pin-dot { fill: var(--border); }
+/* schematy v2: kolory z tokenów, osobno dla jasnego i ciemnego motywu (narzedzia/biologia/styl_schematow.py) */
+.schem-fig {
+  --sch-zie: #2F7D4F; --sch-zie-s: #DDEFE3; --sch-cze: #C0392B; --sch-cze-s: #F8DEDB;
+  --sch-nie: #2C5AA8; --sch-nie-s: #DEE7F6; --sch-pom: #C26A0E; --sch-pom-s: #F9E7D3;
+  --sch-fio: #7B3FB0; --sch-fio-s: #ECE2F6; --sch-zol: #A67C00; --sch-zol-s: #F7EDC6;
+  --sch-neu: var(--text); --sch-neu-s: color-mix(in srgb, var(--text) 10%, var(--surface)); --sch-cyto: color-mix(in srgb, var(--text) 4%, var(--surface));
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .schem-fig {
+    --sch-zie: #5DBE84; --sch-zie-s: #173022; --sch-cze: #F07A6E; --sch-cze-s: #3A1C19;
+    --sch-nie: #7FA6EC; --sch-nie-s: #17233A; --sch-pom: #F0A257; --sch-pom-s: #38250F;
+    --sch-fio: #B98BE8; --sch-fio-s: #28193A; --sch-zol: #E3C04D; --sch-zol-s: #332B10;
+  }
+}
+:root[data-theme="dark"] .schem-fig {
+  --sch-zie: #5DBE84; --sch-zie-s: #173022; --sch-cze: #F07A6E; --sch-cze-s: #3A1C19;
+  --sch-nie: #7FA6EC; --sch-nie-s: #17233A; --sch-pom: #F0A257; --sch-pom-s: #38250F;
+  --sch-fio: #B98BE8; --sch-fio-s: #28193A; --sch-zol: #E3C04D; --sch-zol-s: #332B10;
+}
+.schem-fig .k-zie { --k: var(--sch-zie); --kk: var(--sch-zie-s); }
+.schem-fig .k-cze { --k: var(--sch-cze); --kk: var(--sch-cze-s); }
+.schem-fig .k-nie { --k: var(--sch-nie); --kk: var(--sch-nie-s); }
+.schem-fig .k-pom { --k: var(--sch-pom); --kk: var(--sch-pom-s); }
+.schem-fig .k-fio { --k: var(--sch-fio); --kk: var(--sch-fio-s); }
+.schem-fig .k-zol { --k: var(--sch-zol); --kk: var(--sch-zol-s); }
+.schem-fig .k-neu { --k: var(--sch-neu); --kk: var(--sch-neu-s); }
+.schem-fig .w { fill: var(--kk); stroke: var(--k); stroke-width: 1.8; stroke-linejoin: round; }
+.schem-fig .l { fill: none; stroke: var(--k); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.schem-fig .p { fill: var(--k); stroke: none; }
+.schem-fig .c { fill: var(--sch-cyto); }
+.schem-fig .m { stroke: var(--k); stroke-width: 3; }
+.schem-fig .halo { fill: none; stroke: var(--surface); stroke-width: 9; }
+.schem-fig .kap { fill: none; stroke-width: 2.4; stroke-linecap: round; }
+.schem-fig .tx, .schem-fig .tx-b, .schem-fig .tx-m { fill: var(--text); font-size: 14px; }
+.schem-fig .tx-b { font-weight: 700; }
+.schem-fig .tx-m { fill: var(--text-2); }
+.schem-fig .k-nie-t { fill: var(--sch-nie); } .schem-fig .k-cze-t { fill: var(--sch-cze); }
+/* czytelniejsze znaczniki i ciemniejsze wypełnienie f2 (w ciemnym motywie było prawie niewidoczne) */
+.schem-fig .f2 { fill: color-mix(in srgb, var(--text) 18%, var(--surface)); }
+.schem-fig .pin .pin-dot { r: 11.5px; }
+.schem-fig .pin text { font-size: 12.5px; }
 .schem-legend { display: grid; gap: 6px; padding-left: 26px; margin: 8px 0 16px; }
 .schem-legend li { line-height: 1.45; }
 .schem-steps { list-style: none; padding: 0; margin: 10px 0 14px; display: grid; gap: 0; }

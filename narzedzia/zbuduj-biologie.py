@@ -155,6 +155,8 @@ def load_schematy():
                     assert 3 <= len(kroki) <= 12, ('proces: 3–12 etapów', x['tytul'])
                     assert len({z['t'] for z in kroki}) == len(kroki), ('powtórzony etap', x['tytul'])
                     y['kroki'] = kroki
+                    if x.get('svg'):  # opcjonalny diagram poglądowy (styl v2), widoczny w trybie „Ucz się”
+                        y.update(svg=' '.join(x['svg'].split()), viewBox=x.get('viewBox', '0 0 400 300'))
                 S.setdefault(k, []).append(y)
     return S
 

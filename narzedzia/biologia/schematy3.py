@@ -1,4 +1,12 @@
 # Schematy biologii — porcja 3: procesy i cykle z fizjologii człowieka.
+import os as _os
+import sys as _sys
+
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from diagramy_v2 import fotosynteza_svg, krwiobieg_svg  # noqa: E402
+
+_FOTO = fotosynteza_svg()
+_KRW = krwiobieg_svg()
 S = {}
 
 S['b-odzywianie'] = [
@@ -54,7 +62,8 @@ S['b-oddychanie-czl'] = [
 ]
 
 S['b-krazenie'] = [
-    dict(typ='cykl', tytul='Krwiobieg duży i mały',
+    dict(typ='cykl', tytul='Krwiobieg duży i mały', svg=_KRW, viewBox='0 0 400 300',
+         opis='Czerwony — krew natleniona, niebieski — odtlenowana. Prawa połowa serca jest na rysunku po lewej (widok od przodu).',
          kroki=[('Lewa komora'), ('Aorta i tętnice', 'krew natleniona'), ('Naczynia włosowate narządów', 'oddanie O₂'),
                 ('Żyły główne', 'krew odtlenowana'), ('Prawy przedsionek'), ('Prawa komora'), ('Pień płucny i tętnice płucne'),
                 ('Naczynia włosowate płuc', 'pobranie O₂'), ('Żyły płucne'), ('Lewy przedsionek')],

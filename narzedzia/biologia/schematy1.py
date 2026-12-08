@@ -3,6 +3,10 @@
 # f2 — wypełnienie ciemniejsze, d — pełne, dash — przerywana, t — podpis pomocniczy.
 # Znacznik: (x, y elementu, x, y numeru, nazwa, krótki opis funkcji).
 import math
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 S = {}
 
@@ -46,29 +50,54 @@ def chloro(cx, cy, rx=26, ry=12, rot=0):
             f'<line class="s2" x1="{cx - rx + 6}" y1="{cy}" x2="{cx + rx - 6}" y2="{cy}"/>{stosy}</g>')
 
 
-# ---------- komórka zwierzęca ----------
-_zw = (
-    '<ellipse class="f" cx="200" cy="150" rx="168" ry="122"/>'
-    '<circle class="f2" cx="180" cy="145" r="46"/>'
-    '<circle class="d" cx="190" cy="140" r="13"/>'
-    + ''.join(f'<rect class="d" x="{180 + 46 * math.cos(a) - 2:.1f}" y="{145 + 46 * math.sin(a) - 2:.1f}" width="4" height="4"/>' for a in (0.5, 1.6, 2.7, 3.8, 4.9, 5.9))
-    + szorstkie_er(112, 100, 3)
-    + mito(300, 95) + mito(255, 232, rot=-20)
-    + golgi(300, 165)
-    + '<circle class="f2" cx="100" cy="220" r="11"/><circle class="f2" cx="140" cy="240" r="8"/>'
-    + '<rect class="s" x="210" y="205" width="7" height="18" rx="2"/><rect class="s" x="221" y="210" width="18" height="7" rx="2"/>'
-    + kropki([(230, 70), (240, 80), (255, 70), (150, 200), (165, 215), (330, 230), (320, 245)])
-)
+# ---------- komórka zwierzęca (styl v2: styl_schematow.py) ----------
+def _zw_svg():
+    from styl_schematow import g
+    o = g('neu', '<path class="c m" d="M40 150 C40 70 120 28 210 30 C300 32 368 80 364 152 C360 228 292 274 200 272 C108 270 40 230 40 150 Z"/>')
+    # siateczka szorstka: łuki wokół jądra (połączone z otoczką) + rybosomy na zewnętrznej stronie
+    er, rib = '', ''
+    for r in (62, 72, 82):
+        a0, a1 = math.radians(125), math.radians(235)
+        x0, y0 = 165 + r * math.cos(a0), 150 + r * math.sin(a0)
+        x1, y1 = 165 + r * math.cos(a1), 150 + r * math.sin(a1)
+        er += f'<path class="l" style="stroke-width:3.2" d="M{x0:.1f} {y0:.1f} A{r} {r} 0 0 1 {x1:.1f} {y1:.1f}"/>'
+        for k in range(1, 8):
+            a = a0 + (a1 - a0) * k / 8
+            rib += f'<circle class="p" cx="{165 + (r + 4) * math.cos(a):.1f}" cy="{150 + (r + 4) * math.sin(a):.1f}" r="1.8"/>'
+    o += g('nie', er) + g('neu', rib)
+    # jądro: podwójna otoczka z porami, chromatyna, jąderko
+    o += g('fio', '<circle class="w" cx="165" cy="150" r="50"/>',
+           '<circle class="l" cx="165" cy="150" r="45.5" style="stroke-dasharray:24 5"/>',
+           ''.join(f'<circle class="p" style="opacity:.45" cx="{x}" cy="{y}" r="2"/>' for x, y in ((140, 130), (150, 175), (190, 170), (185, 128), (138, 160), (162, 186))),
+           '<circle class="p" cx="170" cy="146" r="14"/>')
+    # aparat Golgiego: wygięte cysterny i pęcherzyki
+    gol = ''.join(f'<path class="l" style="stroke-width:6" d="M{252 + i * 3} {150 + i * 11} Q285 {136 + i * 11} {318 - i * 3} {150 + i * 11}"/>' for i in range(4))
+    gol += ''.join(f'<circle class="w" cx="{x}" cy="{y}" r="{r}"/>' for x, y in ((330, 150), (326, 186), (244, 196)) for r in (4.5,))
+    o += g('zol', gol)
+
+    def mito(cx, cy, rx, ry, rot):
+        n = int((2 * rx - 14) / 7)
+        d = f'M{cx - rx + 7} {cy}' + ''.join(f' L{cx - rx + 7 + (k + .5) * 7:.1f} {cy + (-1) ** k * (ry - 4):.1f} L{cx - rx + 7 + (k + 1) * 7:.1f} {cy}' for k in range(n))
+        return g('pom', f'<g transform="rotate({rot} {cx} {cy})"><ellipse class="w" cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}"/><path class="l" style="stroke-width:1.4" d="{d}"/></g>')
+    o += mito(272, 88, 32, 15, -12) + mito(232, 236, 30, 14, 14)
+    o += g('cze', *(f'<circle class="w" cx="{x}" cy="{y}" r="{r}"/><circle class="p" cx="{x - 2}" cy="{y - 1}" r="1.6"/><circle class="p" cx="{x + 3}" cy="{y + 2}" r="1.6"/>' for x, y, r in ((100, 226, 10), (134, 248, 8))))
+    # centrosom: dwie prostopadłe centriole
+    o += g('neu', '<rect class="w" x="236" y="108" width="8" height="22" rx="2"/><rect class="w" x="246" y="118" width="22" height="8" rx="2"/>')
+    o += g('neu', ''.join(f'<circle class="p" cx="{x}" cy="{y}" r="2"/>' for x, y in ((318, 112), (326, 120), (334, 110), (312, 124), (198, 228), (182, 238))))
+    return o
+
+
+_zw = _zw_svg()
 _zw_zn = [
-    (41, 112, 18, 40, 'Błona komórkowa', 'oddziela komórkę od otoczenia, wybiórczo przepuszczalna'),
-    (180, 175, 140, 286, 'Jądro komórkowe', 'zawiera DNA, steruje życiem komórki'),
-    (190, 140, 190, 18, 'Jąderko', 'synteza rRNA i podjednostek rybosomów'),
-    (102, 120, 30, 120, 'Siateczka śródplazmatyczna szorstka', 'synteza białek na rybosomach i ich transport'),
-    (300, 95, 360, 40, 'Mitochondrium', 'oddychanie komórkowe, produkcja ATP'),
-    (310, 175, 385, 175, 'Aparat Golgiego', 'modyfikacja, sortowanie i pakowanie białek'),
-    (100, 220, 30, 235, 'Lizosom', 'trawienie wewnątrzkomórkowe'),
-    (222, 214, 250, 286, 'Centriole (centrosom)', 'organizacja wrzeciona podziałowego'),
-    (240, 80, 270, 18, 'Rybosomy', 'synteza białek'),
+    (56, 100, 18, 64, 'Błona komórkowa', 'oddziela komórkę od otoczenia, wybiórczo przepuszczalna'),
+    (138, 186, 120, 286, 'Jądro komórkowe', 'zawiera DNA, steruje życiem komórki'),
+    (170, 140, 170, 14, 'Jąderko', 'synteza rRNA i podjednostek rybosomów'),
+    (98, 125, 18, 140, 'Siateczka śródplazmatyczna szorstka', 'synteza białek na rybosomach i ich transport'),
+    (296, 82, 372, 40, 'Mitochondrium', 'oddychanie komórkowe, produkcja ATP'),
+    (316, 162, 384, 196, 'Aparat Golgiego', 'modyfikacja, sortowanie i pakowanie białek'),
+    (100, 226, 24, 240, 'Lizosom', 'trawienie wewnątrzkomórkowe'),
+    (240, 112, 214, 14, 'Centriole (centrosom)', 'organizacja wrzeciona podziałowego'),
+    (334, 110, 384, 116, 'Rybosomy', 'synteza białek'),
 ]
 _ro = (
     '<rect class="f2" x="20" y="25" width="360" height="250" rx="12"/>'

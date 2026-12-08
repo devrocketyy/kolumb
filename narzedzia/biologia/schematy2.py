@@ -1,4 +1,12 @@
 # Schematy biologii — porcja 2: procesy i cykle (umiejętności, biochemia, metabolizm, podziały, genetyka molekularna).
+import os as _os
+import sys as _sys
+
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from diagramy_v2 import fotosynteza_svg, krwiobieg_svg  # noqa: E402
+
+_FOTO = fotosynteza_svg()
+_KRW = krwiobieg_svg()
 S = {}
 
 S['b-metodologia'] = [
@@ -38,12 +46,12 @@ S['b-atp'] = [
 ]
 
 S['b-fotosynteza'] = [
-    dict(typ='proces', tytul='Faza zależna od światła',
+    dict(typ='proces', tytul='Faza zależna od światła', svg=_FOTO, viewBox='0 0 400 300',
          kroki=[('Absorpcja światła przez barwniki fotosystemów'), ('Wzbudzenie elektronu w centrum reakcji'),
                 ('Fotoliza wody', 'w fotosystemie II: powstają O₂, H⁺ i elektrony'), ('Transport elektronów w błonie tylakoidu', 'przez przenośniki do fotosystemu I'),
                 ('Gradient protonów i synteza ATP', 'fotofosforylacja'), ('Redukcja NADP⁺ do NADPH')],
          uwaga='Tlen z fotosyntezy pochodzi z wody, nie z CO₂ — dowodzą tego badania z izotopem ¹⁸O.'),
-    dict(typ='cykl', tytul='Cykl Calvina',
+    dict(typ='cykl', tytul='Cykl Calvina', svg=_FOTO, viewBox='0 0 400 300',
          kroki=[('Karboksylacja', 'RuBisCO przyłącza CO₂ do RuBP'), ('Powstaje 3-fosfoglicerynian (PGA)'),
                 ('Redukcja do aldehydu 3-fosfoglicerynowego', 'zużycie ATP i NADPH'), ('Część aldehydu — na syntezę glukozy'),
                 ('Regeneracja RuBP', 'zużycie ATP')],
