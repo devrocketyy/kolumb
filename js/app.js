@@ -4055,7 +4055,7 @@ function viewSchemat(sid, uid, xid, tryb) {
       : schematKroki(x);
     app.innerHTML = `${head}
       ${x.opis ? `<p class="lead">${esc(x.opis)}</p>` : ''}
-      ${x.typ === 'rysunek' ? schematSvg(x, { labels: false }) : ''}
+      ${x.typ === 'rysunek' || x.svg ? schematSvg(x, { labels: false }) : ''}
       ${legenda}
       ${x.uwaga ? `<div class="card schem-tip"><strong>Na maturze</strong><p>${esc(x.uwaga)}</p></div>` : ''}
       <div class="actions"><a class="btn btn-primary btn-xl" href="${base}/cwicz">${ICONS.play}<span>${x.typ === 'rysunek' ? 'Podpisz elementy' : 'Ułóż etapy'}<small>${r ? `najlepszy wynik ${pct(r.best)}%` : 'sprawdź, czy pamiętasz'}</small></span></a></div>
