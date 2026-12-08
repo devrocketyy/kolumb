@@ -1537,6 +1537,20 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 .schem-stats { display: flex; gap: 16px; justify-content: center; color: var(--text-2); }
 .schem-next { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 10px; }
 @media (prefers-reduced-motion: reduce) { .schem-fig *, .schem-combo, .schem-fb { animation: none !important; } }
+/* struktury klikalne (data-z): podświetlenie całego elementu, przepływ krwi */
+.schem-fig [data-z] { cursor: pointer; transition: opacity .2s, filter .2s; }
+.schem-fig svg.has-sel [data-z]:not(.sel) { opacity: .3; }
+.schem-fig [data-z].sel .w, .schem-fig [data-z].sel .l:first-child { stroke-width: 3.2px; }
+.schem-fig [data-z].sel { filter: drop-shadow(0 0 5px color-mix(in srgb, var(--k, var(--text)) 70%, transparent)); }
+.is-hot [data-z]:hover { filter: drop-shadow(0 0 4px color-mix(in srgb, var(--text) 45%, transparent)); }
+.schem-fig [data-z].zok { filter: drop-shadow(0 0 4px var(--sch-zie)); }
+.schem-fig [data-z].zok .w { stroke: var(--sch-zie); }
+.schem-fig [data-z].zbad { animation: hotZle .35s; }
+.schem-fig [data-z].zhint, .schem-fig .hot.zhint .hot-d { animation: zMiga .8s ease-in-out infinite; }
+@keyframes zMiga { 50% { opacity: .25; } }
+.schem-fig .flow { fill: none; stroke: var(--surface); stroke-width: 2.6; stroke-dasharray: 3 13; stroke-linecap: round; opacity: .9; animation: przeplyw 1.2s linear infinite; pointer-events: none; }
+.schem-fig .flow.thin { stroke: var(--k); stroke-width: 6; stroke-dasharray: 2 18; opacity: .55; }
+@keyframes przeplyw { to { stroke-dashoffset: -16; } }
 .schem-legend { display: grid; gap: 6px; padding-left: 26px; margin: 8px 0 16px; }
 .schem-legend li { line-height: 1.45; }
 .schem-steps { list-style: none; padding: 0; margin: 10px 0 14px; display: grid; gap: 0; }
