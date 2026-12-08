@@ -43,3 +43,9 @@ cd strona && python3 -m http.server 8000
 ```
 
 Fragment podcastu przeskakuje do odpowiedzi tylko na serwerze, który obsługuje zakresy (Netlify tak, `http.server` nie).
+
+## Tymczasowa blokada hasłem (przed premierą)
+`brama.js` zasłania stronę, dopóki ktoś nie poda hasła (właściciel je zna; w repo jest tylko skrót SHA-256).
+Przeglądarka zapamiętuje dostęp. To blokada „dla ludzi”, nie zabezpieczenie — repo strony jest publiczne.
+Wyłączenie przy premierze: usuń linię `<script src="brama.js"></script>` z `index.html`, `newsletter.html`
+oraz `<script src="../brama.js"></script>` z `kalkulator/index.html`.
