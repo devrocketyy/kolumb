@@ -1539,14 +1539,9 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 @media (prefers-reduced-motion: reduce) { .schem-fig *, .schem-combo, .schem-fb { animation: none !important; } }
 /* struktury klikalne (data-z): podświetlenie całego elementu, przepływ krwi */
 .schem-fig [data-z] { cursor: pointer; transition: opacity .2s, filter .2s; }
-.schem-fig svg.has-sel > :not(.sel):not(.pin):not(defs):not(:has(.sel)) { opacity: .28; }
-.schem-fig svg.has-sel > :has(.sel) > :not(.sel):not(:has(.sel)) { opacity: .28; }
-.schem-fig :is(path, ellipse, circle, rect, polygon, polyline, line)[data-z].sel { stroke-width: 3px; stroke: var(--k, var(--text)); }
+.schem-fig svg.has-sel > :not(.sel):not(.pin):not(defs):not(:has(.sel)) { opacity: .45; }
+.schem-fig svg.has-sel > :has(.sel) > :not(.sel):not(:has(.sel)) { opacity: .45; }
 .schem-fig :is(path, ellipse, circle, rect, polygon, polyline, line)[data-z].zok { stroke: var(--sch-zie); stroke-width: 2.6px; }
-.schem-fig [data-z].sel .w, .schem-fig [data-z].sel .l:first-child { stroke-width: 3.2px; }
-.schem-fig [data-z].sel { filter: drop-shadow(0 0 5px color-mix(in srgb, var(--k, var(--text)) 70%, transparent)); }
-.is-hot [data-z]:hover { filter: drop-shadow(0 0 4px color-mix(in srgb, var(--text) 45%, transparent)); }
-.schem-fig [data-z].zok { filter: drop-shadow(0 0 4px var(--sch-zie)); }
 .schem-fig [data-z].zok .w { stroke: var(--sch-zie); }
 .schem-fig [data-z].zbad { animation: hotZle .35s; }
 .schem-fig [data-z].zhint, .schem-fig .hot.zhint .hot-d { animation: zMiga .8s ease-in-out infinite; }
@@ -1564,6 +1559,12 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 .schem-fig .ring { animation: zMiga 1.2s ease-in-out infinite; }
 .schem-fig .ring .ring-c { fill: var(--sch-cze, #C0392B); stroke: var(--surface); stroke-width: 1.5px; }
 .schem-pop { position: absolute; z-index: 2; max-width: 70%; padding: 6px 10px; border-radius: 10px; background: var(--text); color: var(--surface); font-size: 14px; font-weight: 700; line-height: 1.25; pointer-events: none; box-shadow: 0 4px 14px rgb(0 0 0 / .25); animation: comboPop .2s; }
+/* zaznaczenie minimalistyczne: cienki kontur w kolorze akcentu + lekkie wypełnienie, bez poświaty */
+.schem-fig { --sel: var(--text); }
+.schem-fig [data-z].sel .w, .schem-fig [data-z].sel .l:first-child,
+.schem-fig :is(path, ellipse, circle, rect, polygon, polyline)[data-z].sel { stroke: var(--sel); stroke-width: 2.2px; }
+.schem-fig :is(path, ellipse, circle, rect, polygon)[data-z].sel:not([class~="l"]):not([class~="s"]):not([class~="s2"]):not([class~="dash"]) { fill: color-mix(in srgb, var(--sel) 10%, var(--surface)); }
+.is-hot [data-z]:hover { opacity: .8; }
 .schem-legend { display: grid; gap: 6px; padding-left: 26px; margin: 8px 0 16px; }
 .schem-legend li { line-height: 1.45; }
 .schem-steps { list-style: none; padding: 0; margin: 10px 0 14px; display: grid; gap: 0; }
