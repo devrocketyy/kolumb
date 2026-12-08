@@ -1565,6 +1565,18 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 .schem-fig :is(path, ellipse, circle, rect, polygon, polyline)[data-z].sel { stroke: var(--sel); stroke-width: 2.2px; }
 .schem-fig :is(path, ellipse, circle, rect, polygon)[data-z].sel:not([class~="l"]):not([class~="s"]):not([class~="s2"]):not([class~="dash"]) { fill: color-mix(in srgb, var(--sel) 10%, var(--surface)); }
 .is-hot [data-z]:hover { opacity: .8; }
+/* stare rysunki (klasy s/s2/f/f2/d/dash/t): jeden spokojny kolor przedmiotu zamiast czerni i szarości */
+.schem-fig { --sk: var(--s-kolor, var(--text)); }
+[data-przedmiot="biologia"] .schem-fig { --sk: var(--s-bio, var(--text)); }
+[data-przedmiot="chemia"] .schem-fig { --sk: var(--s-che, var(--text)); }
+[data-przedmiot="geografia"] .schem-fig { --sk: var(--s-geo, var(--text)); }
+.schem-fig .s { stroke: color-mix(in srgb, var(--text) 78%, var(--sk)); stroke-width: 1.4; }
+.schem-fig .s2 { stroke: color-mix(in srgb, var(--text-2) 70%, var(--sk)); stroke-width: 1.1; }
+.schem-fig .f { fill: color-mix(in srgb, var(--sk) 7%, var(--surface)); stroke: color-mix(in srgb, var(--text) 70%, var(--sk)); stroke-width: 1.4; }
+.schem-fig .f2 { fill: color-mix(in srgb, var(--sk) 22%, var(--surface)); stroke: color-mix(in srgb, var(--text) 60%, var(--sk)); stroke-width: 1.3; }
+.schem-fig .d { fill: color-mix(in srgb, var(--sk) 75%, var(--text)); }
+.schem-fig .dash { stroke: color-mix(in srgb, var(--text-2) 60%, var(--sk)); }
+.schem-fig .t { fill: color-mix(in srgb, var(--text-2) 80%, var(--sk)); font-weight: 500; }
 .schem-legend { display: grid; gap: 6px; padding-left: 26px; margin: 8px 0 16px; }
 .schem-legend li { line-height: 1.45; }
 .schem-steps { list-style: none; padding: 0; margin: 10px 0 14px; display: grid; gap: 0; }
