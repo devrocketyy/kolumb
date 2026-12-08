@@ -750,6 +750,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-50-estry.json",
   "pytania": "podcast/pytania/chemia-50-estry.json"
  },
+ "chemia/d/tlenowe": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-51-powtorka-tlenowe.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-51-powtorka-tlenowe.json",
+  "pytania": "podcast/pytania/chemia-51-powtorka-tlenowe.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
