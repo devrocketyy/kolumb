@@ -103,4 +103,5 @@ M.append(motyw(7,'człowiek wobec wspólnoty','Rodzina',
 'Miłość (02) · Dom (17) · Poświęcenie (19) · Śmierć (04)'))
 exec(open('_motywy_08_12.py').read())
 exec(open('_motywy_13_17.py').read())
+exec(open('_motywy_18_20.py').read())
 open('_motywy_gen.html','w').write(''.join(M))
