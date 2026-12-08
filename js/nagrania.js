@@ -522,6 +522,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-12-oddzialywania.json",
   "pytania": "podcast/pytania/chemia-12-oddzialywania.json"
  },
+ "chemia/d/wiazania": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-13-powtorka-wiazania.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-13-powtorka-wiazania.json",
+  "pytania": "podcast/pytania/chemia-13-powtorka-wiazania.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
