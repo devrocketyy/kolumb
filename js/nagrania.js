@@ -564,6 +564,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-19-szybkosc.json",
   "pytania": "podcast/pytania/chemia-19-szybkosc.json"
  },
+ "chemia/p/c-rownowaga": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-20-rownowaga.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-20-rownowaga.json",
+  "pytania": "podcast/pytania/chemia-20-rownowaga.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
