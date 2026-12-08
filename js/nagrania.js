@@ -552,6 +552,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-17-powtorka-stechiometria.json",
   "pytania": "podcast/pytania/chemia-17-powtorka-stechiometria.json"
  },
+ "chemia/p/c-energetyka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-18-energetyka.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-18-energetyka.json",
+  "pytania": "podcast/pytania/chemia-18-energetyka.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
