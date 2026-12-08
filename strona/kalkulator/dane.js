@@ -567,7 +567,47 @@ window.KALK = {
       {n:'Zarządzanie', suma:'suma', rozne:false, sk:[
         {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.25:0.5:r','obcy2:0.25:0.5:r']}]},
       {n:'Administracja zarządcza', suma:'suma', rozne:false, sk:[
-        {w:1,t:'W',p:['mat:0.375:0.75:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.25:0.5:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r','geo:0.375:0.75:r','wos:0.375:0.75:r','pol:0.375:0.75:r','his:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.375:0.75:r','obcy2:0.375:0.75:r']}]}
+        {w:1,t:'W',p:['mat:0.375:0.75:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.25:0.5:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r','geo:0.375:0.75:r','wos:0.375:0.75:r','pol:0.375:0.75:r','his:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.375:0.75:r','obcy2:0.375:0.75:r']}]},
+      {n:'Automatyka i robotyka stosowana', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Automatyka, robotyka i informatyka przemysłowa', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.5:1:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Automatyzacja i robotyzacja procesów produkcyjnych', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Fizyka techniczna', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynieria internetu rzeczy', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.5:1:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynieria mechaniczna', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynieria pojazdów elektrycznych i hybrydowych', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Inżynierskie systemy poligraficzne', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.5:1:r','inf:0.5:1:r','bio:0.25:0.5:r','geo:0.25:0.5:r','pol:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Mechanika i projektowanie maszyn', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Mechatronika pojazdów i maszyn roboczych', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Robotyka i automatyka', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.25:0.5:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Zarządzanie i inżynieria produkcji', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.5:1:r','fiz:0.5:1:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Matematyka i analiza danych', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.75:1.5:r']},{w:1,t:'W',p:['mat:0.25:0.5:r','fiz:0.25:0.5:r','chem:0.25:0.5:r','inf:0.25:0.5:r','bio:0.25:0.5:r','geo:0.25:0.5:r']},{w:1,t:'W',p:['ang:0.125:0.25:r','obcy2:0.125:0.25:r']}]},
+      {n:'Budownictwo (Filia w Płocku)', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r','pol:0.125:0.25:r']},{w:1,t:'W',p:['ang:0.25:0.5:r','obcy2:0.25:0.5:r']}]},
+      {n:'Inżynieria środowiska (Filia w Płocku)', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r','pol:0.125:0.25:r']},{w:1,t:'W',p:['ang:0.25:0.5:r','obcy2:0.25:0.5:r']}]},
+      {n:'Mechanika i budowa maszyn (Filia w Płocku)', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r','pol:0.125:0.25:r']},{w:1,t:'W',p:['ang:0.25:0.5:r','obcy2:0.25:0.5:r']}]},
+      {n:'Przemysłowe zastosowania informatyki (Filia w Płocku)', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r','pol:0.125:0.25:r']},{w:1,t:'W',p:['ang:0.25:0.5:r','obcy2:0.25:0.5:r']}]},
+      {n:'Technologia chemiczna (Filia w Płocku)', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.5:1:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r','pol:0.125:0.25:r']},{w:1,t:'W',p:['ang:0.25:0.5:r','obcy2:0.25:0.5:r']}]},
+      {n:'Ekonomia (Filia w Płocku)', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.375:0.75:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r','wos:0.375:0.75:r','pol:0.375:0.75:r','his:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.375:0.75:r','obcy2:0.375:0.75:r']}]},
+      {n:'Zarządzanie i marketing w gospodarce cyfrowej (Filia w Płocku)', suma:'suma', rozne:false, sk:[
+        {w:1,t:'W',p:['mat:0.375:0.75:r']},{w:1,t:'W',p:['mat:0.375:0.75:r','fiz:0.375:0.75:r','chem:0.375:0.75:r','inf:0.375:0.75:r','bio:0.375:0.75:r','geo:0.375:0.75:r','wos:0.375:0.75:r','pol:0.375:0.75:r','his:0.375:0.75:r']},{w:1,t:'W',p:['ang:0.375:0.75:r','obcy2:0.375:0.75:r']}]}
     ]},
   { id:'pwr', nazwa:'Politechnika Wrocławska', skrot:'PWr',
     zrodlo:'https://rekrutacja.pwr.edu.pl/wp-content/uploads/2026/06/WIR-2027_2028-Zalacznik-nr-1-dokument-glowny.pdf',
