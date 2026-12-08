@@ -534,6 +534,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-14-mol.json",
   "pytania": "podcast/pytania/chemia-14-mol.json"
  },
+ "chemia/p/c-wzory": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-15-wzory.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-15-wzory.json",
+  "pytania": "podcast/pytania/chemia-15-wzory.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
