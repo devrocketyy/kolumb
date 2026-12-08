@@ -197,3 +197,143 @@ NOWE['Pęcherzyk płucny i naczynie włosowate'] = dict(svg=_pec, znaczniki=zn(
     (*pt(*A, 113, 95), 'Naczynie włosowate', 'ściana z jednej warstwy komórek'),
     (*pt(*A, 113, 40), 'Erytrocyt', 'transportuje tlen związany z hemoglobiną'),
     (237, 192, 'Kierunek dyfuzji tlenu', 'z pęcherzyka do krwi')))
+
+
+# =================== porcja 2 ===================
+def nawias(x0, x1, y, dol=True):
+    s = 6 if dol else -6
+    return f'<path class="l" style="stroke-width:1.8" d="M{x0} {y - s} L{x0} {y} L{x1} {y} L{x1} {y - s}"/>'
+
+
+# ---------- sarkomer ----------
+_akt = ''.join(f'<path class="l" style="stroke-width:2.4" d="M40 {y} L172 {y} M360 {y} L228 {y}"/>' for y in (48, 96, 144, 192))
+_mio = ''
+for y in (72, 120, 168):
+    _mio += f'<path class="l" style="stroke-width:7" d="M110 {y} L290 {y}"/>'
+    for x in range(116, 186, 10):
+        _mio += f'<path class="l" style="stroke-width:1.6" d="M{x} {y - 3} l-5 -9 M{x} {y + 3} l-5 9"/>'
+    for x in range(224, 290, 10):
+        _mio += f'<path class="l" style="stroke-width:1.6" d="M{x} {y - 3} l5 -9 M{x} {y + 3} l5 9"/>'
+_zig = lambda x: f'M{x} 34 ' + ' '.join(f'L{x + (6 if i % 2 else -6)} {34 + 10 * (i + 1)}' for i in range(17))
+_sar = (
+    z(1, 'zie', _akt)
+    + z(2, 'fio', _mio)
+    + z(0, 'neu', f'<path class="l" style="stroke-width:3" d="{_zig(40)}"/><path class="l" style="stroke-width:3" d="{_zig(360)}"/>')
+    + z(3, 'neu', '<path class="l" style="stroke-width:2.2;stroke-dasharray:5 3" d="M200 34 L200 206"/>')
+    + z(6, 'neu', nawias(170, 230, 20, False))
+    + z(4, 'neu', nawias(110, 290, 222))
+    + z(5, 'neu', nawias(290, 360, 222), nawias(40, 110, 222))
+)
+NOWE['Budowa sarkomeru'] = dict(viewBox='0 0 400 240', svg=_sar, znaczniki=zn(
+    (40, 60, 'Linia Z', 'granica sarkomeru, zakotwiczenie aktyny'),
+    (76, 96, 'Filament aktynowy (cienki)', 'w skurczu wsuwa się między filamenty miozyny'),
+    (140, 120, 'Filament miozynowy (gruby)', 'główki miozyny tworzą mostki poprzeczne'),
+    (200, 144, 'Linia M', 'środek sarkomeru'),
+    (200, 222, 'Prążek A (anizotropowy)', 'długość filamentów miozyny — nie zmienia się przy skurczu'),
+    (325, 222, 'Prążek I (izotropowy)', 'tylko aktyna — skraca się przy skurczu'),
+    (200, 20, 'Strefa H', 'tylko miozyna — zanika przy pełnym skurczu')))
+
+# ---------- staw ----------
+H = (200, 130)
+_staw = (
+    z(4, 'zol', '<path class="w" style="stroke:none" d="M150 50 C96 80 96 230 128 248 L272 248 C304 230 304 80 250 50 Z"/>')
+    + z(1, 'neu', '<path class="w" style="fill:var(--sch-neu-s)" d="M131 170 A80 80 0 0 0 269 170 L284 174 L270 300 L130 300 L116 174 Z"/>')
+    + z(0, 'neu', '<path class="w" style="fill:var(--sch-neu-s)" d="M168 -2 L168 82 A58 58 0 1 0 232 82 L232 -2"/>')
+    + z(2, 'nie', f'<path class="l" style="stroke-width:6" d="{arc(*H, 61, 160, 20).replace("0 0 1", "0 0 0")}"/>',
+        f'<path class="l" style="stroke-width:6" d="{arc(*H, 77, 150, 30).replace("0 0 1", "0 0 0")}"/>')
+    + z(3, 'pom', '<path class="l" style="stroke-width:3" d="M150 50 C96 80 96 230 128 248 M250 50 C304 80 304 230 272 248"/>')
+    + z(5, 'zie', '<path class="l" style="stroke-width:6" d="M122 36 C68 100 70 212 112 270"/>')
+)
+NOWE['Budowa stawu'] = dict(svg=_staw, znaczniki=zn(
+    (200, 112, 'Głowa stawowa', 'wypukła powierzchnia kości'),
+    (200, 262, 'Panewka stawowa', 'wklęsła powierzchnia kości, w którą wchodzi głowa'),
+    (*pt(*H, 61, 90), 'Chrząstka stawowa', 'zmniejsza tarcie, amortyzuje'),
+    (300, 150, 'Torebka stawowa', 'zamyka jamę stawową'),
+    (*pt(*H, 69, 40), 'Jama stawowa z mazią', 'maź zmniejsza tarcie'),
+    (76, 150, 'Więzadło', 'wzmacnia staw')))
+
+# ---------- przekroje naczyń ----------
+_nacz = (
+    k('neu', '<circle class="w" style="fill:var(--sch-neu-s)" cx="78" cy="100" r="60"/>')
+    + z(0, 'cze', '<circle class="w" cx="78" cy="100" r="53"/>', '<circle class="l" style="stroke-width:.8;opacity:.5;stroke-dasharray:3 4" cx="78" cy="100" r="42"/>')
+    + z(1, 'neu', '<circle class="c" style="stroke:var(--sch-cze);stroke-width:2" cx="78" cy="100" r="28"/>')
+    + z(3, 'nie', '<path class="w" d="M162 100 C162 52 205 44 236 46 C278 48 304 64 302 100 C300 140 270 154 232 154 C196 154 162 146 162 100 Z"/>')
+    + z(2, 'neu', '<path class="c" style="stroke:var(--sch-nie);stroke-width:1.4" d="M171 100 C171 60 207 54 236 55 C272 57 293 70 292 100 C291 134 266 145 232 145 C200 145 171 138 171 100 Z"/>')
+    + z(4, 'cze', '<circle class="l" style="stroke-width:2" cx="352" cy="100" r="17"/>', '<ellipse class="p" style="opacity:.6" cx="352" cy="84" rx="5" ry="2.4"/>')
+    + k('cze', '<ellipse class="w" cx="352" cy="102" rx="9" ry="6"/>')
+    + tekst(78, 190, 'tętnica', 'tx-m') + tekst(232, 190, 'żyła', 'tx-m') + tekst(352, 190, 'n. włosowate', 'tx-m')
+)
+NOWE['Przekroje naczyń krwionośnych'] = dict(viewBox='0 0 400 205', svg=_nacz, znaczniki=zn(
+    (78, 59, 'Gruba warstwa mięśniowa tętnicy', 'wytrzymuje wysokie ciśnienie'),
+    (78, 100, 'Wąskie światło tętnicy', 'krew płynie pod wysokim ciśnieniem'),
+    (232, 100, 'Szerokie światło żyły', 'niskie ciśnienie, zastawki zapobiegają cofaniu'),
+    (232, 50, 'Cienka ściana żyły', 'mało tkanki mięśniowej'),
+    (352, 83, 'Ściana z jednej warstwy śródbłonka', 'wymiana substancji z tkankami')))
+
+# ---------- przeciwciało ----------
+_hc = 'M190 284 L190 162 L122 72 M210 284 L210 162 L278 72'
+_lc = 'M166 170 L104 90 M234 170 L296 90'
+_prz = (
+    z(5, 'cze', '<path class="w" d="M70 46 C70 26 96 16 112 24 C122 30 118 44 110 50 L118 58 C126 64 118 76 104 72 C88 70 70 64 70 46 Z"/>')
+    + z(0, 'nie', f'<path class="l" style="stroke-width:15" d="{_hc}"/>', f'<path class="l" style="stroke:var(--kk);stroke-width:10" d="{_hc}"/>')
+    + z(1, 'zol', f'<path class="l" style="stroke-width:13" d="{_lc}"/>', f'<path class="l" style="stroke:var(--kk);stroke-width:8" d="{_lc}"/>')
+    + z(2, 'fio', *(f'<path class="l" style="stroke-width:{w}" d="{d}"/>' for d, w in (('M136 90 L122 72', 15), ('M118 108 L104 90', 13), ('M264 90 L278 72', 15), ('M282 108 L296 90', 13))))
+    + z(4, 'neu', '<rect x="178" y="200" width="44" height="88" rx="8" style="fill:transparent;stroke:var(--text-2);stroke-width:1.2;stroke-dasharray:4 3"/>')
+    + z(3, 'pom', '<path class="l" style="stroke-width:3" d="M196 176 L204 176 M196 190 L204 190 M172 146 L180 140 M228 146 L220 140"/>')
+)
+NOWE['Budowa przeciwciała'] = dict(svg=_prz, znaczniki=zn(
+    (160, 120, 'Łańcuch ciężki', 'dwa jednakowe łańcuchy ciężkie tworzą trzon i część ramion'),
+    (128, 140, 'Łańcuch lekki', 'dwa jednakowe łańcuchy lekkie w ramionach'),
+    (282, 80, 'Miejsce wiązania antygenu', 'część zmienna — inna w każdym przeciwciele'),
+    (200, 183, 'Mostki disiarczkowe', 'łączą łańcuchy'),
+    (200, 260, 'Część stała', 'wspólna dla przeciwciał danej klasy'),
+    (88, 44, 'Antygen', 'cząsteczka rozpoznawana przez przeciwciało')))
+
+# ---------- plemnik ----------
+_ogon = 'M200 80 ' + ' '.join(f'Q{212 + 25 * i} {80 + (14 if i % 2 == 0 else -14)} {225 + 25 * i} 80' for i in range(7))
+_ple = (
+    z(5, 'neu', f'<path class="l" style="stroke-width:3" d="{_ogon}"/>')
+    + z(2, 'nie', '<ellipse class="w" cx="80" cy="80" rx="44" ry="29"/>')
+    + z(1, 'fio', '<ellipse class="p" style="opacity:.5" cx="88" cy="80" rx="28" ry="18"/>')
+    + z(0, 'zol', '<path class="w" d="M86 52 C50 50 34 66 36 80 C34 94 50 110 86 108 C64 100 56 90 56 80 C56 70 64 60 86 52 Z"/>')
+    + z(3, 'neu', '<rect class="w" x="123" y="73" width="12" height="14" rx="3"/>')
+    + z(4, 'pom', '<rect class="w" x="135" y="71" width="66" height="18" rx="8"/>', '<path class="l" style="stroke-width:1.3" d="' + ''.join(f'M{x} 72 l-6 16 ' for x in range(146, 200, 8)) + '"/>')
+)
+NOWE['Budowa plemnika'] = dict(viewBox='0 0 400 160', svg=_ple, znaczniki=zn(
+    (46, 80, 'Akrosom', 'enzymy rozpuszczające osłonki komórki jajowej'),
+    (92, 80, 'Jądro', 'haploidalny materiał genetyczny'),
+    (98, 104, 'Główka', 'zawiera jądro i akrosom'),
+    (129, 80, 'Szyjka', 'centriola'),
+    (168, 80, 'Wstawka', 'mitochondria — energia do ruchu'),
+    (300, 80, 'Witka (ogonek)', 'ruch')))
+
+# ---------- skóra ----------
+_ep = 'M0 26 L400 26 L400 56 ' + ' '.join(f'Q{400 - 25 * i - 12.5} {66 if i % 2 else 46} {400 - 25 * (i + 1)} 56' for i in range(16)) + ' Z'
+_tl = ''.join(f'<circle class="w" cx="{x}" cy="{y}" r="12"/>' for y in (218, 242, 266, 290) for x in range(14 + (12 if y % 48 else 0), 400, 26) if math.hypot(x - 80, y - 248) > 34 and math.hypot(x - 300, y - 188) > 30)
+_pot = 'M300 26 L300 150 ' + ' '.join(f'a8 8 0 1 {i % 2} {(-1) ** i * 10} 8' for i in range(6))
+_sk = (
+    k('neu', '<rect class="c" x="0" y="56" width="400" height="150"/>')
+    + z(1, 'neu', '<rect x="0" y="60" width="400" height="140" style="fill:transparent"/>')
+    + z(2, 'zol', '<rect x="0" y="200" width="400" height="100" style="fill:var(--sch-zol-s);opacity:.55"/>', _tl)
+    + z(0, 'pom', f'<path class="w" d="{_ep}"/>')
+    + z(8, 'cze', '<path class="l" style="stroke-width:6" d="M0 176 C50 164 90 186 140 170 C190 156 230 178 270 168"/>')
+    + z(4, 'pom', '<path class="w" d="M146 40 L140 176 C140 196 186 196 184 176 L170 40 Z"/>')
+    + z(3, 'neu', '<path class="l" style="stroke-width:3" d="M150 2 L158 30 L162 182"/>', '<ellipse class="p" style="opacity:.75" cx="162" cy="182" rx="9" ry="7"/>')
+    + z(5, 'zol', '<path class="w" d="M142 92 C120 84 112 106 122 112 C110 122 124 136 140 128 Z"/>')
+    + z(6, 'cze', '<path class="l" style="stroke-width:5" d="M178 138 L232 64"/>')
+    + z(7, 'nie', '<path class="l" style="stroke-width:2.6" d="M300 26 L300 166"/>', *(f'<circle class="w" style="stroke-width:2" cx="{x}" cy="{y}" r="8"/>' for x, y in ((292, 174), (308, 176), (298, 188), (288, 196), (306, 196))))
+    + z(9, 'fio', *(f'<ellipse class="{"w" if r == 22 else "l"}" style="stroke-width:1.2" cx="80" cy="248" rx="{r}" ry="{r * .7:.1f}"/>' for r in (22, 16, 10, 4)))
+    + z(10, 'fio', '<ellipse class="w" cx="250" cy="52" rx="5" ry="8"/>')
+)
+NOWE['Budowa skóry'] = dict(svg=_sk, znaczniki=zn(
+    (40, 40, 'Naskórek', 'nabłonek wielowarstwowy płaski rogowaciejący'),
+    (60, 120, 'Skóra właściwa', 'tkanka łączna z naczyniami, receptorami, gruczołami'),
+    (360, 260, 'Tkanka podskórna', 'tłuszcz — izolacja i magazyn energii'),
+    (152, 10, 'Włos', 'zbudowany z martwych, zrogowaciałych komórek'),
+    (144, 160, 'Mieszek włosowy', 'otacza korzeń włosa'),
+    (124, 108, 'Gruczoł łojowy', 'natłuszcza włos i naskórek'),
+    (210, 94, 'Mięsień przywłośny', 'stroszy włos („gęsia skórka”)'),
+    (300, 182, 'Gruczoł potowy', 'termoregulacja i wydalanie'),
+    (50, 170, 'Naczynie krwionośne', 'termoregulacja przez zwężanie i rozszerzanie'),
+    (80, 248, 'Ciałko blaszkowate', 'receptor ucisku i wibracji'),
+    (250, 52, 'Ciałko dotykowe', 'receptor dotyku')))
