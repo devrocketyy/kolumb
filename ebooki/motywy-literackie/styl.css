@@ -1,0 +1,39 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:10.2pt/1.55 Inter,sans-serif;color:#1b1d22;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.s{width:210mm;height:297mm;padding:16mm 17mm 18mm;position:relative;page-break-after:always;overflow:hidden}
+.hd{position:absolute;top:8mm;left:17mm;right:17mm;display:flex;justify-content:space-between;font-size:6.5pt;letter-spacing:.18em;color:#8a8f99;text-transform:uppercase}
+.hd b{letter-spacing:0;text-transform:none;color:#111;font-size:7pt}
+.nr{position:absolute;bottom:9mm;right:17mm;font-weight:700;font-size:9pt}
+h1{font:900 25pt/1.1 Inter;letter-spacing:-.03em;margin:4mm 0 2mm}
+h1+.bar{width:14mm;height:1.4mm;background:#f5c518;margin-bottom:6mm}
+h2{font:800 12pt Inter;margin:6mm 0 2mm;padding-left:3mm;border-left:1.2mm solid #2f5bea}
+h3{font:700 10.5pt Inter;margin:4mm 0 1mm;color:#2f5bea}
+p{margin:0 0 2.6mm;text-align:justify;hyphens:auto}
+.lead{color:#5a5f6b;font-size:10.5pt}
+.kar{background:#eef3ff;border-radius:4mm;padding:6mm 7mm;margin-bottom:5mm;position:relative}
+.kar .k{font-size:7pt;letter-spacing:.18em;color:#2f5bea;font-weight:700;text-transform:uppercase}
+.kar h1{margin:2mm 0 1mm;font-size:23pt}
+.kar .num{position:absolute;right:7mm;top:5mm;font:900 26pt Inter;color:#b8c8ff}
+.def{font-size:10.6pt;margin:0}
+.tab{width:100%;border-collapse:collapse;font-size:9.3pt;margin:2mm 0 3mm}
+.tab td{border-top:.3mm solid #e2e5ec;padding:2.2mm 2mm;vertical-align:top}
+.tab td:first-child{width:36mm;font-weight:700}
+.tab small{display:block;color:#5a5f6b;font-size:8.3pt;margin-top:.8mm}
+.uw{background:#fff8dc;border-left:1.2mm solid #f5c518;border-radius:2mm;padding:3.5mm 5mm;font-size:9.4pt;margin:3mm 0}
+.uw b:first-child{display:block;margin-bottom:1mm}
+.teza{background:#111;color:#f2f2f1;border-radius:3mm;padding:4mm 5mm;font-size:9.8pt;margin:3mm 0}
+.teza b{display:block;font-size:7pt;letter-spacing:.18em;text-transform:uppercase;color:#f5c518;margin-bottom:1mm}
+ul.p{margin:0 0 2mm;padding-left:5mm}ul.p li{margin-bottom:1.2mm}
+.dwie{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.spis{list-style:none;padding:0;margin:0;columns:2;column-gap:10mm;font-size:9.6pt}
+.spis li{display:flex;gap:3mm;padding:1.7mm 0;border-bottom:.3mm solid #e2e5ec;break-inside:avoid}
+.spis em{font-style:normal;color:#2f5bea;font-weight:700;width:6mm}
+.spis span{flex:1}.spis i{font-style:normal;color:#8a8f99}
+/* okładka */
+.okl{background:#0c0c0c;color:#f2f2f1;padding:0}
+.okl .gw{position:absolute;left:-34mm;top:-6mm;width:110mm}
+.okl .t{position:absolute;left:17mm;top:118mm;font:400 44pt/1.04 Inter;letter-spacing:-.055em}
+.okl .el{position:absolute;right:-22mm;bottom:58mm;width:80mm}
+.okl .cyt{position:absolute;left:8mm;bottom:40mm;font-size:8.5pt;line-height:1.5;letter-spacing:.04em}
+.okl .m{position:absolute;bottom:14mm;left:0;right:0;text-align:center;font-size:9pt;letter-spacing:.04em}
