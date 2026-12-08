@@ -636,6 +636,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-31-tlenki.json",
   "pytania": "podcast/pytania/chemia-31-tlenki.json"
  },
+ "chemia/p/c-wodorotlenki-kwasy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-32-wodorotlenki-kwasy.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-32-wodorotlenki-kwasy.json",
+  "pytania": "podcast/pytania/chemia-32-wodorotlenki-kwasy.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
