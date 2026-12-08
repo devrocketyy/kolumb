@@ -774,6 +774,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-54-cukry.json",
   "pytania": "podcast/pytania/chemia-54-cukry.json"
  },
+ "chemia/d/azotowe-cukry": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-55-powtorka-azotowe-cukry.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-55-powtorka-azotowe-cukry.json",
+  "pytania": "podcast/pytania/chemia-55-powtorka-azotowe-cukry.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
