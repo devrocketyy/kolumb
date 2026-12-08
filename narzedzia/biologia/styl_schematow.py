@@ -10,7 +10,7 @@ def g(kolor, *el):
     return f'<g class="k-{kolor}">' + ''.join(el) + '</g>'
 
 
-def strzalka(pts, kolor='neu', gr=2.2, halo=False):
+def strzalka(pts, kolor='neu', gr=2.2, halo=False, flow=False):
     """Łamana przez punkty pts z grotem na końcu. halo=True — podkład w kolorze tła (przy skrzyżowaniach)."""
     d = 'M' + ' L'.join(f'{x} {y}' for x, y in pts)
     (x1, y1), (x2, y2) = pts[-2], pts[-1]
@@ -23,6 +23,8 @@ def strzalka(pts, kolor='neu', gr=2.2, halo=False):
     d_line = 'M' + ' L'.join(f'{x} {y}' for x, y in pts[:-1]) + f' L{bx:.1f} {by:.1f}'
     out = f'<path class="halo" d="{d}"/>' if halo else ''
     out += f'<path class="l" style="stroke-width:{gr}" d="{d_line}"/><polygon class="p" points="{head}"/>'
+    if flow:
+        out += f'<path class="flow thin" d="{d_line}"/>'
     return g(kolor, out)
 
 
