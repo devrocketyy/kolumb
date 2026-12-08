@@ -138,4 +138,4 @@ from diagramy_anatomia import NOWE as _NOWE  # noqa: E402
 for _lst in S.values():
     for _x in _lst:
         if _x['tytul'] in _NOWE:
-            _x.update(_NOWE[_x['tytul']], viewBox='0 0 400 300')
+            _x.update({'viewBox': '0 0 400 300', **_NOWE[_x['tytul']]})
