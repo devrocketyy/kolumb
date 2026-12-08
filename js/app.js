@@ -4026,7 +4026,28 @@ function schematSvg(x, opts = {}) {
     const lab = opts.labels ? `<text class="pin-name" x="${m.lx + (m.lx > m.x ? 14 : -14)}" y="${m.ly + 4}" text-anchor="${m.lx > m.x ? 'start' : 'end'}">${esc(m.n)}</text>` : '';
     return `<g class="${cls}" data-pin="${i}"><line x1="${m.x}" y1="${m.y}" x2="${m.lx}" y2="${m.ly}"/><circle cx="${m.x}" cy="${m.y}" r="2.6"/><circle class="pin-dot" cx="${m.lx}" cy="${m.ly}" r="10"/><text x="${m.lx}" y="${m.ly + 4}" text-anchor="middle">${i + 1}</text>${lab}</g>`;
   }).join('');
-  return `<div class="schem-fig"><svg viewBox="${esc(x.viewBox || '0 0 400 300')}" role="img" aria-label="${esc(x.tytul)}">${x.svg || ''}${pins}</svg></div>`;
+  // tryb „Wskaż”: bez numerów, tylko punkty do dotknięcia na elementach rysunku
+  const hots = opts.hot ? (x.znaczniki || []).map((m, i) => {
+    const cls = opts.done?.has(i) ? 'hot ok' : opts.bad === i ? 'hot bad' : 'hot';
+    return `<g class="${cls}" data-hot="${i}"><circle class="hot-t" cx="${m.x}" cy="${m.y}" r="17"/><circle class="hot-d" cx="${m.x}" cy="${m.y}" r="6"/></g>`;
+  }).join('') : '';
+  return `<div class="schem-fig ${opts.hot ? 'is-hot' : ''} ${opts.explore ? 'is-explore' : ''}"><svg viewBox="${esc(x.viewBox || '0 0 400 300')}" role="img" aria-label="${esc(x.tytul)}">${x.svg || ''}${opts.hot ? hots : pins}</svg></div>`;
+}
+
+const TRYBY_RYS = [['cwicz', 'Podpisz'], ['wpisz', 'Wpisz'], ['wskaz', 'Wskaż']];
+// odpowiedź wpisana: bez wielkości liter i ogonków, literówka dopuszczalna; „A (B)” przyjmuje też samo A lub B
+function nazwaPasuje(wpis, nazwa) {
+  const w = norm(wpis);
+  if (!w) return false;
+  const warianty = [nazwa, nazwa.replace(/\s*\(.*?\)\s*/g, ' '), ...(nazwa.match(/\(([^)]+)\)/g) || []).map((t) => t.slice(1, -1))].map(norm).filter(Boolean);
+  return warianty.some((v) => v === w || lev(v, w) <= (v.length > 12 ? 2 : v.length > 5 ? 1 : 0));
+}
+const czasTxt = (ms) => { const t = Math.round(ms / 1000); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`; };
+function schemPasek(n) {
+  return `<div class="schem-bar"><span>${sx.krok}/${n}</span>${sx.combo >= 2 ? `<span class="schem-combo">seria ×${sx.combo}</span>` : '<span></span>'}<span class="muted">${czasTxt(Date.now() - sx.start)}</span></div>`;
+}
+function schemTraf(ok) {
+  if (ok) { sx.combo = (sx.combo || 0) + 1; sx.maxCombo = Math.max(sx.maxCombo || 0, sx.combo); } else sx.combo = 0;
 }
 
 function schematKroki(x) {
@@ -4044,27 +4065,42 @@ function viewSchemat(sid, uid, xid, tryb) {
   const base = `#/schemat/${enc(s.id)}/${enc(u.id)}/${enc(x.id)}`;
   const tabs = `<nav class="schem-tabs" aria-label="Tryb">
       <a class="${tryb ? '' : 'on'}" ${tryb ? '' : 'aria-current="page"'} href="${base}">Ucz się</a>
-      <a class="${tryb ? 'on' : ''}" ${tryb ? 'aria-current="page"' : ''} href="${base}/cwicz">${x.typ === 'rysunek' ? 'Podpisz' : 'Ułóż etapy'}</a>
+      ${(x.typ === 'rysunek' ? TRYBY_RYS : [['cwicz', 'Ułóż etapy']]).map(([t, nazwa]) => `<a class="${tryb === t ? 'on' : ''}" ${tryb === t ? 'aria-current="page"' : ''} href="${base}/${t}">${nazwa}</a>`).join('')}
     </nav>`;
   const head = `${pageHead(x.tytul, `#/schematy/${enc(s.id)}/${enc(u.id)}`, `${TYP_SCHEMATU[x.typ] || 'Schemat'} · ${u.nazwa}`)}${tabs}`;
   const r = schematWynik(s.id, u, x);
   if (!tryb) {
     sx = null;
     const legenda = x.typ === 'rysunek'
-      ? `<ol class="schem-legend">${x.znaczniki.map((m) => `<li><b>${esc(m.n)}</b>${m.d ? ` — ${esc(m.d)}` : ''}</li>`).join('')}</ol>`
+      ? `<ol class="schem-legend">${x.znaczniki.map((m, i) => `<li data-pin="${i}"><b>${esc(m.n)}</b>${m.d ? ` — ${esc(m.d)}` : ''}</li>`).join('')}</ol>`
       : schematKroki(x);
     app.innerHTML = `${head}
       ${x.opis ? `<p class="lead">${esc(x.opis)}</p>` : ''}
-      ${x.typ === 'rysunek' || x.svg ? schematSvg(x, { labels: false }) : ''}
+      ${x.typ === 'rysunek' || x.svg ? schematSvg(x, { labels: false, explore: x.typ === 'rysunek' }) : ''}
+      ${x.typ === 'rysunek' ? '<div class="card schem-info" aria-live="polite"><p class="muted">Dotknij numeru na rysunku albo nazwy na liście, żeby zobaczyć, czym jest dany element.</p></div>' : ''}
       ${legenda}
       ${x.uwaga ? `<div class="card schem-tip"><strong>Na maturze</strong><p>${esc(x.uwaga)}</p></div>` : ''}
       <div class="actions"><a class="btn btn-primary btn-xl" href="${base}/cwicz">${ICONS.play}<span>${x.typ === 'rysunek' ? 'Podpisz elementy' : 'Ułóż etapy'}<small>${r ? `najlepszy wynik ${pct(r.best)}%` : 'sprawdź, czy pamiętasz'}</small></span></a></div>
       <div class="review-foot">${sourceTag(x.zrodlo || 'Opracowanie IndexLab') || '<span></span>'}${reportBtn(reportHref(s, u, 'schemat', { id: x.id, przod: x.tytul }))}</div>`;
+    if (x.typ === 'rysunek') {
+      const info = app.querySelector('.schem-info');
+      const pokaz = (i) => {
+        const m = x.znaczniki[i];
+        app.querySelectorAll('.schem-fig .pin').forEach((g, j) => g.classList.toggle('on', j === i));
+        app.querySelectorAll('.schem-legend li').forEach((li, j) => li.classList.toggle('on', j === i));
+        info.innerHTML = `<strong><span class="st-n sm">${i + 1}</span> ${esc(m.n)}</strong>${m.d ? `<p>${esc(m.d)}</p>` : ''}`;
+      };
+      app.querySelectorAll('.schem-fig [data-pin], .schem-legend [data-pin]').forEach((el) => el.addEventListener('click', () => {
+        pokaz(Number(el.dataset.pin));
+        if (el.closest('.schem-legend')) app.querySelector('.schem-fig').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }));
+    }
     return;
   }
-  if (!sx || sx.key !== base) {
+  const key = `${base}/${tryb}`;
+  if (!sx || sx.key !== key) {
     const n = x.typ === 'rysunek' ? x.znaczniki.length : x.kroki.length;
-    sx = { key: base, kolej: shuffle([...Array(n).keys()]), krok: 0, bledy: 0, done: new Set(), zle: null, koniec: false };
+    sx = { key, tryb, kolej: shuffle([...Array(n).keys()]), krok: 0, bledy: 0, done: new Set(), zle: null, koniec: false, start: Date.now(), combo: 0, maxCombo: 0 };
   }
   renderSchematCwicz(s, u, x, head, base);
 }
@@ -4072,6 +4108,7 @@ function viewSchemat(sid, uid, xid, tryb) {
 function zapiszSchemat(s, u, x) {
   const n = x.typ === 'rysunek' ? x.znaczniki.length : x.kroki.length;
   const wynik = Math.max(0, (n - sx.bledy) / n);
+  sx.czas = Date.now() - sx.start;
   const st = store.get();
   st.schematy ||= {};
   const k = schematKey(s.id, u.id, x.id);
@@ -4091,13 +4128,77 @@ function renderSchematCwicz(s, u, x, head, base) {
     app.innerHTML = `${head}
       <div class="empty"><div class="empty-icon">${w >= 1 ? ICONS.trophy : ICONS.target}</div>
         <h1>${w >= 1 ? 'Bezbłędnie!' : `${pct(w)}%`}</h1>
-        <p>${sx.bledy ? `${sx.bledy} ${plural(sx.bledy, 'pomyłka', 'pomyłki', 'pomyłek')} na ${n} ${plural(n, 'element', 'elementy', 'elementów')}.` : 'Wszystko na swoim miejscu.'}</p>
-        <a class="btn btn-primary btn-lg" href="${base}/cwicz" data-again>Jeszcze raz</a>
+        <p>${sx.bledy ? `${String(sx.bledy).replace('.', ',')} ${plural(Math.ceil(sx.bledy), 'pomyłka', 'pomyłki', 'pomyłek')} na ${n} ${plural(n, 'element', 'elementy', 'elementów')}.` : 'Wszystko na swoim miejscu.'}</p>
+        <p class="schem-stats"><span>czas <b>${czasTxt(sx.czas)}</b></span><span>najdłuższa seria <b>${sx.maxCombo}</b></span></p>
+        ${rys ? `<div class="schem-next">${TRYBY_RYS.filter(([t]) => t !== sx.tryb).map(([t, nazwa]) => `<a class="btn btn-ghost" href="${base}/${t}">Spróbuj: ${nazwa}</a>`).join('')}</div>` : ''}
+        <a class="btn btn-primary btn-lg" href="${base}/${sx.tryb}" data-again>Jeszcze raz</a>
         <a class="link-btn" href="${base}">Wróć do schematu</a></div>`;
     app.querySelector('[data-again]').addEventListener('click', (e) => { e.preventDefault(); sx = null; route(); });
     return;
   }
   const prog = `<div class="session-progress">${progressBar(sx.krok / n, 'Postęp')}</div>`;
+  const dalej = () => {
+    sx.krok += 1; sx.zle = null; sx.opcje = null; sx.pokaz = null; sx.podp = 0; sx.bad = null;
+    if (sx.krok >= n) { sx.koniec = true; sx.wynik = zapiszSchemat(s, u, x); }
+    renderSchematCwicz(s, u, x, head, base);
+  };
+  if (rys && sx.tryb === 'wpisz') {
+    const i = sx.kolej[sx.krok], m = x.znaczniki[i];
+    const podp = sx.podp ? `<p class="schem-hint">Zaczyna się na: <b>${esc(m.n.slice(0, sx.podp * 2))}…</b> (${m.n.length} znaków)</p>` : '';
+    app.innerHTML = `${head}${prog}${schemPasek(n)}
+      <p class="schem-q">Wpisz nazwę elementu nr <b>${i + 1}</b>.</p>
+      ${schematSvg(x, { active: i, done: sx.done })}
+      ${sx.pokaz ? `<div class="card schem-fb ${sx.pokaz.ok ? 'ok' : 'bad'}"><strong>${sx.pokaz.ok ? 'Dobrze!' : 'Poprawnie:'} ${esc(m.n)}</strong>${m.d ? `<p>${esc(m.d)}</p>` : ''}</div>
+        <div class="actions"><button type="button" class="btn btn-primary btn-lg" data-dalej>Dalej</button></div>`
+      : `<form class="schem-type" autocomplete="off"><input class="input" name="w" placeholder="nazwa elementu" autocapitalize="off" spellcheck="false" aria-label="Nazwa elementu ${i + 1}">
+        <button class="btn btn-primary" type="submit">Sprawdź</button></form>
+        ${podp}<div class="schem-tools"><button type="button" class="link-btn" data-podp ${sx.podp >= 2 ? 'disabled' : ''}>Podpowiedź (−½ pkt)</button><button type="button" class="link-btn" data-nie>Nie wiem</button></div>`}`;
+    const inp = app.querySelector('.schem-type input');
+    if (inp) {
+      inp.focus({ preventScroll: true });
+      app.querySelector('.schem-type').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const ok = nazwaPasuje(inp.value, m.n);
+        if (!ok && !inp.value.trim()) return;
+        if (ok) sx.done.add(i); else sx.bledy += 1;
+        schemTraf(ok);
+        sx.pokaz = { ok };
+        renderSchematCwicz(s, u, x, head, base);
+      });
+      app.querySelector('[data-podp]').addEventListener('click', () => { sx.podp = (sx.podp || 0) + 1; sx.bledy += 0.25; renderSchematCwicz(s, u, x, head, base); });
+      app.querySelector('[data-nie]').addEventListener('click', () => { sx.bledy += 1; schemTraf(false); sx.pokaz = { ok: false }; renderSchematCwicz(s, u, x, head, base); });
+    } else {
+      const b = app.querySelector('[data-dalej]');
+      b.focus({ preventScroll: true });
+      b.addEventListener('click', dalej);
+    }
+    return;
+  }
+  if (rys && sx.tryb === 'wskaz') {
+    const i = sx.kolej[sx.krok], m = x.znaczniki[i];
+    app.innerHTML = `${head}${prog}${schemPasek(n)}
+      <p class="schem-q">Wskaż na rysunku: <b>${esc(m.n)}</b></p>
+      ${schematSvg(x, { hot: true, done: sx.done, bad: sx.bad })}
+      ${sx.bad != null ? `<p class="schem-hint">To był element: <b>${esc(x.znaczniki[sx.bad].n)}</b>. Szukaj dalej.</p>` : '<p class="schem-hint muted">Dotknij kropki na właściwym elemencie.</p>'}`;
+    app.querySelector('.schem-fig svg').addEventListener('click', (e) => {
+      const g = e.target.closest('[data-hot]');
+      if (!g) return;
+      const j = Number(g.dataset.hot);
+      if (sx.done.has(j)) return;
+      if (j === i) {
+        schemTraf(sx.bad == null);
+        sx.done.add(i);
+        if (m.d) toast(`${m.n} — ${m.d}`);
+        dalej();
+      } else {
+        if (sx.bad == null) sx.bledy += 1;
+        schemTraf(false);
+        sx.bad = j;
+        renderSchematCwicz(s, u, x, head, base);
+      }
+    });
+    return;
+  }
   if (rys) {
     const i = sx.kolej[sx.krok];
     const ok = x.znaczniki[i].n;
@@ -4107,7 +4208,7 @@ function renderSchematCwicz(s, u, x, head, base) {
       sx.opcje = shuffle([ok, ...[...inne, ...obce].slice(0, 3)]);
       sx.opcjeDla = i;
     }
-    app.innerHTML = `${head}${prog}
+    app.innerHTML = `${head}${prog}${schemPasek(n)}
       <p class="schem-q">Co oznaczono numerem <b>${i + 1}</b>?</p>
       ${schematSvg(x, { active: i, done: sx.done })}
       <div class="schem-opts">${sx.opcje.map((t) => `<button type="button" class="btn btn-ghost schem-opt ${sx.zle === t ? 'bad' : ''}" data-opt="${esc(t)}" ${sx.zle === t ? 'disabled' : ''}>${esc(t)}</button>`).join('')}</div>`;
@@ -4115,11 +4216,13 @@ function renderSchematCwicz(s, u, x, head, base) {
       const b = e.target.closest('[data-opt]');
       if (!b) return;
       if (b.dataset.opt === ok) {
+        schemTraf(sx.zle === null);
         sx.done.add(i); sx.krok += 1; sx.zle = null; sx.opcje = null;
         if (sx.krok >= n) { sx.koniec = true; sx.wynik = zapiszSchemat(s, u, x); }
         if (x.znaczniki[i].d) toast(`${ok} — ${x.znaczniki[i].d}`);
       } else {
         if (sx.zle === null) sx.bledy += 1;
+        sx.combo = 0;
         sx.zle = b.dataset.opt;
       }
       renderSchematCwicz(s, u, x, head, base);
@@ -4138,6 +4241,7 @@ function renderSchematCwicz(s, u, x, head, base) {
     if (!b) return;
     const j = Number(b.dataset.step);
     if (j === sx.krok) {
+      schemTraf(sx.zle === null);
       sx.krok += 1; sx.zle = null;
       if (sx.krok >= n) { sx.koniec = true; sx.wynik = zapiszSchemat(s, u, x); }
     } else {
@@ -4328,7 +4432,7 @@ const routes = [
   [/^#\/aktualnosci$/, viewAktualnosci],
   [/^#\/lista\/([^/]+)\/([^/]+)$/, viewLista],
   [/^#\/schematy\/([^/]+)(?:\/([^/]+))?$/, viewSchematy],
-  [/^#\/schemat\/([^/]+)\/([^/]+)\/([^/]+)(?:\/(cwicz))?$/, viewSchemat],
+  [/^#\/schemat\/([^/]+)\/([^/]+)\/([^/]+)(?:\/(cwicz|wpisz|wskaz))?$/, viewSchemat],
   [/^#\/matura(?:\/(proba|cke|dzialy|autorskie))?$/, viewMatura],
   [/^#\/zadania\/([^/]+)\/(a|d|b)\/([^/]+)$/, viewZadania],
   [/^#\/egzamin\/([^/]+)\/([^/]+)$/, viewEgzamin],

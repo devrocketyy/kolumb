@@ -1,4 +1,10 @@
 # Schematy biologii — porcja 5: rysunki z fizjologii człowieka (autorskie, uproszczone).
+import os as _os
+import sys as _sys
+
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from diagramy_v2 import serce_svg  # noqa: E402
+
 S = {}
 
 
@@ -91,19 +97,19 @@ S['b-nerwy'] = [
 ]
 
 S['b-krazenie'] = [
-    dict(typ='rysunek', tytul='Budowa serca człowieka', svg=_serce,
+    dict(typ='rysunek', tytul='Budowa serca człowieka', svg=serce_svg(),
          znaczniki=[
-             (95, 117, 18, 145, 'Prawy przedsionek', 'przyjmuje krew odtlenowaną z żył głównych'),
+             (92, 140, 18, 140, 'Prawy przedsionek', 'przyjmuje krew odtlenowaną z żył głównych'),
              (110, 225, 18, 250, 'Prawa komora', 'tłoczy krew do pnia płucnego'),
-             (305, 117, 385, 175, 'Lewy przedsionek', 'przyjmuje krew natlenioną z żył płucnych'),
-             (285, 230, 385, 250, 'Lewa komora', 'najgrubsza ściana, tłoczy krew do aorty'),
-             (300, 15, 380, 40, 'Aorta', 'krwiobieg duży'),
-             (180, 100, 150, 50, 'Pień płucny', 'krwiobieg mały'),
-             (86, 40, 30, 30, 'Żyła główna górna', ''),
-             (380, 133, 385, 70, 'Żyły płucne', 'krew natleniona z płuc'),
-             (100, 163, 18, 190, 'Zastawka trójdzielna', ''),
-             (307, 163, 385, 205, 'Zastawka dwudzielna (mitralna)', ''),
-             (200, 225, 200, 290, 'Przegroda międzykomorowa', 'oddziela krew natlenioną od odtlenowanej'),
+             (318, 108, 385, 175, 'Lewy przedsionek', 'przyjmuje krew natlenioną z żył płucnych'),
+             (290, 226, 385, 250, 'Lewa komora', 'najgrubsza ściana, tłoczy krew do aorty'),
+             (302, 20, 372, 18, 'Aorta', 'krwiobieg duży'),
+             (180, 64, 120, 14, 'Pień płucny', 'krwiobieg mały'),
+             (78, 40, 26, 40, 'Żyła główna górna', 'krew odtlenowana z górnej części ciała'),
+             (372, 112, 385, 70, 'Żyły płucne', 'krew natleniona z płuc'),
+             (125, 168, 18, 195, 'Zastawka trójdzielna', 'między prawym przedsionkiem a prawą komorą'),
+             (287, 168, 385, 210, 'Zastawka dwudzielna (mitralna)', 'między lewym przedsionkiem a lewą komorą'),
+             (209, 236, 209, 288, 'Przegroda międzykomorowa', 'oddziela krew natlenioną od odtlenowanej'),
          ],
          opis='Schemat serca w widoku od przodu (jak u osoby stojącej naprzeciw).',
          uwaga='Na rysunkach serca prawa strona serca leży po lewej stronie obrazka. Ściana lewej komory jest najgrubsza, bo tłoczy krew do całego ciała.'),

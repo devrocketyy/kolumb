@@ -57,3 +57,23 @@ def krwiobieg_svg():
     o += tekst(12, 292, '■', 'tx k-nie-t', 'start') + tekst(26, 292, 'odtlenowana', 'tx-m', 'start')
     o += tekst(300, 292, '■', 'tx k-cze-t', 'start') + tekst(314, 292, 'natleniona', 'tx-m', 'start')
     return o
+
+
+def _rura(kolor, d, w=20):
+    """Naczynie krwionośne: kontur + wypełnienie (dwie linie o różnej grubości)."""
+    return g(kolor, f'<path class="l" style="stroke-width:{w}" d="{d}"/><path class="l" style="stroke:var(--kk);stroke-width:{w - 6}" d="{d}"/>')
+
+
+def serce_svg():
+    o = _rura('cze', 'M228 160 C226 80 236 42 270 28 C302 16 332 28 338 56')            # aorta
+    o += _rura('nie', 'M78 6 L78 104')                                                   # żyła główna górna
+    o += _rura('cze', 'M394 110 L330 116', 14) + _rura('cze', 'M394 142 L330 140', 14)  # żyły płucne
+    o += g('neu', '<path class="w" style="fill:var(--sch-neu-s)" d="M48 160 C40 110 60 84 100 84 L300 84 C340 84 360 110 352 160 C348 240 262 288 200 292 C138 288 52 240 48 160 Z"/>')
+    o += g('nie', '<rect class="w" x="62" y="96" width="118" height="60" rx="22"/>',
+           '<path class="w" d="M66 176 L188 176 L188 262 C130 252 72 222 66 176 Z"/>')
+    o += g('cze', '<rect class="w" x="220" y="96" width="118" height="60" rx="22"/>',
+           '<path class="w" d="M230 184 L324 184 C320 226 272 254 230 262 Z"/>')
+    # zastawki przedsionkowo-komorowe (płatki)
+    o += g('neu', '<path class="l" style="stroke-width:3.4" d="M96 156 L114 178 M154 156 L136 178 M256 156 L272 180 M318 156 L300 180"/>')
+    o += _rura('nie', 'M196 172 C196 110 192 72 160 48 L136 38')                         # pień płucny (z przodu)
+    return o
