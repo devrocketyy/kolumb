@@ -474,6 +474,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/biologia-84-powtorka-ewolucja-ekologia.json",
   "pytania": "podcast/pytania/biologia-84-powtorka-ewolucja-ekologia.json"
  },
+ "chemia/p/c-atom": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-05-atom.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/chemia-05-atom.json",
+  "pytania": "podcast/pytania/chemia-05-atom.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,

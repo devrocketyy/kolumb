@@ -1460,6 +1460,97 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 .schem-fig .pin.on text { fill: var(--surface); }
 .schem-fig .pin.on line { stroke: var(--text); stroke-width: 1.6; }
 .schem-fig .pin.ok .pin-dot { fill: var(--border); }
+/* schematy v2: kolory z tokenów, osobno dla jasnego i ciemnego motywu (narzedzia/biologia/styl_schematow.py) */
+.schem-fig {
+  --sch-zie: #2F7D4F; --sch-zie-s: #DDEFE3; --sch-cze: #C0392B; --sch-cze-s: #F8DEDB;
+  --sch-nie: #2C5AA8; --sch-nie-s: #DEE7F6; --sch-pom: #C26A0E; --sch-pom-s: #F9E7D3;
+  --sch-fio: #7B3FB0; --sch-fio-s: #ECE2F6; --sch-zol: #A67C00; --sch-zol-s: #F7EDC6;
+  --sch-neu: var(--text); --sch-neu-s: color-mix(in srgb, var(--text) 10%, var(--surface)); --sch-cyto: color-mix(in srgb, var(--text) 4%, var(--surface));
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .schem-fig {
+    --sch-zie: #5DBE84; --sch-zie-s: #173022; --sch-cze: #F07A6E; --sch-cze-s: #3A1C19;
+    --sch-nie: #7FA6EC; --sch-nie-s: #17233A; --sch-pom: #F0A257; --sch-pom-s: #38250F;
+    --sch-fio: #B98BE8; --sch-fio-s: #28193A; --sch-zol: #E3C04D; --sch-zol-s: #332B10;
+  }
+}
+:root[data-theme="dark"] .schem-fig {
+  --sch-zie: #5DBE84; --sch-zie-s: #173022; --sch-cze: #F07A6E; --sch-cze-s: #3A1C19;
+  --sch-nie: #7FA6EC; --sch-nie-s: #17233A; --sch-pom: #F0A257; --sch-pom-s: #38250F;
+  --sch-fio: #B98BE8; --sch-fio-s: #28193A; --sch-zol: #E3C04D; --sch-zol-s: #332B10;
+}
+.schem-fig .k-zie { --k: var(--sch-zie); --kk: var(--sch-zie-s); }
+.schem-fig .k-cze { --k: var(--sch-cze); --kk: var(--sch-cze-s); }
+.schem-fig .k-nie { --k: var(--sch-nie); --kk: var(--sch-nie-s); }
+.schem-fig .k-pom { --k: var(--sch-pom); --kk: var(--sch-pom-s); }
+.schem-fig .k-fio { --k: var(--sch-fio); --kk: var(--sch-fio-s); }
+.schem-fig .k-zol { --k: var(--sch-zol); --kk: var(--sch-zol-s); }
+.schem-fig .k-neu { --k: var(--sch-neu); --kk: var(--sch-neu-s); }
+.schem-fig .w { fill: var(--kk); stroke: var(--k); stroke-width: 1.8; stroke-linejoin: round; }
+.schem-fig .l { fill: none; stroke: var(--k); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.schem-fig .p { fill: var(--k); stroke: none; }
+.schem-fig .c { fill: var(--sch-cyto); }
+.schem-fig .m { stroke: var(--k); stroke-width: 3; }
+.schem-fig .halo { fill: none; stroke: var(--surface); stroke-width: 9; }
+.schem-fig .kap { fill: none; stroke-width: 2.4; stroke-linecap: round; }
+.schem-fig .tx, .schem-fig .tx-b, .schem-fig .tx-m { fill: var(--text); font-size: 14px; }
+.schem-fig .tx-b { font-weight: 700; }
+.schem-fig .tx-m { fill: var(--text-2); }
+.schem-fig .k-nie-t { fill: var(--sch-nie); } .schem-fig .k-cze-t { fill: var(--sch-cze); }
+/* czytelniejsze znaczniki i ciemniejsze wypełnienie f2 (w ciemnym motywie było prawie niewidoczne) */
+.schem-fig .f2 { fill: color-mix(in srgb, var(--text) 18%, var(--surface)); }
+.schem-fig .pin .pin-dot { r: 11.5px; }
+.schem-fig .pin text { font-size: 12.5px; }
+/* interaktywność schematów: zwiedzanie, „Wpisz”, „Wskaż”, seria */
+.schem-fig { --ok-c: var(--sch-zie); --ok-s: var(--sch-zie-s); --bad-c: var(--sch-cze); --bad-s: var(--sch-cze-s); }
+.schem-fig.is-explore .pin { cursor: pointer; }
+.schem-fig .pin .pin-dot { transition: fill .15s, stroke .15s; }
+.schem-fig .pin.on .pin-dot { animation: pinPuls 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.schem-fig .pin.ok .pin-dot { fill: var(--ok-s); stroke: var(--ok-c); }
+@keyframes pinPuls { 50% { transform: scale(1.18); } }
+.schem-fig .hot { cursor: pointer; }
+.schem-fig .hot-t { fill: transparent; stroke: none; }
+.schem-fig .hot-d { fill: var(--surface); stroke: var(--text); stroke-width: 2.4; transition: r .15s; }
+.schem-fig .hot:hover .hot-d { r: 8px; }
+.schem-fig .hot-d { animation: hotPuls 2s ease-in-out infinite; }
+@keyframes hotPuls { 50% { stroke-width: 4; } }
+.schem-fig .hot.ok .hot-d { fill: var(--ok-c); stroke: var(--surface); animation: none; }
+.schem-fig .hot.bad .hot-d { fill: var(--bad-c); stroke: var(--surface); animation: hotZle .35s; transform-box: fill-box; transform-origin: center; }
+@keyframes hotZle { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+.schem-legend li { cursor: pointer; border-radius: 8px; padding: 2px 6px; margin-left: -6px; }
+.schem-legend li.on { background: var(--surface-2); }
+.schem-info { min-height: 64px; }
+.schem-info p { margin: 6px 0 0; color: var(--text-2); }
+.st-n.sm { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--text); color: var(--surface); font-size: 12px; margin-right: 4px; }
+.schem-bar { display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 600; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+.schem-combo { background: var(--flame, var(--text)); color: #fff; border-radius: 99px; padding: 2px 10px; font-size: 13px; animation: comboPop .3s; }
+@keyframes comboPop { 0% { transform: scale(.6); } 70% { transform: scale(1.15); } }
+.schem-type { display: flex; gap: 8px; margin: 10px 0 6px; }
+.schem-type .input { flex: 1; min-width: 0; height: var(--tap); padding: 0 14px; border-radius: var(--radius-sm); border: 2px solid var(--border-2); background: var(--surface); color: var(--text); font: inherit; font-size: 16px; }
+.schem-type .input:focus { outline: none; border-color: var(--text); }
+.schem-tools { display: flex; gap: 18px; }
+.schem-hint { margin: 6px 0; }
+.schem-fb.ok { border-color: var(--sch-zie, var(--text)); }
+.schem-fb.bad { border-color: var(--sch-cze, var(--text)); }
+.schem-fb { --sch-zie: #2F7D4F; --sch-cze: #C0392B; animation: comboPop .25s; }
+.schem-fb p { margin: 6px 0 0; color: var(--text-2); }
+.schem-stats { display: flex; gap: 16px; justify-content: center; color: var(--text-2); }
+.schem-next { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .schem-fig *, .schem-combo, .schem-fb { animation: none !important; } }
+/* struktury klikalne (data-z): podświetlenie całego elementu, przepływ krwi */
+.schem-fig [data-z] { cursor: pointer; transition: opacity .2s, filter .2s; }
+.schem-fig svg.has-sel [data-z]:not(.sel) { opacity: .3; }
+.schem-fig [data-z].sel .w, .schem-fig [data-z].sel .l:first-child { stroke-width: 3.2px; }
+.schem-fig [data-z].sel { filter: drop-shadow(0 0 5px color-mix(in srgb, var(--k, var(--text)) 70%, transparent)); }
+.is-hot [data-z]:hover { filter: drop-shadow(0 0 4px color-mix(in srgb, var(--text) 45%, transparent)); }
+.schem-fig [data-z].zok { filter: drop-shadow(0 0 4px var(--sch-zie)); }
+.schem-fig [data-z].zok .w { stroke: var(--sch-zie); }
+.schem-fig [data-z].zbad { animation: hotZle .35s; }
+.schem-fig [data-z].zhint, .schem-fig .hot.zhint .hot-d { animation: zMiga .8s ease-in-out infinite; }
+@keyframes zMiga { 50% { opacity: .25; } }
+.schem-fig .flow { fill: none; stroke: var(--surface); stroke-width: 2.6; stroke-dasharray: 3 13; stroke-linecap: round; opacity: .9; animation: przeplyw 1.2s linear infinite; pointer-events: none; }
+.schem-fig .flow.thin { stroke: var(--k); stroke-width: 6; stroke-dasharray: 2 18; opacity: .55; }
+@keyframes przeplyw { to { stroke-dashoffset: -16; } }
 .schem-legend { display: grid; gap: 6px; padding-left: 26px; margin: 8px 0 16px; }
 .schem-legend li { line-height: 1.45; }
 .schem-steps { list-style: none; padding: 0; margin: 10px 0 14px; display: grid; gap: 0; }
