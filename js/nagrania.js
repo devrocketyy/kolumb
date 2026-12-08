@@ -570,6 +570,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-20-rownowaga.json",
   "pytania": "podcast/pytania/chemia-20-rownowaga.json"
  },
+ "chemia/d/kinetyka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-21-powtorka-kinetyka.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-21-powtorka-kinetyka.json",
+  "pytania": "podcast/pytania/chemia-21-powtorka-kinetyka.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
