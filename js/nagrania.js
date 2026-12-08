@@ -600,6 +600,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-25-powtorka-roztwory.json",
   "pytania": "podcast/pytania/chemia-25-powtorka-roztwory.json"
  },
+ "chemia/p/c-kwasy-zasady": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-26-kwasy-zasady.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/chemia-26-kwasy-zasady.json",
+  "pytania": "podcast/pytania/chemia-26-kwasy-zasady.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
