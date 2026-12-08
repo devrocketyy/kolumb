@@ -756,6 +756,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-51-powtorka-tlenowe.json",
   "pytania": "podcast/pytania/chemia-51-powtorka-tlenowe.json"
  },
+ "chemia/p/c-aminy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-52-aminy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-52-aminy.json",
+  "pytania": "podcast/pytania/chemia-52-aminy.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
