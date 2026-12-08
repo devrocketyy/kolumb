@@ -588,6 +588,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-23-rozpuszczalnosc.json",
   "pytania": "podcast/pytania/chemia-23-rozpuszczalnosc.json"
  },
+ "chemia/p/c-mieszanie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-24-mieszanie.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-24-mieszanie.json",
+  "pytania": "podcast/pytania/chemia-24-mieszanie.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
