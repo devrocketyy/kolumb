@@ -288,3 +288,249 @@ S('Niż baryczny w planie',
   + z(0, 'neu', '<circle class="p" cx="190" cy="150" r="7"/>') + tekst(190, 132, 'N', 'tx-b')
   + z(5, 'neu', ar([(260, 54), (150, 66)], 'neu', 2.6)),
   (190, 150), (290, 190), (130, 240), (206, 226), (370, 150), (206, 60))
+
+
+# ================= KLIMATY =================
+MIES = 'IFMAMJJASOND'
+
+
+def klimatogram(tyt, T, P, tz, pz, opis, piny):
+    """T, P — 12 wartości; tz=(min,max) skali temperatury, pz=max opadów. piny: ('t', m) | ('p', m) | ('y', temp)."""
+    X0, X1, Y0, Y1 = 50, 330, 250, 40
+    W = (X1 - X0) / 12
+    ty = lambda t: Y0 - (t - tz[0]) * (Y0 - Y1) / (tz[1] - tz[0])
+    py = lambda p: Y0 - p * (Y0 - Y1) / pz
+    mx = lambda m: X0 + W * (m + .5)
+    o = k('neu', ''.join(f'<path class="l" style="stroke-width:1;opacity:.25" d="M{X0} {Y0 - i * (Y0 - Y1) / 4:.1f} L{X1} {Y0 - i * (Y0 - Y1) / 4:.1f}"/>' for i in range(1, 5)))
+    zz = [p for p in piny]
+    for m in range(12):
+        i = zz.index(('p', m)) if ('p', m) in zz else None
+        r = f'<rect class="w" x="{X0 + W * m + 2:.1f}" y="{py(P[m]):.1f}" width="{W - 4:.1f}" height="{Y0 - py(P[m]):.1f}" rx="2"/>'
+        o += z(i, 'nie', r) if i is not None else k('nie', r)
+    if tz[0] < 0 < tz[1]:
+        i = zz.index(('y', 0)) if ('y', 0) in zz else None
+        l = f'<path class="l" style="stroke-width:1.6;stroke-dasharray:6 4" d="M{X0} {ty(0):.1f} L{X1} {ty(0):.1f}"/>'
+        o += z(i, 'neu', l) if i is not None else k('neu', l)
+    o += k('cze', '<path class="l" style="stroke-width:3;fill:none;stroke-linejoin:round" d="M' + ' L'.join(f'{mx(m):.1f} {ty(T[m]):.1f}' for m in range(12)) + '"/>')
+    for m in range(12):
+        i = zz.index(('t', m)) if ('t', m) in zz else None
+        c = f'<circle class="p" style="stroke:var(--surface);stroke-width:1.5" cx="{mx(m):.1f}" cy="{ty(T[m]):.1f}" r="{5 if i is not None else 3.5}"/>'
+        o += z(i, 'cze', c) if i is not None else k('cze', c)
+    o += k('neu', f'<path class="l" style="stroke-width:1.6" d="M{X0} {Y1} L{X0} {Y0} L{X1} {Y0} L{X1} {Y1}"/>')
+    for i in range(5):
+        t = tz[0] + i * (tz[1] - tz[0]) / 4
+        o += tekst(X0 - 6, ty(t) + 4, f'{t:g}'.replace('-', '−'), 'tx-m', 'end') + tekst(X1 + 6, py(i * pz / 4) + 4, f'{i * pz / 4:g}', 'tx-m', 'start')
+    o += ''.join(tekst(mx(m), Y0 + 15, MIES[m], 'tx-m') for m in range(12))
+    o += tekst(X0 - 6, Y1 - 10, '°C', 'tx-m', 'end') + tekst(X1 + 6, Y1 - 10, 'mm', 'tx-m', 'start') + tekst(190, 290, opis, 'tx-m')
+    pos = []
+    for a, b in piny:
+        pos.append((mx(b), ty(T[b])) if a == 't' else (mx(b), py(P[b]) - 2) if a == 'p' else (X0 + 30, ty(b)))
+    S(tyt, o, *pos)
+
+
+klimatogram('Klimatogram: klimat umiarkowany przejściowy (Warszawa)', [-2, -1, 3, 9, 14, 17, 19, 18, 14, 9, 4, 0], [30, 28, 33, 38, 55, 65, 75, 60, 45, 38, 38, 40],
+            (-10, 30), 100, 'średnia 8,7°C · amplituda 21°C · opady 545 mm', [('t', 0), ('t', 6), ('p', 6), ('p', 1)])
+klimatogram('Klimatogram: klimat umiarkowany morski (Brest)', [7, 7, 8, 10, 13, 15, 17, 17, 16, 13, 10, 8], [130, 100, 90, 70, 70, 50, 50, 60, 80, 110, 120, 140],
+            (0, 40), 160, 'średnia 11,8°C · amplituda 10°C · opady 1070 mm', [('t', 0), ('t', 7), ('p', 11), ('p', 5)])
+klimatogram('Klimatogram: klimat równikowy wilgotny', [27, 27, 27, 27, 27, 26, 26, 26, 27, 27, 27, 27], [250, 230, 260, 280, 240, 180, 170, 180, 200, 240, 260, 270],
+            (-10, 30), 400, 'średnia 26,8°C · amplituda 1°C · opady 2760 mm', [('t', 1), ('p', 3), ('p', 6), ('y', 0)])
+klimatogram('Klimatogram: klimat śródziemnomorski', [10, 11, 13, 15, 19, 23, 26, 26, 23, 19, 14, 11], [80, 70, 55, 40, 25, 8, 2, 4, 25, 60, 85, 90],
+            (0, 40), 120, 'średnia 17,5°C · amplituda 16°C · opady 544 mm', [('t', 6), ('p', 6), ('p', 11), ('t', 0)])
+klimatogram('Klimatogram: klimat umiarkowany kontynentalny chłodny (tajga)', [-38, -33, -20, -5, 7, 16, 19, 15, 6, -8, -27, -36], [8, 6, 5, 8, 15, 30, 40, 38, 22, 15, 12, 9],
+            (-40, 40), 80, 'średnia −8,7°C · amplituda 57°C · opady 208 mm', [('t', 0), ('t', 6), ('p', 7), ('y', 0)])
+klimatogram('Klimatogram: klimat zwrotnikowy suchy (pustynia)', [13, 15, 19, 24, 28, 31, 32, 32, 29, 25, 19, 14], [3, 2, 2, 1, 0, 0, 0, 1, 0, 1, 2, 3],
+            (0, 40), 20, 'średnia 23,4°C · amplituda 19°C · opady 15 mm', [('t', 6), ('t', 0), ('p', 5)])
+
+_kont = 'M120 30 L300 30 C330 60 330 100 300 130 C290 170 270 200 250 240 C235 270 215 285 200 285 C185 270 170 240 160 200 C140 160 110 130 100 90 C95 60 105 40 120 30Z'
+S('Strefy klimatyczne na kontynencie modelowym',
+  k('nie', '<rect class="w" style="stroke:none;opacity:.7" x="0" y="0" width="400" height="300"/>')
+  + f'<clipPath id="g-kont"><path d="{_kont}"/></clipPath><g clip-path="url(#g-kont)">'
+  + k('zie', '<rect style="fill:var(--sch-cyto)" x="0" y="0" width="400" height="300"/>')
+  + z(4, 'nie', '<rect class="w" style="stroke:none" x="0" y="0" width="400" height="82"/>')
+  + z(1, 'pom', '<path class="w" style="stroke:none" d="M0 82 L290 82 L270 128 L0 128Z"/>', '<path class="w" style="stroke:none" d="M0 182 L240 182 L230 225 L0 225Z"/>')
+  + z(3, 'zie', '<path class="w" style="stroke:none" d="M290 82 L400 82 L400 128 L270 128Z"/>', '<path class="w" style="stroke:none" d="M240 182 L400 182 L400 240 L230 225Z"/>')
+  + k('nie', '<rect class="w" style="stroke:none" x="0" y="240" width="400" height="60"/>')
+  + z(0, 'zie', '<rect class="p" style="stroke:none;opacity:.7" x="0" y="128" width="400" height="54"/>')
+  + z(2, 'pom', '<path class="p" style="stroke:none;opacity:.8" d="M150 182 L186 182 L196 250 L170 250Z"/>')
+  + '</g>' + k('neu', f'<path class="l" style="stroke-width:2;fill:none" d="{_kont}"/>', '<path class="l" style="stroke-width:1;stroke-dasharray:4 4;opacity:.7" d="M0 155 L400 155"/>')
+  + tekst(392, 150, '0°', 'tx-m', 'end'),
+  (220, 155), (190, 105), (176, 214), (306, 104), (220, 56))
+
+S('Wiatry lokalne basenu Morza Śródziemnego (schemat)',
+  k('pom', '<rect class="w" style="stroke:none;opacity:.6" x="0" y="0" width="400" height="300"/>')
+  + k('nie', '<path class="w" d="M10 176 C80 150 140 168 180 156 C196 128 214 104 240 110 C250 138 262 160 300 156 C340 152 370 160 392 176 C392 210 340 226 270 222 C200 232 120 236 40 226 C16 220 6 196 10 176Z"/>')
+  + tekst(80, 60, 'Francja', 'tx-m') + tekst(300, 60, 'Bałkany', 'tx-m') + tekst(200, 276, 'Sahara', 'tx-m') + tekst(130, 200, 'Morze Śródziemne', 'tx-m')
+  + z(0, 'nie', ar([(110, 40), (110, 82), (124, 150)], 'nie', 4))
+  + z(1, 'fio', ar([(300, 80), (246, 128)], 'fio', 4))
+  + z(2, 'cze', ar([(220, 290), (220, 240), (200, 176)], 'cze', 4)),
+  (112, 100), (276, 102), (216, 222))
+
+S('Monsun letni i zimowy w Azji Południowej',
+  k('nie', '<rect class="w" style="stroke:none;opacity:.8" x="0" y="0" width="400" height="300"/>')
+  + k('neu', '<path class="l" style="stroke-width:1;opacity:.5" d="M200 0 L200 300"/>')
+  + ''.join(grunt(f'M{o} 0 L{o + 196} 0 L{o + 196} 110 L{o + 130} 120 L{o + 98} 196 L{o + 66} 120 L{o} 112Z', 'pom') for o in (2, 202))
+  + tekst(16, 290, 'lato', 'tx-b', 'start') + tekst(216, 290, 'zima', 'tx-b', 'start')
+  + z(0, 'cze', '<circle class="w" cx="100" cy="50" r="16"/>') + tekst(100, 56, 'N', 'tx-b')
+  + z(1, 'nie', '<circle class="w" style="fill:var(--surface)" cx="100" cy="250" r="16"/>') + tekst(100, 256, 'W', 'tx-b')
+  + k('nie', ar([(80, 236), (60, 140)], 'nie', 3), ar([(120, 236), (140, 140)], 'nie', 3))
+  + z(2, 'nie', chmura(100, 96, .9), deszcz(82, 116, 116, 134))
+  + z(3, 'nie', '<circle class="w" style="fill:var(--surface)" cx="300" cy="50" r="16"/>') + tekst(300, 56, 'W', 'tx-b')
+  + k('pom', ar([(286, 70), (262, 160)], 'pom', 3), ar([(314, 70), (338, 160)], 'pom', 3)),
+  (100, 50), (100, 250), (100, 100), (300, 50))
+
+
+# ================= ŚRODOWISKO =================
+S('Lej depresyjny wokół kopalni odkrywkowej',
+  niebo(80) + k('zol', '<rect class="w" style="stroke:none" x="0" y="80" width="400" height="90"/>')
+  + z(0, 'neu', '<rect class="p" style="stroke:none;opacity:.75" x="0" y="170" width="400" height="30"/>')
+  + k('pom', '<rect class="w" style="stroke:none" x="0" y="200" width="400" height="100"/>')
+  + k('neu', '<path style="fill:var(--sch-cyto);stroke:var(--k);stroke-width:2" d="M130 80 L160 176 L240 176 L270 80Z"/>')
+  + z(4, 'nie', '<path class="l" style="stroke-width:2;stroke-dasharray:6 4" d="M0 100 L400 100"/>')
+  + z(2, 'nie', '<path class="l" style="stroke-width:3;fill:none" d="M0 104 C80 108 130 150 158 192 M242 192 C270 150 320 108 400 104"/>')
+  + z(1, 'neu', '<path class="l" style="stroke-width:3" d="M146 78 L146 196 M254 78 L254 196"/>', ar([(140, 190), (140, 100)], 'nie', 2), ar([(260, 190), (260, 100)], 'nie', 2))
+  + z(3, 'neu', dom(40, 80, 16, 18, False), '<path class="l" style="stroke-width:2.4" d="M70 80 L70 118 M64 80 L76 80"/>')
+  + tekst(200, 150, 'odkrywka', 'tx-m'),
+  (200, 186), (146, 66), (110, 140), (70, 108), (340, 100))
+
+S('Mała retencja w krajobrazie rolniczym',
+  k('zol', '<rect class="w" style="stroke:none;opacity:.6" x="0" y="0" width="400" height="300"/>')
+  + k('neu', '<path class="l" style="stroke-width:1;opacity:.35" d="M0 100 L400 100 M140 0 L140 300 M260 100 L260 300"/>')
+  + z(0, 'zie', *(f'<circle class="w" cx="{x}" cy="40" r="12"/>' for x in range(160, 400, 28)))
+  + z(1, 'neu', dom(30, 70, 26, 34, False), '<rect class="w" style="fill:var(--sch-nie-s)" x="70" y="54" width="16" height="16" rx="3"/>')
+  + z(2, 'nie', '<ellipse class="w" cx="200" cy="170" rx="42" ry="24"/>')
+  + z(3, 'nie', '<path class="l" style="stroke-width:4" d="M0 270 L400 270"/>', '<rect class="w" style="fill:var(--surface)" x="190" y="258" width="10" height="24"/>')
+  + z(4, 'zie', '<path class="w" style="stroke-dasharray:4 3" d="M290 150 C320 130 380 140 384 180 C380 220 320 226 300 210 C280 196 276 166 290 150Z"/>', ''.join(f'<path class="l" style="stroke-width:1.4" d="M{x} 190 L{x} 176 M{x - 4} 192 L{x - 6} 180"/>' for x in (310, 330, 350, 366))),
+  (220, 40), (78, 62), (200, 170), (195, 270), (336, 170))
+
+_ik = {
+    'gora': '<path class="w" d="M-14 10 L0 -12 L14 10Z"/>',
+    'fabryka': '<path class="w" d="M-14 10 L-14 -4 L-6 2 L-6 -4 L2 2 L2 -12 L8 -12 L8 2 L14 2 L14 10Z"/>',
+    'torba': '<path class="w" d="M-11 -6 L11 -6 L13 11 L-13 11Z M-5 -6 C-5 -14 5 -14 5 -6"/>',
+    'smieci': '<path class="w" d="M-16 12 C-12 -6 -4 -12 2 -10 C8 -14 16 -2 16 12Z"/>',
+    'olowek': '<path class="w" d="M-12 10 L-14 14 L-10 12 L10 -8 L6 -12 L-12 6Z"/>',
+    'klucz': '<path class="w" d="M-12 12 L4 -4 A7 7 0 1 1 10 2 L-6 18Z"/>',
+}
+
+
+def ikona(nazwa, x, y, kol):
+    return f'<g class="k-{kol}" transform="translate({x} {y})"><circle class="w" style="fill:var(--surface)" r="22"/>{_ik[nazwa]}</g>'
+
+
+_rec = ''.join(f'<path class="l" style="stroke-width:3;fill:none" d="M{pt(0, 0, 11, a)[0]:.1f} {pt(0, 0, 11, a)[1]:.1f} A11 11 0 0 1 {pt(0, 0, 11, a + 90)[0]:.1f} {pt(0, 0, 11, a + 90)[1]:.1f}"/>' for a in (0, 120, 240))
+S('Gospodarka liniowa a gospodarka o obiegu zamkniętym',
+  tekst(10, 20, 'liniowa', 'tx-b', 'start') + tekst(10, 140, 'o obiegu zamkniętym', 'tx-b', 'start')
+  + ikona('gora', 50, 70, 'neu') + ikona('fabryka', 150, 70, 'neu') + ikona('torba', 250, 70, 'neu')
+  + k('neu', ar([(74, 70), (124, 70)], 'neu', 2), ar([(174, 70), (224, 70)], 'neu', 2), ar([(274, 70), (322, 70)], 'neu', 2))
+  + z(0, 'cze', ikona('smieci', 350, 70, 'cze'))
+  + k('zie', '<circle class="l" style="fill:none;stroke-width:2.4;stroke-dasharray:8 5" cx="250" cy="222" r="56"/>')
+  + z(1, 'fio', ikona('olowek', 250, 166, 'fio'))
+  + z(2, 'pom', ikona('klucz', 306, 222, 'pom'))
+  + z(3, 'zie', f'<g class="k-zie" transform="translate(194 222)"><circle class="w" style="fill:var(--surface)" r="22"/>{_rec}</g>')
+  + k('neu', ikona('torba', 250, 278, 'neu'))
+  + z(4, 'nie', ikona('gora', 70, 222, 'nie'), ar([(94, 222), (168, 222)], 'nie', 1.6)),
+  (350, 70), (250, 166), (306, 222), (194, 222), (70, 222))
+
+S('Obieg węgla w przyrodzie',
+  niebo(200) + grunt('M0 200 L260 200 L260 300 L0 300Z', 'pom') + k('nie', '<rect class="w" x="260" y="190" width="140" height="110"/>')
+  + k('neu', '<rect class="p" style="stroke:none;opacity:.3" x="0" y="262" width="260" height="38"/>')
+  + k('neu', '<rect class="w" style="fill:var(--surface)" x="150" y="20" width="100" height="34" rx="17"/>') + tekst(200, 43, 'CO₂', 'tx-b')
+  + k('zie', '<path class="w" d="M44 200 L44 160 M44 160 m-26 0 a26 26 0 1 0 52 0 a26 26 0 1 0 -52 0"/>', '<rect class="p" x="40" y="168" width="8" height="32"/>')
+  + z(0, 'zie', ar([(96, 52), (60, 120)], 'zie', 3))
+  + z(1, 'pom', ar([(110, 190), (148, 66)], 'pom', 3))
+  + z(2, 'neu', '<path class="w" d="M180 200 L180 160 L200 170 L200 160 L220 170 L220 140 L232 140 L232 200Z"/>', ar([(226, 132), (214, 66)], 'neu', 3))
+  + z(3, 'nie', ar([(256, 52), (316, 180)], 'nie', 3), ar([(336, 180), (276, 50)], 'nie', 3))
+  + z(4, 'neu', ar([(60, 216), (60, 258)], 'neu', 3)) + tekst(130, 286, 'węgiel, ropa, gaz', 'tx-m'),
+  (78, 86), (129, 128), (220, 100), (296, 116), (60, 238))
+
+
+# ================= OCEANY =================
+S('Profil dna oceanu: szelf, stok, rów',
+  niebo(60) + k('nie', '<rect class="w" style="stroke:none" x="0" y="60" width="400" height="240"/>')
+  + k('neu', '<path class="l" style="stroke-width:1.4;stroke-dasharray:6 4" d="M0 60 L400 60"/>') + tekst(392, 54, 'poziom morza', 'tx-m', 'end')
+  + k('pom', '<path class="w" d="M0 300 L0 40 L60 40 L66 75 L120 75 L150 85 L200 220 L240 240 L290 240 L305 290 L315 290 L330 200 L360 150 L400 130 L400 300Z"/>')
+  + z(0, 'zie', '<path class="l" style="stroke-width:4" d="M66 75 L150 85"/>')
+  + z(1, 'pom', '<path class="l" style="stroke-width:4" d="M150 85 L200 220"/>')
+  + z(2, 'neu', '<path class="l" style="stroke-width:4" d="M240 240 L290 240"/>')
+  + z(3, 'nie', '<path class="l" style="stroke-width:4" d="M290 240 L305 290 L315 290 L330 200"/>')
+  + z(4, 'cze', '<path class="l" style="stroke-width:4" d="M330 200 L360 150 L400 130"/>') + grunt('M0 40 L60 40 L66 75 L0 75Z'),
+  (104, 80), (175, 152), (265, 240), (310, 272), (360, 150))
+
+S('Wiry prądów oceanicznych (model oceanu)',
+  k('nie', '<rect class="w" style="stroke:none;opacity:.8" x="0" y="0" width="400" height="300"/>')
+  + grunt('M0 0 L56 0 L56 300 L0 300Z') + grunt('M344 0 L400 0 L400 300 L344 300Z')
+  + k('neu', '<path class="l" style="stroke-width:1;stroke-dasharray:4 4;opacity:.6" d="M56 150 L344 150"/>')
+  + z(0, 'cze', ar([(84, 126), (84, 40)], 'cze', 3.4), ar([(84, 174), (84, 260)], 'cze', 3.4))
+  + k('neu', ar([(100, 28), (300, 28)], 'neu', 2.6), ar([(100, 272), (300, 272)], 'neu', 2.6))
+  + z(1, 'nie', ar([(316, 40), (316, 126)], 'nie', 3.4), ar([(316, 260), (316, 174)], 'nie', 3.4))
+  + z(2, 'zie', ar([(300, 136), (100, 136)], 'zie', 3), ar([(300, 164), (100, 164)], 'zie', 3))
+  + z(4, 'neu', '<path class="l" style="stroke-width:2;fill:none;stroke-dasharray:3 5" d="M240 82 A40 26 0 1 1 236 72"/>', '<polygon class="p" points="236,72 228,64 226,78"/>')
+  + z(3, 'neu', '<path class="l" style="stroke-width:2;fill:none;stroke-dasharray:3 5" d="M240 218 A40 26 0 1 0 236 228"/>', '<polygon class="p" points="236,228 228,236 226,222"/>'),
+  (84, 84), (316, 84), (200, 136), (200, 218), (200, 82))
+
+_wulk = lambda x, h, w: f'M{x - w} 150 L{x - w * .3} {150 - h} L{x + w * .3} {150 - h} L{x + w} 150Z'
+S('Powstawanie atolu (teoria Darwina)',
+  niebo(150) + k('nie', '<rect class="w" style="stroke:none" x="0" y="150" width="400" height="150"/>')
+  + k('neu', '<path class="l" style="stroke-width:1;opacity:.4" d="M133 20 L133 280 M266 20 L266 280"/>')
+  + tekst(66, 30, '1', 'tx-b') + tekst(200, 30, '2', 'tx-b') + tekst(333, 30, '3', 'tx-b')
+  + z(0, 'zie', f'<path class="w" d="{_wulk(66, 80, 56)}"/>') + k('pom', '<path class="w" d="M8 150 L16 142 L26 150Z M106 150 L116 142 L124 150Z"/>')
+  + k('neu', f'<path class="w" style="opacity:.5" d="M140 260 L180 120 L220 120 L260 260Z"/>')
+  + z(1, 'zie', f'<path class="w" d="M178 150 L192 124 L208 124 L222 150Z"/>') + k('pom', '<path class="w" d="M146 150 L152 134 L160 134 L166 150Z M234 150 L240 134 L248 134 L254 150Z"/>')
+  + k('neu', '<path class="w" style="opacity:.5" d="M276 270 L312 170 L354 170 L390 270Z"/>')
+  + z(2, 'nie', '<rect class="w" style="fill:var(--sch-cyto)" x="296" y="140" width="74" height="10"/>')
+  + z(3, 'pom', '<path class="w" d="M276 152 L284 134 L296 134 L298 152Z M370 152 L372 134 L384 134 L392 152Z"/>'),
+  (66, 100), (200, 130), (333, 145), (384, 130))
+
+S('Pływy syzygijne i kwadraturowe',
+  z(3, 'zol', '<circle class="w" cx="-10" cy="150" r="56"/>')
+  + k('neu', '<path class="l" style="stroke-width:1;stroke-dasharray:4 6;opacity:.6" d="M46 80 L360 80"/>')
+  + z(2, 'nie', '<ellipse class="w" style="opacity:.9" cx="200" cy="80" rx="46" ry="30"/>') + k('zie', '<circle class="w" cx="200" cy="80" r="26"/>')
+  + z(0, 'neu', '<circle class="w" cx="340" cy="80" r="12"/>')
+  + k('nie', '<ellipse class="w" style="opacity:.9" cx="200" cy="216" rx="38" ry="32"/>') + k('zie', '<circle class="w" cx="200" cy="216" r="26"/>')
+  + z(1, 'neu', '<circle class="w" cx="200" cy="284" r="12"/>')
+  + tekst(390, 30, 'syzygia', 'tx-m', 'end') + tekst(390, 210, 'kwadratura', 'tx-m', 'end'),
+  (340, 80), (200, 284), (252, 80), (36, 150))
+
+S('Bałtyk w przekroju — haloklina i wlewy',
+  niebo(60)
+  + z(0, 'nie', '<rect class="w" style="stroke:none;opacity:.8" x="0" y="60" width="400" height="90"/>')
+  + z(2, 'fio', '<rect class="w" style="stroke:none" x="0" y="150" width="400" height="150"/>')
+  + z(1, 'fio', '<path class="l" style="stroke-width:2.4;stroke-dasharray:7 4" d="M120 150 L400 150"/>')
+  + k('pom', '<path class="w" d="M0 300 L0 120 L60 128 L90 112 L130 150 L200 200 L260 262 L320 272 L360 232 L400 205 L400 300Z"/>')
+  + z(3, 'zie', ar([(6, 104), (88, 104), (130, 150), (210, 212)], 'zie', 3.4))
+  + z(4, 'nie', ar([(330, 76), (40, 76)], 'nie', 3.4))
+  + tekst(6, 50, 'Cieśniny Duńskie', 'tx-m', 'start') + tekst(392, 50, 'Głębia Gotlandzka', 'tx-m', 'end'),
+  (250, 110), (300, 150), (300, 220), (120, 136), (186, 76))
+
+S('Upwelling u wybrzeży Peru (przekrój)',
+  niebo(90) + k('nie', '<rect class="w" style="stroke:none" x="0" y="90" width="400" height="210"/>')
+  + k('cze', '<path class="w" style="stroke:none;opacity:.9" d="M0 90 L300 90 L250 120 L0 130Z"/>')
+  + grunt('M250 300 C280 260 296 200 300 90 L330 70 L360 30 L380 50 L400 40 L400 300Z', 'pom')
+  + z(0, 'neu', ar([(330, 40), (150, 40)], 'neu', 3.4))
+  + z(1, 'cze', ar([(240, 108), (60, 108)], 'cze', 3.4))
+  + z(2, 'nie', ar([(120, 270), (230, 240), (280, 140)], 'nie', 3.4))
+  + z(3, 'zie', *(f'<path class="w" d="M{x} {y} q10 -7 20 0 q-10 7 -20 0Z M{x + 20} {y} l6 -5 l0 10Z"/>' for x, y in ((236, 150), (250, 168), (220, 176)))),
+  (230, 40), (130, 108), (196, 246), (246, 164))
+
+S('Prądy morskie Atlantyku Północnego',
+  k('nie', '<rect class="w" style="stroke:none;opacity:.8" x="0" y="0" width="400" height="300"/>')
+  + grunt('M0 0 L140 0 L130 40 L110 90 L86 140 L80 200 L46 260 L0 260Z') + grunt('M150 0 L222 0 L204 30 L170 42Z')
+  + grunt('M400 0 L330 0 L300 50 L320 100 L300 130 L290 170 L320 220 L350 300 L400 300Z')
+  + z(0, 'cze', ar([(96, 220), (120, 140), (156, 112)], 'cze', 3.6))
+  + z(1, 'cze', ar([(170, 104), (240, 80), (300, 40)], 'cze', 3.6))
+  + z(2, 'nie', ar([(296, 140), (276, 210)], 'nie', 3.6))
+  + z(3, 'nie', ar([(156, 46), (120, 104)], 'nie', 3.6))
+  + z(4, 'cze', ar([(280, 240), (110, 236)], 'cze', 3.6)),
+  (110, 170), (234, 82), (286, 176), (138, 74), (196, 238))
+
+S('Warunki normalne i El Niño na Pacyfiku',
+  k('neu', '<rect style="fill:var(--sch-cyto)" x="0" y="0" width="400" height="300"/>')
+  + ''.join(k('nie', f'<rect class="w" style="stroke:none" x="0" y="{y}" width="400" height="60"/>') for y in (86, 236))
+  + z(1, 'cze', '<path class="w" style="stroke:none" d="M30 86 L270 86 C200 100 110 116 30 130Z"/>')
+  + k('cze', '<path class="w" style="stroke:none" d="M30 236 L370 236 L370 254 C260 262 120 262 30 256Z"/>')
+  + ''.join(grunt(f'M0 {y} L30 {y} L30 {y + 60} L0 {y + 60}Z M370 {y} L400 {y} L400 {y + 60} L370 {y + 60}Z', 'pom') for y in (70, 220))
+  + tekst(12, 22, 'warunki normalne', 'tx-b', 'start') + tekst(12, 172, 'El Niño', 'tx-b', 'start')
+  + z(0, 'neu', ar([(330, 56), (90, 56)], 'neu', 3.4))
+  + z(2, 'nie', ar([(310, 140), (350, 94)], 'nie', 3))
+  + z(3, 'cze', ar([(110, 222), (300, 222)], 'cze', 3.4))
+  + z(4, 'nie', chmura(350, 186, .9), deszcz(334, 366, 206, 220)),
+  (210, 56), (100, 100), (330, 117), (205, 222), (350, 182))
