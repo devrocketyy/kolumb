@@ -540,6 +540,49 @@
    ],
    "schematy": [
     {
+     "id": "s36d2f91c",
+     "typ": "rysunek",
+     "tytul": "Budowa ATP",
+     "opis": "Cząsteczka adenozynotrifosforanu — rysunek autorski IndexLab.",
+     "uwaga": "Hydroliza ATP do ADP i fosforanu uwalnia ok. 30,5 kJ/mol. ATP to nukleotyd — taka sama adenina i ryboza występują w RNA.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-zie\" data-z=\"0\"><polygon class=\"w\" points=\"96.0,105.0 70.0,120.0 44.0,105.0 44.0,75.0 70.0,60.0 96.0,75.0\"/><polygon class=\"w\" points=\"135.8,77.1 135.8,102.9 111.2,110.9 96.0,90.0 111.2,69.1\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M118 112 L130 150\"/></g><g class=\"k-pom\" data-z=\"1\"><polygon class=\"w\" points=\"150.0,144.0 174.7,162.0 165.3,191.0 134.7,191.0 125.3,162.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M176 160 L212 150 M240 150 L270 150 M298 150 L328 150\"/></g><g class=\"k-cze\" data-z=\"2\"><circle class=\"w\" cx=\"226\" cy=\"150\" r=\"16\"/><circle class=\"w\" cx=\"284\" cy=\"150\" r=\"16\"/><circle class=\"w\" cx=\"342\" cy=\"150\" r=\"16\"/></g><text class=\"tx-b\" x=\"226\" y=\"155\" text-anchor=\"middle\">P</text><text class=\"tx-b\" x=\"284\" y=\"155\" text-anchor=\"middle\">P</text><text class=\"tx-b\" x=\"342\" y=\"155\" text-anchor=\"middle\">P</text><g class=\"k-fio\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M243 150 q4 -8 8 0 q4 8 8 0 q4 -8 8 0\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M301 150 q4 -8 8 0 q4 8 8 0 q4 -8 8 0\"/></g><text class=\"tx-m\" x=\"150\" y=\"230\" text-anchor=\"middle\">ADP + Pᵢ + energia</text><text class=\"tx-m\" x=\"150\" y=\"214\" text-anchor=\"middle\">ATP + H₂O →</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 90,
+       "y": 90,
+       "lx": 90,
+       "ly": 90,
+       "n": "Adenina",
+       "d": "Zasada azotowa purynowa"
+      },
+      {
+       "x": 150,
+       "y": 170,
+       "lx": 150,
+       "ly": 170,
+       "n": "Ryboza",
+       "d": "Pentoza — cukier pięciowęglowy"
+      },
+      {
+       "x": 284,
+       "y": 178,
+       "lx": 284,
+       "ly": 178,
+       "n": "Reszty fosforanowe",
+       "d": "Trzy, połączone ze sobą wiązaniami bezwodnikowymi"
+      },
+      {
+       "x": 313,
+       "y": 124,
+       "lx": 313,
+       "ly": 124,
+       "n": "Wiązania wysokoenergetyczne",
+       "d": "Ich hydroliza uwalnia energię do pracy komórki"
+      }
+     ]
+    },
+    {
      "id": "s0b84c01d",
      "typ": "cykl",
      "tytul": "Cykl ATP–ADP",
@@ -2831,6 +2874,65 @@
    ],
    "schematy": [
     {
+     "id": "se08cba5b",
+     "typ": "rysunek",
+     "tytul": "Faza zależna od światła w błonie tylakoidu",
+     "opis": "Transport elektronów i protonów w błonie tylakoidu (uproszczony) — rysunek autorski IndexLab.",
+     "uwaga": "Elektrony z fotolizy wody przechodzą przez PSII i PSI na NADP⁺. Gradient protonów (więcej H⁺ we wnętrzu tylakoidu) napędza syntazę ATP — to fosforylacja fotosyntetyczna.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-m\" x=\"8\" y=\"22\" text-anchor=\"start\">stroma</text><text class=\"tx-m\" x=\"8\" y=\"290\" text-anchor=\"start\">wnętrze tylakoidu</text><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"130\" width=\"400\" height=\"50\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M0 130 L400 130 M0 180 L400 180\"/></g><g class=\"k-zie\" data-z=\"0\"><g class=\"k-zie\"><rect class=\"w\" x=\"43.0\" y=\"116\" width=\"54\" height=\"78\" rx=\"12\"/></g></g><g class=\"k-fio\"><g class=\"k-fio\"><rect class=\"w\" x=\"132.0\" y=\"122\" width=\"36\" height=\"66\" rx=\"12\"/></g></g><g class=\"k-zie\" data-z=\"1\"><g class=\"k-zie\"><rect class=\"w\" x=\"203.0\" y=\"116\" width=\"54\" height=\"78\" rx=\"12\"/></g></g><g class=\"k-pom\" data-z=\"2\"><g class=\"k-pom\"><rect class=\"w\" x=\"313.0\" y=\"130\" width=\"34\" height=\"60\" rx=\"12\"/><circle class=\"w\" cx=\"330\" cy=\"98\" r=\"26\"/><rect class=\"w\" x=\"322\" y=\"110\" width=\"16\" height=\"22\"/></g></g><g class=\"k-zol\"><g class=\"k-zol\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M30 40 L52.8 99.6\"/><polygon class=\"p\" points=\"56.0,108.0 48.1,101.4 57.5,97.8\"/></g><g class=\"k-zol\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M190 40 L212.8 99.6\"/><polygon class=\"p\" points=\"216.0,108.0 208.1,101.4 217.5,97.8\"/></g></g><g class=\"k-nie\" data-z=\"3\"><text class=\"tx-b\" x=\"60\" y=\"240\" text-anchor=\"middle\">2H₂O</text><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:2\" d=\"M80 230 L102.5 215.0\"/><polygon class=\"p\" points=\"110.0,210.0 105.3,219.2 99.7,210.8\"/></g><text class=\"tx-b\" x=\"130\" y=\"210\" text-anchor=\"middle\">O₂</text></g><g class=\"k-cze\" data-z=\"4\"><g class=\"k-cze\"><text class=\"tx-b\" x=\"170\" y=\"230\" text-anchor=\"middle\">H⁺</text><text class=\"tx-b\" x=\"210\" y=\"260\" text-anchor=\"middle\">H⁺</text><text class=\"tx-b\" x=\"250\" y=\"230\" text-anchor=\"middle\">H⁺</text><text class=\"tx-b\" x=\"290\" y=\"262\" text-anchor=\"middle\">H⁺</text></g></g><g class=\"k-neu\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.2\" d=\"M330 220 L330.0 149.0\"/><polygon class=\"p\" points=\"330.0,140.0 335.0,149.0 325.0,149.0\"/></g></g><g class=\"k-fio\" data-z=\"5\"><text class=\"tx-b\" x=\"244\" y=\"88\" text-anchor=\"middle\">NADPH</text><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:2\" d=\"M236 112 L243.7 82.7\"/><polygon class=\"p\" points=\"246.0,74.0 248.5,84.0 238.9,81.4\"/></g></g><text class=\"tx-b\" x=\"360\" y=\"60\" text-anchor=\"middle\">ATP</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 70,
+       "y": 155,
+       "lx": 70,
+       "ly": 155,
+       "n": "Fotosystem II",
+       "d": "Pochłania światło; elektrony uzupełnia z fotolizy wody"
+      },
+      {
+       "x": 230,
+       "y": 155,
+       "lx": 230,
+       "ly": 155,
+       "n": "Fotosystem I",
+       "d": "Ponownie wzbudza elektrony i przekazuje je na NADP⁺"
+      },
+      {
+       "x": 330,
+       "y": 98,
+       "lx": 330,
+       "ly": 98,
+       "n": "Syntaza ATP",
+       "d": "Przepływ H⁺ do stromy napędza syntezę ATP"
+      },
+      {
+       "x": 90,
+       "y": 236,
+       "lx": 90,
+       "ly": 236,
+       "n": "Fotoliza wody",
+       "d": "Źródło elektronów, protonów i tlenu"
+      },
+      {
+       "x": 230,
+       "y": 246,
+       "lx": 230,
+       "ly": 246,
+       "n": "Gradient protonów",
+       "d": "Wysokie stężenie H⁺ we wnętrzu tylakoidu"
+      },
+      {
+       "x": 244,
+       "y": 88,
+       "lx": 244,
+       "ly": 88,
+       "n": "NADPH",
+       "d": "Siła redukcyjna dla cyklu Calvina"
+      }
+     ]
+    },
+    {
      "id": "s1611ae9e",
      "typ": "proces",
      "tytul": "Faza zależna od światła",
@@ -3772,6 +3874,57 @@
    ],
    "schematy": [
     {
+     "id": "sf40f8160",
+     "typ": "rysunek",
+     "tytul": "Łańcuch oddechowy w wewnętrznej błonie mitochondrium",
+     "opis": "Transport elektronów i fosforylacja oksydacyjna (uproszczone) — rysunek autorski IndexLab.",
+     "uwaga": "Elektrony z NADH i FADH₂ przechodzą przez kompleksy łańcucha na tlen — ostateczny akceptor, z którym powstaje woda. Energia przepływu elektronów służy do pompowania H⁺; ich powrót przez syntazę ATP daje większość ATP z oddychania.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-m\" x=\"8\" y=\"22\" text-anchor=\"start\">przestrzeń międzybłonowa</text><text class=\"tx-m\" x=\"8\" y=\"290\" text-anchor=\"start\">macierz</text><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"130\" width=\"400\" height=\"50\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M0 130 L400 130 M0 180 L400 180\"/></g><g class=\"k-zie\" data-z=\"0\"><g class=\"k-zie\"><rect class=\"w\" x=\"35.0\" y=\"116\" width=\"50\" height=\"78\" rx=\"12\"/></g></g><text class=\"tx-b\" x=\"60\" y=\"160\" text-anchor=\"middle\">I</text><g class=\"k-nie\"><g class=\"k-nie\"><rect class=\"w\" x=\"128.0\" y=\"116\" width=\"44\" height=\"78\" rx=\"12\"/></g></g><text class=\"tx-b\" x=\"150\" y=\"160\" text-anchor=\"middle\">III</text><g class=\"k-fio\" data-z=\"1\"><circle class=\"w\" cx=\"196\" cy=\"118\" r=\"11\"/></g><g class=\"k-cze\" data-z=\"2\"><g class=\"k-cze\"><rect class=\"w\" x=\"215.0\" y=\"116\" width=\"50\" height=\"78\" rx=\"12\"/></g></g><text class=\"tx-b\" x=\"240\" y=\"160\" text-anchor=\"middle\">IV</text><g class=\"k-pom\" data-z=\"3\"><g class=\"k-pom\"><rect class=\"w\" x=\"317.0\" y=\"120\" width=\"34\" height=\"60\" rx=\"12\"/><circle class=\"w\" cx=\"334\" cy=\"212\" r=\"26\"/><rect class=\"w\" x=\"326\" y=\"178\" width=\"16\" height=\"22\"/></g></g><g class=\"k-neu\"><text class=\"tx-b\" x=\"52\" y=\"236\" text-anchor=\"middle\">NADH</text><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:2\" d=\"M54 222 L56.6 204.9\"/><polygon class=\"p\" points=\"58.0,196.0 61.6,205.7 51.7,204.1\"/></g><text class=\"tx-b\" x=\"232\" y=\"250\" text-anchor=\"middle\">½O₂ → H₂O</text><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2\" d=\"M236 236 L239.1 205.0\"/><polygon class=\"p\" points=\"240.0,196.0 244.1,205.5 234.1,204.5\"/></g></g><g class=\"k-cze\" data-z=\"4\"><g class=\"k-cze\"><text class=\"tx-b\" x=\"80\" y=\"70\" text-anchor=\"middle\">H⁺</text><text class=\"tx-b\" x=\"150\" y=\"50\" text-anchor=\"middle\">H⁺</text><text class=\"tx-b\" x=\"240\" y=\"70\" text-anchor=\"middle\">H⁺</text><text class=\"tx-b\" x=\"300\" y=\"46\" text-anchor=\"middle\">H⁺</text></g></g><g class=\"k-neu\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.2\" d=\"M334 80 L334.0 167.0\"/><polygon class=\"p\" points=\"334.0,176.0 329.0,167.0 339.0,167.0\"/></g></g><text class=\"tx-b\" x=\"370\" y=\"270\" text-anchor=\"middle\">ATP</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 60,
+       "y": 184,
+       "lx": 60,
+       "ly": 184,
+       "n": "Kompleks I",
+       "d": "Przyjmuje elektrony z NADH i pompuje H⁺"
+      },
+      {
+       "x": 196,
+       "y": 118,
+       "lx": 196,
+       "ly": 118,
+       "n": "Cytochrom c",
+       "d": "Ruchomy przenośnik elektronów między kompleksami III i IV"
+      },
+      {
+       "x": 240,
+       "y": 184,
+       "lx": 240,
+       "ly": 184,
+       "n": "Kompleks IV",
+       "d": "Przekazuje elektrony na tlen — powstaje woda"
+      },
+      {
+       "x": 334,
+       "y": 212,
+       "lx": 334,
+       "ly": 212,
+       "n": "Syntaza ATP",
+       "d": "Powrót H⁺ do macierzy napędza syntezę ATP"
+      },
+      {
+       "x": 195,
+       "y": 60,
+       "lx": 195,
+       "ly": 60,
+       "n": "Protony w przestrzeni międzybłonowej",
+       "d": "Gradient elektrochemiczny — „magazyn” energii"
+      }
+     ]
+    },
+    {
      "id": "s3496ff91",
      "typ": "proces",
      "tytul": "Oddychanie tlenowe — etapy",
@@ -4405,6 +4558,57 @@
     }
    ],
    "schematy": [
+    {
+     "id": "s9faf39cc",
+     "typ": "rysunek",
+     "tytul": "Losy pirogronianu: fermentacje i oddychanie tlenowe",
+     "opis": "Przemiany pirogronianu z glikolizy w różnych warunkach (kółka — atomy węgla) — rysunek autorski IndexLab.",
+     "uwaga": "Fermentacje odtwarzają NAD⁺ potrzebny do glikolizy, ale dają tylko 2 ATP z cząsteczki glukozy (z glikolizy). Oddychanie tlenowe — ok. 30–32 ATP.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\"><text class=\"tx-m\" x=\"200\" y=\"22\" text-anchor=\"middle\">glukoza (6C)</text></g><g class=\"k-neu\"><circle class=\"w\" cx=\"145.0\" cy=\"40\" r=\"9\"/><circle class=\"w\" cx=\"164.8\" cy=\"40\" r=\"9\"/><circle class=\"w\" cx=\"184.6\" cy=\"40\" r=\"9\"/><circle class=\"w\" cx=\"204.4\" cy=\"40\" r=\"9\"/><circle class=\"w\" cx=\"224.2\" cy=\"40\" r=\"9\"/><circle class=\"w\" cx=\"244.0\" cy=\"40\" r=\"9\"/></g><g class=\"k-zie\" data-z=\"0\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M200 54 L200.0 81.0\"/><polygon class=\"p\" points=\"200.0,90.0 195.0,81.0 205.0,81.0\"/></g></g><g class=\"k-pom\" data-z=\"1\"><g class=\"k-pom\"><circle class=\"w\" cx=\"110.0\" cy=\"108\" r=\"9\"/><circle class=\"w\" cx=\"129.8\" cy=\"108\" r=\"9\"/><circle class=\"w\" cx=\"149.6\" cy=\"108\" r=\"9\"/></g><g class=\"k-pom\"><circle class=\"w\" cx=\"250.0\" cy=\"108\" r=\"9\"/><circle class=\"w\" cx=\"269.8\" cy=\"108\" r=\"9\"/><circle class=\"w\" cx=\"289.6\" cy=\"108\" r=\"9\"/></g></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M190 126 L88.1 174.2\"/><polygon class=\"p\" points=\"80.0,178.0 86.0,169.6 90.3,178.7\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M200 126 L200.0 169.0\"/><polygon class=\"p\" points=\"200.0,178.0 195.0,169.0 205.0,169.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M210 126 L311.9 174.2\"/><polygon class=\"p\" points=\"320.0,178.0 309.7,178.7 314.0,169.6\"/></g></g><g class=\"k-cze\" data-z=\"2\"><g class=\"k-cze\"><circle class=\"w\" cx=\"56.0\" cy=\"200\" r=\"9\"/><circle class=\"w\" cx=\"75.8\" cy=\"200\" r=\"9\"/><circle class=\"w\" cx=\"95.6\" cy=\"200\" r=\"9\"/></g></g><text class=\"tx-m\" x=\"78\" y=\"236\" text-anchor=\"middle\">mleczan</text><g class=\"k-fio\" data-z=\"3\"><g class=\"k-fio\"><circle class=\"w\" cx=\"176.0\" cy=\"200\" r=\"9\"/><circle class=\"w\" cx=\"195.8\" cy=\"200\" r=\"9\"/></g><g class=\"k-neu\"><circle class=\"w\" cx=\"230.0\" cy=\"200\" r=\"9\"/></g></g><text class=\"tx-m\" x=\"200\" y=\"236\" text-anchor=\"middle\">etanol + CO₂</text><g class=\"k-nie\" data-z=\"4\"><g class=\"k-nie\"><circle class=\"w\" cx=\"300.0\" cy=\"200\" r=\"9\"/><circle class=\"w\" cx=\"319.8\" cy=\"200\" r=\"9\"/></g><g class=\"k-neu\"><circle class=\"w\" cx=\"354.0\" cy=\"200\" r=\"9\"/></g></g><text class=\"tx-m\" x=\"330\" y=\"236\" text-anchor=\"middle\">acetylo-CoA + CO₂</text><text class=\"tx-m\" x=\"78\" y=\"270\" text-anchor=\"middle\">mięśnie, bakterie</text><text class=\"tx-m\" x=\"200\" y=\"270\" text-anchor=\"middle\">drożdże</text><text class=\"tx-m\" x=\"330\" y=\"270\" text-anchor=\"middle\">→ cykl Krebsa (O₂)</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 72,
+       "lx": 200,
+       "ly": 72,
+       "n": "Glikoliza",
+       "d": "W cytozolu; zysk 2 ATP i 2 NADH"
+      },
+      {
+       "x": 130,
+       "y": 108,
+       "lx": 130,
+       "ly": 108,
+       "n": "Pirogronian (3C)",
+       "d": "Dwie cząsteczki z jednej glukozy"
+      },
+      {
+       "x": 76,
+       "y": 200,
+       "lx": 76,
+       "ly": 200,
+       "n": "Fermentacja mleczanowa",
+       "d": "Pirogronian redukowany do mleczanu bez utraty CO₂"
+      },
+      {
+       "x": 186,
+       "y": 200,
+       "lx": 186,
+       "ly": 200,
+       "n": "Fermentacja alkoholowa",
+       "d": "Dekarboksylacja: etanol i CO₂"
+      },
+      {
+       "x": 310,
+       "y": 200,
+       "lx": 310,
+       "ly": 200,
+       "n": "Reakcja pomostowa (tlenowa)",
+       "d": "W mitochondrium; acetylo-CoA wchodzi do cyklu Krebsa"
+      }
+     ]
+    },
     {
      "id": "sfd75e58f",
      "typ": "proces",
