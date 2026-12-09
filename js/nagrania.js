@@ -1002,6 +1002,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-34-urbanizacja.json",
   "pytania": "podcast/pytania/geografia-34-urbanizacja.json"
  },
+ "geografia/d/ludnosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-35-powtorka-ludnosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-35-powtorka-ludnosc.json",
+  "pytania": "podcast/pytania/geografia-35-powtorka-ludnosc.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
