@@ -143,3 +143,14 @@ def _dopasuj(z):
 for _v in S.values():
     for _s in _v:
         _s['znaczniki'] = _dopasuj(_s['znaczniki'])
+
+# Rysunki przerysowane w stylu v2 (diagramy_v2.py) — ten sam tytuł i nazwy, nowe svg i położenie pinów.
+import os as _os2, sys as _sys2  # noqa: E401,E402
+_sys2.path.insert(0, _os2.path.dirname(_os2.path.abspath(__file__)))
+from diagramy_v2 import NOWE as _NOWE  # noqa: E402
+for _lst in S.values():
+    for _x in _lst:
+        if _x['tytul'] in _NOWE:
+            _n = _NOWE[_x['tytul']]
+            _x['svg'], _x['viewBox'] = _n['svg'], '0 0 400 300'
+            _x['znaczniki'] = [(px, py, px, py, *m[4:]) for (px, py), m in zip(_n['piny'], _x['znaczniki'])]
