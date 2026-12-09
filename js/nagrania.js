@@ -918,6 +918,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-20-tektonika.json",
   "pytania": "podcast/pytania/geografia-20-tektonika.json"
  },
+ "geografia/d/g-skaly": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-21-skaly.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-21-skaly.json",
+  "pytania": "podcast/pytania/geografia-21-skaly.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
