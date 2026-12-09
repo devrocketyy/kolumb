@@ -894,6 +894,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-16-oceany.json",
   "pytania": "podcast/pytania/geografia-16-oceany.json"
  },
+ "geografia/d/g-rzeki": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-17-rzeki.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-17-rzeki.json",
+  "pytania": "podcast/pytania/geografia-17-rzeki.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,

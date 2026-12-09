@@ -2037,7 +2037,7 @@ function viewDiagnoza() {
     ${pageHead('Test diagnostyczny', '#/', s.nazwa)}
     <section class="card diag-intro">
       <div class="plan-tiles"><div class="plan-tile"><b>${DIAG_SIZE}</b><span>pytań</span></div><div class="plan-tile"><b>~5</b><span>minut</span></div><div class="plan-tile"><b>${s.dzialy.length}</b><span>działów</span></div></div>
-      <p>Pytania z każdego działu — tym więcej, im więcej punktów dział daje na maturze. Bez podpowiedzi w trakcie — jeśli nie wiesz, wybierz „Nie wiem” zamiast zgadywać. Na końcu: punkt startowy, prognoza i dział, od którego warto zacząć.</p>
+      <p>Pytania z każdego działu — tym więcej, ${APL.tryb === 'kurs' ? 'im ważniejszy dział na olimpiadzie' : 'im więcej punktów dział daje na maturze'}. Bez podpowiedzi w trakcie — jeśli nie wiesz, wybierz „Nie wiem” zamiast zgadywać. Na końcu: punkt startowy${APL.prognoza === false ? '' : ', prognoza'} i dział, od którego warto zacząć.</p>
       ${byl ? `<p class="muted small">Ostatni test: ${fmtDay(byl.at)}. Nowy wynik zastąpi poprzedni.</p>` : ''}
     </section>
     <a class="btn btn-primary btn-lg" href="#/test/${enc(s.id)}/x/start">Zaczynam</a>
@@ -3329,7 +3329,7 @@ function viewPrzedmiot() {
   app.innerHTML = `<section class="gate">
     <div class="gate-who">${avatar(store.activeProfile())}<span>${esc(store.activeProfile().name)}</span></div>
     <h1 class="gate-title">Twoje kursy</h1>
-    <p class="muted gate-sub">Wybierz przedmiot — możesz go zmienić w każdej chwili.</p>
+    <p class="muted gate-sub">Wybierz ${APL.tryb === 'kurs' ? 'kurs' : 'przedmiot'} — możesz go zmienić w każdej chwili.</p>
     <div class="subj-grid">${subjects.map((s) => {
       const dni = s.egzamin ? Math.ceil((new Date(s.egzamin + 'T09:00') - Date.now()) / DAY) : null;
       const sm = !s.szkielet && s.dzialy.length ? summary(s.id, allUnits(s), 0) : null;
@@ -4610,6 +4610,8 @@ async function startTresci() {
     await Promise.race([dostep.odswiez(), new Promise((r) => setTimeout(r, 10000))]).catch(() => null);
     zrodlo = await dostep.pobierzTresci();
   }
+  // aplikacja kursowa nie ma plików przedmioty/ — bez treści z bazy nie próbuj ich pobierać (dawny błąd „index.json 404”)
+  if (!zrodlo && APL.tryb === 'kurs') throw new Error('Brak połączenia z serwerem kursów.');
   const wpisy = await loadIndex(zrodlo);
   subjects = wpisy.map((w) => w.stub).sort((a, b) => a.nazwa.localeCompare(b.nazwa, 'pl'));
   loadErrors = takeErrors();
