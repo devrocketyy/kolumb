@@ -1038,6 +1038,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-40-przemysl.json",
   "pytania": "podcast/pytania/geografia-40-przemysl.json"
  },
+ "geografia/d/g-uslugi": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-41-uslugi.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-41-uslugi.json",
+  "pytania": "podcast/pytania/geografia-41-uslugi.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
