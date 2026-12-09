@@ -1459,3 +1459,165 @@ R('b-grzyby', 'Budowa grzyba kapeluszowego',
   (200, 176, 'Trzon', 'Unosi kapelusz nad podłoże'),
   (186, 152, 'Pierścień', 'Pozostałość osłonki młodego owocnika'),
   (300, 230, 'Grzybnia', 'Właściwe ciało grzyba — sieć strzępek w podłożu'))
+
+
+# ================= CZĘŚĆ D =================
+# ---------------- TASIEMIEC ----------------
+R('b-bezkregowce', 'Budowa tasiemca uzbrojonego',
+  'Skoleks, szyjka i proglotydy tasiemca (proporcje skrócone) — rysunek autorski IndexLab.',
+  'Tasiemiec (płaziniec) jest pasożytem jelita człowieka (żywiciel ostateczny); żywicielem pośrednim jest świnia (wągier w mięśniach). Nie ma układu pokarmowego — pokarm wchłania całą powierzchnią ciała. Ciało to łańcuch członów (proglotydów); dojrzałe, wypełnione jajami, odrywają się z kałem. Jest obojnakiem.',
+  tlo()
+  + z(0, 'pom', '<circle class="w" cx="40" cy="150" r="14"/>', *[f'<circle class="l" style="fill:none;stroke-width:1.6" cx="{x}" cy="{y}" r="4"/>' for x, y in ((36, 142), (36, 158))], '<path class="l" style="stroke-width:1.4" d="M26 144 l-6 -2 M26 150 l-7 0 M26 156 l-6 2"/>')
+  + z(1, 'pom', '<rect class="w" x="54" y="146" width="30" height="8"/>')
+  + z(2, 'zol', *[f'<rect class="w" x="{84 + i * 16}" y="{150 - (4 + i * 1.2)}" width="16" height="{8 + i * 2.4}"/>' for i in range(8)])
+  + z(3, 'fio', *[f'<rect class="w" x="{212 + i * 28}" y="{150 - (16 + i * 2)}" width="26" height="{32 + i * 4}" rx="2"/>' for i in range(4)], *[f'<circle class="l" style="fill:none;stroke-width:1.4" cx="{225 + i * 28}" cy="150" r="5"/>' for i in range(4)])
+  + z(4, 'cze', '<rect class="w" x="330" y="120" width="40" height="64" rx="3"/>', *[f'<circle class="p" cx="{x}" cy="{y}" r="2.4"/>' for x in (338, 346, 354, 362) for y in (134, 146, 158, 170)])
+  + tekst(40, 186, 'skoleks', 'tx-m') + tekst(350, 206, 'człon dojrzały', 'tx-m'),
+  (40, 150, 'Skoleks (główka)', 'Przyssawki i haczyki — przyczepianie do ściany jelita'),
+  (68, 150, 'Szyjka', 'Strefa wzrostu — powstają nowe człony'),
+  (150, 130, 'Młode proglotydy', 'Rozwijają się narządy rozrodcze'),
+  (254, 150, 'Człony obojnacze', 'Zawierają jądra i jajniki'),
+  (350, 152, 'Człon dojrzały', 'Macica wypełniona jajami; odrywa się i wydostaje z kałem'))
+
+# ---------------- PAJĄK ----------------
+R('b-bezkregowce', 'Budowa zewnętrzna pająka',
+  'Pająk w widoku od strony grzbietowej (uproszczony) — rysunek autorski IndexLab.',
+  'Pajęczaki mają ciało podzielone na głowotułów i odwłok, 4 pary odnóży krocznych, nie mają czułków. Przed odnóżami leżą szczękoczułki (z gruczołem jadowym) i nogogłaszczki. Oddychają płucotchawkami i/lub tchawkami; na odwłoku znajdują się kądziołki przędne.',
+  tlo()
+  + z(2, 'neu', *[f'<path class="l" style="stroke-width:3;fill:none" d="M{200 + s * 18} {110 + i * 12} L{200 + s * (70 + i * 6)} {80 + i * 22} L{200 + s * (100 + i * 10)} {110 + i * 40}"/>' for i in range(4) for s in (-1, 1)])
+  + z(0, 'pom', '<ellipse class="w" cx="200" cy="124" rx="30" ry="34"/>', *[f'<circle class="p" cx="{x}" cy="102" r="2.4"/>' for x in (192, 200, 208)])
+  + z(1, 'fio', '<ellipse class="w" cx="200" cy="210" rx="42" ry="52"/>')
+  + z(3, 'cze', '<path class="l" style="stroke-width:4;fill:none" d="M192 92 L188 76 M208 92 L212 76"/>')
+  + z(4, 'zol', '<path class="l" style="stroke-width:3;fill:none" d="M184 98 C170 80 172 68 176 62 M216 98 C230 80 228 68 224 62"/>')
+  + z(5, 'neu', '<circle class="w" cx="200" cy="266" r="5"/>'),
+  (200, 136, 'Głowotułów', 'Oczy proste, odnóża; zrośnięte głowa i tułów'),
+  (200, 210, 'Odwłok', 'Płucotchawki, gruczoły przędne, narządy rozrodcze'),
+  (90, 210, 'Odnóża kroczne', 'Cztery pary — cecha pajęczaków'),
+  (188, 76, 'Szczękoczułki', 'Z gruczołem jadowym — chwytanie i uśmiercanie ofiary'),
+  (226, 66, 'Nogogłaszczki', 'Narządy dotyku; u samców narząd kopulacyjny'),
+  (200, 278, 'Kądziołki przędne', 'Wytwarzają nić pajęczą'))
+
+# ---------------- ŚLIMAK ----------------
+R('b-bezkregowce', 'Budowa ślimaka winniczka',
+  'Winniczek w widoku z boku — rysunek autorski IndexLab.',
+  'Ciało mięczaka dzieli się na głowę, nogę i worek trzewiowy okryty płaszczem, który wytwarza muszlę. Winniczek oddycha płucem (jama płaszczowa), ma tarkę (radulę) do zeskrobywania pokarmu, jest obojnakiem. Oczy na końcach dłuższej pary czułków.',
+  tlo()
+  + z(2, 'pom', '<path class="w" d="M60 230 C60 206 100 200 160 204 L330 210 C350 212 350 232 330 234 L80 240 C66 240 60 236 60 230Z"/>')
+  + z(0, 'zol', '<circle class="w" cx="220" cy="140" r="70"/>', '<path class="l" style="stroke-width:2;fill:none" d="M220 140 m0 -50 a50 50 0 1 1 -1 0 M220 140 m0 -30 a30 30 0 1 1 -1 0 M220 140 m0 -12 a12 12 0 1 1 -1 0"/>')
+  + z(1, 'pom', '<path class="w" d="M64 210 C60 190 80 180 100 188 L110 206Z"/>')
+  + z(3, 'neu', '<path class="l" style="stroke-width:3" d="M78 188 L56 132 M88 190 L84 150"/>', '<circle class="p" cx="56" cy="130" r="4"/>')
+  + z(4, 'cze', '<circle class="w" cx="160" cy="196" r="6"/>'),
+  (220, 120, 'Muszla', 'Wytwarzana przez płaszcz; skręcona'),
+  (84, 198, 'Głowa', 'Z otworem gębowym i tarką (radulą)'),
+  (220, 222, 'Noga', 'Umięśniona — pełzanie na warstwie śluzu'),
+  (56, 130, 'Czułki z oczami', 'Dłuższa para ma oczy na końcach'),
+  (160, 196, 'Otwór oddechowy', 'Prowadzi do jamy płaszczowej pełniącej funkcję płuca'))
+
+# ---------------- RAK ----------------
+R('b-bezkregowce', 'Budowa zewnętrzna raka rzecznego',
+  'Skorupiak w widoku grzbietowym (uproszczony) — rysunek autorski IndexLab.',
+  'Ciało skorupiaka: głowotułów okryty pancerzem (karapaksem) i odwłok zakończony wachlarzem ogonowym. Dwie pary czułków, 5 par odnóży krocznych (pierwsza z dużymi szczypcami). Oddycha skrzelami ukrytymi pod pancerzem; pancerz wysycony węglanem wapnia, okresowo zrzucany (linienie).',
+  tlo()
+  + z(3, 'neu', '<path class="l" style="stroke-width:1.6;fill:none" d="M180 66 C160 30 120 20 90 26 M220 66 C240 30 280 20 310 26 M190 66 L176 44 M210 66 L224 44"/>')
+  + z(2, 'cze', '<path class="w" d="M184 84 C150 70 120 60 110 40 C104 30 128 26 132 38 C140 50 160 62 186 74Z"/>', '<path class="w" d="M216 84 C250 70 280 60 290 40 C296 30 272 26 268 38 C260 50 240 62 214 74Z"/>')
+  + k('neu', *[f'<path class="l" style="stroke-width:2.4;fill:none" d="M{200 + s * 24} {100 + i * 16} L{200 + s * 60} {104 + i * 18}"/>' for i in range(4) for s in (-1, 1)])
+  + z(0, 'cze', '<path class="w" d="M176 70 L224 70 C232 110 230 150 218 168 L182 168 C170 150 168 110 176 70Z"/>')
+  + z(1, 'pom', *[f'<rect class="w" x="{184 + i}" y="{170 + i * 18}" width="{32 - 2 * i}" height="16" rx="4"/>' for i in range(5)])
+  + z(4, 'pom', '<path class="w" d="M190 260 L176 290 L224 290 L210 260Z"/>'),
+  (200, 120, 'Głowotułów', 'Okryty pancerzem; pod nim skrzela'),
+  (200, 214, 'Odwłok', 'Człony z odnóżami pływnymi'),
+  (120, 40, 'Szczypce', 'Pierwsza para odnóży krocznych — chwytanie, obrona'),
+  (100, 26, 'Czułki', 'Dwie pary — narządy zmysłów'),
+  (200, 278, 'Wachlarz ogonowy', 'Szybka ucieczka do tyłu'))
+
+# ---------------- WORKI POWIETRZNE ----------------
+R('b-kregowce', 'Płuca i worki powietrzne ptaka',
+  'Układ oddechowy ptaka: płuca i worki powietrzne (uproszczone, widok z boku) — rysunek autorski IndexLab.',
+  'Ptaki mają małe, nierozciągliwe płuca i worki powietrzne. Dzięki nim powietrze przepływa przez płuca jednokierunkowo zarówno przy wdechu, jak i przy wydechu (podwójne oddychanie) — wymiana gazów jest bardzo wydajna, co wspiera lot. Worki zmniejszają też gęstość ciała i odprowadzają ciepło.',
+  tlo()
+  + z(0, 'neu', '<path class="l" style="stroke-width:5;fill:none" d="M60 60 C100 60 140 80 170 110"/>')
+  + z(1, 'cze', '<path class="w" d="M160 96 C200 84 250 90 260 110 C250 130 200 136 160 124Z"/>')
+  + z(2, 'nie', '<ellipse class="w" style="opacity:.8" cx="250" cy="190" rx="70" ry="44"/>', '<ellipse class="w" style="opacity:.8" cx="310" cy="130" rx="36" ry="30"/>')
+  + z(3, 'zie', '<ellipse class="w" style="opacity:.8" cx="140" cy="170" rx="44" ry="36"/>', '<ellipse class="w" style="opacity:.8" cx="120" cy="100" rx="22" ry="16"/>')
+  + ar([(270, 100), (330, 100)], 'cze') + ar([(170, 140), (190, 116)], 'cze') + tekst(200, 270, 'powietrze płynie przez płuca w jednym kierunku', 'tx-m'),
+  (90, 62, 'Tchawica', 'Doprowadza powietrze do płuc i worków'),
+  (210, 110, 'Płuca', 'Sztywne, z kapilarami powietrznymi — przepływ jednokierunkowy'),
+  (250, 190, 'Worki tylne', 'Przy wdechu napełniają się świeżym powietrzem'),
+  (140, 170, 'Worki przednie', 'Gromadzą powietrze zużyte, które opuszcza je przy wydechu'))
+
+# ---------------- PCR ----------------
+_pcr = [(50, 230), (70, 40), (100, 40), (110, 180), (140, 180), (146, 110), (176, 110), (186, 40), (216, 40), (226, 180), (256, 180), (262, 110), (292, 110), (302, 40), (332, 40), (342, 180), (372, 180)]
+R('b-techniki', 'Profil temperatur w cyklach PCR',
+  'Zmiany temperatury w kolejnych cyklach reakcji PCR — rysunek autorski IndexLab.',
+  'Cykl PCR: denaturacja (ok. 94–95°C — rozdzielenie nici), przyłączanie starterów (ok. 50–65°C), wydłużanie (72°C — termostabilna polimeraza Taq). Każdy cykl w przybliżeniu podwaja liczbę kopii fragmentu DNA — po n cyklach ok. 2ⁿ kopii.',
+  osie('czas', 'temperatura (°C)')
+  + k('neu', '<path class="l" style="stroke-width:3;fill:none" d="M' + ' L'.join(f'{x} {y}' for x, y in _pcr) + '"/>')
+  + z(0, 'cze', '<path class="l" style="stroke-width:5" d="M70 40 L100 40 M186 40 L216 40 M302 40 L332 40"/>')
+  + z(1, 'nie', '<path class="l" style="stroke-width:5" d="M110 180 L140 180 M226 180 L256 180 M342 180 L372 180"/>')
+  + z(2, 'zie', '<path class="l" style="stroke-width:5" d="M146 110 L176 110 M262 110 L292 110"/>')
+  + tekst(44, 44, '95', 'tx-m', 'end') + tekst(44, 114, '72', 'tx-m', 'end') + tekst(44, 184, '55', 'tx-m', 'end')
+  + k('neu', '<path class="l" style="stroke-width:1;stroke-dasharray:3 4" d="M70 200 L70 250 M186 200 L186 250"/>') + tekst(128, 248, '1 cykl', 'tx-m'),
+  (85, 40, 'Denaturacja', 'Ok. 95°C — pękają wiązania wodorowe, nici się rozdzielają'),
+  (125, 180, 'Przyłączanie starterów', 'Ok. 55°C — startery wiążą się komplementarnie'),
+  (161, 110, 'Wydłużanie (elongacja)', '72°C — polimeraza Taq syntetyzuje nowe nici'))
+
+# ---------------- CRISPR ----------------
+R('b-techniki', 'Edycja genomu metodą CRISPR-Cas9',
+  'Kompleks Cas9 z sgRNA rozpoznający docelowy fragment DNA — rysunek autorski IndexLab.',
+  'Nukleaza Cas9 kierowana jest przez RNA prowadzący (sgRNA), komplementarny do ok. 20 nukleotydów celu; obok celu musi leżeć krótka sekwencja PAM. Cas9 tnie obie nici DNA. Naprawa przez łączenie końców (NHEJ) często wyłącza gen; naprawa homologiczna z matrycą pozwala wprowadzić zamierzoną zmianę.',
+  tlo()
+  + z(0, 'pom', '<ellipse class="w" style="opacity:.75" cx="200" cy="140" rx="110" ry="70"/>')
+  + k('neu', '<path class="l" style="stroke-width:4" d="M20 120 L380 120 M20 160 L380 160"/>')
+  + z(1, 'fio', '<path class="l" style="stroke-width:4;fill:none" d="M140 144 L260 144 C280 144 290 180 270 200 C250 220 230 196 250 186"/>')
+  + z(2, 'cze', '<rect class="w" x="266" y="112" width="30" height="16" rx="3"/>')
+  + z(3, 'nie', '<path class="l" style="stroke-width:3;fill:none" d="M226 100 L234 116 L226 124 M226 180 L234 164 L226 156"/>')
+  + tekst(200, 66, 'Cas9', 'tx-b'),
+  (200, 90, 'Nukleaza Cas9', 'Enzym przecinający obie nici DNA'),
+  (180, 144, 'sgRNA (RNA prowadzący)', 'Komplementarny do docelowej sekwencji — wskazuje miejsce cięcia'),
+  (281, 112, 'Sekwencja PAM', 'Krótki motyw (np. NGG) wymagany do rozpoznania celu'),
+  (234, 140, 'Miejsce cięcia', 'Dwuniciowe pęknięcie naprawiane przez komórkę'))
+
+# ---------------- CIŚNIENIE I PRĘDKOŚĆ KRWI ----------------
+_odc = [('aorta', 50), ('tętnice', 110), ('tętniczki', 170), ('naczynia włosowate', 230), ('żyłki', 290), ('żyły', 350)]
+R('b-krazenie', 'Ciśnienie i prędkość krwi w naczyniach',
+  'Zmiany ciśnienia, prędkości przepływu i łącznego przekroju w kolejnych naczyniach krążenia dużego — rysunek autorski IndexLab.',
+  'Ciśnienie krwi spada wraz z oddalaniem się od serca, najsilniej w tętniczkach. Łączny przekrój naczyń włosowatych jest największy, dlatego prędkość przepływu jest w nich najmniejsza — sprzyja to wymianie substancji. W żyłach prędkość znów rośnie, a ciśnienie jest niskie (zastawki, pompa mięśniowa).',
+  osie('', '')
+  + z(0, 'cze', '<path class="l" style="stroke-width:3;fill:none" d="M50 50 L70 70 L80 40 L90 70 L100 44 L110 74 L130 80 L170 150 L230 210 L290 236 L370 246"/>')
+  + z(1, 'nie', '<path class="l" style="stroke-width:3;fill:none" d="M50 70 C110 90 170 200 230 236 C290 200 330 150 370 130"/>')
+  + z(2, 'zie', '<path class="w" style="opacity:.35" d="M50 260 C150 258 180 240 230 70 C280 240 310 258 370 260Z"/>')
+  + ''.join(tekst(x + 10, 278, n, 'tx-m') for n, x in _odc if n not in ('naczynia włosowate', 'tętniczki')) + tekst(168, 278, 'tętniczki', 'tx-m') + tekst(250, 278, 'włosowate', 'tx-m')
+  + tekst(120, 34, 'ciśnienie', 'tx-m') + tekst(330, 120, 'prędkość', 'tx-m') + tekst(270, 90, 'przekrój łączny', 'tx-m'),
+  (110, 74, 'Ciśnienie krwi', 'Najwyższe w aorcie (skurczowe i rozkurczowe), maleje w kierunku żył'),
+  (230, 236, 'Prędkość przepływu', 'Najmniejsza w naczyniach włosowatych'),
+  (230, 110, 'Łączny przekrój naczyń', 'Największy w naczyniach włosowatych'))
+
+# ---------------- REGULACJA GLUKOZY ----------------
+R('b-hormony', 'Regulacja stężenia glukozy we krwi',
+  'Antagonistyczne działanie insuliny i glukagonu (ujemne sprzężenie zwrotne) — rysunek autorski IndexLab.',
+  'Po posiłku stężenie glukozy rośnie — komórki β wysp trzustki wydzielają insulinę: wzrasta pobieranie glukozy przez komórki i synteza glikogenu w wątrobie i mięśniach. Przy niskim stężeniu komórki α wydzielają glukagon: rozkład glikogenu w wątrobie i glukoneogeneza. Norma na czczo ok. 70–99 mg/dl.',
+  tlo()
+  + z(0, 'neu', '<rect class="w" x="140" y="126" width="120" height="48" rx="12"/>') + tekst(200, 146, 'glukoza we krwi', 'tx-b') + tekst(200, 164, '70–99 mg/dl', 'tx-m')
+  + z(1, 'zol', '<ellipse class="w" cx="70" cy="60" rx="50" ry="24"/>', '<ellipse class="w" cx="70" cy="240" rx="50" ry="24"/>') + tekst(70, 64, 'trzustka β', 'tx-m') + tekst(70, 244, 'trzustka α', 'tx-m')
+  + z(2, 'nie', '<rect class="w" x="262" y="36" width="132" height="48" rx="10"/>') + tekst(328, 56, 'insulina', 'tx-b') + tekst(328, 74, 'glukoza → glikogen', 'tx-m')
+  + z(3, 'cze', '<rect class="w" x="262" y="216" width="132" height="48" rx="10"/>') + tekst(328, 236, 'glukagon', 'tx-b') + tekst(328, 254, 'glikogen → glukoza', 'tx-m')
+  + ar([(160, 124), (100, 84)], 'nie') + tekst(100, 112, 'wzrost', 'tx-m') + ar([(122, 60), (266, 60)], 'nie') + ar([(325, 88), (250, 122)], 'nie')
+  + ar([(160, 176), (100, 216)], 'cze') + tekst(100, 194, 'spadek', 'tx-m') + ar([(122, 240), (266, 240)], 'cze') + ar([(325, 212), (250, 178)], 'cze'),
+  (258, 126, 'Stężenie glukozy', 'Wielkość regulowana; odchylenie uruchamia odpowiedź'),
+  (116, 40, 'Wyspy trzustkowe', 'Komórki β — insulina; komórki α — glukagon'),
+  (392, 36, 'Insulina', 'Obniża stężenie glukozy'),
+  (392, 216, 'Glukagon', 'Podwyższa stężenie glukozy'))
+
+# ---------------- KOSMEK JELITOWY ----------------
+R('b-odzywianie', 'Budowa kosmka jelitowego',
+  'Kosmek jelita cienkiego w przekroju podłużnym — rysunek autorski IndexLab.',
+  'Kosmki i mikrokosmki ogromnie zwiększają powierzchnię wchłaniania. Monosacharydy i aminokwasy przechodzą do naczyń włosowatych krwionośnych (dalej żyłą wrotną do wątroby), a produkty trawienia tłuszczów — do naczynia chłonnego (chłonka).',
+  tlo()
+  + z(0, 'pom', '<path class="w" d="M120 280 L120 90 C120 20 280 20 280 90 L280 280Z"/>', *[f'<path class="l" style="stroke-width:1" d="M{x} 280 L{x} {90 if 130 < x < 270 else 120}"/>' for x in ()])
+  + z(1, 'pom', *[f'<path class="l" style="stroke-width:1.4" d="M{200 + 80 * math.cos(math.radians(a)):.0f} {90 - 60 * math.sin(math.radians(a)):.0f} l{6 * math.cos(math.radians(a)):.1f} {-6 * math.sin(math.radians(a)):.1f}"/>' for a in range(0, 181, 10)])
+  + z(2, 'cze', '<path class="l" style="stroke-width:3;fill:none" d="M150 280 L150 100 C150 60 250 60 250 100 L250 280"/>', '<path class="l" style="stroke-width:1.6;fill:none" d="M156 120 L244 130 M156 160 L244 170 M156 200 L244 210"/>')
+  + z(3, 'zol', '<path class="l" style="stroke-width:6;fill:none" d="M200 280 L200 80"/>'),
+  (200, 50, 'Nabłonek jednowarstwowy walcowaty', 'Komórki wchłaniające z mikrokosmkami'),
+  (270, 40, 'Mikrokosmki', 'Rąbek szczoteczkowy — dalsze zwiększenie powierzchni'),
+  (150, 240, 'Naczynia włosowate krwionośne', 'Wchłanianie cukrów prostych i aminokwasów'),
+  (200, 180, 'Naczynie chłonne', 'Wchłanianie produktów trawienia tłuszczów'))

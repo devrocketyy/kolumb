@@ -1668,6 +1668,49 @@
      ]
     },
     {
+     "id": "s34bfed04",
+     "typ": "rysunek",
+     "tytul": "Budowa kosmka jelitowego",
+     "opis": "Kosmek jelita cienkiego w przekroju podłużnym — rysunek autorski IndexLab.",
+     "uwaga": "Kosmki i mikrokosmki ogromnie zwiększają powierzchnię wchłaniania. Monosacharydy i aminokwasy przechodzą do naczyń włosowatych krwionośnych (dalej żyłą wrotną do wątroby), a produkty trawienia tłuszczów — do naczynia chłonnego (chłonka).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-pom\" data-z=\"0\"><path class=\"w\" d=\"M120 280 L120 90 C120 20 280 20 280 90 L280 280Z\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:1.4\" d=\"M280 90 l6.0 -0.0\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M279 80 l5.9 -1.0\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M275 69 l5.6 -2.1\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M269 60 l5.2 -3.0\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M261 51 l4.6 -3.9\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M251 44 l3.9 -4.6\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M240 38 l3.0 -5.2\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M227 34 l2.1 -5.6\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M214 31 l1.0 -5.9\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M200 30 l0.0 -6.0\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M186 31 l-1.0 -5.9\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M173 34 l-2.1 -5.6\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M160 38 l-3.0 -5.2\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M149 44 l-3.9 -4.6\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M139 51 l-4.6 -3.9\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M131 60 l-5.2 -3.0\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M125 69 l-5.6 -2.1\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M121 80 l-5.9 -1.0\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M120 90 l-6.0 -0.0\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M150 280 L150 100 C150 60 250 60 250 100 L250 280\"/><path class=\"l\" style=\"stroke-width:1.6;fill:none\" d=\"M156 120 L244 130 M156 160 L244 170 M156 200 L244 210\"/></g><g class=\"k-zol\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:6;fill:none\" d=\"M200 280 L200 80\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 50,
+       "lx": 200,
+       "ly": 50,
+       "n": "Nabłonek jednowarstwowy walcowaty",
+       "d": "Komórki wchłaniające z mikrokosmkami"
+      },
+      {
+       "x": 270,
+       "y": 40,
+       "lx": 270,
+       "ly": 40,
+       "n": "Mikrokosmki",
+       "d": "Rąbek szczoteczkowy — dalsze zwiększenie powierzchni"
+      },
+      {
+       "x": 150,
+       "y": 240,
+       "lx": 150,
+       "ly": 240,
+       "n": "Naczynia włosowate krwionośne",
+       "d": "Wchłanianie cukrów prostych i aminokwasów"
+      },
+      {
+       "x": 200,
+       "y": 180,
+       "lx": 200,
+       "ly": 180,
+       "n": "Naczynie chłonne",
+       "d": "Wchłanianie produktów trawienia tłuszczów"
+      }
+     ]
+    },
+    {
      "id": "sb036a081",
      "typ": "proces",
      "tytul": "Trawienie białek",
@@ -4752,6 +4795,41 @@
      ]
     },
     {
+     "id": "s3312a590",
+     "typ": "rysunek",
+     "tytul": "Ciśnienie i prędkość krwi w naczyniach",
+     "opis": "Zmiany ciśnienia, prędkości przepływu i łącznego przekroju w kolejnych naczyniach krążenia dużego — rysunek autorski IndexLab.",
+     "uwaga": "Ciśnienie krwi spada wraz z oddalaniem się od serca, najsilniej w tętniczkach. Łączny przekrój naczyń włosowatych jest największy, dlatego prędkość przepływu jest w nich najmniejsza — sprzyja to wymianie substancji. W żyłach prędkość znów rośnie, a ciśnienie jest niskie (zastawki, pompa mięśniowa).",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 22 L50 262 L384 262\"/><polygon class=\"p\" points=\"50,16 46,25 54,25\"/><polygon class=\"p\" points=\"390,262 381,258 381,266\"/></g><text class=\"tx-m\" x=\"384\" y=\"284\" text-anchor=\"end\"></text><text class=\"tx-m\" x=\"58\" y=\"26\" text-anchor=\"start\"></text><g class=\"k-cze\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M50 50 L70 70 L80 40 L90 70 L100 44 L110 74 L130 80 L170 150 L230 210 L290 236 L370 246\"/></g><g class=\"k-nie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M50 70 C110 90 170 200 230 236 C290 200 330 150 370 130\"/></g><g class=\"k-zie\" data-z=\"2\"><path class=\"w\" style=\"opacity:.35\" d=\"M50 260 C150 258 180 240 230 70 C280 240 310 258 370 260Z\"/></g><text class=\"tx-m\" x=\"60\" y=\"278\" text-anchor=\"middle\">aorta</text><text class=\"tx-m\" x=\"120\" y=\"278\" text-anchor=\"middle\">tętnice</text><text class=\"tx-m\" x=\"300\" y=\"278\" text-anchor=\"middle\">żyłki</text><text class=\"tx-m\" x=\"360\" y=\"278\" text-anchor=\"middle\">żyły</text><text class=\"tx-m\" x=\"168\" y=\"278\" text-anchor=\"middle\">tętniczki</text><text class=\"tx-m\" x=\"250\" y=\"278\" text-anchor=\"middle\">włosowate</text><text class=\"tx-m\" x=\"120\" y=\"34\" text-anchor=\"middle\">ciśnienie</text><text class=\"tx-m\" x=\"330\" y=\"120\" text-anchor=\"middle\">prędkość</text><text class=\"tx-m\" x=\"270\" y=\"90\" text-anchor=\"middle\">przekrój łączny</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 110,
+       "y": 74,
+       "lx": 110,
+       "ly": 74,
+       "n": "Ciśnienie krwi",
+       "d": "Najwyższe w aorcie (skurczowe i rozkurczowe), maleje w kierunku żył"
+      },
+      {
+       "x": 230,
+       "y": 236,
+       "lx": 230,
+       "ly": 236,
+       "n": "Prędkość przepływu",
+       "d": "Najmniejsza w naczyniach włosowatych"
+      },
+      {
+       "x": 230,
+       "y": 110,
+       "lx": 230,
+       "ly": 110,
+       "n": "Łączny przekrój naczyń",
+       "d": "Największy w naczyniach włosowatych"
+      }
+     ]
+    },
+    {
      "id": "s7054303f",
      "typ": "proces",
      "tytul": "Przewodzenie pobudzenia w sercu",
@@ -6716,6 +6794,49 @@
        "ly": 46,
        "n": "Szyszynka",
        "d": "Melatonina — rytm dobowy"
+      }
+     ]
+    },
+    {
+     "id": "s5be16738",
+     "typ": "rysunek",
+     "tytul": "Regulacja stężenia glukozy we krwi",
+     "opis": "Antagonistyczne działanie insuliny i glukagonu (ujemne sprzężenie zwrotne) — rysunek autorski IndexLab.",
+     "uwaga": "Po posiłku stężenie glukozy rośnie — komórki β wysp trzustki wydzielają insulinę: wzrasta pobieranie glukozy przez komórki i synteza glikogenu w wątrobie i mięśniach. Przy niskim stężeniu komórki α wydzielają glukagon: rozkład glikogenu w wątrobie i glukoneogeneza. Norma na czczo ok. 70–99 mg/dl.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\" data-z=\"0\"><rect class=\"w\" x=\"140\" y=\"126\" width=\"120\" height=\"48\" rx=\"12\"/></g><text class=\"tx-b\" x=\"200\" y=\"146\" text-anchor=\"middle\">glukoza we krwi</text><text class=\"tx-m\" x=\"200\" y=\"164\" text-anchor=\"middle\">70–99 mg/dl</text><g class=\"k-zol\" data-z=\"1\"><ellipse class=\"w\" cx=\"70\" cy=\"60\" rx=\"50\" ry=\"24\"/><ellipse class=\"w\" cx=\"70\" cy=\"240\" rx=\"50\" ry=\"24\"/></g><text class=\"tx-m\" x=\"70\" y=\"64\" text-anchor=\"middle\">trzustka β</text><text class=\"tx-m\" x=\"70\" y=\"244\" text-anchor=\"middle\">trzustka α</text><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" x=\"262\" y=\"36\" width=\"132\" height=\"48\" rx=\"10\"/></g><text class=\"tx-b\" x=\"328\" y=\"56\" text-anchor=\"middle\">insulina</text><text class=\"tx-m\" x=\"328\" y=\"74\" text-anchor=\"middle\">glukoza → glikogen</text><g class=\"k-cze\" data-z=\"3\"><rect class=\"w\" x=\"262\" y=\"216\" width=\"132\" height=\"48\" rx=\"10\"/></g><text class=\"tx-b\" x=\"328\" y=\"236\" text-anchor=\"middle\">glukagon</text><text class=\"tx-m\" x=\"328\" y=\"254\" text-anchor=\"middle\">glikogen → glukoza</text><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M160 124 L107.5 89.0\"/><polygon class=\"p\" points=\"100.0,84.0 110.3,84.8 104.7,93.2\"/></g><text class=\"tx-m\" x=\"100\" y=\"112\" text-anchor=\"middle\">wzrost</text><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M122 60 L257.0 60.0\"/><polygon class=\"p\" points=\"266.0,60.0 257.0,65.0 257.0,55.0\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M325 88 L258.2 118.3\"/><polygon class=\"p\" points=\"250.0,122.0 256.1,113.7 260.3,122.8\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M160 176 L107.5 211.0\"/><polygon class=\"p\" points=\"100.0,216.0 104.7,206.8 110.3,215.2\"/></g><text class=\"tx-m\" x=\"100\" y=\"194\" text-anchor=\"middle\">spadek</text><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M122 240 L257.0 240.0\"/><polygon class=\"p\" points=\"266.0,240.0 257.0,245.0 257.0,235.0\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M325 212 L258.2 181.7\"/><polygon class=\"p\" points=\"250.0,178.0 260.3,177.2 256.1,186.3\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 258,
+       "y": 126,
+       "lx": 258,
+       "ly": 126,
+       "n": "Stężenie glukozy",
+       "d": "Wielkość regulowana; odchylenie uruchamia odpowiedź"
+      },
+      {
+       "x": 116,
+       "y": 40,
+       "lx": 116,
+       "ly": 40,
+       "n": "Wyspy trzustkowe",
+       "d": "Komórki β — insulina; komórki α — glukagon"
+      },
+      {
+       "x": 392,
+       "y": 36,
+       "lx": 392,
+       "ly": 36,
+       "n": "Insulina",
+       "d": "Obniża stężenie glukozy"
+      },
+      {
+       "x": 392,
+       "y": 216,
+       "lx": 392,
+       "ly": 216,
+       "n": "Glukagon",
+       "d": "Podwyższa stężenie glukozy"
       }
      ]
     },
