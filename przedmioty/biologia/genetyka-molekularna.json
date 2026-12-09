@@ -1822,6 +1822,73 @@
      ]
     },
     {
+     "id": "sa2b5a055",
+     "typ": "rysunek",
+     "tytul": "Translacja na rybosomie",
+     "opis": "Etap elongacji translacji u eukariontów (uproszczony) — rysunek autorski IndexLab.",
+     "uwaga": "Rybosom przesuwa się po mRNA w kierunku 5′→3′ o jeden kodon. Do miejsca A wchodzi aminoacylo-tRNA z antykodonem komplementarnym do kodonu, w miejscu P znajduje się tRNA z rosnącym łańcuchem, przez miejsce E tRNA opuszcza rybosom. Wiązanie peptydowe tworzy rRNA dużej podjednostki (rybozym).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-pom\" data-z=\"2\"><ellipse class=\"w\" style=\"opacity:.85\" cx=\"200\" cy=\"140\" rx=\"112\" ry=\"62\"/></g><g class=\"k-pom\" data-z=\"1\"><ellipse class=\"w\" cx=\"200\" cy=\"222\" rx=\"104\" ry=\"22\"/></g><g class=\"k-neu\"><rect class=\"l\" style=\"fill:var(--surface);stroke-width:1.2\" x=\"116\" y=\"198\" width=\"54\" height=\"14\" rx=\"3\"/><rect class=\"l\" style=\"fill:var(--surface);stroke-width:1.2\" x=\"173\" y=\"198\" width=\"54\" height=\"14\" rx=\"3\"/><rect class=\"l\" style=\"fill:var(--surface);stroke-width:1.2\" x=\"230\" y=\"198\" width=\"54\" height=\"14\" rx=\"3\"/></g><text class=\"tx-b\" x=\"143\" y=\"120\" text-anchor=\"middle\">E</text><text class=\"tx-b\" x=\"200\" y=\"120\" text-anchor=\"middle\">P</text><text class=\"tx-b\" x=\"257\" y=\"120\" text-anchor=\"middle\">A</text><g class=\"k-neu\" data-z=\"5\"><g class=\"k-neu\"><rect class=\"w\" x=\"132\" y=\"158\" width=\"22\" height=\"40\" rx=\"5\"/><rect class=\"w\" x=\"128\" y=\"194\" width=\"30\" height=\"12\" rx=\"3\"/></g></g><g class=\"k-zie\" data-z=\"4\"><g class=\"k-zie\"><rect class=\"w\" x=\"189\" y=\"150\" width=\"22\" height=\"40\" rx=\"5\"/><rect class=\"w\" x=\"185\" y=\"186\" width=\"30\" height=\"12\" rx=\"3\"/></g><g class=\"k-zol\"><circle class=\"w\" cx=\"200\" cy=\"140\" r=\"9\"/></g></g><g class=\"k-nie\" data-z=\"3\"><g class=\"k-nie\"><rect class=\"w\" x=\"246\" y=\"150\" width=\"22\" height=\"40\" rx=\"5\"/><rect class=\"w\" x=\"242\" y=\"186\" width=\"30\" height=\"12\" rx=\"3\"/></g><g class=\"k-zol\"><circle class=\"w\" cx=\"257\" cy=\"140\" r=\"9\"/></g></g><g class=\"k-zol\" data-z=\"6\"><circle class=\"w\" cx=\"186\" cy=\"124\" r=\"9\"/><circle class=\"w\" cx=\"172\" cy=\"110\" r=\"9\"/><circle class=\"w\" cx=\"164\" cy=\"92\" r=\"9\"/><circle class=\"w\" cx=\"150\" cy=\"78\" r=\"9\"/><circle class=\"w\" cx=\"136\" cy=\"66\" r=\"9\"/></g><g class=\"k-cze\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:4\" d=\"M10 236 L390 236\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M20 236 L20 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M39 236 L39 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M58 236 L58 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M77 236 L77 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M96 236 L96 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M115 236 L115 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M134 236 L134 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M153 236 L153 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M172 236 L172 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M191 236 L191 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M210 236 L210 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M229 236 L229 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M248 236 L248 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M267 236 L267 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M286 236 L286 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M305 236 L305 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M324 236 L324 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M343 236 L343 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M362 236 L362 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M381 236 L381 228\"/></g><text class=\"tx-m\" x=\"14\" y=\"258\" text-anchor=\"start\">5′</text><text class=\"tx-m\" x=\"386\" y=\"258\" text-anchor=\"end\">3′</text><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M320 270 L361.0 270.0\"/><polygon class=\"p\" points=\"370.0,270.0 361.0,275.0 361.0,265.0\"/></g></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 60,
+       "y": 236,
+       "lx": 60,
+       "ly": 236,
+       "n": "mRNA",
+       "d": "Odczytywane kodon po kodonie w kierunku 5′→3′"
+      },
+      {
+       "x": 330,
+       "y": 222,
+       "lx": 330,
+       "ly": 222,
+       "n": "Mała podjednostka rybosomu",
+       "d": "Wiąże mRNA"
+      },
+      {
+       "x": 300,
+       "y": 100,
+       "lx": 300,
+       "ly": 100,
+       "n": "Duża podjednostka rybosomu",
+       "d": "Zawiera miejsca E, P, A; katalizuje wiązanie peptydowe"
+      },
+      {
+       "x": 257,
+       "y": 176,
+       "lx": 257,
+       "ly": 176,
+       "n": "Miejsce A",
+       "d": "Wchodzi aminoacylo-tRNA z kolejnym aminokwasem"
+      },
+      {
+       "x": 200,
+       "y": 176,
+       "lx": 200,
+       "ly": 176,
+       "n": "Miejsce P",
+       "d": "tRNA z rosnącym łańcuchem polipeptydowym"
+      },
+      {
+       "x": 143,
+       "y": 176,
+       "lx": 143,
+       "ly": 176,
+       "n": "Miejsce E",
+       "d": "Wolne tRNA opuszcza rybosom"
+      },
+      {
+       "x": 150,
+       "y": 78,
+       "lx": 150,
+       "ly": 78,
+       "n": "Łańcuch polipeptydowy",
+       "d": "Aminokwasy połączone wiązaniami peptydowymi"
+      }
+     ]
+    },
+    {
      "id": "sd4be9401",
      "typ": "rysunek",
      "tytul": "Budowa tRNA",

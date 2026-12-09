@@ -817,3 +817,464 @@ R('b-kregowce', 'Budowa zewnętrzna i pęcherz pławny ryby kostnoszkieletowej',
   (260, 128, 'Linia boczna', 'Narząd zmysłu wyczuwający ruch wody'),
   (190, 154, 'Pęcherz pławny', 'Wypełniony gazem — regulacja zanurzenia'),
   (138, 194, 'Płetwa piersiowa', 'Parzysta — sterowanie i hamowanie'))
+
+
+# ======================= ROZSZERZENIE: wymagania maturalne =======================
+def mosie(x0, x1, y0, y1, xl, yl):
+    """Małe osie (do wykresów obok siebie)."""
+    return (k('neu', f'<path class="l" style="stroke-width:1.6;fill:none" d="M{x0} {y1} L{x0} {y0} L{x1} {y0}"/>', f'<polygon class="p" points="{x0},{y1 - 6} {x0 - 4},{y1 + 3} {x0 + 4},{y1 + 3}"/>', f'<polygon class="p" points="{x1 + 6},{y0} {x1 - 3},{y0 - 4} {x1 - 3},{y0 + 4}"/>')
+            + tekst(x1, y0 + 36, xl, 'tx-m', 'end') + tekst(x0 + 6, y1 + 2, yl, 'tx-m', 'start'))
+
+
+def krzywa(f, a, b, X, Y, n=60):
+    return 'M' + ' L'.join(f'{X(a + (b - a) * i / n):.1f} {Y(f(a + (b - a) * i / n)):.1f}' for i in range(n + 1))
+
+
+# ---------------- ENZYMY ----------------
+_ta = lambda T: (T / 40) ** 1.8 if T <= 40 else max(0.0, 1 - ((T - 40) / 18) ** 1.5)
+_tX, _tY = (lambda T: 30 + T * 2.3), (lambda f: 250 - f * 180)
+_pX = lambda p: 224 + p * 11.5
+_gs = lambda m: (lambda p: math.exp(-((p - m) / 1.3) ** 2))
+R('b-enzymy', 'Aktywność enzymu a temperatura i pH',
+  'Typowy przebieg zależności szybkości reakcji enzymatycznej od temperatury i od pH (enzymy człowieka) — wykres autorski IndexLab.',
+  'Niska temperatura tylko spowalnia reakcję (zmiana odwracalna), wysoka powoduje denaturację białka — nieodwracalną utratę struktury przestrzennej i centrum aktywnego. Każdy enzym ma własne optimum pH: pepsyna ok. 2, trypsyna ok. 8.',
+  mosie(30, 190, 250, 40, 'temperatura', 'aktywność') + mosie(224, 390, 250, 40, 'pH', '')
+  + tekst(_tX(40), 268, '≈ 40°C', 'tx-m') + ''.join(tekst(_pX(p), 268, str(p), 'tx-m') for p in (2, 7, 12))
+  + k('neu', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(_ta, 0, 25, _tX, _tY)}"/>')
+  + z(2, 'nie', f'<path class="l" style="stroke-width:4;fill:none" d="{krzywa(_ta, 0, 25, _tX, _tY)}"/>')
+  + z(0, 'zie', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(_ta, 25, 44, _tX, _tY)}"/>', f'<circle class="p" cx="{_tX(40)}" cy="{_tY(1)}" r="6"/>')
+  + z(1, 'cze', f'<path class="l" style="stroke-width:4;fill:none" d="{krzywa(_ta, 44, 58.5, _tX, _tY)}"/>')
+  + z(3, 'fio', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(_gs(2), 0, 6, _pX, _tY)}"/>')
+  + z(4, 'pom', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(_gs(8), 4, 12.5, _pX, _tY)}"/>')
+  + tekst(_pX(2)+14, 54, 'pepsyna', 'tx-m') + tekst(_pX(8), 54, 'trypsyna', 'tx-m'),
+  (_tX(40), _tY(1), 'Optimum temperatury', 'Największa szybkość reakcji — u enzymów człowieka ok. 37–40°C'),
+  (_tX(51), _tY(_ta(51)), 'Denaturacja', 'Powyżej optimum białko traci strukturę — spadek nieodwracalny'),
+  (_tX(14), _tY(_ta(14)), 'Niska temperatura', 'Reakcja wolniejsza, ale enzym nie ulega zniszczeniu'),
+  (_pX(2), _tY(1), 'Optimum pH pepsyny', 'Ok. 2 — kwaśne środowisko żołądka'),
+  (_pX(8), _tY(1), 'Optimum pH trypsyny', 'Ok. 8 — zasadowe środowisko dwunastnicy'))
+
+# ---------------- FOTOSYNTEZA A ŚWIATŁO ----------------
+_P = lambda Pm: (lambda I: Pm * (1 - math.exp(-I / 60)) - 30)
+_fX, _fY = (lambda I: 50 + I), (lambda P: 200 - P)
+R('b-fotosynteza', 'Intensywność fotosyntezy a natężenie światła',
+  'Fotosynteza netto (fotosynteza minus oddychanie) przy dwóch stężeniach CO₂ — wykres autorski IndexLab.',
+  'W punkcie kompensacyjnym fotosynteza równoważy oddychanie (wymiana gazowa netto = 0). Plateau oznacza, że czynnikiem ograniczającym przestaje być światło — dalszy wzrost daje dopiero zwiększenie stężenia CO₂ lub temperatury (prawo minimum).',
+  osie('natężenie światła', 'fotosynteza netto')
+  + k('neu', '<path class="l" style="stroke-width:1.4;stroke-dasharray:6 4" d="M50 200 L384 200"/>') + tekst(44, 204, '0', 'tx-m', 'end')
+  + z(4, 'zie', f'<path class="l" style="stroke-width:3;fill:none;stroke-dasharray:8 4" d="{krzywa(_P(180), 0, 330, _fX, _fY)}"/>')
+  + k('nie', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(_P(120), 40, 200, _fX, _fY)}"/>')
+  + z(1, 'cze', f'<path class="l" style="stroke-width:4;fill:none" d="{krzywa(_P(120), 0, 17.3, _fX, _fY)}"/>')
+  + z(2, 'nie', f'<path class="l" style="stroke-width:4;fill:none" d="{krzywa(_P(120), 17.3, 60, _fX, _fY)}"/>')
+  + z(3, 'fio', f'<path class="l" style="stroke-width:4;fill:none" d="{krzywa(_P(120), 200, 330, _fX, _fY)}"/>')
+  + z(0, 'neu', '<circle class="p" cx="67.3" cy="200" r="6"/>')
+  + tekst(300, 40, 'więcej CO₂', 'tx-m') + tekst(300, 136, 'mniej CO₂', 'tx-m'),
+  (67, 200, 'Punkt kompensacyjny', 'Fotosynteza = oddychanie; netto brak wymiany gazowej'),
+  (54, 225, 'Przewaga oddychania', 'W słabym świetle roślina wydziela CO₂'),
+  (_fX(40), _fY(_P(120)(40)), 'Światło czynnikiem ograniczającym', 'Więcej światła — szybsza fotosynteza'),
+  (_fX(270), _fY(_P(120)(270)), 'Punkt wysycenia', 'Dalszy wzrost światła nic nie zmienia'),
+  (_fX(250), _fY(_P(180)(250)), 'Wyższe stężenie CO₂', 'Podnosi plateau — CO₂ był czynnikiem ograniczającym'))
+
+# ---------------- HEMOGLOBINA ----------------
+_S = lambda P50: (lambda p: p ** 2.7 / (p ** 2.7 + P50 ** 2.7) if p > 0 else 0)
+_hX, _hY = (lambda p: 50 + p * 3), (lambda s: 262 - s * 220)
+R('b-oddychanie-czl', 'Krzywa wysycenia hemoglobiny tlenem',
+  'Wysycenie hemoglobiny tlenem w zależności od ciśnienia parcjalnego O₂ (wartości przybliżone) — wykres autorski IndexLab.',
+  'Esowaty kształt wynika z kooperatywnego wiązania tlenu. Wzrost stężenia CO₂, spadek pH i wzrost temperatury przesuwają krzywą w prawo (efekt Bohra) — hemoglobina łatwiej oddaje tlen pracującym tkankom. Hemoglobina płodowa ma większe powinowactwo do O₂.',
+  osie('', 'wysycenie Hb (%)') + tekst(384, 296, 'pO₂ (mm Hg)', 'tx-m', 'end')
+  + k('neu', f'<path class="l" style="stroke-width:1;stroke-dasharray:4 4;opacity:.7" d="M{_hX(40)} 262 L{_hX(40)} 40 M{_hX(100)} 262 L{_hX(100)} 40"/>')
+  + tekst(_hX(40), 278, '40', 'tx-m') + tekst(_hX(100), 278, '100', 'tx-m') + tekst(44, 46, '100', 'tx-m', 'end')
+  + z(3, 'fio', f'<path class="l" style="stroke-width:2.6;fill:none;stroke-dasharray:6 4" d="{krzywa(_S(19), 0, 110, _hX, _hY)}"/>')
+  + z(2, 'cze', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(_S(36), 0, 110, _hX, _hY)}"/>')
+  + k('nie', f'<path class="l" style="stroke-width:3.4;fill:none" d="{krzywa(_S(27), 0, 110, _hX, _hY)}"/>')
+  + z(0, 'nie', f'<circle class="p" cx="{_hX(100)}" cy="{_hY(_S(27)(100))}" r="6"/>')
+  + z(1, 'nie', f'<circle class="p" cx="{_hX(40)}" cy="{_hY(_S(27)(40))}" r="6"/>'),
+  (_hX(100), _hY(_S(27)(100)), 'Krew w płucach', 'Przy ok. 100 mm Hg hemoglobina jest wysycona w ok. 97%'),
+  (_hX(40), _hY(_S(27)(40)), 'Krew w tkankach', 'Przy ok. 40 mm Hg — ok. 75%; oddana różnica trafia do tkanek'),
+  (_hX(50), _hY(_S(36)(50)), 'Efekt Bohra', 'Więcej CO₂, niższe pH, wyższa temperatura — krzywa w prawo'),
+  (_hX(20), _hY(_S(19)(20)), 'Hemoglobina płodowa', 'Krzywa w lewo — pobiera tlen z krwi matki'))
+
+# ---------------- POTENCJAŁ CZYNNOŚCIOWY ----------------
+_pc = [(0, -70), (1, -70), (1.5, -55), (2, 30), (2.9, -70), (3.4, -80), (4.6, -70), (5.3, -70)]
+_aX, _aY = (lambda t: 60 + t * 60), (lambda v: 60 + (40 - v) * 1.4)
+_seg = lambda a, b: 'M' + ' L'.join(f'{_aX(t):.1f} {_aY(v):.1f}' for t, v in _pc[a:b + 1])
+R('b-nerwy', 'Potencjał czynnościowy neuronu',
+  'Zmiany potencjału błony neuronu w trakcie impulsu nerwowego (wartości przybliżone) — wykres autorski IndexLab.',
+  'Po przekroczeniu progu otwierają się kanały sodowe zależne od napięcia (zasada „wszystko albo nic”). W okresie refrakcji neuron nie odpowiada na kolejny bodziec, dzięki czemu impuls biegnie w jednym kierunku. Pompa sodowo-potasowa utrzymuje gradient jonów.',
+  osie('czas (ms)', 'potencjał błony (mV)')
+  + k('neu', f'<path class="l" style="stroke-width:1;stroke-dasharray:4 4;opacity:.7" d="M50 {_aY(0)} L384 {_aY(0)}"/>') + tekst(44, _aY(0) + 4, '0', 'tx-m', 'end') + tekst(44, _aY(-70) + 4, '−70', 'tx-m', 'end')
+  + z(1, 'pom', f'<path class="l" style="stroke-width:1.8;stroke-dasharray:6 4" d="M50 {_aY(-55)} L384 {_aY(-55)}"/>') + tekst(384, _aY(-55) - 6, 'próg', 'tx-m', 'end')
+  + z(0, 'neu', f'<path class="l" style="stroke-width:3.4;fill:none" d="{_seg(0, 1)} M{_aX(4.6)} {_aY(-70)} L{_aX(5.3)} {_aY(-70)}"/>')
+  + k('neu', f'<path class="l" style="stroke-width:3;fill:none" d="{_seg(1, 2)}"/>')
+  + z(2, 'cze', f'<path class="l" style="stroke-width:3.4;fill:none" d="{_seg(2, 3)}"/>')
+  + z(3, 'nie', f'<path class="l" style="stroke-width:3.4;fill:none" d="{_seg(3, 4)}"/>')
+  + z(4, 'fio', f'<path class="l" style="stroke-width:3.4;fill:none" d="{_seg(4, 6)}"/>')
+  + tekst(_aX(1.4), _aY(10), 'Na⁺ →', 'tx-m', 'end') + tekst(_aX(2.7), _aY(10), '← K⁺', 'tx-m', 'start'),
+  (_aX(.5), _aY(-70), 'Potencjał spoczynkowy', 'Ok. −70 mV; wnętrze ujemne względem zewnątrz'),
+  (_aX(1.5), _aY(-55), 'Próg pobudzenia', 'Ok. −55 mV — po jego przekroczeniu powstaje impuls'),
+  (_aX(1.75), _aY(-12), 'Depolaryzacja', 'Napływ jonów Na⁺ do wnętrza — potencjał do ok. +30 mV'),
+  (_aX(2.45), _aY(-20), 'Repolaryzacja', 'Wypływ jonów K⁺ — powrót ujemnego potencjału'),
+  (_aX(3.4), _aY(-80), 'Hiperpolaryzacja', 'Chwilowo poniżej spoczynkowego — okres refrakcji'))
+
+# ---------------- ŁUK ODRUCHOWY ----------------
+_szara = 'M262 112 C282 120 292 138 300 140 C308 138 318 120 338 112 C344 132 330 145 318 150 C330 156 344 172 338 192 C318 182 308 162 300 160 C292 162 282 182 262 192 C256 172 270 156 282 150 C270 145 256 132 262 112Z'
+R('b-nerwy', 'Łuk odruchowy (odruch rdzeniowy)',
+  'Droga impulsu w prostym odruchu z udziałem rdzenia kręgowego (przekrój rdzenia, uproszczony) — rysunek autorski IndexLab.',
+  'Neurony czuciowe wchodzą do rdzenia korzeniem grzbietowym (ich ciała leżą w zwoju rdzeniowym), a ruchowe wychodzą korzeniem brzusznym. Odruch zachodzi bez udziału świadomości, zanim informacja dotrze do mózgu.',
+  tlo() + k('neu', '<ellipse class="w" cx="300" cy="150" rx="78" ry="62"/>')
+  + z(5, 'pom', f'<path class="w" d="{_szara}"/>') + k('neu', '<circle class="p" cx="300" cy="150" r="3"/>')
+  + z(0, 'zol', '<circle class="w" cx="40" cy="60" r="12"/>', '<path class="l" style="stroke-width:2" d="M30 52 L22 44 M40 48 L40 38 M50 52 L58 44"/>')
+  + z(1, 'nie', '<path class="l" style="stroke-width:3;fill:none" d="M52 62 C110 70 160 76 210 92 C240 100 260 112 286 124"/>', '<circle class="w" cx="210" cy="92" r="9"/>')
+  + z(2, 'fio', '<path class="l" style="stroke-width:3;fill:none" d="M288 128 C292 140 292 158 290 172"/>', '<circle class="w" cx="290" cy="150" r="6"/>')
+  + z(3, 'cze', '<circle class="w" cx="292" cy="180" r="8"/>', '<path class="l" style="stroke-width:3;fill:none" d="M286 186 C250 210 200 218 150 222 C120 224 100 224 86 226"/>')
+  + z(4, 'cze', '<ellipse class="w" cx="56" cy="230" rx="34" ry="16"/>', *(f'<path class="l" style="stroke-width:1;opacity:.6" d="M{x} 218 L{x} 242"/>' for x in (40, 50, 60, 70)))
+  + k('neu', ar([(130, 70), (150, 74)], 'nie', 2), ar([(170, 220), (150, 222)], 'cze', 2)),
+  (40, 60, 'Receptor', 'Odbiera bodziec, np. ukłucie skóry'),
+  (130, 74, 'Neuron czuciowy', 'Przewodzi impuls do rdzenia przez korzeń grzbietowy'),
+  (290, 150, 'Neuron pośredniczący', 'W istocie szarej łączy neuron czuciowy z ruchowym'),
+  (220, 214, 'Neuron ruchowy', 'Wychodzi korzeniem brzusznym do mięśnia'),
+  (56, 230, 'Efektor', 'Mięsień, który wykonuje reakcję'),
+  (322, 128, 'Istota szara rdzenia', 'Ciała neuronów; na zewnątrz istota biała — aksony'))
+
+# ---------------- MÓZGOWIE ----------------
+R('b-nerwy', 'Mózgowie człowieka (przekrój strzałkowy)',
+  'Główne części mózgowia w przekroju pośrodkowym, przód po lewej — rysunek autorski IndexLab.',
+  'Rdzeń przedłużony zawiera ośrodki oddechowy i sercowo-naczyniowy, móżdżek koordynuje ruchy i równowagę, podwzgórze reguluje homeostazę (temperatura, głód, pragnienie) i steruje przysadką.',
+  tlo()
+  + z(0, 'pom', '<path class="w" d="M58 172 C34 96 110 30 208 34 C306 38 368 94 352 164 C346 188 320 196 296 194 L262 186 C246 178 230 180 214 188 L170 196 C120 202 72 200 58 172Z"/>',
+      '<path class="l" style="stroke-width:1.4;fill:none;opacity:.6" d="M90 90 q20 -10 30 8 M150 60 q16 -8 24 10 M240 56 q18 -6 24 12 M300 84 q14 -2 18 14 M80 140 q14 -10 26 4"/>')
+  + z(1, 'zol', '<path class="w" d="M116 140 C150 100 250 96 294 138 L286 148 C250 112 156 114 126 150Z"/>')
+  + z(2, 'fio', '<ellipse class="w" cx="222" cy="160" rx="24" ry="14"/>')
+  + z(3, 'cze', '<ellipse class="w" cx="186" cy="182" rx="14" ry="9"/>', '<path class="w" d="M180 190 L184 210 L190 210 L192 190Z"/>')
+  + z(4, 'zie', '<path class="w" d="M276 196 C300 186 344 192 350 218 C352 244 316 254 290 244 C270 236 264 214 276 196Z"/>', '<path class="l" style="stroke-width:1.2;fill:none;opacity:.6" d="M284 208 q30 -6 58 4 M282 222 q30 -4 64 2 M288 236 q24 0 50 -4"/>')
+  + z(5, 'nie', '<path class="w" d="M222 184 C250 182 262 198 260 222 C258 236 222 238 218 222Z"/>')
+  + z(6, 'neu', '<path class="w" d="M226 232 L256 232 L250 292 L234 292Z"/>'),
+  (120, 80, 'Kresomózgowie (kora mózgowa)', 'Ośrodki czucia, ruchów dowolnych, mowy, myślenia'),
+  (206, 114, 'Ciało modzelowate', 'Spoidło łączące półkule mózgu'),
+  (222, 160, 'Wzgórze', 'Przekaźnik informacji czuciowej do kory'),
+  (186, 182, 'Podwzgórze', 'Homeostaza; połączone z przysadką'),
+  (318, 222, 'Móżdżek', 'Koordynacja ruchów i równowaga'),
+  (240, 206, 'Most', 'Łączy móżdżek z innymi częściami mózgowia'),
+  (241, 262, 'Rdzeń przedłużony', 'Ośrodki oddechowy i krążenia; odruchy kaszlu, połykania'))
+
+# ---------------- UCHO ----------------
+R('b-nerwy', 'Budowa ucha człowieka',
+  'Przekrój przez ucho zewnętrzne, środkowe i wewnętrzne (uproszczony) — rysunek autorski IndexLab.',
+  'Fala dźwiękowa wprawia w drgania błonę bębenkową, kosteczki wzmacniają drgania i przekazują je do ślimaka, gdzie komórki zmysłowe narządu Cortiego zamieniają je na impulsy. Kanały półkoliste i przedsionek to narząd równowagi.',
+  tlo() + k('neu', '<path class="w" style="fill:color-mix(in srgb,var(--text) 10%,var(--surface))" d="M60 0 L400 0 L400 300 L60 300 L60 200 L150 170 L150 130 L60 110Z"/>')
+  + z(0, 'pom', '<path class="w" d="M60 40 C20 40 10 100 30 140 C40 170 20 200 40 230 C60 250 70 210 60 200 L60 110 C46 100 40 70 60 40Z"/>')
+  + z(1, 'pom', '<rect class="w" style="stroke:none;opacity:.6" x="60" y="134" width="90" height="32"/>')
+  + k('neu', '<rect style="fill:var(--sch-cyto)" x="156" y="110" width="66" height="80" rx="10"/>')
+  + z(2, 'cze', '<ellipse class="w" cx="153" cy="150" rx="4" ry="24"/>')
+  + z(3, 'zol', '<path class="w" d="M158 132 L176 124 L180 136 L170 150Z"/>', '<path class="w" d="M180 130 L198 140 L190 152 L178 140Z"/>', '<path class="w" d="M196 144 L214 142 L216 158 L204 160Z"/>')
+  + z(5, 'fio', *(f'<path class="l" style="stroke-width:5;fill:none" d="{d}"/>' for d in ('M230 110 C214 70 254 50 266 86', 'M244 116 C250 70 296 70 288 112', 'M250 124 C270 96 314 110 290 134')))
+  + z(4, 'nie', '<path class="l" style="stroke-width:6;fill:none" d="M226 152 C240 136 280 136 284 166 C288 196 250 204 238 184 C228 168 248 154 262 164 C274 172 264 186 254 180"/>')
+  + k('neu', '<path class="l" style="stroke-width:3;fill:none" d="M284 160 C310 150 340 150 390 140"/>') + tekst(360, 130, 'nerw', 'tx-m')
+  + z(6, 'pom', '<path class="w" d="M190 190 L206 190 L232 290 L210 290Z"/>'),
+  (40, 120, 'Małżowina uszna', 'Zbiera fale dźwiękowe'),
+  (104, 150, 'Przewód słuchowy zewnętrzny', 'Prowadzi dźwięk do błony bębenkowej'),
+  (153, 150, 'Błona bębenkowa', 'Granica ucha zewnętrznego i środkowego; drga pod wpływem dźwięku'),
+  (186, 140, 'Kosteczki słuchowe', 'Młoteczek, kowadełko, strzemiączko — wzmacniają drgania'),
+  (258, 168, 'Ślimak', 'Narząd Cortiego — receptory słuchu'),
+  (268, 84, 'Kanały półkoliste', 'Narząd równowagi — wyczuwają ruchy obrotowe głowy'),
+  (210, 240, 'Trąbka słuchowa', 'Łączy ucho środkowe z gardłem — wyrównuje ciśnienie'))
+
+# ---------------- ODPOWIEDŹ IMMUNOLOGICZNA ----------------
+_imm = lambda t: (55 * math.exp(-((t - 150) / 28) ** 2) if t < 230 else 0) + (220 * (1 - math.exp(-(t - 236) / 14)) * math.exp(-(t - 236) / 260) if t > 236 else 0) + 6 / (1 + math.exp(-(t - 180) / 8))
+_iX, _iY = (lambda t: t), (lambda c: 262 - c)
+R('b-odpornosc', 'Odpowiedź odpornościowa pierwotna i wtórna',
+  'Stężenie przeciwciał we krwi po pierwszym i ponownym kontakcie z tym samym antygenem — wykres autorski IndexLab.',
+  'Odpowiedź wtórna jest szybsza i silniejsza dzięki limfocytom B i T pamięci powstałym po pierwszym kontakcie. Na tym zjawisku opierają się szczepienia ochronne (odporność swoista, czynna, sztuczna).',
+  osie('czas', 'stężenie przeciwciał')
+  + z(0, 'neu', ar([(80, 290), (80, 266)], 'neu', 2.4))
+  + z(3, 'neu', ar([(236, 290), (236, 266)], 'neu', 2.4))
+  + k('neu', f'<path class="l" style="stroke-width:1.2;stroke-dasharray:3 4;fill:none" d="M80 262 L80 40 M236 262 L236 40"/>')
+  + z(1, 'nie', f'<path class="l" style="stroke-width:3.4;fill:none" d="{krzywa(_imm, 60, 222, _iX, _iY)}"/>')
+  + z(2, 'fio', f'<path class="l" style="stroke-width:3.4;stroke-dasharray:4 4;fill:none" d="{krzywa(_imm, 222, 238, _iX, _iY)}"/>')
+  + z(4, 'cze', f'<path class="l" style="stroke-width:3.4;fill:none" d="{krzywa(_imm, 238, 380, _iX, _iY)}"/>'),
+  (80, 278, 'Pierwszy kontakt z antygenem', 'Np. zakażenie lub szczepionka'),
+  (150, 262 - 61, 'Odpowiedź pierwotna', 'Kilka–kilkanaście dni opóźnienia, niski poziom przeciwciał (głównie IgM)'),
+  (228, 256, 'Komórki pamięci', 'Pozostają po odpowiedzi pierwotnej przez lata'),
+  (236, 278, 'Ponowny kontakt', 'Ten sam antygen'),
+  (300, _iY(_imm(300)), 'Odpowiedź wtórna', 'Szybsza, silniejsza i dłuższa (głównie IgG)'))
+
+
+# ---------------- SERCA KRĘGOWCÓW ----------------
+def serce(x, atria, komory, przegroda=None):
+    """atria/komory: listy kolorów od lewej strony rysunku; przegroda: None | 'czesc' | 'pelna'."""
+    o = ''
+    w = 64
+    for i, c in enumerate(atria):
+        aw = w / len(atria)
+        o += k(c, f'<rect class="w" x="{x - w / 2 + i * aw + 2:.1f}" y="70" width="{aw - 4:.1f}" height="56" rx="10"/>')
+    if len(komory) == 1:
+        o += k(komory[0], f'<path class="w" d="M{x - 34} 132 L{x + 34} 132 L{x + 26} 196 Q{x} 236 {x - 26} 196Z"/>')
+    else:
+        o += k(komory[0], f'<path class="w" d="M{x - 34} 132 L{x - 2} 132 L{x - 2} 220 Q{x - 20} 210 {x - 26} 196Z"/>') + k(komory[1], f'<path class="w" d="M{x + 2} 132 L{x + 34} 132 L{x + 26} 196 Q{x + 20} 210 {x + 2} 220Z"/>')
+    if przegroda == 'czesc':
+        o += k('neu', f'<path class="l" style="stroke-width:3" d="M{x} 200 L{x} 156"/>')
+    return o
+
+
+R('b-kregowce', 'Serca kręgowców — porównanie',
+  'Schemat budowy serca w kolejnych gromadach kręgowców (niebieski — krew odtlenowana, czerwony — utlenowana, fioletowy — mieszana) — rysunek autorski IndexLab.',
+  'Ryby mają jeden obieg krwi, pozostałe kręgowce — dwa. U płazów i większości gadów krew w komorze częściowo się miesza; całkowity rozdział krwi (dwie komory) mają ptaki i ssaki — to warunek stałocieplności. U krokodyli przegroda jest pełna.',
+  tlo() + ''.join(tekst(x, 40, t, 'tx-b') for x, t in ((52, 'ryba'), (150, 'płaz'), (248, 'gad'), (346, 'ptak, ssak')))
+  + z(0, 'nie', serce(52, ['nie'], ['nie']))
+  + z(1, 'fio', serce(150, ['nie', 'cze'], ['fio']))
+  + z(2, 'fio', serce(248, ['nie', 'cze'], ['fio'], 'czesc'))
+  + z(3, 'cze', serce(346, ['nie', 'cze'], ['nie', 'cze']))
+  + ''.join(tekst(x, 262, t, 'tx-m') for x, t in ((52, '1P + 1K'), (150, '2P + 1K'), (248, '2P + 1K*'), (346, '2P + 2K')))
+  + tekst(248, 282, '* niepełna przegroda', 'tx-m'),
+  (52, 160, 'Serce ryby', 'Jeden przedsionek i jedna komora; płynie przez nie tylko krew odtlenowana'),
+  (150, 166, 'Serce płaza', 'Dwa przedsionki, jedna komora — krew częściowo się miesza'),
+  (248, 166, 'Serce gada', 'W komorze niepełna przegroda — mieszanie ograniczone'),
+  (346, 166, 'Serce ptaka i ssaka', 'Dwie komory — pełny rozdział krwi utlenowanej i odtlenowanej'))
+
+
+# ---------------- NARZĄDY HOMOLOGICZNE ----------------
+def konczyna(x, hum, rad, carp, fal, rozstaw):
+    """hum/rad — długości; fal — długości palców; rozstaw — kąt rozłożenia palców."""
+    y = 60
+    o = k('cze', f'<rect class="w" x="{x - 6}" y="{y}" width="12" height="{hum}" rx="6"/>')
+    y += hum + 4
+    o += k('nie', f'<rect class="w" x="{x - 9}" y="{y}" width="7" height="{rad}" rx="3.5"/><rect class="w" x="{x + 2}" y="{y}" width="7" height="{rad}" rx="3.5"/>')
+    y += rad + 4
+    o += k('zol', ''.join(f'<rect class="w" x="{x - 12 + i * 8}" y="{y}" width="7" height="{carp}" rx="2"/>' for i in range(4)))
+    y += carp + 2
+    o += k('zie', ''.join(f'<path class="l" style="stroke-width:4.5" d="M{x - 12 + i * 6} {y} L{x - 12 + i * 6 + math.sin(math.radians((i - 2) * rozstaw)) * L:.1f} {y + math.cos(math.radians((i - 2) * rozstaw)) * L:.1f}"/>' for i, L in enumerate(fal)))
+    return o, y
+
+
+_k1, _y1 = konczyna(70, 70, 56, 12, (24, 36, 40, 38, 30), 10)
+_k2, _y2 = konczyna(200, 30, 22, 14, (40, 70, 80, 64, 44), 8)
+_k3, _y3 = konczyna(330, 50, 90, 8, (14, 80, 90, 84, 70), 18)
+R('b-dobor', 'Narządy homologiczne — kończyny przednie ssaków',
+  'Kończyna przednia człowieka, wieloryba i nietoperza — te same kości oznaczono tym samym kolorem (proporcje uproszczone) — rysunek autorski IndexLab.',
+  'Narządy homologiczne mają wspólne pochodzenie i plan budowy, choć pełnią różne funkcje (dywergencja). Narządy analogiczne (np. skrzydło ptaka i owada) pełnią podobną funkcję, ale mają różne pochodzenie (konwergencja).',
+  tlo() + tekst(70, 36, 'człowiek', 'tx-b') + tekst(200, 36, 'wieloryb', 'tx-b') + tekst(330, 36, 'nietoperz', 'tx-b')
+  + k('nie', '<path class="w" style="opacity:.35" d="M176 120 C160 160 168 230 200 262 C232 230 240 160 224 120Z"/>')
+  + k('neu', '<path class="w" style="opacity:.25;stroke:none" d="M' + ' L'.join(f'{318 + i * 6 + math.sin(math.radians((i - 2) * 18)) * L:.1f} {_y3 + math.cos(math.radians((i - 2) * 18)) * L:.1f}' for i, L in enumerate((14, 80, 90, 84, 70))) + f' L330 {_y3}Z"/>')
+  + ''.join(g.replace('<g class=', f'<g data-z="{i}" class=', 1) for i, g in enumerate(_k1.replace('</g><g', '</g>\n<g').split('\n'))) + _k2 + _k3,
+  (70, 95, 'Kość ramienna', 'Jedna kość ramienia — u wszystkich trzech gatunków'),
+  (75, 160, 'Kości przedramienia', 'Kość promieniowa i łokciowa'),
+  (73, 200, 'Kości nadgarstka i śródręcza', 'U wieloryba krótkie, w płetwie'),
+  (73, 236, 'Paliczki', 'U nietoperza bardzo wydłużone — rozpinają błonę lotną'))
+
+
+# ---------------- CYKL MENSTRUACYJNY ----------------
+_g = lambda t, m, s: math.exp(-((t - m) / s) ** 2)
+_mX = lambda t: 50 + t * 11.6
+_hor = {'FSH': lambda t: 22 * _g(t, 3, 3) + 30 * _g(t, 13.6, 1) + 10,
+        'LH': lambda t: 92 * _g(t, 14, .9) + 10,
+        'E': lambda t: 66 * _g(t, 12.4, 2.4) + 26 * _g(t, 21, 3) + 8,
+        'P': lambda t: 70 * _g(t, 21, 3.4) + 4}
+_endo = lambda t: (40 - 34 * t / 5) if t < 5 else (6 + (t - 5) * 2.4 if t < 14 else 27.6 + (t - 14) * 1.5)
+_hY = lambda v: 160 - v
+R('b-rozmnazanie', 'Cykl menstruacyjny — hormony i błona śluzowa macicy',
+  'Zmiany stężeń hormonów i grubości błony śluzowej macicy w 28-dniowym cyklu (wartości względne) — wykres autorski IndexLab.',
+  'Wzrost stężenia estrogenów wywołuje (dodatnie sprzężenie zwrotne) wyrzut LH, który powoduje owulację ok. 14. dnia. Ciałko żółte wydziela progesteron utrzymujący błonę śluzową; gdy nie dojdzie do zapłodnienia, ciałko zanika, progesteron spada i zaczyna się menstruacja.',
+  k('neu', f'<path class="l" style="stroke-width:1.6" d="M50 160 L380 160 M50 262 L380 262"/>')
+  + ''.join(tekst(_mX(t), 280, str(t), 'tx-m') for t in (1, 7, 14, 21, 28)) + tekst(390, 296, 'dzień cyklu', 'tx-m', 'end')
+  + z(4, 'neu', f'<path class="l" style="stroke-width:1.6;stroke-dasharray:5 4" d="M{_mX(14)} 30 L{_mX(14)} 262"/>')
+  + k('nie', f'<path class="l" style="stroke-width:2.4;fill:none;opacity:.8" d="{krzywa(_hor["FSH"], 0, 28, _mX, _hY)}"/>') + tekst(_mX(3), _hY(36), 'FSH', 'tx-m')
+  + z(1, 'zie', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(_hor["E"], 0, 28, _mX, _hY)}"/>')
+  + z(2, 'fio', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(_hor["P"], 0, 28, _mX, _hY)}"/>')
+  + z(0, 'cze', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(_hor["LH"], 0, 28, _mX, _hY)}"/>')
+  + k('cze', f'<path class="w" style="opacity:.8" d="M50 262 {krzywa(_endo, 5, 28, _mX, lambda h: 262 - h * 1.6)[1:].replace("M", "L")} L{_mX(28)} 262Z"/>')
+  + z(3, 'cze', f'<path class="p" style="opacity:.9" d="M50 262 L50 {262 - 64} {krzywa(_endo, 0, 5, _mX, lambda h: 262 - h * 1.6)[1:].replace("M", "L")} L{_mX(5)} 262Z"/>')
+  + tekst(_mX(21), 180, 'błona śluzowa macicy', 'tx-m'),
+  (_mX(14), _hY(_hor['LH'](14)), 'Szczyt LH', 'Gwałtowny wyrzut LH wywołuje owulację'),
+  (_mX(11), _hY(_hor['E'](11)), 'Estrogeny', 'Wydzielane przez rosnący pęcherzyk; odbudowa błony śluzowej'),
+  (_mX(22), _hY(_hor['P'](22)), 'Progesteron', 'Z ciałka żółtego — przygotowuje macicę do zagnieżdżenia'),
+  (_mX(2.5), 240, 'Menstruacja', 'Złuszczanie błony śluzowej macicy (dni 1–5)'),
+  (_mX(14), 200, 'Owulacja', 'Uwolnienie komórki jajowej z pęcherzyka Graafa (ok. 14. dzień)'))
+
+# ---------------- UKŁAD ROZRODCZY ŻEŃSKI ----------------
+R('b-rozmnazanie', 'Żeński układ rozrodczy',
+  'Narządy rozrodcze kobiety w widoku od przodu (uproszczone) — rysunek autorski IndexLab.',
+  'Do zapłodnienia dochodzi zwykle w bańce jajowodu; zarodek wędruje do macicy i zagnieżdża się w błonie śluzowej po ok. 6–7 dniach. Jajniki są też gruczołami dokrewnymi (estrogeny, progesteron).',
+  tlo()
+  + z(1, 'pom', '<path class="l" style="stroke-width:7;fill:none" d="M164 100 C130 80 100 70 80 92 M236 100 C270 80 300 70 320 92"/>')
+  + z(2, 'pom', '<path class="l" style="stroke-width:2.4;fill:none" d="M80 92 l-14 -6 M80 92 l-16 4 M80 92 l-10 14 M320 92 l14 -6 M320 92 l16 4 M320 92 l10 14"/>')
+  + z(0, 'cze', '<ellipse class="w" cx="96" cy="130" rx="22" ry="14"/>', '<ellipse class="w" cx="304" cy="130" rx="22" ry="14"/>')
+  + z(3, 'pom', '<path class="w" d="M160 92 C160 80 240 80 240 92 C240 150 224 190 214 206 L186 206 C176 190 160 150 160 92Z"/>')
+  + z(4, 'cze', '<path class="w" style="opacity:.8" d="M176 100 L224 100 C222 140 210 170 204 186 L196 186 C190 170 178 140 176 100Z"/>')
+  + z(5, 'fio', '<rect class="w" x="186" y="206" width="28" height="22" rx="4"/>')
+  + z(6, 'neu', '<path class="w" d="M190 228 L210 228 L216 292 L184 292Z"/>'),
+  (96, 130, 'Jajnik', 'Dojrzewanie komórek jajowych; hormony płciowe'),
+  (124, 80, 'Jajowód', 'Miejsce zapłodnienia; transport komórki jajowej'),
+  (68, 92, 'Lejek jajowodu', 'Strzępki wychwytują komórkę jajową po owulacji'),
+  (230, 160, 'Macica', 'Rozwój zarodka i płodu'),
+  (200, 130, 'Błona śluzowa macicy', 'Endometrium — zmienia się w cyklu; tu zagnieżdża się zarodek'),
+  (200, 217, 'Szyjka macicy', 'Łączy macicę z pochwą'),
+  (200, 262, 'Pochwa', 'Narząd kopulacyjny i kanał rodny'))
+
+# ---------------- UKŁAD ROZRODCZY MĘSKI ----------------
+R('b-rozmnazanie', 'Męski układ rozrodczy',
+  'Narządy rozrodcze mężczyzny w widoku z boku (uproszczone, przód po lewej) — rysunek autorski IndexLab.',
+  'Plemniki powstają w kanalikach nasiennych jąder (spermatogeneza), dojrzewają w najądrzu. Wydzieliny pęcherzyków nasiennych (fruktoza) i gruczołu krokowego tworzą z plemnikami nasienie. Jądra leżą w mosznie — w temperaturze niższej niż wnętrze ciała.',
+  tlo() + k('pom', '<ellipse class="w" style="opacity:.7" cx="200" cy="70" rx="44" ry="34"/>') + tekst(200, 74, 'pęcherz', 'tx-m')
+  + z(3, 'zie', '<path class="w" d="M244 84 C266 80 274 104 258 116 C246 124 232 114 236 104Z"/>')
+  + z(5, 'neu', '<path class="l" style="stroke-width:4;fill:none" d="M200 104 L200 140 C196 170 160 188 120 196 L64 204"/>')
+  + z(4, 'fio', '<ellipse class="w" cx="204" cy="124" rx="20" ry="14"/>')
+  + k('neu', '<path class="w" style="opacity:.6" d="M196 150 C176 176 140 190 62 196 L60 214 C140 214 186 200 214 162Z"/>')
+  + z(2, 'nie', '<path class="l" style="stroke-width:3;fill:none" d="M188 236 C230 230 250 180 260 130 C268 90 280 50 250 40 C220 34 230 80 240 96 C236 110 222 118 214 122"/>')
+  + z(0, 'cze', '<ellipse class="w" cx="168" cy="244" rx="24" ry="30"/>')
+  + z(1, 'pom', '<path class="w" d="M186 220 C200 228 202 262 186 272 C194 256 194 236 186 220Z"/>')
+  + k('neu', '<path class="l" style="stroke-width:1.6;fill:none;stroke-dasharray:4 4" d="M136 218 C130 260 160 296 196 282"/>'),
+  (168, 244, 'Jądro', 'Spermatogeneza i wytwarzanie testosteronu'),
+  (192, 246, 'Najądrze', 'Dojrzewanie i magazynowanie plemników'),
+  (268, 100, 'Nasieniowód', 'Transportuje plemniki do cewki moczowej'),
+  (252, 100, 'Pęcherzyk nasienny', 'Wydzielina z fruktozą — źródło energii plemników'),
+  (204, 124, 'Gruczoł krokowy (prostata)', 'Wydzielina zwiększająca ruchliwość plemników'),
+  (110, 198, 'Cewka moczowa', 'Wspólna droga moczu i nasienia'))
+
+# ---------------- ROZWÓJ ZARODKA ----------------
+R('b-rozmnazanie', 'Wczesny rozwój zarodka: bruzdkowanie i gastrulacja',
+  'Stadia moruli, blastuli i gastruli w przekroju (schemat ogólny, np. lancetnik) — rysunek autorski IndexLab.',
+  'Z ektodermy powstają naskórek i układ nerwowy, z mezodermy — mięśnie, szkielet, układ krwionośny i wydalniczy, z endodermy — nabłonek przewodu pokarmowego i układu oddechowego, wątroba, trzustka. U pierwouste pragęba staje się otworem gębowym, u wtórouste — odbytowym.',
+  tlo() + tekst(54, 260, 'morula', 'tx-m') + tekst(150, 260, 'blastula', 'tx-m') + tekst(300, 270, 'gastrula', 'tx-m')
+  + k('pom', *(f'<circle class="w" cx="{54 + dx}" cy="{150 + dy}" r="11"/>' for dx, dy in ((0, 0), (-16, -10), (16, -10), (-16, 10), (16, 10), (0, -20), (0, 20))))
+  + k('neu', ar([(80, 150), (100, 150)], 'neu', 2), ar([(200, 150), (222, 150)], 'neu', 2))
+  + k('pom', *(f'<circle class="w" cx="{pt(150, 150, 36, a)[0]}" cy="{pt(150, 150, 36, a)[1]}" r="8"/>' for a in range(0, 360, 24)))
+  + z(0, 'neu', '<circle class="w" style="fill:var(--sch-cyto)" cx="150" cy="150" r="27"/>')
+  + z(1, 'nie', f'<path class="l" style="stroke-width:12;fill:none" d="{arc(300, 160, 76, 100, 440)}"/>')
+  + z(3, 'cze', '<ellipse class="w" cx="262" cy="166" rx="10" ry="38"/>', '<ellipse class="w" cx="338" cy="166" rx="10" ry="38"/>')
+  + z(4, 'neu', '<path style="fill:var(--sch-cyto)" d="M284 236 L284 140 Q300 112 316 140 L316 236Z"/>')
+  + z(2, 'zol', '<path class="l" style="stroke-width:9;fill:none" d="M280 232 L280 140 Q300 104 320 140 L320 232"/>')
+  + z(5, 'fio', '<circle class="l" style="fill:none;stroke-width:2.4;stroke-dasharray:3 3" cx="300" cy="236" r="12"/>'),
+  (150, 150, 'Blastocel', 'Jama wewnątrz blastuli'),
+  (300, 84, 'Ektoderma', 'Listek zewnętrzny: naskórek, układ nerwowy'),
+  (320, 170, 'Endoderma', 'Listek wewnętrzny: nabłonek jelita, płuca, wątroba'),
+  (262, 166, 'Mezoderma', 'Listek środkowy: mięśnie, szkielet, krew, nerki'),
+  (300, 190, 'Prajelito', 'Jama otoczona endodermą — zawiązek przewodu pokarmowego'),
+  (300, 236, 'Pragęba (blastopor)', 'Otwór prajelita'))
+
+# ---------------- PRZEKRÓJ KORZENIA ----------------
+R('b-gospodarka-wodna', 'Przekrój poprzeczny korzenia (strefa włośnikowa)',
+  'Budowa pierwotna korzenia rośliny dwuliściennej (uproszczona) — rysunek autorski IndexLab.',
+  'Woda płynie przez korę drogą apoplastyczną (ścianami) i symplastyczną (cytoplazmą). Pasemka Caspary’ego w endodermie (suberyna) zamykają drogę apoplastyczną — woda i jony muszą przejść przez błony komórek endodermy, co pozwala kontrolować pobieranie soli.',
+  tlo()
+  + z(0, 'zie', '<circle class="w" cx="200" cy="150" r="130"/>', *(f'<path class="l" style="stroke-width:2.4" d="M{pt(200, 150, 130, a)[0]} {pt(200, 150, 130, a)[1]} L{pt(200, 150, 150, a + 4)[0]} {pt(200, 150, 150, a + 4)[1]}"/>' for a in (200, 240, 300, 340, 20)))
+  + z(1, 'neu', '<circle class="w" style="fill:var(--surface)" cx="200" cy="150" r="122"/>', *(f'<circle class="l" style="fill:none;stroke-width:1;opacity:.5" cx="{pt(200, 150, r, a)[0]}" cy="{pt(200, 150, r, a)[1]}" r="11"/>' for r in (74, 96, 112) for a in range(0, 360, 360 // int(r / 7))))
+  + z(2, 'pom', '<circle class="l" style="fill:var(--kk);stroke-width:12" cx="200" cy="150" r="58"/>', *(f'<circle class="p" style="fill:var(--sch-cze);stroke:none" cx="{pt(200, 150, 58, a)[0]}" cy="{pt(200, 150, 58, a)[1]}" r="2.4"/>' for a in range(0, 360, 20)))
+  + z(3, 'fio', '<circle class="l" style="fill:var(--sch-cyto);stroke-width:4" cx="200" cy="150" r="48"/>')
+  + z(4, 'nie', '<path class="w" d="M200 106 L210 140 L244 150 L210 160 L200 194 L190 160 L156 150 L190 140Z"/>')
+  + z(5, 'pom', *(f'<circle class="w" cx="{pt(200, 150, 28, a)[0]}" cy="{pt(200, 150, 28, a)[1]}" r="7"/>' for a in (45, 135, 225, 315))),
+  (pt(200, 150, 140, 300)[0], pt(200, 150, 140, 300)[1], 'Skórka z włośnikami', 'Włośniki zwiększają powierzchnię pobierania wody'),
+  (200, 54, 'Kora pierwotna', 'Miękisz — droga wody do walca osiowego'),
+  (200, 92, 'Endoderma z pasemkami Caspary’ego', 'Zamyka drogę apoplastyczną'),
+  (244, 150, 'Okolnica (perycykl)', 'Z niej wyrastają korzenie boczne'),
+  (200, 120, 'Drewno (ksylem)', 'Ułożone promieniście — przewodzi wodę w górę'),
+  (220, 130, 'Łyko (floem)', 'Między ramionami drewna — transport asymilatów'))
+
+# ---------------- TRANSLACJA ----------------
+def trna(x, y, kol, aa=True):
+    o = k(kol, f'<rect class="w" x="{x - 11}" y="{y}" width="22" height="40" rx="5"/>', f'<rect class="w" x="{x - 15}" y="{y + 36}" width="30" height="12" rx="3"/>')
+    if aa:
+        o += k('zol', f'<circle class="w" cx="{x}" cy="{y - 10}" r="9"/>')
+    return o
+
+
+R('b-translacja', 'Translacja na rybosomie',
+  'Etap elongacji translacji u eukariontów (uproszczony) — rysunek autorski IndexLab.',
+  'Rybosom przesuwa się po mRNA w kierunku 5′→3′ o jeden kodon. Do miejsca A wchodzi aminoacylo-tRNA z antykodonem komplementarnym do kodonu, w miejscu P znajduje się tRNA z rosnącym łańcuchem, przez miejsce E tRNA opuszcza rybosom. Wiązanie peptydowe tworzy rRNA dużej podjednostki (rybozym).',
+  tlo()
+  + z(2, 'pom', '<ellipse class="w" style="opacity:.85" cx="200" cy="140" rx="112" ry="62"/>')
+  + z(1, 'pom', '<ellipse class="w" cx="200" cy="222" rx="104" ry="22"/>')
+  + k('neu', ''.join(f'<rect class="l" style="fill:var(--surface);stroke-width:1.2" x="{x}" y="198" width="54" height="14" rx="3"/>' for x in (116, 173, 230)))
+  + tekst(143, 120, 'E', 'tx-b') + tekst(200, 120, 'P', 'tx-b') + tekst(257, 120, 'A', 'tx-b')
+  + z(5, 'neu', trna(143, 158, 'neu', False))
+  + z(4, 'zie', trna(200, 150, 'zie', True))
+  + z(3, 'nie', trna(257, 150, 'nie', True))
+  + z(6, 'zol', *(f'<circle class="w" cx="{x}" cy="{y}" r="9"/>' for x, y in ((186, 124), (172, 110), (164, 92), (150, 78), (136, 66))))
+  + z(0, 'cze', '<path class="l" style="stroke-width:4" d="M10 236 L390 236"/>', ''.join(f'<path class="l" style="stroke-width:1.4" d="M{x} 236 L{x} 228"/>' for x in range(20, 390, 19)))
+  + tekst(14, 258, '5′', 'tx-m', 'start') + tekst(386, 258, '3′', 'tx-m', 'end') + k('neu', ar([(320, 270), (370, 270)], 'neu', 2)),
+  (60, 236, 'mRNA', 'Odczytywane kodon po kodonie w kierunku 5′→3′'),
+  (330, 222, 'Mała podjednostka rybosomu', 'Wiąże mRNA'),
+  (300, 100, 'Duża podjednostka rybosomu', 'Zawiera miejsca E, P, A; katalizuje wiązanie peptydowe'),
+  (257, 176, 'Miejsce A', 'Wchodzi aminoacylo-tRNA z kolejnym aminokwasem'),
+  (200, 176, 'Miejsce P', 'tRNA z rosnącym łańcuchem polipeptydowym'),
+  (143, 176, 'Miejsce E', 'Wolne tRNA opuszcza rybosom'),
+  (150, 78, 'Łańcuch polipeptydowy', 'Aminokwasy połączone wiązaniami peptydowymi'))
+
+
+# ---------------- NABŁONKI ----------------
+def nablonek(x0, y0, typ):
+    o = k('pom', f'<path class="l" style="stroke-width:3" d="M{x0} {y0 + 90} L{x0 + 170} {y0 + 90}"/>')
+    if typ == 'plaski':
+        o += k('pom', ''.join(f'<path class="w" d="M{x0 + i * 42} {y0 + 90} L{x0 + i * 42} {y0 + 76} Q{x0 + i * 42 + 21} {y0 + 70} {x0 + i * 42 + 42} {y0 + 76} L{x0 + i * 42 + 42} {y0 + 90}Z"/><ellipse class="p" style="fill:var(--sch-fio)" cx="{x0 + i * 42 + 21}" cy="{y0 + 80}" rx="8" ry="3.5"/>' for i in range(4)))
+    elif typ == 'szescienny':
+        o += k('pom', ''.join(f'<rect class="w" x="{x0 + i * 34}" y="{y0 + 56}" width="34" height="34"/><circle class="p" style="fill:var(--sch-fio)" cx="{x0 + i * 34 + 17}" cy="{y0 + 73}" r="6"/>' for i in range(5)))
+    elif typ == 'walcowaty':
+        o += k('pom', ''.join(f'<rect class="w" x="{x0 + i * 28}" y="{y0 + 20}" width="28" height="70"/><ellipse class="p" style="fill:var(--sch-fio)" cx="{x0 + i * 28 + 14}" cy="{y0 + 74}" rx="5" ry="8"/><path class="l" style="stroke-width:1" d="M{x0 + i * 28 + 4} {y0 + 20} l0 -5 M{x0 + i * 28 + 10} {y0 + 20} l0 -5 M{x0 + i * 28 + 16} {y0 + 20} l0 -5 M{x0 + i * 28 + 22} {y0 + 20} l0 -5"/>' for i in range(6)))
+    else:
+        for r, (h, n) in enumerate(((22, 6), (20, 7), (14, 8), (8, 9))):
+            y = y0 + 90 - sum(hh for hh, _ in ((22, 6), (20, 7), (14, 8), (8, 9))[:r + 1])
+            w = 170 / n
+            o += k('pom', ''.join(f'<rect class="w" x="{x0 + i * w:.1f}" y="{y}" width="{w:.1f}" height="{h}"/><ellipse class="p" style="fill:var(--sch-fio)" cx="{x0 + i * w + w / 2:.1f}" cy="{y + h / 2}" rx="{min(5, w / 3):.1f}" ry="{min(4, h / 3):.1f}"/>' for i in range(n)))
+    return o
+
+
+R('b-tkanki-zwierzece', 'Rodzaje tkanki nabłonkowej',
+  'Nabłonki pokrywające w przekroju (schemat) — rysunek autorski IndexLab.',
+  'Nabłonek jednowarstwowy płaski ułatwia dyfuzję (pęcherzyki płucne, śródbłonek naczyń), walcowaty z mikrokosmkami — wchłanianie (jelito), wielowarstwowy płaski chroni przed uszkodzeniami (naskórek, przełyk). Nabłonki nie mają naczyń krwionośnych.',
+  tlo() + tekst(105, 22, 'jednowarstwowy płaski', 'tx-m') + tekst(295, 22, 'jednowarstwowy sześcienny', 'tx-m') + tekst(105, 162, 'jednowarstwowy walcowaty', 'tx-m') + tekst(295, 162, 'wielowarstwowy płaski', 'tx-m')
+  + z(0, 'pom', nablonek(20, 20, 'plaski')) + z(1, 'pom', nablonek(210, 20, 'szescienny'))
+  + z(2, 'pom', nablonek(20, 160, 'walcowaty')) + z(3, 'pom', nablonek(210, 160, 'wielo'))
+  + z(4, 'pom', '<path class="l" style="stroke-width:3" d="M20 110 L190 110"/>'),
+  (105, 96, 'Nabłonek jednowarstwowy płaski', 'Pęcherzyki płucne, śródbłonek naczyń — szybka dyfuzja'),
+  (295, 93, 'Nabłonek jednowarstwowy sześcienny', 'Kanaliki nerkowe, gruczoły'),
+  (105, 210, 'Nabłonek jednowarstwowy walcowaty', 'Jelito — mikrokosmki zwiększają powierzchnię wchłaniania'),
+  (295, 220, 'Nabłonek wielowarstwowy płaski', 'Naskórek, jama ustna, przełyk — ochrona'),
+  (40, 110, 'Błona podstawna', 'Oddziela nabłonek od tkanki łącznej'))
+
+# ---------------- TKANKA MIĘŚNIOWA ----------------
+R('b-ruch', 'Rodzaje tkanki mięśniowej',
+  'Komórki i włókna trzech rodzajów tkanki mięśniowej (schemat) — rysunek autorski IndexLab.',
+  'Mięśnie szkieletowe kurczą się szybko i zależnie od woli, sercowy — rytmicznie i niezależnie od woli (automatyzm), gładki — wolno i długotrwale, niezależnie od woli (ściany narządów wewnętrznych i naczyń).',
+  tlo() + tekst(10, 26, 'szkieletowa', 'tx-b', 'start') + tekst(10, 120, 'sercowa', 'tx-b', 'start') + tekst(10, 216, 'gładka', 'tx-b', 'start')
+  + z(0, 'cze', '<rect class="w" x="20" y="38" width="360" height="44" rx="20"/>', ''.join(f'<path class="l" style="stroke-width:1.4;opacity:.6" d="M{x} 40 L{x} 80"/>' for x in range(36, 370, 8)))
+  + z(4, 'fio', *(f'<ellipse class="p" cx="{x}" cy="{y}" rx="9" ry="3.5"/>' for x, y in ((70, 41), (160, 79), (240, 41), (330, 79))))
+  + z(1, 'cze', '<path class="w" d="M20 132 L130 132 L150 124 L250 124 L270 136 L380 136 L380 170 L270 170 L250 180 L150 176 L130 168 L20 168Z"/>', ''.join(f'<path class="l" style="stroke-width:1.2;opacity:.55" d="M{x} 132 L{x} 168"/>' for x in range(26, 376, 8) if abs(x - 140) > 8 and abs(x - 260) > 8), '<ellipse class="p" style="fill:var(--sch-fio)" cx="80" cy="150" rx="8" ry="5"/><ellipse class="p" style="fill:var(--sch-fio)" cx="200" cy="150" rx="8" ry="5"/><ellipse class="p" style="fill:var(--sch-fio)" cx="320" cy="152" rx="8" ry="5"/>')
+  + z(3, 'neu', '<path class="l" style="stroke-width:4" d="M140 126 L140 172 M260 126 L260 176"/>')
+  + z(2, 'cze', *(f'<path class="w" d="M{x} 254 Q{x + 45} 230 {x + 90} 254 Q{x + 45} 278 {x} 254Z"/><ellipse class="p" style="fill:var(--sch-fio)" cx="{x + 45}" cy="254" rx="9" ry="3.5"/>' for x in (20, 100, 180, 260))),
+  (200, 60, 'Tkanka poprzecznie prążkowana szkieletowa', 'Wielojądrowe włókna (komórczaki), prążkowanie'),
+  (200, 150, 'Tkanka poprzecznie prążkowana sercowa', 'Komórki rozgałęzione, 1–2 jądra położone centralnie'),
+  (65, 254, 'Tkanka gładka', 'Wrzecionowate komórki z jednym jądrem, bez prążkowania'),
+  (260, 150, 'Wstawka', 'Połączenie komórek mięśnia sercowego — szybkie przewodzenie pobudzenia'),
+  (160, 79, 'Jądra na obwodzie włókna', 'Typowe dla mięśni szkieletowych'))
+
+# ---------------- MIĘŚNIE ANTAGONISTYCZNE ----------------
+R('b-ruch', 'Mięśnie antagonistyczne — zginanie w stawie łokciowym',
+  'Ramię przy zginaniu przedramienia (widok z boku, uproszczony) — rysunek autorski IndexLab.',
+  'Mięsień może tylko się kurczyć i ciągnąć kość — dlatego działa w parach antagonistycznych. Przy zginaniu kurczy się mięsień dwugłowy, a trójgłowy jest rozkurczony; przy prostowaniu odwrotnie.',
+  tlo()
+  + z(4, 'neu', '<path class="l" style="stroke-width:16;stroke-linecap:round" d="M90 60 L188 186"/>')
+  + k('neu', '<path class="l" style="stroke-width:12;stroke-linecap:round" d="M196 192 L336 112"/>', '<path class="l" style="stroke-width:8;stroke-linecap:round" d="M200 200 L340 126"/>')
+  + z(3, 'zol', '<circle class="w" cx="192" cy="192" r="16"/>')
+  + z(0, 'cze', '<ellipse class="w" transform="rotate(52 156 108)" cx="156" cy="108" rx="58" ry="22"/>')
+  + z(2, 'zol', '<path class="l" style="stroke-width:4;fill:none" d="M188 148 L218 172 M108 58 L118 64"/>')
+  + z(1, 'nie', '<ellipse class="w" transform="rotate(52 112 146)" cx="112" cy="146" rx="56" ry="12"/>', '<path class="l" style="stroke-width:4;stroke:var(--sch-zol)" d="M146 192 L178 206"/>')
+  + k('neu', ar([(240, 120), (270, 92)], 'cze', 2.4)),
+  (160, 108, 'Mięsień dwugłowy ramienia', 'Kurczy się — zgina przedramię'),
+  (112, 146, 'Mięsień trójgłowy ramienia', 'Rozkurczony; jego skurcz prostuje rękę'),
+  (204, 160, 'Ścięgno', 'Łączy mięsień z kością'),
+  (192, 192, 'Staw łokciowy', 'Punkt podparcia dźwigni'),
+  (132, 112, 'Kość ramienna', 'Przyczep początkowy obu mięśni'))
+
+# ---------------- OSTEON ----------------
+R('b-ruch', 'Osteon — budowa tkanki kostnej zbitej',
+  'Przekrój poprzeczny przez osteon (system Haversa) — rysunek autorski IndexLab.',
+  'Osteony biegną wzdłuż długiej osi kości. Substancja międzykomórkowa zawiera kolagen (elastyczność) i sole wapnia i fosforu, głównie hydroksyapatyt (twardość). Osteocyty łączą się wypustkami w kanalikach i odżywiają przez nie z naczyń kanału osteonu.',
+  tlo() + k('zol', '<rect class="w" style="stroke:none;opacity:.5" x="0" y="0" width="400" height="300"/>')
+  + z(1, 'zol', *(f'<circle class="l" style="fill:none;stroke-width:{2.6 if r % 20 else 1.4}" cx="200" cy="150" r="{r}"/>' for r in range(26, 118, 12)), '<circle class="w" style="opacity:.6" cx="200" cy="150" r="116"/>')
+  + z(3, 'nie', '<rect class="w" style="fill:var(--sch-cyto)" x="0" y="143" width="188" height="14"/>', '<path class="l" style="stroke-width:2;stroke:var(--sch-cze)" d="M0 150 L188 150"/>')
+  + z(0, 'nie', '<circle class="w" style="fill:var(--sch-cyto)" cx="200" cy="150" r="18"/>', '<circle class="p" style="fill:var(--sch-cze);stroke:none" cx="194" cy="148" r="5"/><circle class="p" style="fill:var(--sch-nie);stroke:none" cx="206" cy="154" r="5"/>')
+  + z(2, 'pom', *(f'<ellipse class="p" transform="rotate({a + 90} {pt(200, 150, r, a)[0]} {pt(200, 150, r, a)[1]})" cx="{pt(200, 150, r, a)[0]}" cy="{pt(200, 150, r, a)[1]}" rx="7" ry="3.5"/>' for r, s in ((44, 0), (68, 20), (92, 10)) for a in range(s, 360 + s, 40) if not (160 < a % 360 < 200)))
+  + z(4, 'pom', *(f'<path class="l" style="stroke-width:1;opacity:.8" d="M{pt(200, 150, 72, a)[0]} {pt(200, 150, 72, a)[1]} L{pt(200, 150, 88, a)[0]} {pt(200, 150, 88, a)[1]}"/>' for a in range(25, 360, 40) if not (150 < a < 210))),
+  (200, 150, 'Kanał osteonu (Haversa)', 'Biegną w nim naczynia krwionośne i nerwy'),
+  (200, 50, 'Blaszki kostne', 'Koncentryczne warstwy substancji międzykomórkowej'),
+  (pt(200, 150, 68, 20)[0], pt(200, 150, 68, 20)[1], 'Osteocyt w jamce', 'Dojrzała komórka kostna'),
+  (60, 150, 'Kanał Volkmanna', 'Poprzeczny — łączy kanały osteonów'),
+  (pt(200, 150, 80, 65)[0], pt(200, 150, 80, 65)[1], 'Kanaliki kostne', 'Wypustki osteocytów — wymiana substancji'))

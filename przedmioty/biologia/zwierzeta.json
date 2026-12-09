@@ -2805,6 +2805,49 @@
      ]
     },
     {
+     "id": "s55f5b737",
+     "typ": "rysunek",
+     "tytul": "Serca kręgowców — porównanie",
+     "opis": "Schemat budowy serca w kolejnych gromadach kręgowców (niebieski — krew odtlenowana, czerwony — utlenowana, fioletowy — mieszana) — rysunek autorski IndexLab.",
+     "uwaga": "Ryby mają jeden obieg krwi, pozostałe kręgowce — dwa. U płazów i większości gadów krew w komorze częściowo się miesza; całkowity rozdział krwi (dwie komory) mają ptaki i ssaki — to warunek stałocieplności. U krokodyli przegroda jest pełna.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-b\" x=\"52\" y=\"40\" text-anchor=\"middle\">ryba</text><text class=\"tx-b\" x=\"150\" y=\"40\" text-anchor=\"middle\">płaz</text><text class=\"tx-b\" x=\"248\" y=\"40\" text-anchor=\"middle\">gad</text><text class=\"tx-b\" x=\"346\" y=\"40\" text-anchor=\"middle\">ptak, ssak</text><g class=\"k-nie\" data-z=\"0\"><g class=\"k-nie\"><rect class=\"w\" x=\"22.0\" y=\"70\" width=\"60.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M18 132 L86 132 L78 196 Q52 236 26 196Z\"/></g></g><g class=\"k-fio\" data-z=\"1\"><g class=\"k-nie\"><rect class=\"w\" x=\"120.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"152.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-fio\"><path class=\"w\" d=\"M116 132 L184 132 L176 196 Q150 236 124 196Z\"/></g></g><g class=\"k-fio\" data-z=\"2\"><g class=\"k-nie\"><rect class=\"w\" x=\"218.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"250.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-fio\"><path class=\"w\" d=\"M214 132 L282 132 L274 196 Q248 236 222 196Z\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M248 200 L248 156\"/></g></g><g class=\"k-cze\" data-z=\"3\"><g class=\"k-nie\"><rect class=\"w\" x=\"316.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"348.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M312 132 L344 132 L344 220 Q326 210 320 196Z\"/></g><g class=\"k-cze\"><path class=\"w\" d=\"M348 132 L380 132 L372 196 Q366 210 348 220Z\"/></g></g><text class=\"tx-m\" x=\"52\" y=\"262\" text-anchor=\"middle\">1P + 1K</text><text class=\"tx-m\" x=\"150\" y=\"262\" text-anchor=\"middle\">2P + 1K</text><text class=\"tx-m\" x=\"248\" y=\"262\" text-anchor=\"middle\">2P + 1K*</text><text class=\"tx-m\" x=\"346\" y=\"262\" text-anchor=\"middle\">2P + 2K</text><text class=\"tx-m\" x=\"248\" y=\"282\" text-anchor=\"middle\">* niepełna przegroda</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 52,
+       "y": 160,
+       "lx": 52,
+       "ly": 160,
+       "n": "Serce ryby",
+       "d": "Jeden przedsionek i jedna komora; płynie przez nie tylko krew odtlenowana"
+      },
+      {
+       "x": 150,
+       "y": 166,
+       "lx": 150,
+       "ly": 166,
+       "n": "Serce płaza",
+       "d": "Dwa przedsionki, jedna komora — krew częściowo się miesza"
+      },
+      {
+       "x": 248,
+       "y": 166,
+       "lx": 248,
+       "ly": 166,
+       "n": "Serce gada",
+       "d": "W komorze niepełna przegroda — mieszanie ograniczone"
+      },
+      {
+       "x": 346,
+       "y": 166,
+       "lx": 346,
+       "ly": 166,
+       "n": "Serce ptaka i ssaka",
+       "d": "Dwie komory — pełny rozdział krwi utlenowanej i odtlenowanej"
+      }
+     ]
+    },
+    {
      "id": "s98a98a54",
      "typ": "proces",
      "tytul": "Rozwój żaby",
