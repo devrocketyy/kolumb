@@ -1330,6 +1330,84 @@
      ]
     },
     {
+     "id": "s7824f387",
+     "typ": "rysunek",
+     "tytul": "Profil temperatur w cyklach PCR",
+     "opis": "Zmiany temperatury w kolejnych cyklach reakcji PCR — rysunek autorski IndexLab.",
+     "uwaga": "Cykl PCR: denaturacja (ok. 94–95°C — rozdzielenie nici), przyłączanie starterów (ok. 50–65°C), wydłużanie (72°C — termostabilna polimeraza Taq). Każdy cykl w przybliżeniu podwaja liczbę kopii fragmentu DNA — po n cyklach ok. 2ⁿ kopii.",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 22 L50 262 L384 262\"/><polygon class=\"p\" points=\"50,16 46,25 54,25\"/><polygon class=\"p\" points=\"390,262 381,258 381,266\"/></g><text class=\"tx-m\" x=\"384\" y=\"284\" text-anchor=\"end\">czas</text><text class=\"tx-m\" x=\"58\" y=\"26\" text-anchor=\"start\">temperatura (°C)</text><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M50 230 L70 40 L100 40 L110 180 L140 180 L146 110 L176 110 L186 40 L216 40 L226 180 L256 180 L262 110 L292 110 L302 40 L332 40 L342 180 L372 180\"/></g><g class=\"k-cze\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:5\" d=\"M70 40 L100 40 M186 40 L216 40 M302 40 L332 40\"/></g><g class=\"k-nie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:5\" d=\"M110 180 L140 180 M226 180 L256 180 M342 180 L372 180\"/></g><g class=\"k-zie\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:5\" d=\"M146 110 L176 110 M262 110 L292 110\"/></g><text class=\"tx-m\" x=\"44\" y=\"44\" text-anchor=\"end\">95</text><text class=\"tx-m\" x=\"44\" y=\"114\" text-anchor=\"end\">72</text><text class=\"tx-m\" x=\"44\" y=\"184\" text-anchor=\"end\">55</text><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;stroke-dasharray:3 4\" d=\"M70 200 L70 250 M186 200 L186 250\"/></g><text class=\"tx-m\" x=\"128\" y=\"248\" text-anchor=\"middle\">1 cykl</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 85,
+       "y": 40,
+       "lx": 85,
+       "ly": 40,
+       "n": "Denaturacja",
+       "d": "Ok. 95°C — pękają wiązania wodorowe, nici się rozdzielają"
+      },
+      {
+       "x": 125,
+       "y": 180,
+       "lx": 125,
+       "ly": 180,
+       "n": "Przyłączanie starterów",
+       "d": "Ok. 55°C — startery wiążą się komplementarnie"
+      },
+      {
+       "x": 161,
+       "y": 110,
+       "lx": 161,
+       "ly": 110,
+       "n": "Wydłużanie (elongacja)",
+       "d": "72°C — polimeraza Taq syntetyzuje nowe nici"
+      }
+     ]
+    },
+    {
+     "id": "s48de4941",
+     "typ": "rysunek",
+     "tytul": "Edycja genomu metodą CRISPR-Cas9",
+     "opis": "Kompleks Cas9 z sgRNA rozpoznający docelowy fragment DNA — rysunek autorski IndexLab.",
+     "uwaga": "Nukleaza Cas9 kierowana jest przez RNA prowadzący (sgRNA), komplementarny do ok. 20 nukleotydów celu; obok celu musi leżeć krótka sekwencja PAM. Cas9 tnie obie nici DNA. Naprawa przez łączenie końców (NHEJ) często wyłącza gen; naprawa homologiczna z matrycą pozwala wprowadzić zamierzoną zmianę.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-pom\" data-z=\"0\"><ellipse class=\"w\" style=\"opacity:.75\" cx=\"200\" cy=\"140\" rx=\"110\" ry=\"70\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:4\" d=\"M20 120 L380 120 M20 160 L380 160\"/></g><g class=\"k-fio\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M140 144 L260 144 C280 144 290 180 270 200 C250 220 230 196 250 186\"/></g><g class=\"k-cze\" data-z=\"2\"><rect class=\"w\" x=\"266\" y=\"112\" width=\"30\" height=\"16\" rx=\"3\"/></g><g class=\"k-nie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M226 100 L234 116 L226 124 M226 180 L234 164 L226 156\"/></g><text class=\"tx-b\" x=\"200\" y=\"66\" text-anchor=\"middle\">Cas9</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 90,
+       "lx": 200,
+       "ly": 90,
+       "n": "Nukleaza Cas9",
+       "d": "Enzym przecinający obie nici DNA"
+      },
+      {
+       "x": 180,
+       "y": 144,
+       "lx": 180,
+       "ly": 144,
+       "n": "sgRNA (RNA prowadzący)",
+       "d": "Komplementarny do docelowej sekwencji — wskazuje miejsce cięcia"
+      },
+      {
+       "x": 281,
+       "y": 112,
+       "lx": 281,
+       "ly": 112,
+       "n": "Sekwencja PAM",
+       "d": "Krótki motyw (np. NGG) wymagany do rozpoznania celu"
+      },
+      {
+       "x": 234,
+       "y": 140,
+       "lx": 234,
+       "ly": 140,
+       "n": "Miejsce cięcia",
+       "d": "Dwuniciowe pęknięcie naprawiane przez komórkę"
+      }
+     ]
+    },
+    {
      "id": "s6a111e33",
      "typ": "cykl",
      "tytul": "Cykl PCR",
