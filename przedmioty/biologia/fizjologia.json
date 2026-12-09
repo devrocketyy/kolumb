@@ -1601,6 +1601,73 @@
      ]
     },
     {
+     "id": "sd7c4f34a",
+     "typ": "rysunek",
+     "tytul": "Układ pokarmowy człowieka",
+     "opis": "Odcinki przewodu pokarmowego i gruczoły trawienne (uproszczone) — rysunek autorski IndexLab.",
+     "uwaga": "Trawienie zaczyna się w jamie ustnej (amylaza ślinowa), białek — w żołądku (pepsyna, HCl). Najważniejsze trawienie i wchłanianie zachodzi w jelicie cienkim (enzymy trzustki, żółć z wątroby emulguje tłuszcze, kosmki). Jelito grube wchłania wodę i elektrolity.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:6;fill:none\" d=\"M200 30 L200 96\"/></g><g class=\"k-zol\" data-z=\"2\"><path class=\"w\" d=\"M118 110 C150 92 200 96 206 120 C214 150 180 170 150 160 C130 150 112 132 118 110Z\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"w\" d=\"M200 98 C226 92 262 98 268 124 C274 154 246 170 226 158 C214 150 214 132 204 124Z\"/></g><g class=\"k-pom\" data-z=\"3\"><path class=\"w\" d=\"M210 172 C240 166 270 170 280 178 C270 186 240 186 214 182Z\"/></g><g class=\"k-cze\" data-z=\"5\"><path class=\"l\" style=\"stroke-width:14;fill:none;opacity:.85\" d=\"M120 270 L120 190 C120 180 130 176 140 176 L270 176 C280 176 290 182 290 192 L290 270\"/></g><g class=\"k-pom\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:7;fill:none\" d=\"M228 162 C180 200 250 206 190 214 C140 220 250 232 170 238 C130 242 260 252 200 256\"/></g><g class=\"k-neu\" data-z=\"6\"><path class=\"l\" style=\"stroke-width:10;fill:none\" d=\"M120 270 L150 284\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 60,
+       "lx": 200,
+       "ly": 60,
+       "n": "Przełyk",
+       "d": "Ruchy perystaltyczne przesuwają kęs do żołądka"
+      },
+      {
+       "x": 240,
+       "y": 130,
+       "lx": 240,
+       "ly": 130,
+       "n": "Żołądek",
+       "d": "Pepsyna i HCl — trawienie białek"
+      },
+      {
+       "x": 150,
+       "y": 130,
+       "lx": 150,
+       "ly": 130,
+       "n": "Wątroba",
+       "d": "Wytwarza żółć (emulgacja tłuszczów); magazyn glikogenu"
+      },
+      {
+       "x": 250,
+       "y": 178,
+       "lx": 250,
+       "ly": 178,
+       "n": "Trzustka",
+       "d": "Sok trzustkowy: amylaza, lipaza, trypsyna"
+      },
+      {
+       "x": 190,
+       "y": 214,
+       "lx": 190,
+       "ly": 214,
+       "n": "Jelito cienkie",
+       "d": "Główne trawienie i wchłanianie (kosmki jelitowe)"
+      },
+      {
+       "x": 290,
+       "y": 230,
+       "lx": 290,
+       "ly": 230,
+       "n": "Jelito grube",
+       "d": "Wchłanianie wody; bakterie wytwarzają witaminę K"
+      },
+      {
+       "x": 140,
+       "y": 280,
+       "lx": 140,
+       "ly": 280,
+       "n": "Odbytnica",
+       "d": "Gromadzenie i wydalanie kału"
+      }
+     ]
+    },
+    {
      "id": "sb036a081",
      "typ": "proces",
      "tytul": "Trawienie białek",
@@ -3506,6 +3573,57 @@
      ]
     },
     {
+     "id": "s56a07f13",
+     "typ": "rysunek",
+     "tytul": "Układ oddechowy i mechanizm wdechu",
+     "opis": "Drogi oddechowe, płuca i przepona; strzałki pokazują ruch klatki piersiowej przy wdechu — rysunek autorski IndexLab.",
+     "uwaga": "Wdech jest czynny: przepona kurczy się i obniża, mięśnie międzyżebrowe zewnętrzne unoszą żebra — objętość klatki rośnie, ciśnienie w płucach spada poniżej atmosferycznego i powietrze napływa. Spokojny wydech jest bierny (rozkurcz mięśni). Wymiana gazów zachodzi w pęcherzykach płucnych na drodze dyfuzji.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:8;fill:none\" d=\"M200 24 L200 110\"/><path class=\"l\" style=\"stroke-width:2;fill:none;opacity:.5\" d=\"M193 40 L207 40\"/><path class=\"l\" style=\"stroke-width:2;fill:none;opacity:.5\" d=\"M193 50 L207 50\"/><path class=\"l\" style=\"stroke-width:2;fill:none;opacity:.5\" d=\"M193 60 L207 60\"/><path class=\"l\" style=\"stroke-width:2;fill:none;opacity:.5\" d=\"M193 70 L207 70\"/><path class=\"l\" style=\"stroke-width:2;fill:none;opacity:.5\" d=\"M193 80 L207 80\"/><path class=\"l\" style=\"stroke-width:2;fill:none;opacity:.5\" d=\"M193 90 L207 90\"/><path class=\"l\" style=\"stroke-width:2;fill:none;opacity:.5\" d=\"M193 100 L207 100\"/></g><g class=\"k-neu\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:5;fill:none\" d=\"M200 110 C190 120 170 124 160 136 M200 110 C210 120 230 124 240 136\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"w\" style=\"opacity:.8\" d=\"M186 96 C140 90 96 140 96 210 C96 238 120 244 186 230Z\"/><path class=\"w\" style=\"opacity:.8\" d=\"M214 96 C260 90 304 140 304 210 C304 238 280 244 214 230Z\"/></g><g class=\"k-pom\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:5;fill:none\" d=\"M80 250 C140 226 260 226 320 250\"/></g><g class=\"k-nie\" data-z=\"4\"><circle class=\"w\" cx=\"140\" cy=\"190\" r=\"7\"/><circle class=\"w\" cx=\"152\" cy=\"196\" r=\"7\"/><circle class=\"w\" cx=\"146\" cy=\"206\" r=\"7\"/></g><g class=\"k-pom\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M200 244 L200.0 269.0\"/><polygon class=\"p\" points=\"200.0,278.0 195.0,269.0 205.0,269.0\"/></g><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M80 170 L66.4 156.4\"/><polygon class=\"p\" points=\"60.0,150.0 69.9,152.8 62.8,159.9\"/></g><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M320 170 L333.6 156.4\"/><polygon class=\"p\" points=\"340.0,150.0 337.2,159.9 330.1,152.8\"/></g><text class=\"tx-m\" x=\"200\" y=\"294\" text-anchor=\"middle\">wdech: przepona w dół, żebra w górę</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 60,
+       "lx": 200,
+       "ly": 60,
+       "n": "Tchawica",
+       "d": "Chrzęstne półpierścienie zapobiegają zapadaniu się"
+      },
+      {
+       "x": 170,
+       "y": 128,
+       "lx": 170,
+       "ly": 128,
+       "n": "Oskrzela",
+       "d": "Rozgałęziają się w oskrzeliki"
+      },
+      {
+       "x": 260,
+       "y": 180,
+       "lx": 260,
+       "ly": 180,
+       "n": "Płuco",
+       "d": "Prawe ma 3 płaty, lewe 2"
+      },
+      {
+       "x": 200,
+       "y": 236,
+       "lx": 200,
+       "ly": 236,
+       "n": "Przepona",
+       "d": "Przy wdechu kurczy się i obniża"
+      },
+      {
+       "x": 146,
+       "y": 196,
+       "lx": 146,
+       "ly": 196,
+       "n": "Pęcherzyki płucne",
+       "d": "Dyfuzja O₂ do krwi i CO₂ do pęcherzyków"
+      }
+     ]
+    },
+    {
      "id": "s46ce954d",
      "typ": "proces",
      "tytul": "Mechanizm wdechu",
@@ -4591,6 +4709,49 @@
      ]
     },
     {
+     "id": "sd14d7840",
+     "typ": "rysunek",
+     "tytul": "Elementy morfotyczne krwi",
+     "opis": "Erytrocyty, leukocyty i płytki krwi w rozmazie (proporcje uproszczone) — rysunek autorski IndexLab.",
+     "uwaga": "Erytrocyty ssaków nie mają jądra, mają kształt dwuwklęsłego dysku i zawierają hemoglobinę (ok. 4,5–5 mln/mm³). Leukocyty mają jądro (ok. 4–10 tys./mm³): granulocyty (np. neutrofile z płatowatym jądrem), limfocyty, monocyty. Płytki krwi to fragmenty megakariocytów — krzepnięcie.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-cze\" data-z=\"0\"><circle class=\"w\" cx=\"80\" cy=\"90\" r=\"22\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2;opacity:.6\" cx=\"80\" cy=\"90\" r=\"11.0\"/><circle class=\"w\" cx=\"140\" cy=\"70\" r=\"22\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2;opacity:.6\" cx=\"140\" cy=\"70\" r=\"11.0\"/><circle class=\"w\" cx=\"110\" cy=\"150\" r=\"22\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2;opacity:.6\" cx=\"110\" cy=\"150\" r=\"11.0\"/><circle class=\"w\" cx=\"60\" cy=\"220\" r=\"22\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2;opacity:.6\" cx=\"60\" cy=\"220\" r=\"11.0\"/><circle class=\"w\" cx=\"170\" cy=\"240\" r=\"22\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2;opacity:.6\" cx=\"170\" cy=\"240\" r=\"11.0\"/><circle class=\"w\" cx=\"330\" cy=\"240\" r=\"22\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2;opacity:.6\" cx=\"330\" cy=\"240\" r=\"11.0\"/><circle class=\"w\" cx=\"360\" cy=\"80\" r=\"22\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2;opacity:.6\" cx=\"360\" cy=\"80\" r=\"11.0\"/></g><g class=\"k-fio\" data-z=\"1\"><circle class=\"w\" cx=\"250\" cy=\"100\" r=\"34\"/><g class=\"k-fio\"><path class=\"p\" style=\"opacity:.75\" d=\"M228 96 c0 -16 16 -16 16 -4 c4 -14 20 -12 18 2 c12 -6 18 10 6 16 c-8 6 -14 -4 -20 2 c-8 6 -20 0 -20 -16Z\"/></g></g><g class=\"k-nie\" data-z=\"2\"><circle class=\"w\" cx=\"250\" cy=\"210\" r=\"26\"/><circle class=\"p\" style=\"opacity:.75\" cx=\"252\" cy=\"210\" r=\"20\"/></g><g class=\"k-zol\" data-z=\"3\"><circle class=\"w\" cx=\"140\" cy=\"200\" r=\"5\"/><circle class=\"w\" cx=\"158\" cy=\"190\" r=\"4\"/><circle class=\"w\" cx=\"300\" cy=\"160\" r=\"5\"/><circle class=\"w\" cx=\"92\" cy=\"262\" r=\"4\"/></g><text class=\"tx-m\" x=\"250\" y=\"152\" text-anchor=\"middle\">neutrofil</text><text class=\"tx-m\" x=\"250\" y=\"254\" text-anchor=\"middle\">limfocyt</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 140,
+       "y": 70,
+       "lx": 140,
+       "ly": 70,
+       "n": "Erytrocyt",
+       "d": "Bez jądra, dwuwklęsły; transport O₂ i CO₂ (hemoglobina)"
+      },
+      {
+       "x": 250,
+       "y": 100,
+       "lx": 250,
+       "ly": 100,
+       "n": "Granulocyt obojętnochłonny",
+       "d": "Leukocyt z płatowatym jądrem — fagocytoza bakterii"
+      },
+      {
+       "x": 250,
+       "y": 210,
+       "lx": 250,
+       "ly": 210,
+       "n": "Limfocyt",
+       "d": "Duże okrągłe jądro; odporność swoista (limfocyty B i T)"
+      },
+      {
+       "x": 300,
+       "y": 160,
+       "lx": 300,
+       "ly": 160,
+       "n": "Płytki krwi",
+       "d": "Bezjądrowe fragmenty megakariocytów — krzepnięcie krwi"
+      }
+     ]
+    },
+    {
      "id": "s7054303f",
      "typ": "proces",
      "tytul": "Przewodzenie pobudzenia w sercu",
@@ -5505,6 +5666,81 @@
       {
        "t": "Mocz ostateczny",
        "d": "ok. 1,5 l/dobę"
+      }
+     ]
+    },
+    {
+     "id": "s24ced3a5",
+     "typ": "rysunek",
+     "tytul": "Układ moczowy i nefron",
+     "opis": "Narządy układu moczowego (lewa część) i budowa nefronu (prawa część) — rysunek autorski IndexLab.",
+     "uwaga": "Nefron: w kłębuszku nerkowym zachodzi filtracja (mocz pierwotny, ok. 150–180 l/dobę); w kanalikach — resorpcja zwrotna wody, glukozy, jonów i sekrecja. Pętla Henlego tworzy gradient stężeń w rdzeniu nerki. Powstaje ok. 1,5 l moczu ostatecznego.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-cze\" data-z=\"0\"><path class=\"w\" d=\"M60 60 C30 70 30 130 60 140 C76 140 80 120 72 100 C80 80 76 60 60 60Z\"/><path class=\"w\" d=\"M150 60 C180 70 180 130 150 140 C134 140 130 120 138 100 C130 80 134 60 150 60Z\"/></g><g class=\"k-zol\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M72 104 C80 150 90 200 96 226 M138 104 C130 150 120 200 114 226\"/></g><g class=\"k-zol\" data-z=\"2\"><path class=\"w\" d=\"M84 224 C84 210 126 210 126 224 C126 250 114 262 105 262 C96 262 84 250 84 224Z\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;stroke-dasharray:3 4;fill:none\" d=\"M200 20 L200 290\"/></g><g class=\"k-cze\" data-z=\"3\"><circle class=\"w\" cx=\"240\" cy=\"60\" r=\"16\"/><path class=\"l\" style=\"stroke-width:1.4;fill:none\" d=\"M232 52 c6 6 10 -6 16 2 c-8 4 -6 12 0 14 c-6 4 -14 -2 -16 -4\"/></g><g class=\"k-nie\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M256 66 C280 70 264 92 290 96 C300 98 306 110 300 120\"/></g><g class=\"k-fio\" data-z=\"5\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M300 120 L300 260 C300 274 324 274 324 260 L324 130\"/></g><g class=\"k-nie\" data-z=\"6\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M324 130 C340 110 320 90 350 80\"/></g><g class=\"k-zol\" data-z=\"7\"><path class=\"l\" style=\"stroke-width:5;fill:none\" d=\"M350 60 L370 60 L370 280\"/></g><g class=\"k-neu\"><text class=\"tx-m\" x=\"312\" y=\"290\" text-anchor=\"end\">rdzeń</text></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 52,
+       "y": 100,
+       "lx": 52,
+       "ly": 100,
+       "n": "Nerka",
+       "d": "Filtruje krew; ok. 1 mln nefronów"
+      },
+      {
+       "x": 90,
+       "y": 170,
+       "lx": 90,
+       "ly": 170,
+       "n": "Moczowód",
+       "d": "Odprowadza mocz do pęcherza (perystaltyka)"
+      },
+      {
+       "x": 105,
+       "y": 240,
+       "lx": 105,
+       "ly": 240,
+       "n": "Pęcherz moczowy",
+       "d": "Gromadzi mocz; dalej cewka moczowa"
+      },
+      {
+       "x": 240,
+       "y": 60,
+       "lx": 240,
+       "ly": 60,
+       "n": "Kłębuszek i torebka Bowmana",
+       "d": "Filtracja osocza — mocz pierwotny"
+      },
+      {
+       "x": 278,
+       "y": 84,
+       "lx": 278,
+       "ly": 84,
+       "n": "Kanalik kręty I rzędu",
+       "d": "Resorpcja glukozy, aminokwasów, jonów i wody"
+      },
+      {
+       "x": 312,
+       "y": 200,
+       "lx": 312,
+       "ly": 200,
+       "n": "Pętla Henlego",
+       "d": "Zagęszczanie moczu — gradient osmotyczny rdzenia"
+      },
+      {
+       "x": 338,
+       "y": 100,
+       "lx": 338,
+       "ly": 100,
+       "n": "Kanalik kręty II rzędu",
+       "d": "Regulowana resorpcja Na⁺ (aldosteron)"
+      },
+      {
+       "x": 370,
+       "y": 180,
+       "lx": 370,
+       "ly": 180,
+       "n": "Kanalik zbiorczy",
+       "d": "Resorpcja wody zależna od ADH"
       }
      ]
     },

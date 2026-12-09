@@ -1736,6 +1736,57 @@
        "d": "typowe dla jednoliściennych, brak kambium"
       }
      ]
+    },
+    {
+     "id": "saa028a1e",
+     "typ": "rysunek",
+     "tytul": "Tkanki przewodzące: drewno i łyko",
+     "opis": "Przekrój podłużny naczynia, cewki i rurki sitowej z komórką przyrurkową — rysunek autorski IndexLab.",
+     "uwaga": "Drewno (ksylem) przewodzi wodę z solami mineralnymi w górę; naczynia i cewki to martwe komórki o zdrewniałych, zgrubiałych ścianach. Łyko (floem) przewodzi asymilaty (głównie sacharozę) w obu kierunkach; rurki sitowe to żywe komórki bez jądra, sterowane przez komórki przyrurkowe.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-b\" x=\"110\" y=\"22\" text-anchor=\"middle\">drewno</text><text class=\"tx-b\" x=\"290\" y=\"22\" text-anchor=\"middle\">łyko</text><g class=\"k-zie\" data-z=\"0\"><path class=\"w\" d=\"M70 36 L110 36 L110 280 L70 280Z\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 46 L110 54\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 64 L110 72\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 82 L110 90\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 100 L110 108\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 118 L110 126\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 136 L110 144\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 154 L110 162\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 172 L110 180\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 190 L110 198\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 208 L110 216\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 226 L110 234\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 244 L110 252\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M70 262 L110 270\"/></g><g class=\"k-zie\" data-z=\"1\"><path class=\"w\" d=\"M126 50 L146 36 L146 150 L126 164Z\"/><path class=\"w\" d=\"M126 170 L146 156 L146 270 L126 284Z\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2\" cx=\"136\" cy=\"80\" r=\"3\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2\" cx=\"136\" cy=\"110\" r=\"3\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2\" cx=\"136\" cy=\"200\" r=\"3\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.2\" cx=\"136\" cy=\"230\" r=\"3\"/></g><g class=\"k-pom\" data-z=\"2\"><rect class=\"w\" x=\"250\" y=\"36\" width=\"44\" height=\"118\"/><rect class=\"w\" x=\"250\" y=\"160\" width=\"44\" height=\"120\"/></g><g class=\"k-pom\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4;stroke-dasharray:4 4\" d=\"M250 157 L294 157\"/></g><g class=\"k-nie\" data-z=\"4\"><rect class=\"w\" x=\"298\" y=\"50\" width=\"16\" height=\"90\"/><circle class=\"p\" cx=\"306\" cy=\"96\" r=\"5\"/><rect class=\"w\" x=\"298\" y=\"174\" width=\"16\" height=\"90\"/><circle class=\"p\" cx=\"306\" cy=\"218\" r=\"5\"/></g><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M200 260 L200.0 89.0\"/><polygon class=\"p\" points=\"200.0,80.0 205.0,89.0 195.0,89.0\"/></g><g class=\"k-pom\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M350 100 L350.0 221.0\"/><polygon class=\"p\" points=\"350.0,230.0 345.0,221.0 355.0,221.0\"/></g><text class=\"tx-m\" x=\"200\" y=\"280\" text-anchor=\"middle\">woda</text><text class=\"tx-m\" x=\"350\" y=\"250\" text-anchor=\"middle\">cukry</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 90,
+       "y": 130,
+       "lx": 90,
+       "ly": 130,
+       "n": "Naczynie",
+       "d": "Człony bez poprzecznych ścian, martwe — szybki przepływ wody"
+      },
+      {
+       "x": 136,
+       "y": 100,
+       "lx": 136,
+       "ly": 100,
+       "n": "Cewka",
+       "d": "Wydłużona martwa komórka; woda przechodzi przez jamki"
+      },
+      {
+       "x": 272,
+       "y": 100,
+       "lx": 272,
+       "ly": 100,
+       "n": "Rurka sitowa",
+       "d": "Żywa komórka bez jądra — transport asymilatów"
+      },
+      {
+       "x": 272,
+       "y": 157,
+       "lx": 272,
+       "ly": 157,
+       "n": "Płytka sitowa",
+       "d": "Perforowana ściana poprzeczna między członami rurki"
+      },
+      {
+       "x": 306,
+       "y": 96,
+       "lx": 306,
+       "ly": 96,
+       "n": "Komórka przyrurkowa",
+       "d": "Z jądrem — obsługuje metabolicznie rurkę sitową"
+      }
+     ]
     }
    ]
   },
@@ -5004,6 +5055,57 @@
       },
       {
        "t": "Rozpoczęcie fotosyntezy"
+      }
+     ]
+    },
+    {
+     "id": "s915ee802",
+     "typ": "rysunek",
+     "tytul": "Cykl rozwojowy paproci",
+     "opis": "Przemiana pokoleń u paproci: sporofit (2n) i przedrośle (n) — rysunek autorski IndexLab.",
+     "uwaga": "U paproci dominuje sporofit (2n). W zarodniach na spodniej stronie liści zachodzi mejoza — powstają zarodniki (n). Z zarodnika wyrasta przedrośle (gametofit, n) z rodniami i plemniami. Plemniki płyną w wodzie do komórki jajowej; z zygoty (2n) rozwija się nowy sporofit.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;stroke-dasharray:4 4\" d=\"M20 150 L380 150\"/></g><text class=\"tx-b\" x=\"30\" y=\"140\" text-anchor=\"start\">2n</text><text class=\"tx-b\" x=\"30\" y=\"170\" text-anchor=\"start\">n</text><g class=\"k-zie\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M90 130 C80 90 70 60 50 40 M90 130 C96 90 110 60 130 40 M90 130 L90 104\"/><ellipse class=\"w\" cx=\"60\" cy=\"54\" rx=\"9\" ry=\"4\"/><ellipse class=\"w\" cx=\"68\" cy=\"70\" rx=\"9\" ry=\"4\"/><ellipse class=\"w\" cx=\"76\" cy=\"88\" rx=\"9\" ry=\"4\"/><ellipse class=\"w\" cx=\"118\" cy=\"54\" rx=\"9\" ry=\"4\"/><ellipse class=\"w\" cx=\"110\" cy=\"70\" rx=\"9\" ry=\"4\"/><ellipse class=\"w\" cx=\"102\" cy=\"88\" rx=\"9\" ry=\"4\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M90 130 L90 140\"/></g><g class=\"k-pom\" data-z=\"1\"><circle class=\"w\" cx=\"220\" cy=\"70\" r=\"16\"/><circle class=\"p\" cx=\"214\" cy=\"64\" r=\"2.6\"/><circle class=\"p\" cx=\"224\" cy=\"64\" r=\"2.6\"/><circle class=\"p\" cx=\"219\" cy=\"74\" r=\"2.6\"/><circle class=\"p\" cx=\"228\" cy=\"76\" r=\"2.6\"/></g><g class=\"k-pom\" data-z=\"2\"><circle class=\"w\" cx=\"330\" cy=\"190\" r=\"6\"/></g><g class=\"k-zie\" data-z=\"3\"><path class=\"w\" d=\"M200 250 C170 250 160 214 190 204 C196 214 204 214 210 204 C240 214 230 250 200 250Z\"/></g><g class=\"k-fio\" data-z=\"4\"><circle class=\"w\" cx=\"92\" cy=\"212\" r=\"10\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M110 50 L189.1 62.6\"/><polygon class=\"p\" points=\"198.0,64.0 188.3,67.5 189.9,57.6\"/></g><text class=\"tx-m\" x=\"160\" y=\"50\" text-anchor=\"middle\">mejoza</text><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M240 84 L316.1 171.2\"/><polygon class=\"p\" points=\"322.0,178.0 312.3,174.5 319.9,167.9\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M318 200 L246.6 221.4\"/><polygon class=\"p\" points=\"238.0,224.0 245.2,216.6 248.1,226.2\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M170 228 L114.8 215.9\"/><polygon class=\"p\" points=\"106.0,214.0 115.9,211.0 113.7,220.8\"/></g><text class=\"tx-m\" x=\"140\" y=\"250\" text-anchor=\"middle\">zapłodnienie</text><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M90 200 L90.0 155.0\"/><polygon class=\"p\" points=\"90.0,146.0 95.0,155.0 85.0,155.0\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 90,
+       "y": 80,
+       "lx": 90,
+       "ly": 80,
+       "n": "Sporofit (2n)",
+       "d": "Dominujące pokolenie: liście, kłącze, korzenie"
+      },
+      {
+       "x": 220,
+       "y": 70,
+       "lx": 220,
+       "ly": 70,
+       "n": "Kupka zarodni",
+       "d": "Na spodzie liścia; mejoza daje zarodniki (n)"
+      },
+      {
+       "x": 330,
+       "y": 190,
+       "lx": 330,
+       "ly": 190,
+       "n": "Zarodnik (n)",
+       "d": "Rozprzestrzeniany przez wiatr; kiełkuje w przedrośle"
+      },
+      {
+       "x": 200,
+       "y": 228,
+       "lx": 200,
+       "ly": 228,
+       "n": "Przedrośle — gametofit (n)",
+       "d": "Sercowata płytka z rodniami i plemniami"
+      },
+      {
+       "x": 92,
+       "y": 212,
+       "lx": 92,
+       "ly": 212,
+       "n": "Zygota (2n)",
+       "d": "Powstaje po zapłodnieniu w obecności wody"
       }
      ]
     },

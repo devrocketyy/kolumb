@@ -1278,3 +1278,184 @@ R('b-ruch', 'Osteon — budowa tkanki kostnej zbitej',
   (pt(200, 150, 68, 20)[0], pt(200, 150, 68, 20)[1], 'Osteocyt w jamce', 'Dojrzała komórka kostna'),
   (60, 150, 'Kanał Volkmanna', 'Poprzeczny — łączy kanały osteonów'),
   (pt(200, 150, 80, 65)[0], pt(200, 150, 80, 65)[1], 'Kanaliki kostne', 'Wypustki osteocytów — wymiana substancji'))
+
+
+# ================= CZĘŚĆ C =================
+# ---------------- ELEMENTY MORFOTYCZNE KRWI ----------------
+def _erytro(x, y, r=22):
+    return (f'<circle class="w" cx="{x}" cy="{y}" r="{r}"/>'
+            + f'<circle class="l" style="fill:none;stroke-width:1.2;opacity:.6" cx="{x}" cy="{y}" r="{r * .5:.1f}"/>')
+
+R('b-krazenie', 'Elementy morfotyczne krwi',
+  'Erytrocyty, leukocyty i płytki krwi w rozmazie (proporcje uproszczone) — rysunek autorski IndexLab.',
+  'Erytrocyty ssaków nie mają jądra, mają kształt dwuwklęsłego dysku i zawierają hemoglobinę (ok. 4,5–5 mln/mm³). Leukocyty mają jądro (ok. 4–10 tys./mm³): granulocyty (np. neutrofile z płatowatym jądrem), limfocyty, monocyty. Płytki krwi to fragmenty megakariocytów — krzepnięcie.',
+  tlo()
+  + z(0, 'cze', _erytro(80, 90), _erytro(140, 70), _erytro(110, 150), _erytro(60, 220), _erytro(170, 240), _erytro(330, 240), _erytro(360, 80))
+  + z(1, 'fio', '<circle class="w" cx="250" cy="100" r="34"/>', '<g class="k-fio"><path class="p" style="opacity:.75" d="M228 96 c0 -16 16 -16 16 -4 c4 -14 20 -12 18 2 c12 -6 18 10 6 16 c-8 6 -14 -4 -20 2 c-8 6 -20 0 -20 -16Z"/></g>')
+  + z(2, 'nie', '<circle class="w" cx="250" cy="210" r="26"/>', '<circle class="p" style="opacity:.75" cx="252" cy="210" r="20"/>')
+  + z(3, 'zol', '<circle class="w" cx="140" cy="200" r="5"/>', '<circle class="w" cx="158" cy="190" r="4"/>', '<circle class="w" cx="300" cy="160" r="5"/>', '<circle class="w" cx="92" cy="262" r="4"/>')
+  + tekst(250, 152, 'neutrofil', 'tx-m') + tekst(250, 254, 'limfocyt', 'tx-m'),
+  (140, 70, 'Erytrocyt', 'Bez jądra, dwuwklęsły; transport O₂ i CO₂ (hemoglobina)'),
+  (250, 100, 'Granulocyt obojętnochłonny', 'Leukocyt z płatowatym jądrem — fagocytoza bakterii'),
+  (250, 210, 'Limfocyt', 'Duże okrągłe jądro; odporność swoista (limfocyty B i T)'),
+  (300, 160, 'Płytki krwi', 'Bezjądrowe fragmenty megakariocytów — krzepnięcie krwi'))
+
+# ---------------- TKANKI PRZEWODZĄCE ----------------
+R('b-tkanki-roslinne', 'Tkanki przewodzące: drewno i łyko',
+  'Przekrój podłużny naczynia, cewki i rurki sitowej z komórką przyrurkową — rysunek autorski IndexLab.',
+  'Drewno (ksylem) przewodzi wodę z solami mineralnymi w górę; naczynia i cewki to martwe komórki o zdrewniałych, zgrubiałych ścianach. Łyko (floem) przewodzi asymilaty (głównie sacharozę) w obu kierunkach; rurki sitowe to żywe komórki bez jądra, sterowane przez komórki przyrurkowe.',
+  tlo() + tekst(110, 22, 'drewno', 'tx-b') + tekst(290, 22, 'łyko', 'tx-b')
+  + z(0, 'zie', '<path class="w" d="M70 36 L110 36 L110 280 L70 280Z"/>', *[f'<path class="l" style="stroke-width:3;fill:none" d="M70 {y} L110 {y + 8}"/>' for y in range(46, 270, 18)])
+  + z(1, 'zie', '<path class="w" d="M126 50 L146 36 L146 150 L126 164Z"/>', '<path class="w" d="M126 170 L146 156 L146 270 L126 284Z"/>', *[f'<circle class="l" style="fill:none;stroke-width:1.2" cx="136" cy="{y}" r="3"/>' for y in (80, 110, 200, 230)])
+  + z(2, 'pom', '<rect class="w" x="250" y="36" width="44" height="118"/>', '<rect class="w" x="250" y="160" width="44" height="120"/>')
+  + z(3, 'pom', '<path class="l" style="stroke-width:4;stroke-dasharray:4 4" d="M250 157 L294 157"/>')
+  + z(4, 'nie', '<rect class="w" x="298" y="50" width="16" height="90"/>', '<circle class="p" cx="306" cy="96" r="5"/>', '<rect class="w" x="298" y="174" width="16" height="90"/>', '<circle class="p" cx="306" cy="218" r="5"/>')
+  + ar([(200, 260), (200, 80)], 'zie') + ar([(350, 100), (350, 230)], 'pom') + tekst(200, 280, 'woda', 'tx-m') + tekst(350, 250, 'cukry', 'tx-m'),
+  (90, 130, 'Naczynie', 'Człony bez poprzecznych ścian, martwe — szybki przepływ wody'),
+  (136, 100, 'Cewka', 'Wydłużona martwa komórka; woda przechodzi przez jamki'),
+  (272, 100, 'Rurka sitowa', 'Żywa komórka bez jądra — transport asymilatów'),
+  (272, 157, 'Płytka sitowa', 'Perforowana ściana poprzeczna między członami rurki'),
+  (306, 96, 'Komórka przyrurkowa', 'Z jądrem — obsługuje metabolicznie rurkę sitową'))
+
+# ---------------- UKŁAD POKARMOWY ----------------
+R('b-odzywianie', 'Układ pokarmowy człowieka',
+  'Odcinki przewodu pokarmowego i gruczoły trawienne (uproszczone) — rysunek autorski IndexLab.',
+  'Trawienie zaczyna się w jamie ustnej (amylaza ślinowa), białek — w żołądku (pepsyna, HCl). Najważniejsze trawienie i wchłanianie zachodzi w jelicie cienkim (enzymy trzustki, żółć z wątroby emulguje tłuszcze, kosmki). Jelito grube wchłania wodę i elektrolity.',
+  tlo()
+  + z(0, 'neu', '<path class="l" style="stroke-width:6;fill:none" d="M200 30 L200 96"/>')
+  + z(2, 'zol', '<path class="w" d="M118 110 C150 92 200 96 206 120 C214 150 180 170 150 160 C130 150 112 132 118 110Z"/>')
+  + z(1, 'cze', '<path class="w" d="M200 98 C226 92 262 98 268 124 C274 154 246 170 226 158 C214 150 214 132 204 124Z"/>')
+  + z(3, 'pom', '<path class="w" d="M210 172 C240 166 270 170 280 178 C270 186 240 186 214 182Z"/>')
+  + z(5, 'cze', '<path class="l" style="stroke-width:14;fill:none;opacity:.85" d="M120 270 L120 190 C120 180 130 176 140 176 L270 176 C280 176 290 182 290 192 L290 270"/>')
+  + z(4, 'pom', '<path class="l" style="stroke-width:7;fill:none" d="M228 162 C180 200 250 206 190 214 C140 220 250 232 170 238 C130 242 260 252 200 256"/>')
+  + z(6, 'neu', '<path class="l" style="stroke-width:10;fill:none" d="M120 270 L150 284"/>'),
+  (200, 60, 'Przełyk', 'Ruchy perystaltyczne przesuwają kęs do żołądka'),
+  (240, 130, 'Żołądek', 'Pepsyna i HCl — trawienie białek'),
+  (150, 130, 'Wątroba', 'Wytwarza żółć (emulgacja tłuszczów); magazyn glikogenu'),
+  (250, 178, 'Trzustka', 'Sok trzustkowy: amylaza, lipaza, trypsyna'),
+  (190, 214, 'Jelito cienkie', 'Główne trawienie i wchłanianie (kosmki jelitowe)'),
+  (290, 230, 'Jelito grube', 'Wchłanianie wody; bakterie wytwarzają witaminę K'),
+  (140, 280, 'Odbytnica', 'Gromadzenie i wydalanie kału'))
+
+# ---------------- UKŁAD ODDECHOWY ----------------
+R('b-oddychanie-czl', 'Układ oddechowy i mechanizm wdechu',
+  'Drogi oddechowe, płuca i przepona; strzałki pokazują ruch klatki piersiowej przy wdechu — rysunek autorski IndexLab.',
+  'Wdech jest czynny: przepona kurczy się i obniża, mięśnie międzyżebrowe zewnętrzne unoszą żebra — objętość klatki rośnie, ciśnienie w płucach spada poniżej atmosferycznego i powietrze napływa. Spokojny wydech jest bierny (rozkurcz mięśni). Wymiana gazów zachodzi w pęcherzykach płucnych na drodze dyfuzji.',
+  tlo()
+  + z(0, 'neu', '<path class="l" style="stroke-width:8;fill:none" d="M200 24 L200 110"/>', *[f'<path class="l" style="stroke-width:2;fill:none;opacity:.5" d="M193 {y} L207 {y}"/>' for y in range(40, 108, 10)])
+  + z(1, 'neu', '<path class="l" style="stroke-width:5;fill:none" d="M200 110 C190 120 170 124 160 136 M200 110 C210 120 230 124 240 136"/>')
+  + z(2, 'cze', '<path class="w" style="opacity:.8" d="M186 96 C140 90 96 140 96 210 C96 238 120 244 186 230Z"/>', '<path class="w" style="opacity:.8" d="M214 96 C260 90 304 140 304 210 C304 238 280 244 214 230Z"/>')
+  + z(3, 'pom', '<path class="l" style="stroke-width:5;fill:none" d="M80 250 C140 226 260 226 320 250"/>')
+  + z(4, 'nie', '<circle class="w" cx="140" cy="190" r="7"/>', '<circle class="w" cx="152" cy="196" r="7"/>', '<circle class="w" cx="146" cy="206" r="7"/>')
+  + ar([(200, 244), (200, 278)], 'pom') + ar([(80, 170), (60, 150)], 'zie') + ar([(320, 170), (340, 150)], 'zie')
+  + tekst(200, 294, 'wdech: przepona w dół, żebra w górę', 'tx-m'),
+  (200, 60, 'Tchawica', 'Chrzęstne półpierścienie zapobiegają zapadaniu się'),
+  (170, 128, 'Oskrzela', 'Rozgałęziają się w oskrzeliki'),
+  (260, 180, 'Płuco', 'Prawe ma 3 płaty, lewe 2'),
+  (200, 236, 'Przepona', 'Przy wdechu kurczy się i obniża'),
+  (146, 196, 'Pęcherzyki płucne', 'Dyfuzja O₂ do krwi i CO₂ do pęcherzyków'))
+
+# ---------------- UKŁAD MOCZOWY ----------------
+R('b-wydalanie', 'Układ moczowy i nefron',
+  'Narządy układu moczowego (lewa część) i budowa nefronu (prawa część) — rysunek autorski IndexLab.',
+  'Nefron: w kłębuszku nerkowym zachodzi filtracja (mocz pierwotny, ok. 150–180 l/dobę); w kanalikach — resorpcja zwrotna wody, glukozy, jonów i sekrecja. Pętla Henlego tworzy gradient stężeń w rdzeniu nerki. Powstaje ok. 1,5 l moczu ostatecznego.',
+  tlo()
+  + z(0, 'cze', '<path class="w" d="M60 60 C30 70 30 130 60 140 C76 140 80 120 72 100 C80 80 76 60 60 60Z"/>', '<path class="w" d="M150 60 C180 70 180 130 150 140 C134 140 130 120 138 100 C130 80 134 60 150 60Z"/>')
+  + z(1, 'zol', '<path class="l" style="stroke-width:3;fill:none" d="M72 104 C80 150 90 200 96 226 M138 104 C130 150 120 200 114 226"/>')
+  + z(2, 'zol', '<path class="w" d="M84 224 C84 210 126 210 126 224 C126 250 114 262 105 262 C96 262 84 250 84 224Z"/>')
+  + k('neu', '<path class="l" style="stroke-width:1;stroke-dasharray:3 4;fill:none" d="M200 20 L200 290"/>')
+  + z(3, 'cze', '<circle class="w" cx="240" cy="60" r="16"/>', '<path class="l" style="stroke-width:1.4;fill:none" d="M232 52 c6 6 10 -6 16 2 c-8 4 -6 12 0 14 c-6 4 -14 -2 -16 -4"/>')
+  + z(4, 'nie', '<path class="l" style="stroke-width:4;fill:none" d="M256 66 C280 70 264 92 290 96 C300 98 306 110 300 120"/>')
+  + z(5, 'fio', '<path class="l" style="stroke-width:4;fill:none" d="M300 120 L300 260 C300 274 324 274 324 260 L324 130"/>')
+  + z(6, 'nie', '<path class="l" style="stroke-width:4;fill:none" d="M324 130 C340 110 320 90 350 80"/>')
+  + z(7, 'zol', '<path class="l" style="stroke-width:5;fill:none" d="M350 60 L370 60 L370 280"/>')
+  + k('neu', tekst(312, 290, 'rdzeń', 'tx-m', 'end')),
+  (52, 100, 'Nerka', 'Filtruje krew; ok. 1 mln nefronów'),
+  (90, 170, 'Moczowód', 'Odprowadza mocz do pęcherza (perystaltyka)'),
+  (105, 240, 'Pęcherz moczowy', 'Gromadzi mocz; dalej cewka moczowa'),
+  (240, 60, 'Kłębuszek i torebka Bowmana', 'Filtracja osocza — mocz pierwotny'),
+  (278, 84, 'Kanalik kręty I rzędu', 'Resorpcja glukozy, aminokwasów, jonów i wody'),
+  (312, 200, 'Pętla Henlego', 'Zagęszczanie moczu — gradient osmotyczny rdzenia'),
+  (338, 100, 'Kanalik kręty II rzędu', 'Regulowana resorpcja Na⁺ (aldosteron)'),
+  (370, 180, 'Kanalik zbiorczy', 'Resorpcja wody zależna od ADH'))
+
+# ---------------- OBIEG AZOTU ----------------
+_nb = lambda i, kol, x, y, t, w=100: z(i, kol, f'<rect class="w" x="{x - w / 2}" y="{y - 18}" width="{w}" height="36" rx="10"/>') + tekst(x, y + 5, t, 'tx-b')
+R('b-ekosystem', 'Obieg azotu w przyrodzie',
+  'Formy azotu i procesy z udziałem bakterii — rysunek autorski IndexLab.',
+  'Azot cząsteczkowy (N₂) wiążą bakterie (np. brodawkowe Rhizobium w symbiozie z bobowatymi, sinice). Destruenci rozkładają związki organiczne do NH₄⁺ (amonifikacja), bakterie nitryfikacyjne utleniają NH₄⁺ → NO₂⁻ → NO₃⁻, a denitryfikatory w warunkach beztlenowych redukują NO₃⁻ do N₂. Rośliny pobierają głównie NO₃⁻ i NH₄⁺.',
+  tlo()
+  + _nb(0, 'nie', 200, 40, 'N₂ w atmosferze', 150) + _nb(1, 'zie', 330, 150, 'białka roślin', 110)
+  + _nb(2, 'pom', 200, 260, 'NH₄⁺', 90) + _nb(3, 'fio', 70, 150, 'NO₃⁻', 90)
+  + ar([(240, 58), (320, 130)], 'zie') + ar([(310, 168), (240, 246)], 'neu') + ar([(156, 260), (90, 172)], 'pom')
+  + ar([(78, 130), (150, 60)], 'cze') + ar([(116, 150), (270, 150)], 'zie') + ar([(196, 60), (196, 240)], 'zie')
+  + tekst(296, 86, 'wiązanie', 'tx-m', 'start') + tekst(282, 224, 'amonifikacja', 'tx-m', 'start')
+  + tekst(80, 222, 'nitryfikacja', 'tx-m') + tekst(80, 86, 'denitryfikacja', 'tx-m') + tekst(194, 142, 'pobieranie', 'tx-m'),
+  (275, 22, 'N₂ atmosferyczny', 'Ok. 78% powietrza — niedostępny dla większości organizmów'),
+  (385, 132, 'Związki organiczne', 'Białka i kwasy nukleinowe roślin i zwierząt'),
+  (245, 242, 'Jony amonowe', 'Powstają w amonifikacji i wiązaniu azotu'),
+  (115, 132, 'Azotany', 'Produkt nitryfikacji — główna forma pobierana przez rośliny'))
+
+# ---------------- DRAPIEŻNIK–OFIARA ----------------
+_ofX = lambda t: 50 + t * 3.3
+R('b-populacje', 'Cykliczne zmiany liczebności drapieżnika i ofiary',
+  'Wykres liczebności populacji ofiary i drapieżnika w czasie (model) — rysunek autorski IndexLab.',
+  'Wzrost liczebności ofiar zwiększa bazę pokarmową drapieżników — ich liczebność rośnie z opóźnieniem. Więcej drapieżników zmniejsza liczebność ofiar, potem spada liczebność drapieżników. Szczyty drapieżnika przypadają po szczytach ofiary (np. zając bielak i ryś kanadyjski).',
+  osie()
+  + z(0, 'zie', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(lambda t: 1 + .8 * math.sin(t / 16), 0, 100, _ofX, lambda f: 262 - f * 110)}"/>')
+  + z(1, 'cze', f'<path class="l" style="stroke-width:3;fill:none" d="{krzywa(lambda t: .9 + .45 * math.sin(t / 16 - 1.2), 0, 100, _ofX, lambda f: 262 - f * 110)}"/>')
+  + tekst(_ofX(25), 52, 'ofiara', 'tx-m') + tekst(_ofX(44), 140, 'drapieżnik', 'tx-m'),
+  (_ofX(16 * math.pi / 2), 262 - 1.8 * 110, 'Szczyt liczebności ofiar', 'Obfitość pokarmu dla drapieżników'),
+  (_ofX(16 * (math.pi / 2 + 1.2)), 262 - 1.35 * 110, 'Szczyt liczebności drapieżników', 'Następuje z opóźnieniem po szczycie ofiar'))
+
+# ---------------- SUKCESJA ----------------
+def _drzewo(x, y, h, kol='zie'):
+    return k('pom', f'<path class="l" style="stroke-width:3" d="M{x} {y} L{x} {y - h * .4}"/>') + k(kol, f'<ellipse class="w" cx="{x}" cy="{y - h * .65}" rx="{h * .28:.0f}" ry="{h * .35:.0f}"/>')
+
+R('b-ekosystem', 'Sukcesja wtórna na porzuconym polu',
+  'Kolejne stadia sukcesji ekologicznej od pola do lasu — rysunek autorski IndexLab.',
+  'Sukcesja wtórna zachodzi na terenie z zachowaną glebą (porzucone pole, pogorzelisko) — przebiega szybciej niż pierwotna (np. na skale, wydmie). Kolejne stadia zmieniają warunki dla następnych; rośnie różnorodność i biomasa, aż do względnie stabilnego zbiorowiska końcowego (klimaksu).',
+  tlo() + k('pom', '<rect class="w" x="10" y="240" width="380" height="20"/>')
+  + z(0, 'zol', *[f'<path class="l" style="stroke-width:2" d="M{x} 240 L{x + 3} 224"/>' for x in range(20, 96, 8)])
+  + z(1, 'zie', *[f'<ellipse class="w" cx="{x}" cy="226" rx="8" ry="14"/>' for x in (112, 130, 150, 168)])
+  + '<g data-z="2">' + _drzewo(212, 240, 50, 'zie') + _drzewo(236, 240, 40, 'zie') + '</g>'
+  + '<g data-z="3">' + _drzewo(300, 240, 110, 'zie') + _drzewo(340, 240, 130, 'zie') + _drzewo(372, 240, 100, 'zie') + '</g>'
+  + ar([(20, 284), (380, 284)]) + tekst(56, 214, 'zioła', 'tx-m') + tekst(140, 200, 'krzewy', 'tx-m') + tekst(224, 174, 'drzewa pionierskie', 'tx-m') + tekst(336, 90, 'las (klimaks)', 'tx-m'),
+  (56, 232, 'Rośliny jednoroczne i byliny', 'Szybko kolonizują odsłoniętą glebę'),
+  (140, 226, 'Krzewy', 'Zacieniają glebę, zmieniają mikroklimat'),
+  (224, 200, 'Drzewa pionierskie', 'Np. brzoza, sosna — światłożądne'),
+  (340, 160, 'Las klimaksowy', 'Np. buk, dąb — stabilne zbiorowisko końcowe'))
+
+# ---------------- CYKL PAPROCI ----------------
+R('b-rozmnazanie-roslin', 'Cykl rozwojowy paproci',
+  'Przemiana pokoleń u paproci: sporofit (2n) i przedrośle (n) — rysunek autorski IndexLab.',
+  'U paproci dominuje sporofit (2n). W zarodniach na spodniej stronie liści zachodzi mejoza — powstają zarodniki (n). Z zarodnika wyrasta przedrośle (gametofit, n) z rodniami i plemniami. Plemniki płyną w wodzie do komórki jajowej; z zygoty (2n) rozwija się nowy sporofit.',
+  tlo() + k('neu', '<path class="l" style="stroke-width:1;stroke-dasharray:4 4" d="M20 150 L380 150"/>') + tekst(30, 140, '2n', 'tx-b', 'start') + tekst(30, 170, 'n', 'tx-b', 'start')
+  + z(0, 'zie', '<path class="l" style="stroke-width:3;fill:none" d="M90 130 C80 90 70 60 50 40 M90 130 C96 90 110 60 130 40 M90 130 L90 104"/>', *[f'<ellipse class="w" cx="{x}" cy="{y}" rx="9" ry="4"/>' for x, y in ((60, 54), (68, 70), (76, 88), (118, 54), (110, 70), (102, 88))], '<path class="l" style="stroke-width:3" d="M90 130 L90 140"/>')
+  + z(1, 'pom', '<circle class="w" cx="220" cy="70" r="16"/>', *[f'<circle class="p" cx="{x}" cy="{y}" r="2.6"/>' for x, y in ((214, 64), (224, 64), (219, 74), (228, 76))])
+  + z(2, 'pom', '<circle class="w" cx="330" cy="190" r="6"/>')
+  + z(3, 'zie', '<path class="w" d="M200 250 C170 250 160 214 190 204 C196 214 204 214 210 204 C240 214 230 250 200 250Z"/>')
+  + z(4, 'fio', '<circle class="w" cx="92" cy="212" r="10"/>')
+  + ar([(110, 50), (198, 64)]) + tekst(160, 50, 'mejoza', 'tx-m') + ar([(240, 84), (322, 178)]) + ar([(318, 200), (238, 224)])
+  + ar([(170, 228), (106, 214)]) + tekst(140, 250, 'zapłodnienie', 'tx-m') + ar([(90, 200), (90, 146)]),
+  (90, 80, 'Sporofit (2n)', 'Dominujące pokolenie: liście, kłącze, korzenie'),
+  (220, 70, 'Kupka zarodni', 'Na spodzie liścia; mejoza daje zarodniki (n)'),
+  (330, 190, 'Zarodnik (n)', 'Rozprzestrzeniany przez wiatr; kiełkuje w przedrośle'),
+  (200, 228, 'Przedrośle — gametofit (n)', 'Sercowata płytka z rodniami i plemniami'),
+  (92, 212, 'Zygota (2n)', 'Powstaje po zapłodnieniu w obecności wody'))
+
+# ---------------- BUDOWA GRZYBA ----------------
+R('b-grzyby', 'Budowa grzyba kapeluszowego',
+  'Owocnik i grzybnia grzyba podstawkowego — rysunek autorski IndexLab.',
+  'Właściwym ciałem grzyba jest grzybnia (strzępki) w podłożu. Owocnik zbudowany jest ze ściśle splecionych strzępek. Na blaszkach (lub w rurkach) hymenoforu powstają podstawki z zarodnikami. Wiele grzybów tworzy mikoryzę z korzeniami drzew.',
+  tlo() + k('pom', '<rect class="w" style="opacity:.5" x="0" y="190" width="400" height="110"/>')
+  + z(0, 'pom', '<path class="w" d="M110 120 C110 50 290 50 290 120Z"/>')
+  + z(1, 'nie', *[f'<path class="l" style="stroke-width:1.6" d="M{x} 120 L{x + (200 - x) * .1:.0f} 132"/>' for x in range(122, 282, 10)])
+  + z(2, 'neu', '<path class="w" d="M188 124 L212 124 L216 192 L184 192Z"/>')
+  + z(3, 'neu', '<path class="l" style="stroke-width:5;fill:none" d="M186 152 C196 158 206 158 214 152"/>')
+  + z(4, 'zol', '<path class="l" style="stroke-width:1.4;fill:none" d="M200 192 C160 220 120 210 60 250 M200 192 C230 230 300 210 350 260 M180 200 C170 240 140 260 120 290 M220 200 C240 250 270 260 290 290 M100 222 C80 200 50 210 30 200"/>'),
+  (200, 80, 'Kapelusz', 'Część owocnika ze ściśle splecionych strzępek'),
+  (250, 126, 'Blaszki (hymenofor)', 'Pokryte podstawkami z zarodnikami'),
+  (200, 176, 'Trzon', 'Unosi kapelusz nad podłoże'),
+  (186, 152, 'Pierścień', 'Pozostałość osłonki młodego owocnika'),
+  (300, 230, 'Grzybnia', 'Właściwe ciało grzyba — sieć strzępek w podłożu'))
