@@ -1068,6 +1068,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-45-powtorka-swiat.json",
   "pytania": "podcast/pytania/geografia-45-powtorka-swiat.json"
  },
+ "geografia/d/g-pl-ludnosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-46-pl-ludnosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-46-pl-ludnosc.json",
+  "pytania": "podcast/pytania/geografia-46-pl-ludnosc.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
