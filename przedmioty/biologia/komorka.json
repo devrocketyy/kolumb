@@ -4317,6 +4317,57 @@
    ],
    "schematy": [
     {
+     "id": "sccc7005b",
+     "typ": "rysunek",
+     "tytul": "Ściana komórkowa roślin (przekrój przez dwie komórki)",
+     "opis": "Warstwy ścian dwóch sąsiednich komórek roślinnych — rysunek autorski IndexLab.",
+     "uwaga": "Ściana pierwotna (głównie celuloza, hemicelulozy, pektyny) jest elastyczna i pozwala komórce rosnąć; wtórna odkłada się po zakończeniu wzrostu i może być zdrewniała (lignina). Plazmodesmy łączą protoplasty w symplast.",
+     "svg": "<g class=\"k-zie\"><rect class=\"w\" style=\"stroke:none;opacity:.5\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-zie\" data-z=\"1\"><rect class=\"w\" x=\"150\" y=\"0\" width=\"47\" height=\"300\"/><rect class=\"w\" x=\"203\" y=\"0\" width=\"47\" height=\"300\"/></g><g class=\"k-zie\" data-z=\"2\"><rect class=\"p\" style=\"opacity:.55\" x=\"122\" y=\"0\" width=\"28\" height=\"300\"/><rect class=\"p\" style=\"opacity:.55\" x=\"250\" y=\"0\" width=\"28\" height=\"300\"/></g><g class=\"k-pom\" data-z=\"0\"><rect class=\"p\" x=\"196\" y=\"0\" width=\"8\" height=\"300\"/></g><g class=\"k-nie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M118 0 L118 300 M282 0 L282 300\"/></g><g class=\"k-fio\" data-z=\"4\"><path class=\"w\" style=\"fill:var(--sch-cyto)\" d=\"M110 140 L290 140 L290 160 L110 160Z\"/></g><text class=\"tx-m\" x=\"50\" y=\"40\" text-anchor=\"middle\">komórka 1</text><text class=\"tx-m\" x=\"350\" y=\"40\" text-anchor=\"middle\">komórka 2</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 60,
+       "lx": 200,
+       "ly": 60,
+       "n": "Blaszka środkowa",
+       "d": "Pektyny — skleja sąsiednie komórki"
+      },
+      {
+       "x": 174,
+       "y": 230,
+       "lx": 174,
+       "ly": 230,
+       "n": "Ściana pierwotna",
+       "d": "Elastyczna, cienka — pozwala na wzrost"
+      },
+      {
+       "x": 136,
+       "y": 230,
+       "lx": 136,
+       "ly": 230,
+       "n": "Ściana wtórna",
+       "d": "Gruba, odkładana od wewnątrz po zakończeniu wzrostu"
+      },
+      {
+       "x": 118,
+       "y": 80,
+       "lx": 118,
+       "ly": 80,
+       "n": "Błona komórkowa",
+       "d": "Przylega do ściany od strony cytoplazmy"
+      },
+      {
+       "x": 200,
+       "y": 150,
+       "lx": 200,
+       "ly": 150,
+       "n": "Plazmodesma",
+       "d": "Kanał cytoplazmatyczny łączący sąsiednie komórki"
+      }
+     ]
+    },
+    {
      "id": "sd19878d3",
      "typ": "proces",
      "tytul": "Plazmoliza i deplazmoliza",

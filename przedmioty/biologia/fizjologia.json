@@ -567,6 +567,57 @@
    ],
    "schematy": [
     {
+     "id": "s7c7601fb",
+     "typ": "rysunek",
+     "tytul": "Ujemne sprzężenie zwrotne — termoregulacja",
+     "opis": "Pętla regulacji temperatury ciała człowieka (przypadek przegrzania) — rysunek autorski IndexLab.",
+     "uwaga": "Ujemne sprzężenie zwrotne przeciwdziała zmianie i przywraca stan wyjściowy — tak działa większość mechanizmów homeostazy (temperatura, glukoza, pH krwi). Dodatnie sprzężenie nasila zmianę (np. akcja porodowa).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-cze\" data-z=\"0\"><rect class=\"w\" x=\"40\" y=\"40\" width=\"14\" height=\"80\" rx=\"7\"/><circle class=\"w\" cx=\"47\" cy=\"128\" r=\"13\"/><path class=\"l\" style=\"stroke-width:5\" d=\"M47 120 L47 60\"/><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M70 90 L70.0 59.0\"/><polygon class=\"p\" points=\"70.0,50.0 75.0,59.0 65.0,59.0\"/></g></g><g class=\"k-nie\" data-z=\"1\"><circle class=\"w\" cx=\"200\" cy=\"64\" r=\"26\"/><circle class=\"p\" cx=\"200\" cy=\"64\" r=\"8\"/></g><g class=\"k-fio\" data-z=\"2\"><path class=\"w\" d=\"M320 64 C320 40 370 34 378 56 C394 60 392 86 374 90 C366 108 326 104 324 90 C306 86 306 66 320 64Z\"/><path class=\"l\" style=\"stroke-width:1.6;fill:none\" d=\"M334 60 q8 -6 14 2 q8 -8 16 0 M336 80 q10 6 20 -2\"/></g><g class=\"k-pom\" data-z=\"3\"><path class=\"w\" d=\"M330 220 L350 180 L370 220 Z\"/><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M350 228 C346 250 360 256 352 276\"/><circle class=\"p\" cx=\"340\" cy=\"240\" r=\"3\"/><circle class=\"p\" cx=\"364\" cy=\"250\" r=\"3\"/><circle class=\"p\" cx=\"334\" cy=\"262\" r=\"3\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M88 84 L161.1 71.5\"/><polygon class=\"p\" points=\"170.0,70.0 162.0,76.4 160.3,66.6\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M228 64 L291.0 64.0\"/><polygon class=\"p\" points=\"300.0,64.0 291.0,69.0 291.0,59.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M350 110 L350.0 163.0\"/><polygon class=\"p\" points=\"350.0,172.0 345.0,163.0 355.0,163.0\"/></g></g><g class=\"k-zie\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:2.6;stroke-dasharray:7 5;fill:none\" d=\"M322 230 C220 270 120 250 60 150\"/><polygon class=\"p\" points=\"60,150 58,166 70,160\"/><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"190\" cy=\"252\" r=\"12\"/></g><text class=\"tx-b\" x=\"190\" y=\"257\" text-anchor=\"middle\">−</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 47,
+       "y": 128,
+       "lx": 47,
+       "ly": 128,
+       "n": "Bodziec",
+       "d": "Odchylenie od normy — wzrost temperatury ciała"
+      },
+      {
+       "x": 200,
+       "y": 64,
+       "lx": 200,
+       "ly": 64,
+       "n": "Receptor",
+       "d": "Termoreceptory w skórze i podwzgórzu"
+      },
+      {
+       "x": 350,
+       "y": 64,
+       "lx": 350,
+       "ly": 64,
+       "n": "Ośrodek regulacyjny",
+       "d": "Podwzgórze porównuje wartość z normą (ok. 37°C)"
+      },
+      {
+       "x": 350,
+       "y": 210,
+       "lx": 350,
+       "ly": 210,
+       "n": "Efektor",
+       "d": "Gruczoły potowe i naczynia skóry — pocenie, rozszerzenie naczyń"
+      },
+      {
+       "x": 190,
+       "y": 252,
+       "lx": 190,
+       "ly": 252,
+       "n": "Ujemne sprzężenie zwrotne",
+       "d": "Skutek (spadek temperatury) wygasza bodziec"
+      }
+     ]
+    },
+    {
      "id": "s32445903",
      "typ": "proces",
      "tytul": "Hematopoeza — powstawanie krwinek",
@@ -6228,6 +6279,65 @@
     }
    ],
    "schematy": [
+    {
+     "id": "s09b3f547",
+     "typ": "rysunek",
+     "tytul": "Gruczoły dokrewne człowieka",
+     "opis": "Rozmieszczenie głównych gruczołów dokrewnych — rysunek autorski IndexLab.",
+     "uwaga": "Przysadka steruje innymi gruczołami (TSH, ACTH, FSH, LH), a sama jest kontrolowana przez podwzgórze. Trzustka jest gruczołem mieszanym: część dokrewna to wyspy Langerhansa (insulina, glukagon).",
+     "svg": "<g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--sch-cyto)\" cx=\"200\" cy=\"52\" r=\"34\"/><path class=\"w\" style=\"fill:var(--sch-cyto)\" d=\"M186 84 L214 84 L216 100 C260 104 280 120 280 150 L270 280 L130 280 L120 150 C120 120 140 104 184 100Z\"/></g><g class=\"k-fio\" data-z=\"5\"><circle class=\"w\" cx=\"204\" cy=\"46\" r=\"5\"/></g><g class=\"k-cze\" data-z=\"0\"><ellipse class=\"w\" cx=\"194\" cy=\"66\" rx=\"7\" ry=\"5\"/></g><g class=\"k-nie\" data-z=\"1\"><path class=\"w\" d=\"M200 104 C190 96 180 100 182 112 C186 120 196 118 200 112 C204 118 214 120 218 112 C220 100 210 96 200 104Z\"/></g><g class=\"k-pom\"><ellipse class=\"w\" style=\"opacity:.5\" cx=\"176\" cy=\"216\" rx=\"10\" ry=\"16\"/><ellipse class=\"w\" style=\"opacity:.5\" cx=\"224\" cy=\"216\" rx=\"10\" ry=\"16\"/></g><g class=\"k-pom\" data-z=\"2\"><path class=\"w\" d=\"M166 202 C170 192 182 192 184 202Z M216 202 C218 192 230 192 234 202Z\"/></g><g class=\"k-zol\" data-z=\"3\"><path class=\"w\" d=\"M164 160 C190 148 220 154 236 148 C240 156 230 164 210 164 C194 166 180 170 164 160Z\"/></g><g class=\"k-zie\" data-z=\"4\"><circle class=\"w\" cx=\"172\" cy=\"252\" r=\"8\"/><circle class=\"w\" cx=\"228\" cy=\"252\" r=\"8\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 194,
+       "y": 66,
+       "lx": 194,
+       "ly": 66,
+       "n": "Przysadka mózgowa",
+       "d": "Hormony tropowe, GH, prolaktyna; tylny płat uwalnia ADH i oksytocynę"
+      },
+      {
+       "x": 200,
+       "y": 108,
+       "lx": 200,
+       "ly": 108,
+       "n": "Tarczyca",
+       "d": "Tyroksyna i trójjodotyronina (metabolizm), kalcytonina"
+      },
+      {
+       "x": 175,
+       "y": 198,
+       "lx": 175,
+       "ly": 198,
+       "n": "Nadnercza",
+       "d": "Kora: kortyzol, aldosteron; rdzeń: adrenalina"
+      },
+      {
+       "x": 204,
+       "y": 157,
+       "lx": 204,
+       "ly": 157,
+       "n": "Trzustka (wyspy Langerhansa)",
+       "d": "Insulina obniża, glukagon podnosi poziom glukozy"
+      },
+      {
+       "x": 172,
+       "y": 252,
+       "lx": 172,
+       "ly": 252,
+       "n": "Gonady (jajniki)",
+       "d": "Estrogeny i progesteron; u mężczyzn jądra — testosteron"
+      },
+      {
+       "x": 204,
+       "y": 46,
+       "lx": 204,
+       "ly": 46,
+       "n": "Szyszynka",
+       "d": "Melatonina — rytm dobowy"
+      }
+     ]
+    },
     {
      "id": "s46f347dd",
      "typ": "proces",

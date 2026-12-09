@@ -653,6 +653,57 @@
    ],
    "schematy": [
     {
+     "id": "s4d8f8afc",
+     "typ": "rysunek",
+     "tytul": "Budowa mchu (płonnik)",
+     "opis": "Gametofit mchu z osadzonym na nim sporofitem — rysunek autorski IndexLab.",
+     "uwaga": "U mszaków dominuje gametofit (n); sporofit (2n) nie prowadzi samodzielnego życia — wyrasta z gametofitu i jest przez niego odżywiany. U paprotników i roślin nasiennych dominuje sporofit.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-zie\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:4\" d=\"M200 270 L200 160\"/><path class=\"w\" d=\"M200 170 q-30 -6 -36 -20 q18 0 36 20Z\"/><path class=\"w\" d=\"M200 170 q30 -6 36 -20 q-18 0 -36 20Z\"/><path class=\"w\" d=\"M200 186 q-30 -6 -36 -20 q18 0 36 20Z\"/><path class=\"w\" d=\"M200 186 q30 -6 36 -20 q-18 0 -36 20Z\"/><path class=\"w\" d=\"M200 202 q-30 -6 -36 -20 q18 0 36 20Z\"/><path class=\"w\" d=\"M200 202 q30 -6 36 -20 q-18 0 -36 20Z\"/><path class=\"w\" d=\"M200 218 q-30 -6 -36 -20 q18 0 36 20Z\"/><path class=\"w\" d=\"M200 218 q30 -6 36 -20 q-18 0 -36 20Z\"/><path class=\"w\" d=\"M200 234 q-30 -6 -36 -20 q18 0 36 20Z\"/><path class=\"w\" d=\"M200 234 q30 -6 36 -20 q-18 0 -36 20Z\"/><path class=\"w\" d=\"M200 250 q-30 -6 -36 -20 q18 0 36 20Z\"/><path class=\"w\" d=\"M200 250 q30 -6 36 -20 q-18 0 -36 20Z\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:1.6;fill:none\" d=\"M200 270 C170 280 158.0 286 152.0 296\"/><path class=\"l\" style=\"stroke-width:1.6;fill:none\" d=\"M200 270 C188 280 183.2 286 180.8 296\"/><path class=\"l\" style=\"stroke-width:1.6;fill:none\" d=\"M200 270 C208 280 211.2 286 212.8 296\"/><path class=\"l\" style=\"stroke-width:1.6;fill:none\" d=\"M200 270 C226 280 236.4 286 241.6 296\"/></g><g class=\"k-pom\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M200 160 C204 120 210 80 214 60\"/></g><g class=\"k-pom\" data-z=\"3\"><ellipse class=\"w\" transform=\"rotate(20 222 46)\" cx=\"222\" cy=\"46\" rx=\"11\" ry=\"22\"/></g><g class=\"k-neu\" data-z=\"4\"><path class=\"w\" style=\"fill:var(--surface)\" d=\"M220 18 C236 18 238 30 234 40 L214 32 C212 24 214 18 220 18Z\"/></g><text class=\"tx-m\" x=\"300\" y=\"120\" text-anchor=\"middle\">sporofit 2n</text><text class=\"tx-m\" x=\"300\" y=\"220\" text-anchor=\"middle\">gametofit n</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 210,
+       "lx": 200,
+       "ly": 210,
+       "n": "Gametofit (ulistniona łodyżka)",
+       "d": "Pokolenie haploidalne, samożywne"
+      },
+      {
+       "x": 200,
+       "y": 284,
+       "lx": 200,
+       "ly": 284,
+       "n": "Chwytniki",
+       "d": "Przytwierdzają do podłoża — nie są korzeniami"
+      },
+      {
+       "x": 207,
+       "y": 110,
+       "lx": 207,
+       "ly": 110,
+       "n": "Seta",
+       "d": "Trzonek sporofitu"
+      },
+      {
+       "x": 222,
+       "y": 50,
+       "lx": 222,
+       "ly": 50,
+       "n": "Puszka zarodni",
+       "d": "Powstają w niej zarodniki (mejoza)"
+      },
+      {
+       "x": 240,
+       "y": 20,
+       "lx": 240,
+       "ly": 20,
+       "n": "Czepek",
+       "d": "Pozostałość rodni okrywająca młodą puszkę"
+      }
+     ]
+    },
+    {
      "id": "s947e4684",
      "typ": "cykl",
      "tytul": "Cykl rozwojowy mchu",
@@ -3936,6 +3987,57 @@
    ],
    "schematy": [
     {
+     "id": "saba00124",
+     "typ": "rysunek",
+     "tytul": "Anatomia liścia rośliny C4 (typ Kranz)",
+     "opis": "Przekrój przez fragment liścia kukurydzy wokół wiązki przewodzącej — rysunek autorski IndexLab.",
+     "uwaga": "U roślin C4 CO₂ wiązany jest najpierw w mezofilu (karboksylaza PEP, kwasy 4-węglowe), a cykl Calvina zachodzi w pochwie okołowiązkowej. To ogranicza fotooddychanie w gorącym klimacie (kukurydza, trzcina cukrowa).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-zie\"><rect class=\"w\" style=\"stroke:none;opacity:.35\" x=\"0\" y=\"40\" width=\"400\" height=\"220\"/></g><g class=\"k-neu\" data-z=\"2\"><rect class=\"w\" style=\"fill:var(--surface)\" x=\"2\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"2\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"42\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"42\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"82\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"82\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"122\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"122\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"162\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"162\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"202\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"202\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"242\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"242\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"282\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"282\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"322\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"322\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"362\" y=\"20\" width=\"38\" height=\"20\" rx=\"4\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"362\" y=\"260\" width=\"38\" height=\"20\" rx=\"4\"/></g><g class=\"k-nie\" data-z=\"4\"><path class=\"w\" d=\"M322 260 C322 248 342 248 342 260 Z M342 260 C342 248 362 248 362 260Z\"/></g><g class=\"k-zie\" data-z=\"1\"><circle class=\"w\" cx=\"286.0\" cy=\"150.0\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"295.3\" cy=\"150.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"286.0\" cy=\"159.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"276.7\" cy=\"150.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"286.0\" cy=\"140.7\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"274.5\" cy=\"193.0\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"283.8\" cy=\"193.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"274.5\" cy=\"202.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"265.2\" cy=\"193.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"274.5\" cy=\"183.7\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"243.0\" cy=\"224.5\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"252.3\" cy=\"224.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"243.0\" cy=\"233.8\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"233.7\" cy=\"224.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"243.0\" cy=\"215.2\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"200.0\" cy=\"236.0\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"209.3\" cy=\"236.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"200.0\" cy=\"245.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"190.7\" cy=\"236.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"200.0\" cy=\"226.7\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"157.0\" cy=\"224.5\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"166.3\" cy=\"224.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"157.0\" cy=\"233.8\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"147.7\" cy=\"224.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"157.0\" cy=\"215.2\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"125.5\" cy=\"193.0\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"134.8\" cy=\"193.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"125.5\" cy=\"202.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"116.2\" cy=\"193.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"125.5\" cy=\"183.7\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"114.0\" cy=\"150.0\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"123.3\" cy=\"150.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"114.0\" cy=\"159.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"104.7\" cy=\"150.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"114.0\" cy=\"140.7\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"125.5\" cy=\"107.0\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"134.8\" cy=\"107.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"125.5\" cy=\"116.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"116.2\" cy=\"107.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"125.5\" cy=\"97.7\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"157.0\" cy=\"75.5\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"166.3\" cy=\"75.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"157.0\" cy=\"84.8\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"147.7\" cy=\"75.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"157.0\" cy=\"66.2\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"200.0\" cy=\"64.0\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"209.3\" cy=\"64.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"200.0\" cy=\"73.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"190.7\" cy=\"64.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"200.0\" cy=\"54.7\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"243.0\" cy=\"75.5\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"252.3\" cy=\"75.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"243.0\" cy=\"84.8\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"233.7\" cy=\"75.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"243.0\" cy=\"66.2\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"274.5\" cy=\"107.0\" r=\"15\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"283.8\" cy=\"107.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"274.5\" cy=\"116.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"265.2\" cy=\"107.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"274.5\" cy=\"97.7\" rx=\"3\" ry=\"2\"/></g><g class=\"k-zie\" data-z=\"0\"><circle class=\"w\" cx=\"250.0\" cy=\"150.0\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"259.9\" cy=\"150.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"257.0\" cy=\"157.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"250.0\" cy=\"159.9\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"243.0\" cy=\"157.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"240.1\" cy=\"150.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"243.0\" cy=\"143.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"250.0\" cy=\"140.1\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"257.0\" cy=\"143.0\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"240.5\" cy=\"179.4\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"250.4\" cy=\"179.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"247.5\" cy=\"186.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"240.5\" cy=\"189.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"233.5\" cy=\"186.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"230.6\" cy=\"179.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"233.5\" cy=\"172.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"240.5\" cy=\"169.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"247.5\" cy=\"172.4\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"215.5\" cy=\"197.6\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"225.4\" cy=\"197.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"222.5\" cy=\"204.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"215.5\" cy=\"207.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"208.5\" cy=\"204.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"205.6\" cy=\"197.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"208.5\" cy=\"190.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"215.5\" cy=\"187.7\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"222.5\" cy=\"190.6\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"184.5\" cy=\"197.6\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"194.4\" cy=\"197.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"191.5\" cy=\"204.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"184.5\" cy=\"207.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"177.5\" cy=\"204.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"174.6\" cy=\"197.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"177.5\" cy=\"190.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"184.5\" cy=\"187.7\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"191.5\" cy=\"190.6\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"159.5\" cy=\"179.4\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"169.4\" cy=\"179.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"166.5\" cy=\"186.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"159.5\" cy=\"189.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"152.5\" cy=\"186.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"149.6\" cy=\"179.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"152.5\" cy=\"172.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"159.5\" cy=\"169.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"166.5\" cy=\"172.4\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"150.0\" cy=\"150.0\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"159.9\" cy=\"150.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"157.0\" cy=\"157.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"150.0\" cy=\"159.9\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"143.0\" cy=\"157.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"140.1\" cy=\"150.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"143.0\" cy=\"143.0\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"150.0\" cy=\"140.1\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"157.0\" cy=\"143.0\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"159.5\" cy=\"120.6\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"169.4\" cy=\"120.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"166.5\" cy=\"127.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"159.5\" cy=\"130.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"152.5\" cy=\"127.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"149.6\" cy=\"120.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"152.5\" cy=\"113.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"159.5\" cy=\"110.7\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"166.5\" cy=\"113.6\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"184.5\" cy=\"102.4\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"194.4\" cy=\"102.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"191.5\" cy=\"109.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"184.5\" cy=\"112.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"177.5\" cy=\"109.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"174.6\" cy=\"102.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"177.5\" cy=\"95.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"184.5\" cy=\"92.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"191.5\" cy=\"95.4\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"215.5\" cy=\"102.4\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"225.4\" cy=\"102.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"222.5\" cy=\"109.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"215.5\" cy=\"112.3\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"208.5\" cy=\"109.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"205.6\" cy=\"102.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"208.5\" cy=\"95.4\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"215.5\" cy=\"92.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"222.5\" cy=\"95.4\" rx=\"3\" ry=\"2\"/><circle class=\"w\" cx=\"240.5\" cy=\"120.6\" r=\"16\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"250.4\" cy=\"120.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"247.5\" cy=\"127.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"240.5\" cy=\"130.5\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"233.5\" cy=\"127.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"230.6\" cy=\"120.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"233.5\" cy=\"113.6\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"240.5\" cy=\"110.7\" rx=\"3\" ry=\"2\"/><ellipse class=\"p\" style=\"stroke:none\" cx=\"247.5\" cy=\"113.6\" rx=\"3\" ry=\"2\"/></g><g class=\"k-pom\" data-z=\"3\"><circle class=\"w\" cx=\"200\" cy=\"150\" r=\"30\"/><circle class=\"l\" style=\"fill:none;stroke-width:2\" cx=\"190\" cy=\"140\" r=\"6\"/><circle class=\"l\" style=\"fill:none;stroke-width:2\" cx=\"210\" cy=\"140\" r=\"6\"/><circle class=\"l\" style=\"fill:none;stroke-width:2\" cx=\"200\" cy=\"160\" r=\"6\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 215.5,
+       "y": 197.6,
+       "lx": 215.5,
+       "ly": 197.6,
+       "n": "Pochwa okołowiązkowa",
+       "d": "Duże komórki z chloroplastami — cykl Calvina"
+      },
+      {
+       "x": 286.0,
+       "y": 150.0,
+       "lx": 286.0,
+       "ly": 150.0,
+       "n": "Mezofil",
+       "d": "Wiązanie CO₂ przez karboksylazę PEP"
+      },
+      {
+       "x": 40,
+       "y": 30,
+       "lx": 40,
+       "ly": 30,
+       "n": "Skórka (epiderma)",
+       "d": "Okrywa liść od góry i od dołu"
+      },
+      {
+       "x": 200,
+       "y": 150,
+       "lx": 200,
+       "ly": 150,
+       "n": "Wiązka przewodząca",
+       "d": "Ksylem i floem"
+      },
+      {
+       "x": 342,
+       "y": 254,
+       "lx": 342,
+       "ly": 254,
+       "n": "Aparat szparkowy",
+       "d": "Wymiana gazowa"
+      }
+     ]
+    },
+    {
      "id": "s1845bd83",
      "typ": "proces",
      "tytul": "Transport asymilatów (hipoteza przepływu masowego)",
@@ -5858,6 +5960,49 @@
     }
    ],
    "schematy": [
+    {
+     "id": "sb3b15b7f",
+     "typ": "rysunek",
+     "tytul": "Fototropizm dodatni — rola auksyn",
+     "opis": "Wygięcie koleoptyla w stronę jednostronnego światła — rysunek autorski IndexLab.",
+     "uwaga": "Światło powoduje przemieszczanie auksyn na stronę zacienioną; tam komórki wydłużają się bardziej i organ wygina się ku światłu. Doświadczenia Darwinów i Wenta wykazały, że bodziec odbiera wierzchołek.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"262\" width=\"400\" height=\"38\"/></g><g class=\"k-zol\" data-z=\"0\"><g class=\"k-zol\"><path class=\"l\" style=\"stroke-width:3\" d=\"M30 80 L141.1 98.5\"/><polygon class=\"p\" points=\"150.0,100.0 140.3,103.5 141.9,93.6\"/></g><g class=\"k-zol\"><path class=\"l\" style=\"stroke-width:3\" d=\"M30 130 L141.0 139.3\"/><polygon class=\"p\" points=\"150.0,140.0 140.6,144.2 141.4,134.3\"/></g><g class=\"k-zol\"><path class=\"l\" style=\"stroke-width:3\" d=\"M30 180 L141.0 180.0\"/><polygon class=\"p\" points=\"150.0,180.0 141.0,185.0 141.0,175.0\"/></g></g><g class=\"k-zie\" data-z=\"2\"><rect class=\"w\" x=\"202\" y=\"110\" width=\"14\" height=\"26\" rx=\"2\"/><rect class=\"w\" x=\"202\" y=\"138\" width=\"14\" height=\"26\" rx=\"2\"/><rect class=\"w\" x=\"202\" y=\"166\" width=\"14\" height=\"26\" rx=\"2\"/><rect class=\"w\" x=\"202\" y=\"194\" width=\"14\" height=\"26\" rx=\"2\"/><rect class=\"w\" x=\"202\" y=\"222\" width=\"14\" height=\"26\" rx=\"2\"/><rect class=\"w\" x=\"202\" y=\"250\" width=\"14\" height=\"26\" rx=\"2\"/></g><g class=\"k-zie\"><rect class=\"w\" x=\"186\" y=\"120\" width=\"14\" height=\"16\" rx=\"2\"/><rect class=\"w\" x=\"186\" y=\"138\" width=\"14\" height=\"16\" rx=\"2\"/><rect class=\"w\" x=\"186\" y=\"156\" width=\"14\" height=\"16\" rx=\"2\"/><rect class=\"w\" x=\"186\" y=\"174\" width=\"14\" height=\"16\" rx=\"2\"/><rect class=\"w\" x=\"186\" y=\"192\" width=\"14\" height=\"16\" rx=\"2\"/><rect class=\"w\" x=\"186\" y=\"210\" width=\"14\" height=\"16\" rx=\"2\"/><rect class=\"w\" x=\"186\" y=\"228\" width=\"14\" height=\"16\" rx=\"2\"/><rect class=\"w\" x=\"186\" y=\"246\" width=\"14\" height=\"16\" rx=\"2\"/></g><g class=\"k-zie\" data-z=\"3\"><path class=\"w\" d=\"M186 112 C186 80 196 70 206 70 C214 72 216 90 216 110Z\"/></g><g class=\"k-cze\" data-z=\"1\"><circle class=\"p\" style=\"stroke:none\" cx=\"224\" cy=\"100\" r=\"3.4\"/><circle class=\"p\" style=\"stroke:none\" cx=\"228\" cy=\"130\" r=\"3.4\"/><circle class=\"p\" style=\"stroke:none\" cx=\"224\" cy=\"160\" r=\"3.4\"/><circle class=\"p\" style=\"stroke:none\" cx=\"230\" cy=\"190\" r=\"3.4\"/><circle class=\"p\" style=\"stroke:none\" cx=\"226\" cy=\"220\" r=\"3.4\"/><circle class=\"p\" style=\"stroke:none\" cx=\"192\" cy=\"150\" r=\"3.4\"/></g><text class=\"tx-m\" x=\"300\" y=\"120\" text-anchor=\"middle\">strona</text><text class=\"tx-m\" x=\"300\" y=\"136\" text-anchor=\"middle\">zacieniona</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 90,
+       "y": 140,
+       "lx": 90,
+       "ly": 140,
+       "n": "Jednostronne światło",
+       "d": "Bodziec kierunkowy"
+      },
+      {
+       "x": 228,
+       "y": 140,
+       "lx": 228,
+       "ly": 140,
+       "n": "Auksyny",
+       "d": "Gromadzą się po stronie zacienionej"
+      },
+      {
+       "x": 209,
+       "y": 200,
+       "lx": 209,
+       "ly": 200,
+       "n": "Wydłużone komórki",
+       "d": "Po stronie zacienionej rosną szybciej — organ wygina się ku światłu"
+      },
+      {
+       "x": 202,
+       "y": 88,
+       "lx": 202,
+       "ly": 88,
+       "n": "Wierzchołek koleoptyla",
+       "d": "Odbiera bodziec świetlny i wytwarza auksyny"
+      }
+     ]
+    },
     {
      "id": "s4e35fb32",
      "typ": "proces",

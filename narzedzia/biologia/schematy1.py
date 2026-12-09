@@ -276,3 +276,10 @@ for _lst in S.values():
     for _x in _lst:
         if _x['tytul'] in _NOWE:
             _x.update({'viewBox': '0 0 400 300', **_NOWE[_x['tytul']]})
+
+# Nowe rysunki (diagramy_nowe.py) dla działów, które miały tylko schematy kroków — dopisywane na koniec rysunków poddziału.
+from diagramy_nowe import NOWE_RYS as _NR  # noqa: E402
+for _x in _NR:
+    _l = S.setdefault(_x['uid'], [])
+    if not any(_y['tytul'] == _x['tytul'] for _y in _l):
+        _l.insert(sum(_y['typ'] == 'rysunek' for _y in _l), {kk: vv for kk, vv in _x.items() if kk != 'uid'})

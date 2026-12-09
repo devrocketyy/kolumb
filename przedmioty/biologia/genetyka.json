@@ -633,6 +633,57 @@
    ],
    "schematy": [
     {
+     "id": "s7efdd0b1",
+     "typ": "rysunek",
+     "tytul": "Szachownica Punnetta: krzyżówka Aa × Aa",
+     "opis": "Krzyżówka jednogenowa dwóch heterozygot przy dominacji zupełnej — rysunek autorski IndexLab.",
+     "uwaga": "Stosunek genotypów 1 AA : 2 Aa : 1 aa, fenotypów 3 : 1. Genotyp osobnika o cesze dominującej (AA czy Aa) sprawdza się krzyżówką testową z homozygotą recesywną aa.",
+     "svg": "<g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"175.0\" cy=\"44\" r=\"18\"/></g><text class=\"tx-b\" x=\"175.0\" y=\"49\" text-anchor=\"middle\">A</text><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"265.0\" cy=\"44\" r=\"18\"/></g><text class=\"tx-b\" x=\"265.0\" y=\"49\" text-anchor=\"middle\">a</text><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"104\" cy=\"115.0\" r=\"18\"/></g><text class=\"tx-b\" x=\"104\" y=\"120.0\" text-anchor=\"middle\">A</text><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"104\" cy=\"205.0\" r=\"18\"/></g><text class=\"tx-b\" x=\"104\" y=\"210.0\" text-anchor=\"middle\">a</text><g class=\"k-zie\"><rect class=\"w\" x=\"133\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"175.0\" y=\"121.0\" text-anchor=\"middle\">AA</text><g class=\"k-zie\"><rect class=\"w\" x=\"223\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"265.0\" y=\"121.0\" text-anchor=\"middle\">Aa</text><g class=\"k-zie\"><rect class=\"w\" x=\"133\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"175.0\" y=\"211.0\" text-anchor=\"middle\">Aa</text><g class=\"k-nie\"><rect class=\"w\" x=\"223\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"265.0\" y=\"211.0\" text-anchor=\"middle\">aa</text><g class=\"k-pom\" data-z=\"0\"><rect class=\"l\" style=\"fill:none;stroke-width:2.4;stroke-dasharray:5 4\" x=\"150\" y=\"18\" width=\"160\" height=\"40\" rx=\"20\"/></g><g class=\"k-pom\" data-z=\"1\"><rect class=\"l\" style=\"fill:none;stroke-width:2.4;stroke-dasharray:5 4\" x=\"84\" y=\"90\" width=\"40\" height=\"160\" rx=\"20\"/></g><g class=\"k-zie\" data-z=\"2\"><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"133\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/></g><g class=\"k-zie\" data-z=\"3\"><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"223\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"133\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><g class=\"k-nie\" data-z=\"4\"><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"223\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"360\" y=\"130\" text-anchor=\"middle\">3 : 1</text><text class=\"tx-m\" x=\"360\" y=\"150\" text-anchor=\"middle\">fenotypy</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 230,
+       "y": 26,
+       "lx": 230,
+       "ly": 26,
+       "n": "Gamety rodzica 1",
+       "d": "Heterozygota Aa wytwarza gamety A i a po 50%"
+      },
+      {
+       "x": 104,
+       "y": 200,
+       "lx": 104,
+       "ly": 200,
+       "n": "Gamety rodzica 2",
+       "d": "Również A i a"
+      },
+      {
+       "x": 175.0,
+       "y": 97.0,
+       "lx": 175.0,
+       "ly": 97.0,
+       "n": "Homozygota dominująca AA",
+       "d": "25% potomstwa, fenotyp dominujący"
+      },
+      {
+       "x": 265.0,
+       "y": 97.0,
+       "lx": 265.0,
+       "ly": 97.0,
+       "n": "Heterozygota Aa",
+       "d": "50% potomstwa, fenotyp dominujący"
+      },
+      {
+       "x": 265.0,
+       "y": 187.0,
+       "lx": 265.0,
+       "ly": 187.0,
+       "n": "Homozygota recesywna aa",
+       "d": "25% potomstwa, fenotyp recesywny"
+      }
+     ]
+    },
+    {
      "id": "sd405ec74",
      "typ": "proces",
      "tytul": "Rozwiązywanie zadania z krzyżówką",
@@ -1151,6 +1202,49 @@
     }
    ],
    "schematy": [
+    {
+     "id": "s5546147b",
+     "typ": "rysunek",
+     "tytul": "Dziedziczenie grup krwi AB0: Iᴬi × Iᴮi",
+     "opis": "Krzyżówka rodziców z grupą A i B (heterozygot) — rysunek autorski IndexLab.",
+     "uwaga": "Allele Iᴬ i Iᴮ są kodominujące, oba dominują nad i. Rodzice z grupami A i B mogą mieć dziecko z każdą z czterech grup — po 25%.",
+     "svg": "<g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"175.0\" cy=\"44\" r=\"18\"/></g><text class=\"tx-b\" x=\"175.0\" y=\"49\" text-anchor=\"middle\">Iᴮ</text><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"265.0\" cy=\"44\" r=\"18\"/></g><text class=\"tx-b\" x=\"265.0\" y=\"49\" text-anchor=\"middle\">i</text><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"104\" cy=\"115.0\" r=\"18\"/></g><text class=\"tx-b\" x=\"104\" y=\"120.0\" text-anchor=\"middle\">Iᴬ</text><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"104\" cy=\"205.0\" r=\"18\"/></g><text class=\"tx-b\" x=\"104\" y=\"210.0\" text-anchor=\"middle\">i</text><g class=\"k-fio\"><rect class=\"w\" x=\"133\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"175.0\" y=\"121.0\" text-anchor=\"middle\">IᴬIᴮ</text><g class=\"k-cze\"><rect class=\"w\" x=\"223\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"265.0\" y=\"121.0\" text-anchor=\"middle\">Iᴬi</text><g class=\"k-nie\"><rect class=\"w\" x=\"133\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"175.0\" y=\"211.0\" text-anchor=\"middle\">Iᴮi</text><g class=\"k-neu\"><rect class=\"w\" x=\"223\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"265.0\" y=\"211.0\" text-anchor=\"middle\">ii</text><g class=\"k-fio\" data-z=\"0\"><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"133\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/></g><g class=\"k-cze\" data-z=\"1\"><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"223\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/></g><g class=\"k-nie\" data-z=\"2\"><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"133\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><g class=\"k-neu\" data-z=\"3\"><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"223\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-m\" x=\"360\" y=\"110\" text-anchor=\"middle\">♀ grupa A</text><text class=\"tx-m\" x=\"360\" y=\"130\" text-anchor=\"middle\">♂ grupa B</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 175.0,
+       "y": 97.0,
+       "lx": 175.0,
+       "ly": 97.0,
+       "n": "Grupa AB (kodominacja)",
+       "d": "Oba allele ujawniają się — antygeny A i B"
+      },
+      {
+       "x": 265.0,
+       "y": 97.0,
+       "lx": 265.0,
+       "ly": 97.0,
+       "n": "Grupa A",
+       "d": "Iᴬ dominuje nad i"
+      },
+      {
+       "x": 175.0,
+       "y": 187.0,
+       "lx": 175.0,
+       "ly": 187.0,
+       "n": "Grupa B",
+       "d": "Iᴮ dominuje nad i"
+      },
+      {
+       "x": 265.0,
+       "y": 187.0,
+       "lx": 265.0,
+       "ly": 187.0,
+       "n": "Grupa 0",
+       "d": "Homozygota recesywna ii — brak antygenów A i B"
+      }
+     ]
+    },
     {
      "id": "sabde2db2",
      "typ": "proces",
@@ -1699,6 +1793,57 @@
    ],
    "schematy": [
     {
+     "id": "s308d5671",
+     "typ": "rysunek",
+     "tytul": "Crossing-over i rekombinacja genów sprzężonych",
+     "opis": "Wymiana odcinków chromatyd między chromosomami homologicznymi w profazie I mejozy — rysunek autorski IndexLab.",
+     "uwaga": "Im dalej leżą od siebie geny sprzężone, tym częściej rozdziela je crossing-over. Częstość rekombinacji 1% = 1 cM (centymorgan) — na tej podstawie tworzy się mapy genowe.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-m\" x=\"100\" y=\"30\" text-anchor=\"middle\">profaza I</text><text class=\"tx-m\" x=\"290\" y=\"30\" text-anchor=\"middle\">po crossing-over</text><g class=\"k-nie\" data-z=\"0\"><g class=\"k-nie\"><rect class=\"w\" x=\"54.0\" y=\"50\" width=\"12\" height=\"210\" rx=\"6.0\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"70.0\" y=\"50\" width=\"12\" height=\"210\" rx=\"6.0\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"118.0\" y=\"50\" width=\"12\" height=\"210\" rx=\"6.0\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"134.0\" y=\"50\" width=\"12\" height=\"210\" rx=\"6.0\"/></g></g><g class=\"k-neu\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M76 140 C96 150 104 150 124 160 M76 160 C96 150 104 150 124 140\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.6;stroke-dasharray:3 3\" cx=\"100\" cy=\"150\" r=\"22\"/></g><g class=\"k-neu\"><text class=\"tx-b\" x=\"46\" y=\"90\" text-anchor=\"end\">A</text><text class=\"tx-b\" x=\"46\" y=\"220\" text-anchor=\"end\">B</text><text class=\"tx-b\" x=\"156\" y=\"90\" text-anchor=\"start\">a</text><text class=\"tx-b\" x=\"156\" y=\"220\" text-anchor=\"start\">b</text></g><g class=\"k-fio\" data-z=\"4\"><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:2\" d=\"M30 155 L30.0 105.0\"/><polygon class=\"p\" points=\"30.0,96.0 35.0,105.0 25.0,105.0\"/></g><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:2\" d=\"M30 155 L30.0 205.0\"/><polygon class=\"p\" points=\"30.0,214.0 25.0,205.0 35.0,205.0\"/></g></g><g class=\"k-neu\" data-z=\"3\"><g class=\"k-nie\"><rect class=\"w\" x=\"224.0\" y=\"50\" width=\"12\" height=\"210\" rx=\"6.0\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"344.0\" y=\"50\" width=\"12\" height=\"210\" rx=\"6.0\"/></g></g><g class=\"k-neu\" data-z=\"2\"><g class=\"k-nie\"><rect class=\"w\" x=\"264.0\" y=\"50\" width=\"12\" height=\"100\" rx=\"6.0\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"264.0\" y=\"150\" width=\"12\" height=\"110\" rx=\"6.0\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"304.0\" y=\"50\" width=\"12\" height=\"100\" rx=\"6.0\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"304.0\" y=\"150\" width=\"12\" height=\"110\" rx=\"6.0\"/></g></g><text class=\"tx-b\" x=\"230\" y=\"284\" text-anchor=\"middle\">AB</text><text class=\"tx-b\" x=\"270\" y=\"284\" text-anchor=\"middle\">Ab</text><text class=\"tx-b\" x=\"310\" y=\"284\" text-anchor=\"middle\">aB</text><text class=\"tx-b\" x=\"350\" y=\"284\" text-anchor=\"middle\">ab</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 100,
+       "y": 110,
+       "lx": 100,
+       "ly": 110,
+       "n": "Chromosomy homologiczne",
+       "d": "Biwalent — dwa chromosomy po dwie chromatydy"
+      },
+      {
+       "x": 100,
+       "y": 150,
+       "lx": 100,
+       "ly": 150,
+       "n": "Chiazma",
+       "d": "Miejsce skrzyżowania i wymiany odcinków chromatyd"
+      },
+      {
+       "x": 290,
+       "y": 150,
+       "lx": 290,
+       "ly": 150,
+       "n": "Chromatydy zrekombinowane",
+       "d": "Nowe układy alleli: Ab i aB"
+      },
+      {
+       "x": 230,
+       "y": 150,
+       "lx": 230,
+       "ly": 150,
+       "n": "Chromatydy rodzicielskie",
+       "d": "Układ alleli jak u rodziców: AB i ab"
+      },
+      {
+       "x": 30,
+       "y": 155,
+       "lx": 30,
+       "ly": 155,
+       "n": "Odległość między genami",
+       "d": "Większa odległość — więcej rekombinantów"
+      }
+     ]
+    },
+    {
      "id": "s03e52836",
      "typ": "proces",
      "tytul": "Crossing-over",
@@ -2239,6 +2384,49 @@
    ],
    "schematy": [
     {
+     "id": "sae18371e",
+     "typ": "rysunek",
+     "tytul": "Dziedziczenie daltonizmu: XᴰXᵈ × XᴰY",
+     "opis": "Krzyżówka matki nosicielki i zdrowego ojca (allel recesywny d na chromosomie X) — rysunek autorski IndexLab.",
+     "uwaga": "Synowie dziedziczą chromosom X tylko od matki, więc cechy recesywne sprzężone z X (daltonizm, hemofilia) ujawniają się głównie u mężczyzn. Chory ojciec przekazuje allel wszystkim córkom, nigdy synom.",
+     "svg": "<g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"175.0\" cy=\"44\" r=\"18\"/></g><text class=\"tx-b\" x=\"175.0\" y=\"49\" text-anchor=\"middle\">Xᴰ</text><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"265.0\" cy=\"44\" r=\"18\"/></g><text class=\"tx-b\" x=\"265.0\" y=\"49\" text-anchor=\"middle\">Y</text><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"104\" cy=\"115.0\" r=\"18\"/></g><text class=\"tx-b\" x=\"104\" y=\"120.0\" text-anchor=\"middle\">Xᴰ</text><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"104\" cy=\"205.0\" r=\"18\"/></g><text class=\"tx-b\" x=\"104\" y=\"210.0\" text-anchor=\"middle\">Xᵈ</text><g class=\"k-zie\"><rect class=\"w\" x=\"133\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"175.0\" y=\"121.0\" text-anchor=\"middle\">XᴰXᴰ</text><g class=\"k-zie\"><rect class=\"w\" x=\"223\" y=\"73\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"265.0\" y=\"121.0\" text-anchor=\"middle\">XᴰY</text><g class=\"k-pom\"><rect class=\"w\" x=\"133\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"175.0\" y=\"211.0\" text-anchor=\"middle\">XᴰXᵈ</text><g class=\"k-cze\"><rect class=\"w\" x=\"223\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><text class=\"tx-b\" x=\"265.0\" y=\"211.0\" text-anchor=\"middle\">XᵈY</text><g class=\"k-pom\" data-z=\"0\"><rect class=\"l\" style=\"fill:none;stroke-width:2.4;stroke-dasharray:5 4\" x=\"84\" y=\"90\" width=\"40\" height=\"160\" rx=\"20\"/></g><g class=\"k-cze\" data-z=\"1\"><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"223\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><g class=\"k-pom\" data-z=\"2\"><rect class=\"l\" style=\"fill:none;stroke-width:3.4\" x=\"133\" y=\"163\" width=\"84\" height=\"84\" rx=\"8\"/></g><g class=\"k-neu\" data-z=\"3\"><circle class=\"l\" style=\"fill:none;stroke-width:3.4\" cx=\"265\" cy=\"44\" r=\"20\"/></g><text class=\"tx-m\" x=\"360\" y=\"110\" text-anchor=\"middle\">♀ nosicielka</text><text class=\"tx-m\" x=\"360\" y=\"130\" text-anchor=\"middle\">♂ zdrowy</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 104,
+       "y": 200,
+       "lx": 104,
+       "ly": 200,
+       "n": "Gamety matki nosicielki",
+       "d": "Połowa komórek jajowych niesie allel d"
+      },
+      {
+       "x": 265.0,
+       "y": 187.0,
+       "lx": 265.0,
+       "ly": 187.0,
+       "n": "Syn chory",
+       "d": "XᵈY — 50% synów będzie daltonistami"
+      },
+      {
+       "x": 175.0,
+       "y": 187.0,
+       "lx": 175.0,
+       "ly": 187.0,
+       "n": "Córka nosicielka",
+       "d": "XᴰXᵈ — zdrowa, ale przekazuje allel"
+      },
+      {
+       "x": 265,
+       "y": 44,
+       "lx": 265,
+       "ly": 44,
+       "n": "Chromosom Y",
+       "d": "Od ojca — nie niesie genu na daltonizm"
+      }
+     ]
+    },
+    {
      "id": "s6870b439",
      "typ": "proces",
      "tytul": "Determinacja płci u człowieka",
@@ -2753,6 +2941,57 @@
     }
    ],
    "schematy": [
+    {
+     "id": "s2b66d4ec",
+     "typ": "rysunek",
+     "tytul": "Rodowód — cecha recesywna sprzężona z chromosomem X",
+     "opis": "Trzy pokolenia rodziny z hemofilią (symbole standardowe) — rysunek autorski IndexLab.",
+     "uwaga": "Wskazówki: chorują prawie wyłącznie mężczyźni, chory ojciec ma córki-nosicielki i zdrowych synów, cecha „przeskakuje” pokolenie przez kobiety. Cecha dominująca nie przeskakuje pokoleń.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2;fill:none\" d=\"M144 50 L256 50 M200 50 L200 84 M90 84 L310 84 M90 84 L90 116 M200 84 L200 116 M310 84 L310 116 M324 130 L356 130 M340 130 L340 180 M290 180 L370 180 M290 180 L290 202 M370 180 L370 202\"/></g><text class=\"tx-b\" x=\"20\" y=\"55\" text-anchor=\"start\">I</text><text class=\"tx-b\" x=\"20\" y=\"135\" text-anchor=\"start\">II</text><text class=\"tx-b\" x=\"20\" y=\"222\" text-anchor=\"start\">III</text><g class=\"k-cze\" data-z=\"0\"><rect class=\"w\" style=\"fill:var(--k)\" x=\"116\" y=\"36\" width=\"28\" height=\"28\"/></g><g class=\"k-cze\" data-z=\"1\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"270\" cy=\"50\" r=\"14\"/></g><g class=\"k-cze\"><rect class=\"w\" style=\"fill:var(--surface)\" x=\"76\" y=\"116\" width=\"28\" height=\"28\"/><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"200\" cy=\"130\" r=\"14\"/><circle class=\"p\" cx=\"200\" cy=\"130\" r=\"5\"/></g><g class=\"k-cze\" data-z=\"2\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"310\" cy=\"130\" r=\"14\"/><circle class=\"p\" cx=\"310\" cy=\"130\" r=\"5\"/></g><g class=\"k-cze\"><rect class=\"w\" style=\"fill:var(--surface)\" x=\"356\" y=\"116\" width=\"28\" height=\"28\"/></g><g class=\"k-cze\"><rect class=\"w\" style=\"fill:var(--k)\" x=\"276\" y=\"202\" width=\"28\" height=\"28\"/><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"370\" cy=\"216\" r=\"14\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4\" d=\"M144 50 L256 50\"/></g><g class=\"k-neu\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:4\" d=\"M90 84 L310 84\"/></g><text class=\"tx-m\" x=\"200\" y=\"276\" text-anchor=\"middle\">■ chory ● nosicielka</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 130,
+       "y": 50,
+       "lx": 130,
+       "ly": 50,
+       "n": "Mężczyzna chory",
+       "d": "Kwadrat wypełniony"
+      },
+      {
+       "x": 270,
+       "y": 50,
+       "lx": 270,
+       "ly": 50,
+       "n": "Kobieta zdrowa",
+       "d": "Koło puste"
+      },
+      {
+       "x": 310,
+       "y": 130,
+       "lx": 310,
+       "ly": 130,
+       "n": "Nosicielka",
+       "d": "Kropka — fenotypowo zdrowa heterozygota"
+      },
+      {
+       "x": 200,
+       "y": 50,
+       "lx": 200,
+       "ly": 50,
+       "n": "Linia małżeńska",
+       "d": "Łączy rodziców"
+      },
+      {
+       "x": 250,
+       "y": 84,
+       "lx": 250,
+       "ly": 84,
+       "n": "Linia rodzeństwa",
+       "d": "Dzieci jednej pary w pokoleniu II"
+      }
+     ]
+    },
     {
      "id": "s5851397f",
      "typ": "proces",
@@ -3384,6 +3623,49 @@
     }
    ],
    "schematy": [
+    {
+     "id": "sc0b428b8",
+     "typ": "rysunek",
+     "tytul": "Aberracje chromosomowe strukturalne",
+     "opis": "Zmiany układu odcinków chromosomu (litery — umowne odcinki) — rysunek autorski IndexLab.",
+     "uwaga": "Translokacja zrównoważona nie zmienia ilości materiału genetycznego, ale może zaburzać podział mejotyczny. Przykład skutków delecji: zespół „kociego krzyku” (część ramienia chromosomu 5).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-m\" x=\"16\" y=\"30\" text-anchor=\"start\">chromosom wyjściowy</text><g class=\"k-zie\"><rect class=\"w\" x=\"190\" y=\"14\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"203.0\" y=\"31\" text-anchor=\"middle\">A</text><g class=\"k-nie\"><rect class=\"w\" x=\"218\" y=\"14\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"231.0\" y=\"31\" text-anchor=\"middle\">B</text><g class=\"k-pom\"><rect class=\"w\" x=\"246\" y=\"14\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"259.0\" y=\"31\" text-anchor=\"middle\">C</text><g class=\"k-fio\"><rect class=\"w\" x=\"274\" y=\"14\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"287.0\" y=\"31\" text-anchor=\"middle\">D</text><g class=\"k-zol\"><rect class=\"w\" x=\"302\" y=\"14\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"315.0\" y=\"31\" text-anchor=\"middle\">E</text><g class=\"k-cze\"><rect class=\"w\" x=\"330\" y=\"14\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"343.0\" y=\"31\" text-anchor=\"middle\">F</text><text class=\"tx-b\" x=\"16\" y=\"86\" text-anchor=\"start\">delecja</text><g class=\"k-neu\" data-z=\"0\"><g class=\"k-zie\"><rect class=\"w\" x=\"190\" y=\"70\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"203.0\" y=\"87\" text-anchor=\"middle\">A</text><g class=\"k-nie\"><rect class=\"w\" x=\"218\" y=\"70\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"231.0\" y=\"87\" text-anchor=\"middle\">B</text><g class=\"k-fio\"><rect class=\"w\" x=\"246\" y=\"70\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"259.0\" y=\"87\" text-anchor=\"middle\">D</text><g class=\"k-zol\"><rect class=\"w\" x=\"274\" y=\"70\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"287.0\" y=\"87\" text-anchor=\"middle\">E</text><g class=\"k-cze\"><rect class=\"w\" x=\"302\" y=\"70\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"315.0\" y=\"87\" text-anchor=\"middle\">F</text></g><text class=\"tx-b\" x=\"16\" y=\"140\" text-anchor=\"start\">duplikacja</text><g class=\"k-neu\" data-z=\"1\"><g class=\"k-zie\"><rect class=\"w\" x=\"190\" y=\"124\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"203.0\" y=\"141\" text-anchor=\"middle\">A</text><g class=\"k-nie\"><rect class=\"w\" x=\"218\" y=\"124\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"231.0\" y=\"141\" text-anchor=\"middle\">B</text><g class=\"k-pom\"><rect class=\"w\" x=\"246\" y=\"124\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"259.0\" y=\"141\" text-anchor=\"middle\">C</text><g class=\"k-pom\"><rect class=\"w\" x=\"274\" y=\"124\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"287.0\" y=\"141\" text-anchor=\"middle\">C</text><g class=\"k-fio\"><rect class=\"w\" x=\"302\" y=\"124\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"315.0\" y=\"141\" text-anchor=\"middle\">D</text><g class=\"k-zol\"><rect class=\"w\" x=\"330\" y=\"124\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"343.0\" y=\"141\" text-anchor=\"middle\">E</text><g class=\"k-cze\"><rect class=\"w\" x=\"358\" y=\"124\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"371.0\" y=\"141\" text-anchor=\"middle\">F</text></g><text class=\"tx-b\" x=\"16\" y=\"194\" text-anchor=\"start\">inwersja</text><g class=\"k-neu\" data-z=\"2\"><g class=\"k-zie\"><rect class=\"w\" x=\"190\" y=\"178\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"203.0\" y=\"195\" text-anchor=\"middle\">A</text><g class=\"k-fio\"><rect class=\"w\" x=\"218\" y=\"178\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"231.0\" y=\"195\" text-anchor=\"middle\">D</text><g class=\"k-pom\"><rect class=\"w\" x=\"246\" y=\"178\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"259.0\" y=\"195\" text-anchor=\"middle\">C</text><g class=\"k-nie\"><rect class=\"w\" x=\"274\" y=\"178\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"287.0\" y=\"195\" text-anchor=\"middle\">B</text><g class=\"k-zol\"><rect class=\"w\" x=\"302\" y=\"178\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"315.0\" y=\"195\" text-anchor=\"middle\">E</text><g class=\"k-cze\"><rect class=\"w\" x=\"330\" y=\"178\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"343.0\" y=\"195\" text-anchor=\"middle\">F</text></g><text class=\"tx-b\" x=\"16\" y=\"248\" text-anchor=\"start\">translokacja</text><g class=\"k-neu\" data-z=\"3\"><g class=\"k-zie\"><rect class=\"w\" x=\"190\" y=\"232\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"203.0\" y=\"249\" text-anchor=\"middle\">A</text><g class=\"k-nie\"><rect class=\"w\" x=\"218\" y=\"232\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"231.0\" y=\"249\" text-anchor=\"middle\">B</text><g class=\"k-pom\"><rect class=\"w\" x=\"246\" y=\"232\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"259.0\" y=\"249\" text-anchor=\"middle\">C</text><g class=\"k-neu\"><rect class=\"w\" x=\"274\" y=\"232\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"287.0\" y=\"249\" text-anchor=\"middle\">M</text><g class=\"k-neu\"><rect class=\"w\" x=\"302\" y=\"232\" width=\"26\" height=\"24\" rx=\"5\"/></g><text class=\"tx-b\" x=\"315.0\" y=\"249\" text-anchor=\"middle\">N</text></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 232,
+       "y": 102,
+       "lx": 232,
+       "ly": 102,
+       "n": "Delecja",
+       "d": "Utrata odcinka chromosomu (tu C)"
+      },
+      {
+       "x": 260,
+       "y": 156,
+       "lx": 260,
+       "ly": 156,
+       "n": "Duplikacja",
+       "d": "Podwojenie odcinka (tu C)"
+      },
+      {
+       "x": 246,
+       "y": 210,
+       "lx": 246,
+       "ly": 210,
+       "n": "Inwersja",
+       "d": "Odwrócenie odcinka o 180° (BCD → DCB)"
+      },
+      {
+       "x": 302,
+       "y": 264,
+       "lx": 302,
+       "ly": 264,
+       "n": "Translokacja",
+       "d": "Przeniesienie odcinka na chromosom niehomologiczny (MN)"
+      }
+     ]
+    },
     {
      "id": "s4f73fdda",
      "typ": "proces",
@@ -4026,6 +4308,49 @@
     }
    ],
    "schematy": [
+    {
+     "id": "sf5a015ca",
+     "typ": "rysunek",
+     "tytul": "Kariotyp w zespole Downa (47,XY,+21)",
+     "opis": "Uproszczony kariogram mężczyzny z trisomią chromosomu 21 — rysunek autorski IndexLab.",
+     "uwaga": "Trisomia 21 to najczęstsza aberracja liczbowa; powstaje zwykle przez nondysjunkcję w mejozie u matki — ryzyko rośnie z jej wiekiem. Inne przykłady: zespół Turnera (45,X), Klinefeltera (47,XXY).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\" data-z=\"2\"><g class=\"k-neu\"><path class=\"w\" d=\"M27 33 Q27 30 31 30 Q35 30 35 33 L35 47.04 L33 49.04 L35 51.04 L35 81.4 Q35 84.4 31 84.4 Q27 84.4 27 81.4 L27 51.04 L29 49.04 L27 47.04Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M37 33 Q37 30 41 30 Q45 30 45 33 L45 47.04 L43 49.04 L45 51.04 L45 81.4 Q45 84.4 41 84.4 Q37 84.4 37 81.4 L37 51.04 L39 49.04 L37 47.04Z\"/></g><text class=\"tx-m\" x=\"36\" y=\"102\" text-anchor=\"middle\">1</text></g><g class=\"k-neu\"><path class=\"w\" d=\"M73 33 Q73 30 77 30 Q81 30 81 33 L81 46.48 L79 48.48 L81 50.48 L81 79.8 Q81 82.8 77 82.8 Q73 82.8 73 79.8 L73 50.48 L75 48.48 L73 46.48Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M83 33 Q83 30 87 30 Q91 30 91 33 L91 46.48 L89 48.48 L91 50.48 L91 79.8 Q91 82.8 87 82.8 Q83 82.8 83 79.8 L83 50.48 L85 48.48 L83 46.48Z\"/></g><text class=\"tx-m\" x=\"82\" y=\"102\" text-anchor=\"middle\">2</text><g class=\"k-neu\"><path class=\"w\" d=\"M119 33 Q119 30 123 30 Q127 30 127 33 L127 45.92 L125 47.92 L127 49.92 L127 78.2 Q127 81.2 123 81.2 Q119 81.2 119 78.2 L119 49.92 L121 47.92 L119 45.92Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M129 33 Q129 30 133 30 Q137 30 137 33 L137 45.92 L135 47.92 L137 49.92 L137 78.2 Q137 81.2 133 81.2 Q129 81.2 129 78.2 L129 49.92 L131 47.92 L129 45.92Z\"/></g><text class=\"tx-m\" x=\"128\" y=\"102\" text-anchor=\"middle\">3</text><g class=\"k-neu\"><path class=\"w\" d=\"M165 33 Q165 30 169 30 Q173 30 173 33 L173 45.36 L171 47.36 L173 49.36 L173 76.6 Q173 79.6 169 79.6 Q165 79.6 165 76.6 L165 49.36 L167 47.36 L165 45.36Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M175 33 Q175 30 179 30 Q183 30 183 33 L183 45.36 L181 47.36 L183 49.36 L183 76.6 Q183 79.6 179 79.6 Q175 79.6 175 76.6 L175 49.36 L177 47.36 L175 45.36Z\"/></g><text class=\"tx-m\" x=\"174\" y=\"102\" text-anchor=\"middle\">4</text><g class=\"k-neu\"><path class=\"w\" d=\"M211 33 Q211 30 215 30 Q219 30 219 33 L219 44.8 L217 46.8 L219 48.8 L219 75.0 Q219 78.0 215 78.0 Q211 78.0 211 75.0 L211 48.8 L213 46.8 L211 44.8Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M221 33 Q221 30 225 30 Q229 30 229 33 L229 44.8 L227 46.8 L229 48.8 L229 75.0 Q229 78.0 225 78.0 Q221 78.0 221 75.0 L221 48.8 L223 46.8 L221 44.8Z\"/></g><text class=\"tx-m\" x=\"220\" y=\"102\" text-anchor=\"middle\">5</text><g class=\"k-neu\"><path class=\"w\" d=\"M257 33 Q257 30 261 30 Q265 30 265 33 L265 44.239999999999995 L263 46.239999999999995 L265 48.239999999999995 L265 73.4 Q265 76.4 261 76.4 Q257 76.4 257 73.4 L257 48.239999999999995 L259 46.239999999999995 L257 44.239999999999995Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M267 33 Q267 30 271 30 Q275 30 275 33 L275 44.239999999999995 L273 46.239999999999995 L275 48.239999999999995 L275 73.4 Q275 76.4 271 76.4 Q267 76.4 267 73.4 L267 48.239999999999995 L269 46.239999999999995 L267 44.239999999999995Z\"/></g><text class=\"tx-m\" x=\"266\" y=\"102\" text-anchor=\"middle\">6</text><g class=\"k-neu\"><path class=\"w\" d=\"M303 33 Q303 30 307 30 Q311 30 311 33 L311 43.68 L309 45.68 L311 47.68 L311 71.8 Q311 74.8 307 74.8 Q303 74.8 303 71.8 L303 47.68 L305 45.68 L303 43.68Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M313 33 Q313 30 317 30 Q321 30 321 33 L321 43.68 L319 45.68 L321 47.68 L321 71.8 Q321 74.8 317 74.8 Q313 74.8 313 71.8 L313 47.68 L315 45.68 L313 43.68Z\"/></g><text class=\"tx-m\" x=\"312\" y=\"102\" text-anchor=\"middle\">7</text><g class=\"k-neu\"><path class=\"w\" d=\"M349 33 Q349 30 353 30 Q357 30 357 33 L357 43.12 L355 45.12 L357 47.12 L357 70.2 Q357 73.2 353 73.2 Q349 73.2 349 70.2 L349 47.12 L351 45.12 L349 43.12Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M359 33 Q359 30 363 30 Q367 30 367 33 L367 43.12 L365 45.12 L367 47.12 L367 70.2 Q367 73.2 363 73.2 Q359 73.2 359 70.2 L359 47.12 L361 45.12 L359 43.12Z\"/></g><text class=\"tx-m\" x=\"358\" y=\"102\" text-anchor=\"middle\">8</text><g class=\"k-neu\"><path class=\"w\" d=\"M27 119 Q27 116 31 116 Q35 116 35 119 L35 128.56 L33 130.56 L35 132.56 L35 154.6 Q35 157.6 31 157.6 Q27 157.6 27 154.6 L27 132.56 L29 130.56 L27 128.56Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M37 119 Q37 116 41 116 Q45 116 45 119 L45 128.56 L43 130.56 L45 132.56 L45 154.6 Q45 157.6 41 157.6 Q37 157.6 37 154.6 L37 132.56 L39 130.56 L37 128.56Z\"/></g><text class=\"tx-m\" x=\"36\" y=\"188\" text-anchor=\"middle\">9</text><g class=\"k-neu\"><path class=\"w\" d=\"M73 119 Q73 116 77 116 Q81 116 81 119 L81 128.0 L79 130.0 L81 132.0 L81 153.0 Q81 156.0 77 156.0 Q73 156.0 73 153.0 L73 132.0 L75 130.0 L73 128.0Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M83 119 Q83 116 87 116 Q91 116 91 119 L91 128.0 L89 130.0 L91 132.0 L91 153.0 Q91 156.0 87 156.0 Q83 156.0 83 153.0 L83 132.0 L85 130.0 L83 128.0Z\"/></g><text class=\"tx-m\" x=\"82\" y=\"188\" text-anchor=\"middle\">10</text><g class=\"k-neu\"><path class=\"w\" d=\"M119 119 Q119 116 123 116 Q127 116 127 119 L127 127.44 L125 129.44 L127 131.44 L127 151.4 Q127 154.4 123 154.4 Q119 154.4 119 151.4 L119 131.44 L121 129.44 L119 127.44Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M129 119 Q129 116 133 116 Q137 116 137 119 L137 127.44 L135 129.44 L137 131.44 L137 151.4 Q137 154.4 133 154.4 Q129 154.4 129 151.4 L129 131.44 L131 129.44 L129 127.44Z\"/></g><text class=\"tx-m\" x=\"128\" y=\"188\" text-anchor=\"middle\">11</text><g class=\"k-neu\"><path class=\"w\" d=\"M165 119 Q165 116 169 116 Q173 116 173 119 L173 126.88 L171 128.88 L173 130.88 L173 149.8 Q173 152.8 169 152.8 Q165 152.8 165 149.8 L165 130.88 L167 128.88 L165 126.88Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M175 119 Q175 116 179 116 Q183 116 183 119 L183 126.88 L181 128.88 L183 130.88 L183 149.8 Q183 152.8 179 152.8 Q175 152.8 175 149.8 L175 130.88 L177 128.88 L175 126.88Z\"/></g><text class=\"tx-m\" x=\"174\" y=\"188\" text-anchor=\"middle\">12</text><g class=\"k-neu\"><path class=\"w\" d=\"M211 119 Q211 116 215 116 Q219 116 219 119 L219 126.32 L217 128.32 L219 130.32 L219 148.2 Q219 151.2 215 151.2 Q211 151.2 211 148.2 L211 130.32 L213 128.32 L211 126.32Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M221 119 Q221 116 225 116 Q229 116 229 119 L229 126.32 L227 128.32 L229 130.32 L229 148.2 Q229 151.2 225 151.2 Q221 151.2 221 148.2 L221 130.32 L223 128.32 L221 126.32Z\"/></g><text class=\"tx-m\" x=\"220\" y=\"188\" text-anchor=\"middle\">13</text><g class=\"k-neu\"><path class=\"w\" d=\"M257 119 Q257 116 261 116 Q265 116 265 119 L265 125.75999999999999 L263 127.75999999999999 L265 129.76 L265 146.6 Q265 149.6 261 149.6 Q257 149.6 257 146.6 L257 129.76 L259 127.75999999999999 L257 125.75999999999999Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M267 119 Q267 116 271 116 Q275 116 275 119 L275 125.75999999999999 L273 127.75999999999999 L275 129.76 L275 146.6 Q275 149.6 271 149.6 Q267 149.6 267 146.6 L267 129.76 L269 127.75999999999999 L267 125.75999999999999Z\"/></g><text class=\"tx-m\" x=\"266\" y=\"188\" text-anchor=\"middle\">14</text><g class=\"k-neu\"><path class=\"w\" d=\"M303 119 Q303 116 307 116 Q311 116 311 119 L311 125.2 L309 127.2 L311 129.2 L311 145.0 Q311 148.0 307 148.0 Q303 148.0 303 145.0 L303 129.2 L305 127.2 L303 125.2Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M313 119 Q313 116 317 116 Q321 116 321 119 L321 125.2 L319 127.2 L321 129.2 L321 145.0 Q321 148.0 317 148.0 Q313 148.0 313 145.0 L313 129.2 L315 127.2 L313 125.2Z\"/></g><text class=\"tx-m\" x=\"312\" y=\"188\" text-anchor=\"middle\">15</text><g class=\"k-neu\"><path class=\"w\" d=\"M349 119 Q349 116 353 116 Q357 116 357 119 L357 124.64 L355 126.64 L357 128.64 L357 143.4 Q357 146.4 353 146.4 Q349 146.4 349 143.4 L349 128.64 L351 126.64 L349 124.64Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M359 119 Q359 116 363 116 Q367 116 367 119 L367 124.64 L365 126.64 L367 128.64 L367 143.4 Q367 146.4 363 146.4 Q359 146.4 359 143.4 L359 128.64 L361 126.64 L359 124.64Z\"/></g><text class=\"tx-m\" x=\"358\" y=\"188\" text-anchor=\"middle\">16</text><g class=\"k-neu\"><path class=\"w\" d=\"M27 205 Q27 202 31 202 Q35 202 35 205 L35 210.07999999999998 L33 212.07999999999998 L35 214.07999999999998 L35 227.8 Q35 230.8 31 230.8 Q27 230.8 27 227.8 L27 214.07999999999998 L29 212.07999999999998 L27 210.07999999999998Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M37 205 Q37 202 41 202 Q45 202 45 205 L45 210.07999999999998 L43 212.07999999999998 L45 214.07999999999998 L45 227.8 Q45 230.8 41 230.8 Q37 230.8 37 227.8 L37 214.07999999999998 L39 212.07999999999998 L37 210.07999999999998Z\"/></g><text class=\"tx-m\" x=\"36\" y=\"274\" text-anchor=\"middle\">17</text><g class=\"k-neu\"><path class=\"w\" d=\"M73 205 Q73 202 77 202 Q81 202 81 205 L81 209.52 L79 211.52 L81 213.52 L81 226.2 Q81 229.2 77 229.2 Q73 229.2 73 226.2 L73 213.52 L75 211.52 L73 209.52Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M83 205 Q83 202 87 202 Q91 202 91 205 L91 209.52 L89 211.52 L91 213.52 L91 226.2 Q91 229.2 87 229.2 Q83 229.2 83 226.2 L83 213.52 L85 211.52 L83 209.52Z\"/></g><text class=\"tx-m\" x=\"82\" y=\"274\" text-anchor=\"middle\">18</text><g class=\"k-neu\"><path class=\"w\" d=\"M119 205 Q119 202 123 202 Q127 202 127 205 L127 208.96 L125 210.96 L127 212.96 L127 224.6 Q127 227.6 123 227.6 Q119 227.6 119 224.6 L119 212.96 L121 210.96 L119 208.96Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M129 205 Q129 202 133 202 Q137 202 137 205 L137 208.96 L135 210.96 L137 212.96 L137 224.6 Q137 227.6 133 227.6 Q129 227.6 129 224.6 L129 212.96 L131 210.96 L129 208.96Z\"/></g><text class=\"tx-m\" x=\"128\" y=\"274\" text-anchor=\"middle\">19</text><g class=\"k-neu\"><path class=\"w\" d=\"M165 205 Q165 202 169 202 Q173 202 173 205 L173 208.4 L171 210.4 L173 212.4 L173 223.0 Q173 226.0 169 226.0 Q165 226.0 165 223.0 L165 212.4 L167 210.4 L165 208.4Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M175 205 Q175 202 179 202 Q183 202 183 205 L183 208.4 L181 210.4 L183 212.4 L183 223.0 Q183 226.0 179 226.0 Q175 226.0 175 223.0 L175 212.4 L177 210.4 L175 208.4Z\"/></g><text class=\"tx-m\" x=\"174\" y=\"274\" text-anchor=\"middle\">20</text><g class=\"k-neu\"><path class=\"w\" d=\"M257 205 Q257 202 261 202 Q265 202 265 205 L265 207.28 L263 209.28 L265 211.28 L265 219.8 Q265 222.8 261 222.8 Q257 222.8 257 219.8 L257 211.28 L259 209.28 L257 207.28Z\"/></g><g class=\"k-neu\"><path class=\"w\" d=\"M267 205 Q267 202 271 202 Q275 202 275 205 L275 207.28 L273 209.28 L275 211.28 L275 219.8 Q275 222.8 271 222.8 Q267 222.8 267 219.8 L267 211.28 L269 209.28 L267 207.28Z\"/></g><text class=\"tx-m\" x=\"266\" y=\"274\" text-anchor=\"middle\">22</text><g class=\"k-cze\" data-z=\"0\"><g class=\"k-cze\"><path class=\"w\" d=\"M210 205 Q210 202 214 202 Q218 202 218 205 L218 207.7 L216 209.7 L218 211.7 L218 221 Q218 224 214 224 Q210 224 210 221 L210 211.7 L212 209.7 L210 207.7Z\"/></g><g class=\"k-cze\"><path class=\"w\" d=\"M220 205 Q220 202 224 202 Q228 202 228 205 L228 207.7 L226 209.7 L228 211.7 L228 221 Q228 224 224 224 Q220 224 220 221 L220 211.7 L222 209.7 L220 207.7Z\"/></g><g class=\"k-cze\"><path class=\"w\" d=\"M230 205 Q230 202 234 202 Q238 202 238 205 L238 207.7 L236 209.7 L238 211.7 L238 221 Q238 224 234 224 Q230 224 230 221 L230 211.7 L232 209.7 L230 207.7Z\"/></g></g><text class=\"tx-b\" x=\"224\" y=\"274\" text-anchor=\"middle\">21</text><g class=\"k-fio\" data-z=\"1\"><g class=\"k-fio\"><path class=\"w\" d=\"M316 205 Q316 202 320 202 Q324 202 324 205 L324 216.1 L322 218.1 L324 220.1 L324 245 Q324 248 320 248 Q316 248 316 245 L316 220.1 L318 218.1 L316 216.1Z\"/></g><g class=\"k-fio\"><path class=\"w\" d=\"M330 205 Q330 202 334 202 Q338 202 338 205 L338 206.3 L336 208.3 L338 210.3 L338 217 Q338 220 334 220 Q330 220 330 217 L330 210.3 L332 208.3 L330 206.3Z\"/></g></g><text class=\"tx-b\" x=\"327\" y=\"274\" text-anchor=\"middle\">X Y</text><g class=\"k-zol\" data-z=\"3\"><circle class=\"l\" style=\"fill:none;stroke-width:2.4\" cx=\"31\" cy=\"48.6\" r=\"7\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 224,
+       "y": 212,
+       "lx": 224,
+       "ly": 212,
+       "n": "Trisomia 21",
+       "d": "Trzy kopie chromosomu 21 — 47 chromosomów"
+      },
+      {
+       "x": 327,
+       "y": 220,
+       "lx": 327,
+       "ly": 220,
+       "n": "Chromosomy płci",
+       "d": "XY — mężczyzna"
+      },
+      {
+       "x": 36,
+       "y": 70,
+       "lx": 36,
+       "ly": 70,
+       "n": "Autosomy",
+       "d": "22 pary chromosomów niezwiązanych z płcią"
+      },
+      {
+       "x": 31,
+       "y": 48,
+       "lx": 31,
+       "ly": 48,
+       "n": "Centromer",
+       "d": "Przewężenie łączące chromatydy"
+      }
+     ]
+    },
     {
      "id": "s9ad5a451",
      "typ": "proces",
