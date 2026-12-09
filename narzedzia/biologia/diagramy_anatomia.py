@@ -491,3 +491,173 @@ NOWE['Model płynnej mozaiki'] = dict(svg=_bl, znaczniki=zn(
     (261, 150, 'Białko kanałowe', 'transport jonów i wody'),
     (138, 36, 'Glikokaliks (łańcuch cukrowy)', 'rozpoznawanie komórek'),
     (185, 129, 'Cholesterol', 'reguluje płynność błony')))
+
+
+# =================== porcja 4: rośliny ===================
+def lustro(d):
+    """Odbicie ścieżki (tylko komendy M/L/Q/C/Z z liczbami bezwzględnymi) względem x = 200."""
+    import re
+    out, i = [], 0
+    for tok in re.findall(r'[MLQCZ]|-?\d+\.?\d*', d):
+        if tok.isalpha():
+            out.append(tok); i = 0
+        else:
+            v = float(tok)
+            out.append(f'{400 - v:g}' if i % 2 == 0 else f'{v:g}'); i += 1
+    return ' '.join(out)
+
+
+_dz = 'M164 232 Q120 232 100 204 Q140 210 170 224 Z'
+_pl = 'M172 224 Q96 204 78 118 Q132 146 180 216 Z'
+_kw = (
+    z(9, 'zie', '<path class="l" style="stroke-width:10" d="M200 300 L200 236"/>')
+    + z(7, 'zie', f'<path class="w" d="{_dz}"/>', f'<path class="w" d="{lustro(_dz)}"/>')
+    + z(6, 'cze', f'<path class="w" d="{_pl}"/>', f'<path class="w" d="{lustro(_pl)}"/>')
+    + z(8, 'zie', '<ellipse class="w" cx="200" cy="232" rx="40" ry="11"/>')
+    + z(5, 'neu', '<path class="l" style="stroke-width:2.2" d="M184 224 Q172 170 150 124 M216 224 Q228 170 250 124"/>')
+    + z(4, 'zol', '<ellipse class="w" transform="rotate(-20 148 114)" cx="148" cy="114" rx="8" ry="14"/>', '<ellipse class="w" transform="rotate(20 252 114)" cx="252" cy="114" rx="8" ry="14"/>')
+    + z(1, 'pom', '<path class="l" style="stroke-width:6" d="M200 172 L200 98"/>')
+    + z(2, 'pom', '<ellipse class="w" cx="200" cy="200" rx="25" ry="31"/>')
+    + z(3, 'zol', '<ellipse class="w" cx="193" cy="196" rx="6" ry="8"/>', '<ellipse class="w" cx="207" cy="212" rx="6" ry="8"/>')
+    + z(0, 'pom', '<ellipse class="w" cx="200" cy="92" rx="15" ry="6"/>')
+)
+NOWE['Budowa kwiatu'] = dict(svg=_kw, znaczniki=zn(
+    (200, 92, 'Znamię słupka', 'przyjmuje pyłek'),
+    (200, 134, 'Szyjka słupka', 'przez nią rośnie łagiewka pyłkowa'),
+    (189, 180, 'Zalążnia', 'przekształca się w owoc'),
+    (207, 212, 'Zalążek', 'przekształca się w nasienie'),
+    (148, 114, 'Pylnik', 'wytwarza ziarna pyłku'),
+    (166, 172, 'Nitka pręcika', 'unosi pylnik'),
+    (110, 166, 'Płatek korony', 'zwabia zapylaczy'),
+    (126, 220, 'Działka kielicha', 'chroni pąk kwiatowy'),
+    (232, 233, 'Dno kwiatowe', 'rozszerzony koniec szypułki, na którym osadzone są części kwiatu'),
+    (200, 276, 'Szypułka', 'łączy kwiat z pędem')))
+
+# ---------- zalążek ----------
+Z0 = (200, 142)
+_zal = (
+    z(7, 'zie', '<path class="l" style="stroke-width:12" d="M200 236 L200 298"/>')
+    + z(0, 'zie', f'<path class="w" style="stroke-width:1.6" d="M208 44 A110 98 0 1 1 192 44 L194 56 A98 86 0 1 0 206 56 Z"/>')
+    + z(6, 'zol', f'<ellipse class="w" cx="{Z0[0]}" cy="{Z0[1] + 6}" rx="94" ry="80"/>')
+    + z(4, 'neu', '<ellipse class="c" style="stroke:var(--text-2);stroke-width:1.4" cx="200" cy="146" rx="36" ry="66"/>', '<circle class="p" style="opacity:.7" cx="194" cy="146" r="5"/><circle class="p" style="opacity:.7" cx="206" cy="146" r="5"/>')
+    + z(3, 'fio', '<circle class="w" style="opacity:.75" cx="186" cy="92" r="9"/><circle class="w" style="opacity:.75" cx="214" cy="92" r="9"/>')
+    + z(2, 'fio', '<circle class="w" cx="200" cy="104" r="11"/><circle class="p" cx="200" cy="106" r="3.5"/>')
+    + z(5, 'neu', *(f'<circle class="w" cx="{x}" cy="{y}" r="7"/>' for x, y in ((190, 198), (210, 198), (200, 208))))
+    + z(1, 'neu', '<rect x="188" y="34" width="24" height="26" style="fill:transparent"/>')
+)
+NOWE['Budowa zalążka'] = dict(svg=_zal, znaczniki=zn(
+    (96, 142, 'Osłonki zalążka', 'przekształcają się w łupinę nasienną'),
+    (200, 46, 'Okienko (mikropyle)', 'tędy wnika łagiewka pyłkowa'),
+    (200, 104, 'Komórka jajowa', 'po zapłodnieniu — zygota'),
+    (214, 90, 'Synergidy', 'kierują łagiewkę pyłkową'),
+    (186, 166, 'Komórka centralna z jądrami biegunowymi', 'po zapłodnieniu — bielmo (3n)'),
+    (200, 205, 'Antypody', 'komórki na przeciwległym biegunie woreczka'),
+    (140, 200, 'Ośrodek (nucellus)', 'tkanka, w której rozwija się woreczek zalążkowy'),
+    (200, 272, 'Sznureczek', 'łączy zalążek z łożyskiem')))
+
+# ---------- nasienie fasoli ----------
+_fas = 'M70 160 C60 80 160 40 240 60 C320 80 350 150 320 200 C300 236 250 236 230 214 C214 196 190 196 170 214 C140 240 80 230 70 160 Z'
+_nas = (
+    z(0, 'pom', f'<path class="w" d="{_fas}"/>')
+    + z(1, 'zol', f'<path class="w" transform="translate(200 145) scale(.88) translate(-200 -145)" d="{_fas}"/>')
+    + z(2, 'zie', '<path class="l" style="stroke-width:9" d="M226 182 Q244 200 266 200"/>')
+    + z(3, 'zie', '<ellipse class="w" transform="rotate(-30 214 172)" cx="214" cy="172" rx="9" ry="5"/>', '<ellipse class="w" transform="rotate(30 226 166)" cx="226" cy="166" rx="9" ry="5"/>')
+    + z(4, 'neu', '<ellipse class="w" style="fill:var(--surface)" cx="200" cy="203" rx="14" ry="5"/>')
+)
+NOWE['Budowa nasienia fasoli'] = dict(svg=_nas, znaczniki=zn(
+    (75, 160, 'Łupina nasienna', 'ochrona zarodka'),
+    (150, 120, 'Liścień', 'magazynuje materiały zapasowe'),
+    (258, 199, 'Korzeń zarodkowy', 'pierwszy wyrasta przy kiełkowaniu'),
+    (220, 168, 'Pąk (zawiązek pędu)', 'rozwija się w pęd z liśćmi'),
+    (200, 204, 'Znaczek', 'ślad po sznureczku')))
+
+# ---------- przekrój liścia ----------
+_ep_g = ''.join(f'<rect class="c" style="stroke:var(--k);stroke-width:1.2" x="{x}" y="26" width="24" height="22" rx="3"/>' for x in range(8, 392, 24))
+_pal = ''.join(f'<rect class="w" x="{x}" y="50" width="18" height="68" rx="6"/>' + ''.join(f'<circle class="p" style="opacity:.6" cx="{x + 9}" cy="{58 + 12 * j}" r="2.4"/>' for j in range(5)) for x in range(10, 388, 22))
+_gab = ''.join(f'<circle class="w" style="fill:color-mix(in srgb,var(--sch-zie-s) 70%,var(--surface))" cx="{x}" cy="{y}" r="12"/>' for y in (136, 164, 192) for x in range(20, 392, 30) if math.hypot(x - 200, y - 164) > 46 and not (284 <= x <= 320 and y == 192))
+_ep_d = ''.join(f'<rect class="c" style="stroke:var(--k);stroke-width:1.2" x="{x}" y="210" width="24" height="22" rx="3"/>' for x in range(8, 392, 24) if not 272 <= x <= 316)
+_li = (
+    z(0, 'zol', '<rect class="w" x="6" y="20" width="388" height="7" rx="3"/>')
+    + z(1, 'neu', _ep_g) + z(2, 'zie', _pal)
+    + z(4, 'neu', '<rect x="6" y="120" width="388" height="88" style="fill:transparent"/>')
+    + z(3, 'zie', _gab)
+    + z(7, 'neu', '<circle class="w" style="fill:var(--sch-neu-s)" cx="200" cy="164" r="38"/>')
+    + z(5, 'nie', *(f'<circle class="w" cx="{x}" cy="{y}" r="7"/>' for x, y in ((186, 150), (200, 146), (214, 150), (193, 162), (207, 162))))
+    + z(6, 'pom', *(f'<circle class="w" cx="{x}" cy="{y}" r="4.5"/>' for x, y in ((186, 180), (196, 184), (206, 184), (216, 180), (201, 192))))
+    + z(8, 'neu', _ep_d)
+    + z(9, 'zie', '<ellipse class="w" cx="290" cy="221" rx="9" ry="10"/><ellipse class="w" cx="310" cy="221" rx="9" ry="10"/>')
+)
+NOWE['Przekrój poprzeczny liścia'] = dict(svg=_li, znaczniki=zn(
+    (60, 23, 'Kutykula', 'ogranicza parowanie'),
+    (128, 37, 'Skórka górna', 'okrywa liść od góry, bez chloroplastów'),
+    (65, 84, 'Miękisz palisadowy', 'najwięcej chloroplastów — główne miejsce fotosyntezy'),
+    (50, 164, 'Miękisz gąbczasty', 'luźno ułożone komórki z chloroplastami'),
+    (95, 150, 'Przestwory międzykomórkowe', 'wymiana gazowa'),
+    (200, 148, 'Drewno', 'woda i sole mineralne'),
+    (201, 184, 'Łyko', 'produkty fotosyntezy'),
+    (200, 130, 'Wiązka przewodząca (nerw liścia)', 'transport wody i asymilatów'),
+    (120, 221, 'Skórka dolna', 'okrywa liść od dołu, z aparatami szparkowymi'),
+    (300, 221, 'Aparat szparkowy', 'wymiana gazowa i transpiracja')))
+
+# ---------- strefy korzenia ----------
+_kor = 'M172 0 L172 258 Q172 294 200 294 Q228 294 228 258 L228 0'
+_w = ''.join(f'<path class="l" style="stroke-width:1.2" d="M172 {y} l-{dl} -{dl // 3} M228 {y} l{dl} -{dl // 3}"/>' for y, dl in ((78, 30), (92, 40), (106, 36), (120, 44), (134, 38), (148, 30), (160, 22)))
+_ko = (
+    z(5, 'neu', '<path class="w" style="fill:var(--sch-neu-s)" d="M172 52 C140 36 110 18 84 10 L80 22 C108 30 138 48 172 70 Z"/>')
+    + z(3, 'zie', '<rect class="w" x="172" y="0" width="56" height="168"/>', ''.join(f'<path class="l" style="stroke-width:.9;opacity:.6" d="M172 {y} L228 {y}"/>' for y in range(18, 168, 18)), '<path class="l" style="stroke-width:.9;opacity:.6" d="M200 0 L200 168"/>')
+    + z(4, 'neu', _w)
+    + z(2, 'zie', '<rect class="w" style="fill:color-mix(in srgb,var(--sch-zie-s) 60%,var(--surface))" x="172" y="168" width="56" height="62"/>', ''.join(f'<path class="l" style="stroke-width:.9;opacity:.6" d="M172 {y} L228 {y}"/>' for y in range(180, 230, 12)), '<path class="l" style="stroke-width:.9;opacity:.6" d="M186 168 L186 230 M200 168 L200 230 M214 168 L214 230"/>')
+    + z(1, 'fio', '<rect class="w" x="172" y="230" width="56" height="28"/>', ''.join(f'<path class="l" style="stroke-width:.8;opacity:.6" d="M172 {y} L228 {y}"/>' for y in range(236, 258, 6)), ''.join(f'<path class="l" style="stroke-width:.8;opacity:.6" d="M{x} 230 L{x} 258"/>' for x in range(180, 228, 8)))
+    + z(0, 'pom', '<path class="w" d="M168 250 L232 250 L232 262 Q232 298 200 298 Q168 298 168 262 Z"/>')
+)
+NOWE['Strefy korzenia'] = dict(svg=_ko, znaczniki=zn(
+    (200, 282, 'Czapeczka', 'chroni stożek wzrostu, odbiera grawitację'),
+    (200, 240, 'Stożek wzrostu (merystem wierzchołkowy)', 'podziały komórek'),
+    (200, 199, 'Strefa wydłużania', 'wzrost komórek na długość'),
+    (214, 100, 'Strefa włośnikowa', 'pobieranie wody i soli'),
+    (140, 110, 'Włośnik', 'wypustka komórki skórki'),
+    (120, 28, 'Korzeń boczny', 'wyrasta z okolnicy')))
+
+# ---------- łodyga dwuliścienna i jednoliścienna ----------
+D, M_ = (100, 142), (300, 142)
+_wiaz = lambda cx, cy, a, s=1: (f'<g transform="rotate({a} {cx} {cy})"><ellipse class="w" style="fill:var(--sch-pom-s);stroke:var(--sch-pom)" cx="{cx}" cy="{cy - 7 * s}" rx="{7 * s}" ry="{6 * s}"/>'
+                                 f'<ellipse class="w" style="fill:var(--sch-nie-s);stroke:var(--sch-nie)" cx="{cx}" cy="{cy + 5 * s}" rx="{8 * s}" ry="{7 * s}"/></g>')
+_rozpr = [(300, 142), (270, 110), (330, 108), (262, 170), (338, 176), (300, 92), (300, 196), (248, 136), (352, 140), (282, 224), (322, 66), (276, 72), (232, 108), (362, 104), (240, 190), (358, 190), (300, 226)]
+_lo = (
+    z(1, 'zie', f'<circle class="w" style="stroke:none" cx="{D[0]}" cy="{D[1]}" r="84"/>', f'<circle class="w" style="stroke:none" cx="{M_[0]}" cy="{M_[1]}" r="84"/>')
+    + z(0, 'zie', f'<circle class="l" style="stroke-width:3;fill:none" cx="{D[0]}" cy="{D[1]}" r="85"/>', f'<circle class="l" style="stroke-width:3;fill:none" cx="{M_[0]}" cy="{M_[1]}" r="85"/>')
+    + z(4, 'neu', f'<circle class="c" cx="{D[0]}" cy="{D[1]}" r="36"/>')
+    + z(3, 'pom', f'<circle class="l" style="stroke-width:1.6;stroke-dasharray:4 3;fill:none" cx="{D[0]}" cy="{D[1]}" r="50"/>')
+    + z(2, 'neu', *(_wiaz(*pt(*D, 50, a), a + 90) for a in range(0, 360, 45)))
+    + z(5, 'neu', *(_wiaz(x, y, 0, .75) for x, y in _rozpr))
+    + tekst(100, 252, 'dwuliścienna', 'tx-m') + tekst(300, 252, 'jednoliścienna', 'tx-m')
+)
+NOWE['Przekrój łodygi dwuliściennej i jednoliściennej'] = dict(viewBox='0 0 400 262', svg=_lo, znaczniki=zn(
+    (100, 57, 'Skórka', 'okrywa łodygę'),
+    (30, 142, 'Kora pierwotna', 'miękisz pod skórką'),
+    (*pt(*D, 50, -90), 'Wiązka przewodząca w pierścieniu', 'typowa dla dwuliściennych'),
+    (*pt(*D, 50, 22), 'Kambium', 'merystem boczny — przyrost na grubość'),
+    (100, 142, 'Rdzeń', 'miękisz'),
+    (300, 142, 'Wiązki rozproszone', 'typowe dla jednoliściennych, brak kambium')))
+
+# ---------- aparat szparkowy ----------
+_ks = [[(16, 16), (130, 16), (150, 78), (110, 120), (16, 108)], [(130, 16), (270, 16), (250, 78), (150, 78)], [(270, 16), (384, 16), (384, 108), (290, 120), (250, 78)],
+       [(16, 108), (110, 120), (134, 222), (16, 200)], [(290, 120), (384, 108), (384, 200), (266, 222)], [(16, 200), (134, 222), (150, 284), (16, 284)],
+       [(134, 222), (266, 222), (250, 284), (150, 284)], [(266, 222), (384, 200), (384, 284), (250, 284)]]
+_gL = 'M200 84 C128 84 126 216 200 216 C168 196 168 104 200 84 Z'
+_as = (
+    k('neu', *(f'<polygon class="c" style="stroke:var(--text-2);stroke-width:1.4" points="{" ".join(f"{x},{y}" for x, y in p)}"/>' for p in _ks[1:]))
+    + z(5, 'neu', f'<polygon class="c" style="stroke:var(--text-2);stroke-width:1.4" points="{" ".join(f"{x},{y}" for x, y in _ks[0])}"/>')
+    + z(1, 'neu', '<path style="fill:color-mix(in srgb,var(--text) 18%,var(--surface))" d="M200 84 C168 104 168 196 200 216 C232 196 232 104 200 84 Z"/>')
+    + z(0, 'zie', f'<path class="w" d="{_gL}"/>', f'<path class="w" d="{lustro(_gL)}"/>')
+    + z(2, 'zie', '<path class="l" style="stroke-width:5" d="M200 88 C172 106 172 194 200 212 M200 88 C228 106 228 194 200 212"/>')
+    + z(3, 'zie', *(f'<ellipse class="p" style="opacity:.8" cx="{x}" cy="{y}" rx="5" ry="3.5"/>' for x, y in ((162, 112), (158, 188), (166, 176), (238, 112), (242, 188), (234, 124))))
+    + z(4, 'fio', '<circle class="w" cx="160" cy="150" r="8"/>', '<circle class="w" cx="240" cy="150" r="8"/>')
+)
+NOWE['Aparat szparkowy'] = dict(svg=_as, znaczniki=zn(
+    (170, 128, 'Komórka szparkowa', 'ma chloroplasty, reguluje otwarcie szparki'),
+    (200, 150, 'Szparka', 'otwór, przez który zachodzi wymiana gazów'),
+    (180, 112, 'Zgrubiała ściana od strony szparki', 'decyduje o wyginaniu komórek'),
+    (158, 188, 'Chloroplast', 'fotosynteza w komórkach szparkowych'),
+    (160, 150, 'Jądro komórkowe', 'steruje pracą komórki'),
+    (64, 62, 'Komórka skórki', 'brak chloroplastów')))

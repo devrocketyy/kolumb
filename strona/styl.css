@@ -363,4 +363,4 @@ footer .in{grid-template-columns:repeat(2,minmax(0,1fr))}footer .in>div:first-ch
 #nums .bbs>i{display:block;height:1em;line-height:1}
 #nums .bsep{display:block;width:.24em}
 #nums b.kreci .bbs{transform:translateY(calc((var(--c) + 10) * -1em))}
-.efacts b.ocena{display:flex;align-items:center;gap:10px}.efacts b.ocena i{flex:0 0 34px;height:6px;border-radius:9px;background:linear-gradient(90deg,#3a3a3c,#ff7a2e)}
+.efacts b.ocena i{font-style:normal;font-weight:500;margin:0 .22em;position:relative;top:-.04em;color:#a3a5a1}
