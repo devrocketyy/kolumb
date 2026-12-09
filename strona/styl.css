@@ -363,3 +363,4 @@ footer .in{grid-template-columns:repeat(2,minmax(0,1fr))}footer .in>div:first-ch
 #nums .bbs>i{display:block;height:1em;line-height:1}
 #nums .bsep{display:block;width:.24em}
 #nums b.kreci .bbs{transform:translateY(calc((var(--c) + 10) * -1em))}
+.efacts b.ocena i{font-style:normal;font-weight:500;margin:0 .22em;position:relative;top:-.04em;color:#a3a5a1}
