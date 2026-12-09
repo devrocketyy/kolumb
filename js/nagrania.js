@@ -912,6 +912,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-19-powtorka-hydrosfera.json",
   "pytania": "podcast/pytania/geografia-19-powtorka-hydrosfera.json"
  },
+ "geografia/d/g-tektonika": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-20-tektonika.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-20-tektonika.json",
+  "pytania": "podcast/pytania/geografia-20-tektonika.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
