@@ -960,6 +960,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-27-pl-geologia.json",
   "pytania": "podcast/pytania/geografia-27-pl-geologia.json"
  },
+ "geografia/d/g-pl-klimat": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-28-pl-klimat.mp3",
+  "min": 11,
+  "czasy": "podcast/mp3/geografia-28-pl-klimat.json",
+  "pytania": "podcast/pytania/geografia-28-pl-klimat.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
