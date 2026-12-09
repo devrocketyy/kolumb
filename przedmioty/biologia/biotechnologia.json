@@ -429,6 +429,57 @@
    ],
    "schematy": [
     {
+     "id": "sfbc4543c",
+     "typ": "rysunek",
+     "tytul": "Bioreaktor (fermentor)",
+     "opis": "Uproszczona budowa fermentora do hodowli mikroorganizmów — rysunek autorski IndexLab.",
+     "uwaga": "W fermentorze kontroluje się temperaturę, pH, natlenienie i mieszanie — tak uzyskuje się np. antybiotyki, enzymy, kwas cytrynowy czy insulinę z bakterii GMO.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" x=\"104\" y=\"52\" width=\"192\" height=\"230\" rx=\"26\"/><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:2\" d=\"M70 250 L95.0 250.0\"/><polygon class=\"p\" points=\"104.0,250.0 95.0,255.0 95.0,245.0\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:2\" d=\"M296 80 L327.0 80.0\"/><polygon class=\"p\" points=\"336.0,80.0 327.0,85.0 327.0,75.0\"/></g></g><g class=\"k-neu\"><rect class=\"w\" style=\"fill:var(--surface)\" x=\"118\" y=\"64\" width=\"164\" height=\"206\" rx=\"18\"/></g><g class=\"k-zie\" data-z=\"4\"><path class=\"w\" style=\"stroke:none\" d=\"M119 112 L281 112 L281 252 Q281 269 264 269 L136 269 Q119 269 119 252Z\"/><circle class=\"p\" style=\"stroke:none;opacity:.6\" cx=\"140\" cy=\"140\" r=\"2.6\"/><circle class=\"p\" style=\"stroke:none;opacity:.6\" cx=\"170\" cy=\"210\" r=\"2.6\"/><circle class=\"p\" style=\"stroke:none;opacity:.6\" cx=\"240\" cy=\"130\" r=\"2.6\"/><circle class=\"p\" style=\"stroke:none;opacity:.6\" cx=\"260\" cy=\"230\" r=\"2.6\"/><circle class=\"p\" style=\"stroke:none;opacity:.6\" cx=\"150\" cy=\"250\" r=\"2.6\"/><circle class=\"p\" style=\"stroke:none;opacity:.6\" cx=\"230\" cy=\"180\" r=\"2.6\"/><circle class=\"p\" style=\"stroke:none;opacity:.6\" cx=\"200\" cy=\"150\" r=\"2.6\"/><circle class=\"p\" style=\"stroke:none;opacity:.6\" cx=\"180\" cy=\"240\" r=\"2.6\"/></g><g class=\"k-neu\" data-z=\"0\"><rect class=\"w\" x=\"186\" y=\"20\" width=\"28\" height=\"24\" rx=\"3\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M200 44 L200 230\"/><path class=\"w\" d=\"M176 160 L224 160 L224 168 L176 168Z M176 220 L224 220 L224 228 L176 228Z\"/></g><g class=\"k-nie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M40 262 L160 262 L160 252 L240 252\"/><circle class=\"l\" style=\"fill:var(--surface);stroke-width:1.4\" cx=\"170\" cy=\"236\" r=\"4\"/><circle class=\"l\" style=\"fill:var(--surface);stroke-width:1.4\" cx=\"190\" cy=\"244\" r=\"4\"/><circle class=\"l\" style=\"fill:var(--surface);stroke-width:1.4\" cx=\"214\" cy=\"234\" r=\"4\"/><circle class=\"l\" style=\"fill:var(--surface);stroke-width:1.4\" cx=\"230\" cy=\"242\" r=\"4\"/><circle class=\"l\" style=\"fill:var(--surface);stroke-width:1.4\" cx=\"196\" cy=\"206\" r=\"4\"/><circle class=\"l\" style=\"fill:var(--surface);stroke-width:1.4\" cx=\"176\" cy=\"196\" r=\"4\"/></g><g class=\"k-fio\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4\" d=\"M250 40 L250 196\"/><circle class=\"p\" cx=\"250\" cy=\"200\" r=\"6\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 120,
+       "lx": 200,
+       "ly": 120,
+       "n": "Mieszadło",
+       "d": "Równomiernie rozprowadza komórki, składniki pokarmowe i tlen"
+      },
+      {
+       "x": 60,
+       "y": 262,
+       "lx": 60,
+       "ly": 262,
+       "n": "Doprowadzenie jałowego powietrza",
+       "d": "Napowietrzanie hodowli tlenowej (bełkotka na dnie)"
+      },
+      {
+       "x": 296,
+       "y": 160,
+       "lx": 296,
+       "ly": 160,
+       "n": "Płaszcz chłodzący",
+       "d": "Krąży w nim woda — odbiera ciepło wydzielane przez mikroorganizmy"
+      },
+      {
+       "x": 250,
+       "y": 140,
+       "lx": 250,
+       "ly": 140,
+       "n": "Sonda pomiarowa",
+       "d": "Czujniki pH, temperatury i stężenia tlenu"
+      },
+      {
+       "x": 150,
+       "y": 180,
+       "lx": 150,
+       "ly": 180,
+       "n": "Pożywka z mikroorganizmami",
+       "d": "Jałowe podłoże zaszczepione wybranym szczepem"
+      }
+     ]
+    },
+    {
      "id": "sd0888cda",
      "typ": "proces",
      "tytul": "Wytwarzanie jogurtu",
@@ -1177,6 +1228,108 @@
    ],
    "schematy": [
     {
+     "id": "sa2bf3620",
+     "typ": "rysunek",
+     "tytul": "Plazmid rekombinowany (wektor)",
+     "opis": "Mapa plazmidu bakteryjnego z wklonowanym genem — rysunek autorski IndexLab.",
+     "uwaga": "Plazmid i obcy DNA tnie się tym samym enzymem restrykcyjnym, by powstały komplementarne lepkie końce; łączy je ligaza. Gen oporności na antybiotyk pozwala wyselekcjonować bakterie, które przyjęły wektor.",
+     "svg": "<g class=\"k-neu\"><circle class=\"l\" style=\"fill:none;stroke-width:14;opacity:.25\" cx=\"200\" cy=\"150\" r=\"96\"/></g><g class=\"k-fio\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:14;fill:none;stroke-linecap:butt\" d=\"M116.9 198.0 A96 96 0 0 1 105.5 133.3\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:14;fill:none;stroke-linecap:butt\" d=\"M126.5 88.3 A96 96 0 0 1 248.0 66.9\"/></g><g class=\"k-zie\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:14;fill:none;stroke-linecap:butt\" d=\"M283.1 102.0 A96 96 0 0 1 292.7 125.2\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:14;fill:none;stroke-linecap:butt\" d=\"M295.1 136.6 A96 96 0 0 1 232.8 240.2\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3\" d=\"M280.8 135.8 L310.3 130.6\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M225.3 228.0 L234.6 256.5\"/></g><text class=\"tx-m\" x=\"200\" y=\"146\" text-anchor=\"middle\">plazmid</text><text class=\"tx-m\" x=\"200\" y=\"164\" text-anchor=\"middle\">≈ 5000 pz</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 105.5,
+       "y": 166.7,
+       "lx": 105.5,
+       "ly": 166.7,
+       "n": "Miejsce startu replikacji (ori)",
+       "d": "Pozwala plazmidowi powielać się w bakterii"
+      },
+      {
+       "x": 183.3,
+       "y": 55.5,
+       "lx": 183.3,
+       "ly": 55.5,
+       "n": "Gen oporności na antybiotyk",
+       "d": "Marker selekcyjny — przeżywają tylko bakterie z plazmidem"
+      },
+      {
+       "x": 283.1,
+       "y": 198.0,
+       "lx": 283.1,
+       "ly": 198.0,
+       "n": "Wklonowany gen",
+       "d": "Obcy DNA, np. gen ludzkiej insuliny"
+      },
+      {
+       "x": 234.6,
+       "y": 256.5,
+       "lx": 234.6,
+       "ly": 256.5,
+       "n": "Miejsce restrykcyjne",
+       "d": "Sekwencja rozpoznawana i cięta przez enzym restrykcyjny"
+      },
+      {
+       "x": 288.4,
+       "y": 112.5,
+       "lx": 288.4,
+       "ly": 112.5,
+       "n": "Promotor",
+       "d": "Umożliwia ekspresję wklonowanego genu w bakterii"
+      }
+     ]
+    },
+    {
+     "id": "s7e7d3bd9",
+     "typ": "rysunek",
+     "tytul": "Elektroforeza DNA w żelu",
+     "opis": "Rozdział fragmentów DNA według długości w żelu agarozowym — rysunek autorski IndexLab.",
+     "uwaga": "DNA ma ładunek ujemny (reszty fosforanowe), więc wędruje do anody (+). Krótsze fragmenty przemieszczają się szybciej i dalej. Porównanie prążków wykorzystuje się m.in. w ustalaniu ojcostwa i kryminalistyce.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-nie\"><rect class=\"w\" style=\"opacity:.8\" x=\"70\" y=\"40\" width=\"260\" height=\"210\" rx=\"6\"/></g><g class=\"k-neu\" data-z=\"4\"><rect class=\"w\" x=\"70\" y=\"18\" width=\"260\" height=\"14\" rx=\"3\"/><text class=\"tx-b\" x=\"350\" y=\"30\" text-anchor=\"middle\">−</text></g><g class=\"k-cze\"><rect class=\"w\" x=\"70\" y=\"258\" width=\"260\" height=\"14\" rx=\"3\"/></g><text class=\"tx-b\" x=\"350\" y=\"270\" text-anchor=\"middle\">+</text><g class=\"k-neu\" data-z=\"0\"><rect class=\"w\" style=\"fill:var(--surface)\" x=\"92\" y=\"50\" width=\"34\" height=\"10\" rx=\"2\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"154\" y=\"50\" width=\"34\" height=\"10\" rx=\"2\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"216\" y=\"50\" width=\"34\" height=\"10\" rx=\"2\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"278\" y=\"50\" width=\"34\" height=\"10\" rx=\"2\"/></g><g class=\"k-fio\" data-z=\"1\"><rect class=\"p\" style=\"stroke:none\" x=\"94\" y=\"78\" width=\"30\" height=\"6\" rx=\"2\"/><rect class=\"p\" style=\"stroke:none\" x=\"94\" y=\"104\" width=\"30\" height=\"6\" rx=\"2\"/><rect class=\"p\" style=\"stroke:none\" x=\"94\" y=\"140\" width=\"30\" height=\"6\" rx=\"2\"/><rect class=\"p\" style=\"stroke:none\" x=\"94\" y=\"170\" width=\"30\" height=\"6\" rx=\"2\"/><rect class=\"p\" style=\"stroke:none\" x=\"94\" y=\"196\" width=\"30\" height=\"6\" rx=\"2\"/><rect class=\"p\" style=\"stroke:none\" x=\"94\" y=\"220\" width=\"30\" height=\"6\" rx=\"2\"/></g><g class=\"k-neu\" data-z=\"2\"><rect class=\"p\" style=\"stroke:none\" x=\"156\" y=\"100\" width=\"30\" height=\"7\" rx=\"2\"/><rect class=\"p\" style=\"stroke:none\" x=\"218\" y=\"96\" width=\"30\" height=\"7\" rx=\"2\"/></g><g class=\"k-neu\" data-z=\"3\"><rect class=\"p\" style=\"stroke:none\" x=\"156\" y=\"212\" width=\"30\" height=\"7\" rx=\"2\"/><rect class=\"p\" style=\"stroke:none\" x=\"280\" y=\"206\" width=\"30\" height=\"7\" rx=\"2\"/></g><g class=\"k-neu\"><rect class=\"p\" style=\"stroke:none\" x=\"218\" y=\"160\" width=\"30\" height=\"7\" rx=\"2\"/><rect class=\"p\" style=\"stroke:none\" x=\"280\" y=\"128\" width=\"30\" height=\"7\" rx=\"2\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.6\" d=\"M370 80 L370.0 211.0\"/><polygon class=\"p\" points=\"370.0,220.0 365.0,211.0 375.0,211.0\"/></g></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 109,
+       "y": 55,
+       "lx": 109,
+       "ly": 55,
+       "n": "Studzienka",
+       "d": "Tu nanosi się próbki DNA"
+      },
+      {
+       "x": 109,
+       "y": 196,
+       "lx": 109,
+       "ly": 196,
+       "n": "Marker wielkości",
+       "d": "Mieszanina fragmentów o znanej długości — „linijka” do porównań"
+      },
+      {
+       "x": 171,
+       "y": 103,
+       "lx": 171,
+       "ly": 103,
+       "n": "Długie fragmenty",
+       "d": "Wędrują najwolniej — zostają blisko studzienek"
+      },
+      {
+       "x": 171,
+       "y": 215,
+       "lx": 171,
+       "ly": 215,
+       "n": "Krótkie fragmenty",
+       "d": "Przesuwają się najszybciej i najdalej"
+      },
+      {
+       "x": 200,
+       "y": 25,
+       "lx": 200,
+       "ly": 25,
+       "n": "Katoda (−)",
+       "d": "DNA (ujemny) odpycha się od niej i wędruje w stronę anody (+)"
+      }
+     ]
+    },
+    {
      "id": "s6a111e33",
      "typ": "cykl",
      "tytul": "Cykl PCR",
@@ -1860,6 +2013,57 @@
    ],
    "schematy": [
     {
+     "id": "s85ea52ea",
+     "typ": "rysunek",
+     "tytul": "Klonowanie reprodukcyjne ssaka (metoda transferu jądra)",
+     "opis": "Schemat sklonowania owcy Dolly (1996) — rysunek autorski IndexLab.",
+     "uwaga": "Klon jest genetycznie identyczny z dawcą jądra (nie z dawczynią komórki jajowej ani matką zastępczą) — z wyjątkiem DNA mitochondrialnego, które pochodzi z komórki jajowej.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\"><ellipse class=\"w\" cx=\"60\" cy=\"50\" rx=\"24.0\" ry=\"14.4\"/><ellipse class=\"w\" style=\"fill:var(--surface)\" cx=\"85.6\" cy=\"42.0\" rx=\"8.0\" ry=\"6.4\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M45.6 62.8 L45.6 74.0\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M53.6 62.8 L53.6 74.0\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M68.0 62.8 L68.0 74.0\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M76.0 62.8 L76.0 74.0\"/></g><g class=\"k-pom\"><ellipse class=\"w\" cx=\"60\" cy=\"210\" rx=\"24.0\" ry=\"14.4\"/><ellipse class=\"w\" style=\"fill:var(--surface)\" cx=\"85.6\" cy=\"202.0\" rx=\"8.0\" ry=\"6.4\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M45.6 222.8 L45.6 234.0\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M53.6 222.8 L53.6 234.0\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M68.0 222.8 L68.0 234.0\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M76.0 222.8 L76.0 234.0\"/></g><g class=\"k-neu\" data-z=\"0\"><g class=\"k-neu\"><circle class=\"w\" cx=\"140\" cy=\"50\" r=\"22\"/><g class=\"k-cze\"><circle class=\"w\" cx=\"140\" cy=\"50\" r=\"8.4\"/></g></g></g><g class=\"k-pom\" data-z=\"1\"><g class=\"k-pom\"><circle class=\"w\" cx=\"140\" cy=\"210\" r=\"26\"/></g><path class=\"l\" style=\"stroke-width:1.6;stroke-dasharray:3 3;fill:none\" d=\"M170 170 L150 196\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M166 60 L217.6 111.6\"/><polygon class=\"p\" points=\"224.0,118.0 214.1,115.2 221.2,108.1\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M170 200 L217.4 156.1\"/><polygon class=\"p\" points=\"224.0,150.0 220.8,159.8 214.0,152.4\"/></g></g><g class=\"k-zol\" data-z=\"2\"><g class=\"k-pom\"><circle class=\"w\" cx=\"250\" cy=\"134\" r=\"26\"/><g class=\"k-cze\"><circle class=\"w\" cx=\"250\" cy=\"134\" r=\"9.9\"/></g></g><path class=\"w\" style=\"fill:var(--sch-zol)\" d=\"M286 96 L276 118 L284 118 L274 140 L294 112 L286 112 L294 96Z\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M278 150 L309.5 179.8\"/><polygon class=\"p\" points=\"316.0,186.0 306.0,183.4 312.9,176.2\"/></g></g><g class=\"k-zie\" data-z=\"3\"><circle class=\"w\" cx=\"326\" cy=\"196\" r=\"9\"/><circle class=\"w\" cx=\"342\" cy=\"196\" r=\"9\"/><circle class=\"w\" cx=\"326\" cy=\"212\" r=\"9\"/><circle class=\"w\" cx=\"342\" cy=\"212\" r=\"9\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M334 228 L334.0 235.0\"/><polygon class=\"p\" points=\"334.0,244.0 329.0,235.0 339.0,235.0\"/></g></g><g class=\"k-fio\" data-z=\"4\"><g class=\"k-fio\"><ellipse class=\"w\" cx=\"300\" cy=\"262\" rx=\"21.0\" ry=\"12.6\"/><ellipse class=\"w\" style=\"fill:var(--surface)\" cx=\"322.4\" cy=\"255.0\" rx=\"7.0\" ry=\"5.6\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M287.4 273.2 L287.4 283.0\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M294.4 273.2 L294.4 283.0\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M307.0 273.2 L307.0 283.0\"/><path class=\"l\" style=\"stroke-width:3\" d=\"M314.0 273.2 L314.0 283.0\"/></g></g><text class=\"tx-m\" x=\"60\" y=\"100\" text-anchor=\"middle\">dawca</text><text class=\"tx-m\" x=\"60\" y=\"270\" text-anchor=\"middle\">dawczyni</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 140,
+       "y": 50,
+       "lx": 140,
+       "ly": 50,
+       "n": "Komórka somatyczna dawcy",
+       "d": "Np. komórka gruczołu mlekowego — źródło jądra (2n)"
+      },
+      {
+       "x": 140,
+       "y": 210,
+       "lx": 140,
+       "ly": 210,
+       "n": "Oocyt bez jądra",
+       "d": "Z komórki jajowej usuwa się jej własne jądro"
+      },
+      {
+       "x": 250,
+       "y": 134,
+       "lx": 250,
+       "ly": 134,
+       "n": "Fuzja komórek",
+       "d": "Impuls elektryczny łączy jądro dawcy z oocytem i pobudza podziały"
+      },
+      {
+       "x": 334,
+       "y": 204,
+       "lx": 334,
+       "ly": 204,
+       "n": "Zarodek",
+       "d": "Rozwija się in vitro do wczesnego stadium"
+      },
+      {
+       "x": 300,
+       "y": 258,
+       "lx": 300,
+       "ly": 258,
+       "n": "Matka zastępcza",
+       "d": "Donasza ciążę — nie przekazuje klonowi swoich genów"
+      }
+     ]
+    },
+    {
      "id": "scd0ccc67",
      "typ": "proces",
      "tytul": "Otrzymywanie rośliny transgenicznej",
@@ -2337,26 +2541,52 @@
     },
     {
      "id": "s088abced",
-     "typ": "proces",
+     "typ": "rysunek",
      "tytul": "Terapia genowa ex vivo",
-     "opis": "",
-     "uwaga": "W terapii ex vivo komórki modyfikuje się poza organizmem, w in vivo — wektor podaje się bezpośrednio pacjentowi.",
-     "kroki": [
+     "opis": "Wprowadzenie prawidłowego genu do komórek pacjenta poza organizmem — rysunek autorski IndexLab.",
+     "uwaga": "W terapii ex vivo komórki (np. macierzyste szpiku) modyfikuje się w hodowli i podaje z powrotem; w terapii in vivo wektor podaje się bezpośrednio pacjentowi. Najczęstsze wektory to zmodyfikowane wirusy pozbawione zdolności namnażania.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\"><circle class=\"w\" cx=\"50\" cy=\"102.0\" r=\"14.399999999999999\"/><path class=\"w\" d=\"M28.400000000000002 186.0 L28.400000000000002 128.4 Q50 116.4 71.6 128.4 L71.6 186.0Z\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M80 110 L122.3 84.6\"/><polygon class=\"p\" points=\"130.0,80.0 124.9,88.9 119.7,80.3\"/></g></g><g class=\"k-pom\" data-z=\"2\"><g class=\"k-neu\"><ellipse class=\"w\" style=\"fill:var(--surface)\" cx=\"170\" cy=\"70\" rx=\"44\" ry=\"20\"/></g><g class=\"k-pom\"><circle class=\"w\" cx=\"150\" cy=\"68\" r=\"8\"/><g class=\"k-pom\"><circle class=\"w\" cx=\"150\" cy=\"68\" r=\"3.0\"/></g></g><g class=\"k-pom\"><circle class=\"w\" cx=\"170\" cy=\"68\" r=\"8\"/><g class=\"k-pom\"><circle class=\"w\" cx=\"170\" cy=\"68\" r=\"3.0\"/></g></g><g class=\"k-pom\"><circle class=\"w\" cx=\"190\" cy=\"68\" r=\"8\"/><g class=\"k-pom\"><circle class=\"w\" cx=\"190\" cy=\"68\" r=\"3.0\"/></g></g></g><g class=\"k-fio\" data-z=\"0\"><polygon class=\"w\" points=\"352.5,73.0 330.0,86.0 307.5,73.0 307.5,47.0 330.0,34.0 352.5,47.0\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M316 60 q7 -10 14 0 q7 10 14 0\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M300 70 L231.0 70.0\"/><polygon class=\"p\" points=\"222.0,70.0 231.0,65.0 231.0,75.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M170 98 L170.0 159.0\"/><polygon class=\"p\" points=\"170.0,168.0 165.0,159.0 175.0,159.0\"/></g></g><g class=\"k-cze\" data-z=\"3\"><g class=\"k-neu\"><ellipse class=\"w\" style=\"fill:var(--surface)\" cx=\"170\" cy=\"200\" rx=\"54\" ry=\"24\"/></g><g class=\"k-pom\"><circle class=\"w\" cx=\"140\" cy=\"198\" r=\"8\"/><g class=\"k-cze\"><circle class=\"w\" cx=\"140\" cy=\"198\" r=\"3.0\"/></g></g><g class=\"k-pom\"><circle class=\"w\" cx=\"160\" cy=\"198\" r=\"8\"/><g class=\"k-cze\"><circle class=\"w\" cx=\"160\" cy=\"198\" r=\"3.0\"/></g></g><g class=\"k-pom\"><circle class=\"w\" cx=\"180\" cy=\"198\" r=\"8\"/><g class=\"k-cze\"><circle class=\"w\" cx=\"180\" cy=\"198\" r=\"3.0\"/></g></g><g class=\"k-pom\"><circle class=\"w\" cx=\"200\" cy=\"198\" r=\"8\"/><g class=\"k-cze\"><circle class=\"w\" cx=\"200\" cy=\"198\" r=\"3.0\"/></g></g></g><g class=\"k-zie\" data-z=\"4\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3.2\" d=\"M114 206 L84.1 191.9\"/><polygon class=\"p\" points=\"76.0,188.0 86.3,187.3 82.0,196.4\"/></g></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
       {
-       "t": "Pobranie komórek pacjenta",
-       "d": "np. komórek macierzystych szpiku"
+       "x": 330,
+       "y": 60,
+       "lx": 330,
+       "ly": 60,
+       "n": "Wektor wirusowy",
+       "d": "Wirus pozbawiony zdolności namnażania przenosi gen do komórek"
       },
       {
-       "t": "Wprowadzenie prawidłowego genu wektorem wirusowym"
+       "x": 330,
+       "y": 82,
+       "lx": 330,
+       "ly": 82,
+       "n": "Prawidłowy gen",
+       "d": "Kopia genu, której pacjentowi brakuje lub jest uszkodzona"
       },
       {
-       "t": "Namnożenie zmodyfikowanych komórek"
+       "x": 170,
+       "y": 70,
+       "lx": 170,
+       "ly": 70,
+       "n": "Komórki pobrane od pacjenta",
+       "d": "Np. komórki macierzyste szpiku kostnego"
       },
       {
-       "t": "Podanie komórek pacjentowi"
+       "x": 170,
+       "y": 200,
+       "lx": 170,
+       "ly": 200,
+       "n": "Komórki zmodyfikowane",
+       "d": "Namnożone w hodowli, wytwarzają prawidłowe białko"
       },
       {
-       "t": "Synteza brakującego białka"
+       "x": 95,
+       "y": 197,
+       "lx": 95,
+       "ly": 197,
+       "n": "Podanie pacjentowi",
+       "d": "Komórki wracają do organizmu, z którego pochodzą"
       }
      ]
     }

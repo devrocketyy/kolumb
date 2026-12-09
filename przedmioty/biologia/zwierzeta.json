@@ -616,6 +616,57 @@
    ],
    "schematy": [
     {
+     "id": "s699aad63",
+     "typ": "rysunek",
+     "tytul": "Kladogram strunowców",
+     "opis": "Uproszczone drzewo pokrewieństwa z zaznaczonymi cechami wspólnymi (synapomorfiami) — rysunek autorski IndexLab.",
+     "uwaga": "Klad (grupa monofiletyczna) obejmuje wspólnego przodka i wszystkich jego potomków. Grupy siostrzane to dwie linie wychodzące z tego samego węzła. Kladogram pokazuje kolejność rozgałęzień, nie upływ czasu.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-m\" x=\"40\" y=\"30\" text-anchor=\"middle\">lancetnik</text><text class=\"tx-m\" x=\"104\" y=\"30\" text-anchor=\"middle\">minóg</text><text class=\"tx-m\" x=\"168\" y=\"30\" text-anchor=\"middle\">okoń</text><text class=\"tx-m\" x=\"232\" y=\"30\" text-anchor=\"middle\">żaba</text><text class=\"tx-m\" x=\"296\" y=\"30\" text-anchor=\"middle\">jaszczurka</text><text class=\"tx-m\" x=\"360\" y=\"30\" text-anchor=\"middle\">mysz</text><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M60 280 L296 80 M104 242 L104 44 M168 188 L168 44 M232 134 L232 44 M296 80 L296 44\"/></g><g class=\"k-neu\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M60 280 L40 44\"/></g><g class=\"k-zie\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:8;fill:none;opacity:.45;stroke-linejoin:round\" d=\"M264 107 L296 80 L296 44 M296 80 L360 44\"/></g><g class=\"k-fio\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3\" d=\"M296 80 L296 44 M296 80 L360 44\"/></g><g class=\"k-neu\" data-z=\"1\"><circle class=\"p\" cx=\"60\" cy=\"280\" r=\"7\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4\" d=\"M77 253 L91 267\"/><path class=\"l\" style=\"stroke-width:4\" d=\"M129 209 L143 223\"/><path class=\"l\" style=\"stroke-width:4\" d=\"M193 155 L207 169\"/><path class=\"l\" style=\"stroke-width:4\" d=\"M257 101 L271 115\"/></g><text class=\"tx-m\" x=\"96\" y=\"278\" text-anchor=\"start\">czaszka</text><text class=\"tx-m\" x=\"148\" y=\"234\" text-anchor=\"start\">szczęki</text><text class=\"tx-m\" x=\"212\" y=\"180\" text-anchor=\"start\">kończyny</text><text class=\"tx-m\" x=\"276\" y=\"126\" text-anchor=\"start\">owodnia</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 40,
+       "y": 160,
+       "lx": 40,
+       "ly": 160,
+       "n": "Grupa zewnętrzna",
+       "d": "Najdalej spokrewniona — punkt odniesienia"
+      },
+      {
+       "x": 60,
+       "y": 280,
+       "lx": 60,
+       "ly": 280,
+       "n": "Węzeł — wspólny przodek",
+       "d": "Rozgałęzienie linii ewolucyjnych"
+      },
+      {
+       "x": 200,
+       "y": 162,
+       "lx": 200,
+       "ly": 162,
+       "n": "Synapomorfia",
+       "d": "Nowa cecha wspólna gałęziom powyżej (tu kończyny)"
+      },
+      {
+       "x": 328,
+       "y": 62,
+       "lx": 328,
+       "ly": 62,
+       "n": "Grupy siostrzane",
+       "d": "Jaszczurka i mysz — najbliżej spokrewnione na drzewie"
+      },
+      {
+       "x": 280,
+       "y": 76,
+       "lx": 280,
+       "ly": 76,
+       "n": "Klad owodniowców",
+       "d": "Przodek z owodnią i wszyscy jego potomkowie"
+      }
+     ]
+    },
+    {
      "id": "s6f9237de",
      "typ": "proces",
      "tytul": "Rangi taksonomiczne — od najwyższej",
@@ -1639,6 +1690,65 @@
    ],
    "schematy": [
     {
+     "id": "s6c4aff58",
+     "typ": "rysunek",
+     "tytul": "Plan budowy owada",
+     "opis": "Owad w widoku z góry (np. pszczoła) — rysunek autorski IndexLab.",
+     "uwaga": "Owady mają ciało podzielone na głowę, tułów i odwłok, trzy pary odnóży i zwykle dwie pary skrzydeł na tułowiu. Pajęczaki — głowotułów, odwłok i cztery pary odnóży, bez czułków.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-nie\" data-z=\"5\"><path class=\"w\" style=\"opacity:.6\" d=\"M206 120 C260 70 340 70 350 100 C352 130 290 140 210 136Z\"/><path class=\"w\" style=\"opacity:.6\" d=\"M194 120 C140 70 60 70 50 100 C48 130 110 140 190 136Z\"/></g><g class=\"k-neu\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M186 130 L140 120 L120 150\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M214 130 L260 120 L280 150\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M186 144 L140 154 L120 184\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M214 144 L260 154 L280 184\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M186 156 L140 186 L120 216\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M214 156 L260 186 L280 216\"/></g><g class=\"k-pom\" data-z=\"2\"><ellipse class=\"w\" cx=\"200\" cy=\"142\" rx=\"22\" ry=\"26\"/></g><g class=\"k-zol\" data-z=\"3\"><ellipse class=\"w\" cx=\"200\" cy=\"220\" rx=\"26\" ry=\"52\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M181 196 L219 196\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M177 214 L223 214\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M178 232 L222 232\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M182 250 L218 250\"/></g><g class=\"k-neu\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:2.6;fill:none\" d=\"M192 92 C176 70 170 52 160 40 M208 92 C224 70 230 52 240 40\"/></g><g class=\"k-pom\"><circle class=\"w\" cx=\"200\" cy=\"102\" r=\"16\"/></g><g class=\"k-neu\" data-z=\"1\"><ellipse class=\"p\" cx=\"188\" cy=\"100\" rx=\"6\" ry=\"9\"/><ellipse class=\"p\" cx=\"212\" cy=\"100\" rx=\"6\" ry=\"9\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 170,
+       "y": 54,
+       "lx": 170,
+       "ly": 54,
+       "n": "Czułki",
+       "d": "Narząd węchu i dotyku"
+      },
+      {
+       "x": 188,
+       "y": 100,
+       "lx": 188,
+       "ly": 100,
+       "n": "Oko złożone",
+       "d": "Zbudowane z wielu omatidiów"
+      },
+      {
+       "x": 200,
+       "y": 142,
+       "lx": 200,
+       "ly": 142,
+       "n": "Tułów",
+       "d": "Trzy segmenty — z nich wyrastają odnóża i skrzydła"
+      },
+      {
+       "x": 200,
+       "y": 226,
+       "lx": 200,
+       "ly": 226,
+       "n": "Odwłok",
+       "d": "Segmentowany, bez odnóży krocznych"
+      },
+      {
+       "x": 274,
+       "y": 186,
+       "lx": 274,
+       "ly": 186,
+       "n": "Odnóża (3 pary)",
+       "d": "Członowane, przyczepione do tułowia"
+      },
+      {
+       "x": 300,
+       "y": 96,
+       "lx": 300,
+       "ly": 96,
+       "n": "Skrzydła",
+       "d": "Zwykle dwie pary — wytwór oskórka"
+      }
+     ]
+    },
+    {
      "id": "sb3728fa1",
      "typ": "cykl",
      "tytul": "Cykl rozwojowy tasiemca uzbrojonego",
@@ -2635,6 +2745,65 @@
     }
    ],
    "schematy": [
+    {
+     "id": "sb48f320e",
+     "typ": "rysunek",
+     "tytul": "Budowa zewnętrzna i pęcherz pławny ryby kostnoszkieletowej",
+     "opis": "Ryba kostnoszkieletowa w widoku z boku — rysunek autorski IndexLab.",
+     "uwaga": "Linia boczna wyczuwa ruchy i drgania wody. Pęcherz pławny regulują gęstość ciała — ryba nie musi stale płynąć, by utrzymać się na danej głębokości (ryby chrzęstnoszkieletowe go nie mają).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-nie\" data-z=\"1\"><path class=\"w\" d=\"M320 150 L380 96 L370 150 L380 204Z\"/></g><g class=\"k-nie\" data-z=\"0\"><path class=\"w\" d=\"M150 92 C170 50 220 50 250 92Z\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M30 150 C60 90 160 80 250 96 C290 104 316 130 324 150 C316 170 290 196 250 204 C160 220 60 210 30 150Z\"/></g><g class=\"k-fio\" data-z=\"4\"><ellipse class=\"w\" style=\"stroke-dasharray:5 3\" cx=\"190\" cy=\"146\" rx=\"62\" ry=\"16\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:2.6;fill:none\" d=\"M100 100 C116 130 116 170 100 204\"/></g><g class=\"k-zie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:2.4;stroke-dasharray:3 5;fill:none\" d=\"M104 136 C180 120 260 124 320 148\"/></g><g class=\"k-nie\" data-z=\"5\"><path class=\"w\" d=\"M120 176 C140 180 160 196 150 214 C134 206 122 196 120 176Z\"/></g><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"62\" cy=\"136\" r=\"8\"/><circle class=\"p\" cx=\"64\" cy=\"136\" r=\"3\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 74,
+       "lx": 200,
+       "ly": 74,
+       "n": "Płetwa grzbietowa",
+       "d": "Stabilizuje ciało"
+      },
+      {
+       "x": 360,
+       "y": 150,
+       "lx": 360,
+       "ly": 150,
+       "n": "Płetwa ogonowa",
+       "d": "Główny napęd"
+      },
+      {
+       "x": 110,
+       "y": 160,
+       "lx": 110,
+       "ly": 160,
+       "n": "Pokrywa skrzelowa",
+       "d": "Osłania skrzela, pompuje wodę"
+      },
+      {
+       "x": 260,
+       "y": 128,
+       "lx": 260,
+       "ly": 128,
+       "n": "Linia boczna",
+       "d": "Narząd zmysłu wyczuwający ruch wody"
+      },
+      {
+       "x": 190,
+       "y": 154,
+       "lx": 190,
+       "ly": 154,
+       "n": "Pęcherz pławny",
+       "d": "Wypełniony gazem — regulacja zanurzenia"
+      },
+      {
+       "x": 138,
+       "y": 194,
+       "lx": 138,
+       "ly": 194,
+       "n": "Płetwa piersiowa",
+       "d": "Parzysta — sterowanie i hamowanie"
+      }
+     ]
+    },
     {
      "id": "s98a98a54",
      "typ": "proces",

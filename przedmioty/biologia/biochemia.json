@@ -1750,6 +1750,49 @@
    ],
    "schematy": [
     {
+     "id": "s8068d4be",
+     "typ": "rysunek",
+     "tytul": "α-D-glukoza — wzór pierścieniowy (Haworth)",
+     "opis": "Pierścień piranozowy glukozy w projekcji Hawortha — rysunek autorski IndexLab.",
+     "uwaga": "Anomer α ma grupę OH przy C1 pod płaszczyzną pierścienia (po tej samej stronie co OH przy C4 w zapisie Hawortha), anomer β — nad nią. Skrobia i glikogen zbudowane są z α-glukozy, celuloza z β-glukozy.",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:6\" d=\"M250 192 L150 192\"/><path class=\"l\" style=\"stroke-width:4\" d=\"M300 140 L250 192\"/><path class=\"l\" style=\"stroke-width:4\" d=\"M150 192 L100 140\"/><path class=\"l\" style=\"stroke-width:2.4\" d=\"M100 140 L150 96\"/><path class=\"l\" style=\"stroke-width:2.4\" d=\"M150 96 L250 96\"/><path class=\"l\" style=\"stroke-width:2.4\" d=\"M250 96 L300 140\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M250 192 L250 232\"/><text class=\"tx\" x=\"250\" y=\"246\" text-anchor=\"middle\">OH</text><path class=\"l\" style=\"stroke-width:2\" d=\"M150 192 L150 152\"/><text class=\"tx\" x=\"150\" y=\"148\" text-anchor=\"middle\">OH</text><path class=\"l\" style=\"stroke-width:2\" d=\"M100 140 L100 180\"/><text class=\"tx\" x=\"100\" y=\"194\" text-anchor=\"middle\">OH</text><path class=\"l\" style=\"stroke-width:2\" d=\"M250 192 L250 162\"/><text class=\"tx\" x=\"250\" y=\"158\" text-anchor=\"middle\">H</text><path class=\"l\" style=\"stroke-width:2\" d=\"M150 192 L150 222\"/><text class=\"tx\" x=\"150\" y=\"236\" text-anchor=\"middle\">H</text><path class=\"l\" style=\"stroke-width:2\" d=\"M100 140 L100 110\"/><text class=\"tx\" x=\"100\" y=\"106\" text-anchor=\"middle\">H</text><path class=\"l\" style=\"stroke-width:2\" d=\"M300 140 L300 106\"/><text class=\"tx\" x=\"300\" y=\"102\" text-anchor=\"middle\">H</text></g><g class=\"k-cze\" data-z=\"1\"><circle class=\"p\" cx=\"300\" cy=\"140\" r=\"7\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:3\" d=\"M300 140 L300 186\"/><text class=\"tx-b\" x=\"300\" y=\"204\" text-anchor=\"middle\">OH</text></g><g class=\"k-zie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3\" d=\"M150 96 L150 50\"/><text class=\"tx-b\" x=\"150\" y=\"42\" text-anchor=\"middle\">CH₂OH</text></g><g class=\"k-nie\" data-z=\"0\"><circle class=\"w\" cx=\"250\" cy=\"96\" r=\"13\"/><text class=\"tx-b\" x=\"250\" y=\"101\" text-anchor=\"middle\">O</text></g><text class=\"tx-m\" x=\"312\" y=\"145\" text-anchor=\"start\">1</text><text class=\"tx-m\" x=\"84\" y=\"145\" text-anchor=\"end\">4</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 250,
+       "y": 96,
+       "lx": 250,
+       "ly": 96,
+       "n": "Tlen w pierścieniu",
+       "d": "Pierścień tworzy się, gdy OH przy C5 reaguje z grupą aldehydową C1"
+      },
+      {
+       "x": 300,
+       "y": 140,
+       "lx": 300,
+       "ly": 140,
+       "n": "Węgiel anomeryczny C1",
+       "d": "Dawny węgiel grupy aldehydowej"
+      },
+      {
+       "x": 300,
+       "y": 194,
+       "lx": 300,
+       "ly": 194,
+       "n": "Grupa OH przy C1 (anomer α)",
+       "d": "Pod płaszczyzną pierścienia — w β byłaby nad nią"
+      },
+      {
+       "x": 150,
+       "y": 66,
+       "lx": 150,
+       "ly": 66,
+       "n": "Węgiel C6 (grupa CH₂OH)",
+       "d": "Leży poza pierścieniem, nad jego płaszczyzną"
+      }
+     ]
+    },
+    {
      "id": "sb6eea079",
      "typ": "proces",
      "tytul": "Trawienie skrobi u człowieka",

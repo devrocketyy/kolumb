@@ -930,6 +930,36 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-22-rzezba.json",
   "pytania": "podcast/pytania/geografia-22-rzezba.json"
  },
+ "geografia/d/litosfera": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-23-powtorka-litosfera.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-23-powtorka-litosfera.json",
+  "pytania": "podcast/pytania/geografia-23-powtorka-litosfera.json"
+ },
+ "geografia/d/g-gleby": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-24-gleby.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-24-gleby.json",
+  "pytania": "podcast/pytania/geografia-24-gleby.json"
+ },
+ "geografia/d/g-biomy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-25-biomy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-25-biomy.json",
+  "pytania": "podcast/pytania/geografia-25-biomy.json"
+ },
+ "geografia/d/pedosfera": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-26-powtorka-pedosfera.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-26-powtorka-pedosfera.json",
+  "pytania": "podcast/pytania/geografia-26-powtorka-pedosfera.json"
+ },
+ "geografia/d/g-pl-geologia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-27-pl-geologia.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-27-pl-geologia.json",
+  "pytania": "podcast/pytania/geografia-27-pl-geologia.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
