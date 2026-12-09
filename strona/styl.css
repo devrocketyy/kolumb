@@ -297,7 +297,9 @@ textarea{width:100%;min-height:120px;resize:vertical;border-radius:18px;border:1
 .einfo{font-size:15px;min-height:0}
 .ewybor{display:flex;align-items:center;gap:10px;font-size:14px;color:#a3a5a1}
 .ewybor select{min-height:44px;border-radius:999px;border:1.5px solid #3a3a3d;background:#1a1a1c;color:#f2f2f1;padding:0 16px;font:15px Inter,sans-serif;max-width:100%}
-.ekar{margin-top:clamp(56px,7vw,96px)}
+.ekar{margin-bottom:clamp(56px,7vw,96px)}
+.ekar-h .ekar-tyt{margin-top:12px}
+#eb-szcz{scroll-margin-top:90px}
 .ekar-h{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px}
 .ekar-h h3{font:800 clamp(24px,2.6vw,34px)/1.1 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:10px 0 0}
 .ekar-n{display:flex;gap:8px}
@@ -385,3 +387,12 @@ footer .in{grid-template-columns:repeat(2,minmax(0,1fr))}footer .in>div:first-ch
 #nums .bbs>i{display:block;height:1em;line-height:1}
 #nums .bsep{display:block;width:.24em}
 #nums b.kreci .bbs{transform:translateY(calc((var(--c) + 10) * -1em))}
+.ek{position:relative;transition:border-color .2s,transform .2s}
+.ek:hover{transform:translateY(-3px)}
+.ek.wyb{border-color:#f2f2f1}
+.ek .t-wyb{display:none}.ek.wyb .t-wyb{display:inline}.ek.wyb .t-pob{display:none}
+.ek.wyb .btn{background:transparent;color:#f2f2f1}
+.ek .nowe{position:absolute;top:22px;left:22px;z-index:2;font-size:11px;font-weight:800;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:#f5c518;color:#0c0c0c}
+.ek.wk-k .okl{opacity:.55}
+#e-okl{transition:opacity .25s}
+.ewybor span{white-space:nowrap}.ewybor select{flex:1;min-width:0}
