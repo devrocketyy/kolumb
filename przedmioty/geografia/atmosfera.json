@@ -6079,42 +6079,43 @@
      "tytul": "Klimatogram: klimat umiarkowany przejściowy (Warszawa)",
      "opis": "Klimatogram autorski stacji w środkowej Polsce (wartości przybliżone).",
      "uwaga": "Klimat przejściowy: amplituda ok. 21°C — większa niż w klimacie morskim, mniejsza niż w kontynentalnym; opady umiarkowane z maksimum latem.",
-     "svg": "<path class=\"dash\" d=\"M45 250.0 H330\"/><path class=\"dash\" d=\"M45 197.5 H330\"/><path class=\"dash\" d=\"M45 145.0 H330\"/><path data-z=\"2\" class=\"dash\" d=\"M45 92.5 H330\"/><path class=\"dash\" d=\"M45 40.0 H330\"/><rect class=\"gw2\" x=\"48.0\" y=\"187.0\" width=\"17.8\" height=\"63.0\"/><rect data-z=\"3\" class=\"gw2\" x=\"71.8\" y=\"191.2\" width=\"17.8\" height=\"58.8\"/><rect class=\"gw2\" x=\"95.5\" y=\"180.7\" width=\"17.8\" height=\"69.3\"/><rect class=\"gw2\" x=\"119.2\" y=\"170.2\" width=\"17.8\" height=\"79.8\"/><rect class=\"gw2\" x=\"143.0\" y=\"134.5\" width=\"17.8\" height=\"115.5\"/><rect class=\"gw2\" x=\"166.8\" y=\"113.5\" width=\"17.8\" height=\"136.5\"/><rect class=\"gw2\" x=\"190.5\" y=\"92.5\" width=\"17.8\" height=\"157.5\"/><rect class=\"gw2\" x=\"214.2\" y=\"124.0\" width=\"17.8\" height=\"126.0\"/><rect class=\"gw2\" x=\"238.0\" y=\"155.5\" width=\"17.8\" height=\"94.5\"/><rect class=\"gw2\" x=\"261.8\" y=\"170.2\" width=\"17.8\" height=\"79.8\"/><rect class=\"gw2\" x=\"285.5\" y=\"170.2\" width=\"17.8\" height=\"79.8\"/><rect class=\"gw2\" x=\"309.2\" y=\"166.0\" width=\"17.8\" height=\"84.0\"/><polyline class=\"hot\" fill=\"none\" points=\"56.9,208.0 80.6,202.8 104.4,181.8 128.1,150.2 151.9,124.0 175.6,108.2 199.4,97.8 223.1,103.0 246.9,124.0 270.6,150.2 294.4,176.5 318.1,197.5\"/><circle class=\"hotf\" cx=\"56.9\" cy=\"208.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"80.6\" cy=\"202.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"104.4\" cy=\"181.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"128.1\" cy=\"150.2\" r=\"2.4\"/><circle class=\"hotf\" cx=\"151.9\" cy=\"124.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"175.6\" cy=\"108.2\" r=\"2.4\"/><circle class=\"hotf\" cx=\"199.4\" cy=\"97.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"223.1\" cy=\"103.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"246.9\" cy=\"124.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"270.6\" cy=\"150.2\" r=\"2.4\"/><circle class=\"hotf\" cx=\"294.4\" cy=\"176.5\" r=\"2.4\"/><circle class=\"hotf\" cx=\"318.1\" cy=\"197.5\" r=\"2.4\"/><path class=\"s\" d=\"M45 40 V250 H330 V40\"/><path class=\"s\" d=\"M41 250.0 H45\"/><text class=\"ts\" x=\"39\" y=\"253.0\" text-anchor=\"end\">-10</text><path class=\"s\" d=\"M41 197.5 H45\"/><text class=\"ts\" x=\"39\" y=\"200.5\" text-anchor=\"end\">0</text><path class=\"s\" d=\"M41 145.0 H45\"/><text class=\"ts\" x=\"39\" y=\"148.0\" text-anchor=\"end\">10</text><path class=\"s\" d=\"M41 92.5 H45\"/><text class=\"ts\" x=\"39\" y=\"95.5\" text-anchor=\"end\">20</text><path class=\"s\" d=\"M41 40.0 H45\"/><text class=\"ts\" x=\"39\" y=\"43.0\" text-anchor=\"end\">30</text><path class=\"s\" d=\"M330 250.0 H334\"/><text class=\"ts\" x=\"336\" y=\"253.0\">0</text><path class=\"s\" d=\"M330 197.5 H334\"/><text class=\"ts\" x=\"336\" y=\"200.5\">25</text><path class=\"s\" d=\"M330 145.0 H334\"/><text class=\"ts\" x=\"336\" y=\"148.0\">50</text><path class=\"s\" d=\"M330 92.5 H334\"/><text class=\"ts\" x=\"336\" y=\"95.5\">75</text><path class=\"s\" d=\"M330 40.0 H334\"/><text class=\"ts\" x=\"336\" y=\"43.0\">100</text><text class=\"ts\" x=\"56.9\" y=\"263\" text-anchor=\"middle\">I</text><text class=\"ts\" x=\"80.6\" y=\"263\" text-anchor=\"middle\">F</text><text class=\"ts\" x=\"104.4\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"128.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"151.9\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"175.6\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"199.4\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"223.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"246.9\" y=\"263\" text-anchor=\"middle\">S</text><text class=\"ts\" x=\"270.6\" y=\"263\" text-anchor=\"middle\">O</text><text class=\"ts\" x=\"294.4\" y=\"263\" text-anchor=\"middle\">N</text><text class=\"ts\" x=\"318.1\" y=\"263\" text-anchor=\"middle\">D</text><text class=\"ts\" x=\"39\" y=\"32\" text-anchor=\"end\">°C</text><text class=\"ts\" x=\"336\" y=\"32\">mm</text><text class=\"tb\" x=\"188\" y=\"282\" text-anchor=\"middle\">średnia 8,7°C · amplituda 21°C · suma opadów 545 mm</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 197.5 L330 197.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 145.0 L330 145.0\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 92.5 L330 92.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 40.0 L330 40.0\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"52.0\" y=\"187.0\" width=\"19.3\" height=\"63.0\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"3\"><rect class=\"w\" x=\"75.3\" y=\"191.2\" width=\"19.3\" height=\"58.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"98.7\" y=\"180.7\" width=\"19.3\" height=\"69.3\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"122.0\" y=\"170.2\" width=\"19.3\" height=\"79.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"145.3\" y=\"134.5\" width=\"19.3\" height=\"115.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"168.7\" y=\"113.5\" width=\"19.3\" height=\"136.5\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" x=\"192.0\" y=\"92.5\" width=\"19.3\" height=\"157.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"215.3\" y=\"124.0\" width=\"19.3\" height=\"126.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"238.7\" y=\"155.5\" width=\"19.3\" height=\"94.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"262.0\" y=\"170.2\" width=\"19.3\" height=\"79.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"285.3\" y=\"170.2\" width=\"19.3\" height=\"79.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"308.7\" y=\"166.0\" width=\"19.3\" height=\"84.0\" rx=\"2\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6;stroke-dasharray:6 4\" d=\"M50 197.5 L330 197.5\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3;fill:none;stroke-linejoin:round\" d=\"M61.7 208.0 L85.0 202.8 L108.3 181.8 L131.7 150.2 L155.0 124.0 L178.3 108.2 L201.7 97.8 L225.0 103.0 L248.3 124.0 L271.7 150.2 L295.0 176.5 L318.3 197.5\"/></g><g class=\"k-cze\" data-z=\"0\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"61.7\" cy=\"208.0\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"85.0\" cy=\"202.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"108.3\" cy=\"181.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"131.7\" cy=\"150.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"155.0\" cy=\"124.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"178.3\" cy=\"108.2\" r=\"3.5\"/></g><g class=\"k-cze\" data-z=\"1\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"201.7\" cy=\"97.8\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"225.0\" cy=\"103.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"248.3\" cy=\"124.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"271.7\" cy=\"150.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"295.0\" cy=\"176.5\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"318.3\" cy=\"197.5\" r=\"3.5\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 40 L50 250 L330 250 L330 40\"/></g><text class=\"tx-m\" x=\"44\" y=\"254.0\" text-anchor=\"end\">−10</text><text class=\"tx-m\" x=\"336\" y=\"254.0\" text-anchor=\"start\">0</text><text class=\"tx-m\" x=\"44\" y=\"201.5\" text-anchor=\"end\">0</text><text class=\"tx-m\" x=\"336\" y=\"201.5\" text-anchor=\"start\">25</text><text class=\"tx-m\" x=\"44\" y=\"149.0\" text-anchor=\"end\">10</text><text class=\"tx-m\" x=\"336\" y=\"149.0\" text-anchor=\"start\">50</text><text class=\"tx-m\" x=\"44\" y=\"96.5\" text-anchor=\"end\">20</text><text class=\"tx-m\" x=\"336\" y=\"96.5\" text-anchor=\"start\">75</text><text class=\"tx-m\" x=\"44\" y=\"44.0\" text-anchor=\"end\">30</text><text class=\"tx-m\" x=\"336\" y=\"44.0\" text-anchor=\"start\">100</text><text class=\"tx-m\" x=\"61.666666666666664\" y=\"265\" text-anchor=\"middle\">I</text><text class=\"tx-m\" x=\"85.0\" y=\"265\" text-anchor=\"middle\">F</text><text class=\"tx-m\" x=\"108.33333333333333\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"131.66666666666666\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"155.0\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"178.33333333333331\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"201.66666666666666\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"225.0\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"248.33333333333331\" y=\"265\" text-anchor=\"middle\">S</text><text class=\"tx-m\" x=\"271.66666666666663\" y=\"265\" text-anchor=\"middle\">O</text><text class=\"tx-m\" x=\"295.0\" y=\"265\" text-anchor=\"middle\">N</text><text class=\"tx-m\" x=\"318.3333333333333\" y=\"265\" text-anchor=\"middle\">D</text><text class=\"tx-m\" x=\"44\" y=\"30\" text-anchor=\"end\">°C</text><text class=\"tx-m\" x=\"336\" y=\"30\" text-anchor=\"start\">mm</text><text class=\"tx-m\" x=\"190\" y=\"290\" text-anchor=\"middle\">średnia 8,7°C · amplituda 21°C · opady 545 mm</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 56.875,
+       "x": 62,
        "y": 208,
-       "lx": 95,
-       "ly": 215,
+       "lx": 62,
+       "ly": 208,
        "n": "Zima",
        "d": "Styczeń ok. −2°C — miesiące z ujemną średnią"
       },
       {
-       "x": 199.375,
-       "y": 97.75,
-       "lx": 200,
-       "ly": 30,
+       "x": 202,
+       "y": 98,
+       "lx": 202,
+       "ly": 98,
        "n": "Lato",
        "d": "Lipiec ok. 19°C"
       },
       {
-       "x": 199.375,
-       "y": 92.5,
-       "lx": 180,
-       "ly": 135,
+       "x": 202,
+       "y": 90,
+       "lx": 202,
+       "ly": 90,
        "n": "Maksimum opadów",
        "d": "Lipiec — opady konwekcyjne (burze)"
       },
       {
-       "x": 80.625,
-       "y": 191.2,
-       "lx": 120,
-       "ly": 160,
+       "x": 85,
+       "y": 189,
+       "lx": 85,
+       "ly": 189,
        "n": "Mało opadów zimą",
        "d": "Luty ok. 28 mm"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s09f4bdd7",
@@ -6122,42 +6123,43 @@
      "tytul": "Klimatogram: klimat umiarkowany morski (Brest)",
      "opis": "Klimatogram autorski stacji na zachodnim wybrzeżu Francji (wartości przybliżone).",
      "uwaga": "Klimat morski: mała amplituda (ok. 10°C), łagodne zimy i chłodne lata dzięki Prądowi Północnoatlantyckiemu i wiatrom zachodnim; opady przez cały rok.",
-     "svg": "<path class=\"dash\" d=\"M45 250.0 H330\"/><path class=\"dash\" d=\"M45 180.0 H330\"/><path class=\"dash\" d=\"M45 110.0 H330\"/><path class=\"dash\" d=\"M45 40.0 H330\"/><rect class=\"gw2\" x=\"48.0\" y=\"79.4\" width=\"17.8\" height=\"170.6\"/><rect class=\"gw2\" x=\"71.8\" y=\"118.8\" width=\"17.8\" height=\"131.2\"/><rect class=\"gw2\" x=\"95.5\" y=\"131.9\" width=\"17.8\" height=\"118.1\"/><rect class=\"gw2\" x=\"119.2\" y=\"158.1\" width=\"17.8\" height=\"91.9\"/><rect class=\"gw2\" x=\"143.0\" y=\"158.1\" width=\"17.8\" height=\"91.9\"/><rect data-z=\"3\" class=\"gw2\" x=\"166.8\" y=\"184.4\" width=\"17.8\" height=\"65.6\"/><rect class=\"gw2\" x=\"190.5\" y=\"184.4\" width=\"17.8\" height=\"65.6\"/><rect class=\"gw2\" x=\"214.2\" y=\"171.2\" width=\"17.8\" height=\"78.8\"/><rect class=\"gw2\" x=\"238.0\" y=\"145.0\" width=\"17.8\" height=\"105.0\"/><rect class=\"gw2\" x=\"261.8\" y=\"105.6\" width=\"17.8\" height=\"144.4\"/><rect class=\"gw2\" x=\"285.5\" y=\"92.5\" width=\"17.8\" height=\"157.5\"/><rect data-z=\"2\" class=\"gw2\" x=\"309.2\" y=\"66.2\" width=\"17.8\" height=\"183.8\"/><polyline class=\"hot\" fill=\"none\" points=\"56.9,201.0 80.6,201.0 104.4,194.0 128.1,180.0 151.9,159.0 175.6,145.0 199.4,131.0 223.1,131.0 246.9,138.0 270.6,159.0 294.4,180.0 318.1,194.0\"/><circle class=\"hotf\" cx=\"56.9\" cy=\"201.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"80.6\" cy=\"201.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"104.4\" cy=\"194.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"128.1\" cy=\"180.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"151.9\" cy=\"159.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"175.6\" cy=\"145.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"199.4\" cy=\"131.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"223.1\" cy=\"131.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"246.9\" cy=\"138.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"270.6\" cy=\"159.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"294.4\" cy=\"180.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"318.1\" cy=\"194.0\" r=\"2.4\"/><path class=\"s\" d=\"M45 40 V250 H330 V40\"/><path class=\"s\" d=\"M41 250.0 H45\"/><text class=\"ts\" x=\"39\" y=\"253.0\" text-anchor=\"end\">0</text><path class=\"s\" d=\"M41 180.0 H45\"/><text class=\"ts\" x=\"39\" y=\"183.0\" text-anchor=\"end\">10</text><path class=\"s\" d=\"M41 110.0 H45\"/><text class=\"ts\" x=\"39\" y=\"113.0\" text-anchor=\"end\">20</text><path class=\"s\" d=\"M41 40.0 H45\"/><text class=\"ts\" x=\"39\" y=\"43.0\" text-anchor=\"end\">30</text><path class=\"s\" d=\"M330 250.0 H334\"/><text class=\"ts\" x=\"336\" y=\"253.0\">0</text><path class=\"s\" d=\"M330 197.5 H334\"/><text class=\"ts\" x=\"336\" y=\"200.5\">40</text><path class=\"s\" d=\"M330 145.0 H334\"/><text class=\"ts\" x=\"336\" y=\"148.0\">80</text><path class=\"s\" d=\"M330 92.5 H334\"/><text class=\"ts\" x=\"336\" y=\"95.5\">120</text><path class=\"s\" d=\"M330 40.0 H334\"/><text class=\"ts\" x=\"336\" y=\"43.0\">160</text><text class=\"ts\" x=\"56.9\" y=\"263\" text-anchor=\"middle\">I</text><text class=\"ts\" x=\"80.6\" y=\"263\" text-anchor=\"middle\">F</text><text class=\"ts\" x=\"104.4\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"128.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"151.9\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"175.6\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"199.4\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"223.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"246.9\" y=\"263\" text-anchor=\"middle\">S</text><text class=\"ts\" x=\"270.6\" y=\"263\" text-anchor=\"middle\">O</text><text class=\"ts\" x=\"294.4\" y=\"263\" text-anchor=\"middle\">N</text><text class=\"ts\" x=\"318.1\" y=\"263\" text-anchor=\"middle\">D</text><text class=\"ts\" x=\"39\" y=\"32\" text-anchor=\"end\">°C</text><text class=\"ts\" x=\"336\" y=\"32\">mm</text><text class=\"tb\" x=\"188\" y=\"282\" text-anchor=\"middle\">średnia 11,8°C · amplituda 10°C · suma opadów 1070 mm</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 197.5 L330 197.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 145.0 L330 145.0\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 92.5 L330 92.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 40.0 L330 40.0\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"52.0\" y=\"79.4\" width=\"19.3\" height=\"170.6\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"75.3\" y=\"118.8\" width=\"19.3\" height=\"131.2\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"98.7\" y=\"131.9\" width=\"19.3\" height=\"118.1\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"122.0\" y=\"158.1\" width=\"19.3\" height=\"91.9\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"145.3\" y=\"158.1\" width=\"19.3\" height=\"91.9\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"3\"><rect class=\"w\" x=\"168.7\" y=\"184.4\" width=\"19.3\" height=\"65.6\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"192.0\" y=\"184.4\" width=\"19.3\" height=\"65.6\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"215.3\" y=\"171.2\" width=\"19.3\" height=\"78.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"238.7\" y=\"145.0\" width=\"19.3\" height=\"105.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"262.0\" y=\"105.6\" width=\"19.3\" height=\"144.4\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"285.3\" y=\"92.5\" width=\"19.3\" height=\"157.5\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" x=\"308.7\" y=\"66.2\" width=\"19.3\" height=\"183.8\" rx=\"2\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3;fill:none;stroke-linejoin:round\" d=\"M61.7 213.2 L85.0 213.2 L108.3 208.0 L131.7 197.5 L155.0 181.8 L178.3 171.2 L201.7 160.8 L225.0 160.8 L248.3 166.0 L271.7 181.8 L295.0 197.5 L318.3 208.0\"/></g><g class=\"k-cze\" data-z=\"0\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"61.7\" cy=\"213.2\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"85.0\" cy=\"213.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"108.3\" cy=\"208.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"131.7\" cy=\"197.5\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"155.0\" cy=\"181.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"178.3\" cy=\"171.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"201.7\" cy=\"160.8\" r=\"3.5\"/></g><g class=\"k-cze\" data-z=\"1\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"225.0\" cy=\"160.8\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"248.3\" cy=\"166.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"271.7\" cy=\"181.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"295.0\" cy=\"197.5\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"318.3\" cy=\"208.0\" r=\"3.5\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 40 L50 250 L330 250 L330 40\"/></g><text class=\"tx-m\" x=\"44\" y=\"254.0\" text-anchor=\"end\">0</text><text class=\"tx-m\" x=\"336\" y=\"254.0\" text-anchor=\"start\">0</text><text class=\"tx-m\" x=\"44\" y=\"201.5\" text-anchor=\"end\">10</text><text class=\"tx-m\" x=\"336\" y=\"201.5\" text-anchor=\"start\">40</text><text class=\"tx-m\" x=\"44\" y=\"149.0\" text-anchor=\"end\">20</text><text class=\"tx-m\" x=\"336\" y=\"149.0\" text-anchor=\"start\">80</text><text class=\"tx-m\" x=\"44\" y=\"96.5\" text-anchor=\"end\">30</text><text class=\"tx-m\" x=\"336\" y=\"96.5\" text-anchor=\"start\">120</text><text class=\"tx-m\" x=\"44\" y=\"44.0\" text-anchor=\"end\">40</text><text class=\"tx-m\" x=\"336\" y=\"44.0\" text-anchor=\"start\">160</text><text class=\"tx-m\" x=\"61.666666666666664\" y=\"265\" text-anchor=\"middle\">I</text><text class=\"tx-m\" x=\"85.0\" y=\"265\" text-anchor=\"middle\">F</text><text class=\"tx-m\" x=\"108.33333333333333\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"131.66666666666666\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"155.0\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"178.33333333333331\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"201.66666666666666\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"225.0\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"248.33333333333331\" y=\"265\" text-anchor=\"middle\">S</text><text class=\"tx-m\" x=\"271.66666666666663\" y=\"265\" text-anchor=\"middle\">O</text><text class=\"tx-m\" x=\"295.0\" y=\"265\" text-anchor=\"middle\">N</text><text class=\"tx-m\" x=\"318.3333333333333\" y=\"265\" text-anchor=\"middle\">D</text><text class=\"tx-m\" x=\"44\" y=\"30\" text-anchor=\"end\">°C</text><text class=\"tx-m\" x=\"336\" y=\"30\" text-anchor=\"start\">mm</text><text class=\"tx-m\" x=\"190\" y=\"290\" text-anchor=\"middle\">średnia 11,8°C · amplituda 10°C · opady 1070 mm</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 56.875,
-       "y": 201,
-       "lx": 95,
-       "ly": 70,
+       "x": 62,
+       "y": 213,
+       "lx": 62,
+       "ly": 213,
        "n": "Łagodna zima",
        "d": "Styczeń ok. 7°C — brak mrozów"
       },
       {
-       "x": 223.125,
-       "y": 131,
-       "lx": 210,
-       "ly": 30,
+       "x": 225,
+       "y": 161,
+       "lx": 225,
+       "ly": 161,
        "n": "Chłodne lato",
        "d": "Sierpień ok. 17°C"
       },
       {
-       "x": 318.125,
-       "y": 66.25,
-       "lx": 260,
-       "ly": 90,
+       "x": 318,
+       "y": 64,
+       "lx": 318,
+       "ly": 64,
        "n": "Mokra zima",
        "d": "Najwięcej opadów jesienią i zimą — niże z Atlantyku"
       },
       {
-       "x": 175.625,
-       "y": 184.375,
-       "lx": 150,
-       "ly": 160,
+       "x": 178,
+       "y": 182,
+       "lx": 178,
+       "ly": 182,
        "n": "Suchsze lato",
        "d": "Mniej opadów, ale żaden miesiąc nie jest suchy"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s06482960",
@@ -6165,50 +6167,51 @@
      "tytul": "Strefy klimatyczne na kontynencie modelowym",
      "opis": "Model rozkładu klimatów na idealnym kontynencie — rysunek autorski IndexLab.",
      "uwaga": "Strefy klimatyczne układają się równoleżnikowo, ale zachodnie i wschodnie wybrzeża się różnią: na zachodzie w strefie zwrotnikowej płyną prądy zimne (pustynie nadbrzeżne: Atakama, Namib), na wschodzie — ciepłe (klimaty wilgotne).",
-     "svg": "<rect class=\"gw\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl ol\" d=\"M150 15 C230 10 300 30 290 60 C285 100 270 120 250 150 C240 190 230 230 205 285 C190 285 175 230 165 190 C150 140 110 110 100 70 C95 35 120 18 150 15 Z\"/><path class=\"gf\" d=\"M160 140 H255 V160 H170 Z\" style=\"opacity:.8\"/><path data-z=\"3\" class=\"gp\" d=\"M120 95 H280 V125 H140 Z\" style=\"opacity:.8\"/><path class=\"gp\" d=\"M175 175 H240 V205 H185 Z\" style=\"opacity:.8\"/><path data-z=\"4\" class=\"gt\" d=\"M105 60 H290 V90 H115 Z\" style=\"opacity:.7\"/><path data-z=\"0\" class=\"dash\" d=\"M0 150 H400\"/><text class=\"ts\" x=\"4\" y=\"147\">0°</text><path class=\"dash\" d=\"M0 110 H400\"/><text class=\"ts\" x=\"4\" y=\"107\">23°N</text><path class=\"dash\" d=\"M0 192 H400\"/><text class=\"ts\" x=\"4\" y=\"189\">23°S</text><path class=\"dash\" d=\"M0 40 H400\"/><text class=\"ts\" x=\"4\" y=\"37\">50°N</text><path class=\"dash\" d=\"M0 260 H400\"/><text class=\"ts\" x=\"4\" y=\"257\">50°S</text><path class=\"cold\" d=\"M55.0 95.0 L95.0 120.0\"/><path class=\"cold\" d=\"M88.1 118.9 L95.0 120.0 L91.0 114.3\"/><path class=\"hot\" d=\"M345.0 120.0 L300.0 110.0\"/><path class=\"hot\" d=\"M306.9 108.7 L300.0 110.0 L305.7 114.1\"/>",
+     "svg": "<g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none;opacity:.7\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><clipPath id=\"g-kont\"><path d=\"M120 30 L300 30 C330 60 330 100 300 130 C290 170 270 200 250 240 C235 270 215 285 200 285 C185 270 170 240 160 200 C140 160 110 130 100 90 C95 60 105 40 120 30Z\"/></clipPath><g clip-path=\"url(#g-kont)\"><g class=\"k-zie\"><rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-nie\" data-z=\"4\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"0\" width=\"400\" height=\"82\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"w\" style=\"stroke:none\" d=\"M0 82 L290 82 L270 128 L0 128Z\"/><path class=\"w\" style=\"stroke:none\" d=\"M0 182 L240 182 L230 225 L0 225Z\"/></g><g class=\"k-zie\" data-z=\"3\"><path class=\"w\" style=\"stroke:none\" d=\"M290 82 L400 82 L400 128 L270 128Z\"/><path class=\"w\" style=\"stroke:none\" d=\"M240 182 L400 182 L400 240 L230 225Z\"/></g><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"240\" width=\"400\" height=\"60\"/></g><g class=\"k-zie\" data-z=\"0\"><rect class=\"p\" style=\"stroke:none;opacity:.7\" x=\"0\" y=\"128\" width=\"400\" height=\"54\"/></g><g class=\"k-pom\" data-z=\"2\"><path class=\"p\" style=\"stroke:none;opacity:.8\" d=\"M150 182 L186 182 L196 250 L170 250Z\"/></g></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2;fill:none\" d=\"M120 30 L300 30 C330 60 330 100 300 130 C290 170 270 200 250 240 C235 270 215 285 200 285 C185 270 170 240 160 200 C140 160 110 130 100 90 C95 60 105 40 120 30Z\"/><path class=\"l\" style=\"stroke-width:1;stroke-dasharray:4 4;opacity:.7\" d=\"M0 155 L400 155\"/></g><text class=\"tx-m\" x=\"392\" y=\"150\" text-anchor=\"end\">0°</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 210,
-       "y": 150,
-       "lx": 185,
-       "ly": 165,
+       "x": 220,
+       "y": 155,
+       "lx": 220,
+       "ly": 155,
        "n": "Klimat równikowy",
        "d": "Opady cały rok — strefa zbieżności"
       },
       {
-       "x": 200,
-       "y": 110,
-       "lx": 230,
-       "ly": 230,
+       "x": 190,
+       "y": 105,
+       "lx": 190,
+       "ly": 105,
        "n": "Pustynie zwrotnikowe",
        "d": "Wyż zwrotnikowy — osiadanie powietrza"
       },
       {
-       "x": 112,
-       "y": 112,
-       "lx": 137,
-       "ly": 140,
+       "x": 176,
+       "y": 214,
+       "lx": 176,
+       "ly": 214,
        "n": "Pustynia nadbrzeżna",
        "d": "Zachodnie wybrzeże przy zimnym prądzie — pustynia sięga do morza"
       },
       {
-       "x": 280,
-       "y": 95,
-       "lx": 255,
-       "ly": 60,
+       "x": 306,
+       "y": 104,
+       "lx": 306,
+       "ly": 104,
        "n": "Wilgotne wybrzeże E",
        "d": "Wschodnie wybrzeże: ciepły prąd i pasaty znad oceanu"
       },
       {
-       "x": 200,
-       "y": 75,
-       "lx": 175,
-       "ly": 25,
+       "x": 220,
+       "y": 56,
+       "lx": 220,
+       "ly": 56,
        "n": "Strefa umiarkowana",
        "d": "Niże i wiatry zachodnie"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sdbd63066",
@@ -6216,42 +6219,43 @@
      "tytul": "Klimatogram: klimat równikowy wilgotny",
      "opis": "Klimatogram autorski stacji w Kotlinie Konga (dane przybliżone).",
      "uwaga": "Mała amplituda + wysoka temperatura + obfite opady przez cały rok = klimat równikowy wilgotny (las deszczowy).",
-     "svg": "<path class=\"dash\" d=\"M45 250.0 H330\"/><path data-z=\"3\" class=\"dash\" d=\"M45 197.5 H330\"/><path class=\"dash\" d=\"M45 145.0 H330\"/><path class=\"dash\" d=\"M45 92.5 H330\"/><path class=\"dash\" d=\"M45 40.0 H330\"/><rect class=\"gw2\" x=\"48.0\" y=\"118.8\" width=\"17.8\" height=\"131.2\"/><rect class=\"gw2\" x=\"71.8\" y=\"129.2\" width=\"17.8\" height=\"120.8\"/><rect class=\"gw2\" x=\"95.5\" y=\"113.5\" width=\"17.8\" height=\"136.5\"/><rect data-z=\"1\" class=\"gw2\" x=\"119.2\" y=\"103.0\" width=\"17.8\" height=\"147.0\"/><rect class=\"gw2\" x=\"143.0\" y=\"124.0\" width=\"17.8\" height=\"126.0\"/><rect class=\"gw2\" x=\"166.8\" y=\"155.5\" width=\"17.8\" height=\"94.5\"/><rect class=\"gw2\" x=\"190.5\" y=\"160.8\" width=\"17.8\" height=\"89.2\"/><rect data-z=\"2\" class=\"gw2\" x=\"214.2\" y=\"155.5\" width=\"17.8\" height=\"94.5\"/><rect class=\"gw2\" x=\"238.0\" y=\"145.0\" width=\"17.8\" height=\"105.0\"/><rect class=\"gw2\" x=\"261.8\" y=\"124.0\" width=\"17.8\" height=\"126.0\"/><rect class=\"gw2\" x=\"285.5\" y=\"113.5\" width=\"17.8\" height=\"136.5\"/><rect class=\"gw2\" x=\"309.2\" y=\"108.2\" width=\"17.8\" height=\"141.8\"/><polyline class=\"hot\" fill=\"none\" points=\"56.9,55.8 80.6,55.8 104.4,55.8 128.1,55.8 151.9,55.8 175.6,61.0 199.4,61.0 223.1,61.0 246.9,55.8 270.6,55.8 294.4,55.8 318.1,55.8\"/><circle class=\"hotf\" cx=\"56.9\" cy=\"55.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"80.6\" cy=\"55.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"104.4\" cy=\"55.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"128.1\" cy=\"55.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"151.9\" cy=\"55.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"175.6\" cy=\"61.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"199.4\" cy=\"61.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"223.1\" cy=\"61.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"246.9\" cy=\"55.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"270.6\" cy=\"55.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"294.4\" cy=\"55.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"318.1\" cy=\"55.8\" r=\"2.4\"/><path class=\"s\" d=\"M45 40 V250 H330 V40\"/><path class=\"s\" d=\"M41 250.0 H45\"/><text class=\"ts\" x=\"39\" y=\"253.0\" text-anchor=\"end\">-10</text><path class=\"s\" d=\"M41 197.5 H45\"/><text class=\"ts\" x=\"39\" y=\"200.5\" text-anchor=\"end\">0</text><path class=\"s\" d=\"M41 145.0 H45\"/><text class=\"ts\" x=\"39\" y=\"148.0\" text-anchor=\"end\">10</text><path class=\"s\" d=\"M41 92.5 H45\"/><text class=\"ts\" x=\"39\" y=\"95.5\" text-anchor=\"end\">20</text><path class=\"s\" d=\"M41 40.0 H45\"/><text class=\"ts\" x=\"39\" y=\"43.0\" text-anchor=\"end\">30</text><path class=\"s\" d=\"M330 250.0 H334\"/><text class=\"ts\" x=\"336\" y=\"253.0\">0</text><path class=\"s\" d=\"M330 197.5 H334\"/><text class=\"ts\" x=\"336\" y=\"200.5\">100</text><path class=\"s\" d=\"M330 145.0 H334\"/><text class=\"ts\" x=\"336\" y=\"148.0\">200</text><path class=\"s\" d=\"M330 92.5 H334\"/><text class=\"ts\" x=\"336\" y=\"95.5\">300</text><path class=\"s\" d=\"M330 40.0 H334\"/><text class=\"ts\" x=\"336\" y=\"43.0\">400</text><text class=\"ts\" x=\"56.9\" y=\"263\" text-anchor=\"middle\">I</text><text class=\"ts\" x=\"80.6\" y=\"263\" text-anchor=\"middle\">F</text><text class=\"ts\" x=\"104.4\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"128.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"151.9\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"175.6\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"199.4\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"223.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"246.9\" y=\"263\" text-anchor=\"middle\">S</text><text class=\"ts\" x=\"270.6\" y=\"263\" text-anchor=\"middle\">O</text><text class=\"ts\" x=\"294.4\" y=\"263\" text-anchor=\"middle\">N</text><text class=\"ts\" x=\"318.1\" y=\"263\" text-anchor=\"middle\">D</text><text class=\"ts\" x=\"39\" y=\"32\" text-anchor=\"end\">°C</text><text class=\"ts\" x=\"336\" y=\"32\">mm</text><text class=\"tb\" x=\"188\" y=\"282\" text-anchor=\"middle\">średnia 26,8°C · amplituda 1°C · suma opadów 2760 mm</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 197.5 L330 197.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 145.0 L330 145.0\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 92.5 L330 92.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 40.0 L330 40.0\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"52.0\" y=\"118.8\" width=\"19.3\" height=\"131.2\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"75.3\" y=\"129.2\" width=\"19.3\" height=\"120.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"98.7\" y=\"113.5\" width=\"19.3\" height=\"136.5\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"1\"><rect class=\"w\" x=\"122.0\" y=\"103.0\" width=\"19.3\" height=\"147.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"145.3\" y=\"124.0\" width=\"19.3\" height=\"126.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"168.7\" y=\"155.5\" width=\"19.3\" height=\"94.5\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" x=\"192.0\" y=\"160.8\" width=\"19.3\" height=\"89.2\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"215.3\" y=\"155.5\" width=\"19.3\" height=\"94.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"238.7\" y=\"145.0\" width=\"19.3\" height=\"105.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"262.0\" y=\"124.0\" width=\"19.3\" height=\"126.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"285.3\" y=\"113.5\" width=\"19.3\" height=\"136.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"308.7\" y=\"108.2\" width=\"19.3\" height=\"141.8\" rx=\"2\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:1.6;stroke-dasharray:6 4\" d=\"M50 197.5 L330 197.5\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3;fill:none;stroke-linejoin:round\" d=\"M61.7 55.8 L85.0 55.8 L108.3 55.8 L131.7 55.8 L155.0 55.8 L178.3 61.0 L201.7 61.0 L225.0 61.0 L248.3 55.8 L271.7 55.8 L295.0 55.8 L318.3 55.8\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"61.7\" cy=\"55.8\" r=\"3.5\"/></g><g class=\"k-cze\" data-z=\"0\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"85.0\" cy=\"55.8\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"108.3\" cy=\"55.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"131.7\" cy=\"55.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"155.0\" cy=\"55.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"178.3\" cy=\"61.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"201.7\" cy=\"61.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"225.0\" cy=\"61.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"248.3\" cy=\"55.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"271.7\" cy=\"55.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"295.0\" cy=\"55.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"318.3\" cy=\"55.8\" r=\"3.5\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 40 L50 250 L330 250 L330 40\"/></g><text class=\"tx-m\" x=\"44\" y=\"254.0\" text-anchor=\"end\">−10</text><text class=\"tx-m\" x=\"336\" y=\"254.0\" text-anchor=\"start\">0</text><text class=\"tx-m\" x=\"44\" y=\"201.5\" text-anchor=\"end\">0</text><text class=\"tx-m\" x=\"336\" y=\"201.5\" text-anchor=\"start\">100</text><text class=\"tx-m\" x=\"44\" y=\"149.0\" text-anchor=\"end\">10</text><text class=\"tx-m\" x=\"336\" y=\"149.0\" text-anchor=\"start\">200</text><text class=\"tx-m\" x=\"44\" y=\"96.5\" text-anchor=\"end\">20</text><text class=\"tx-m\" x=\"336\" y=\"96.5\" text-anchor=\"start\">300</text><text class=\"tx-m\" x=\"44\" y=\"44.0\" text-anchor=\"end\">30</text><text class=\"tx-m\" x=\"336\" y=\"44.0\" text-anchor=\"start\">400</text><text class=\"tx-m\" x=\"61.666666666666664\" y=\"265\" text-anchor=\"middle\">I</text><text class=\"tx-m\" x=\"85.0\" y=\"265\" text-anchor=\"middle\">F</text><text class=\"tx-m\" x=\"108.33333333333333\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"131.66666666666666\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"155.0\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"178.33333333333331\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"201.66666666666666\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"225.0\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"248.33333333333331\" y=\"265\" text-anchor=\"middle\">S</text><text class=\"tx-m\" x=\"271.66666666666663\" y=\"265\" text-anchor=\"middle\">O</text><text class=\"tx-m\" x=\"295.0\" y=\"265\" text-anchor=\"middle\">N</text><text class=\"tx-m\" x=\"318.3333333333333\" y=\"265\" text-anchor=\"middle\">D</text><text class=\"tx-m\" x=\"44\" y=\"30\" text-anchor=\"end\">°C</text><text class=\"tx-m\" x=\"336\" y=\"30\" text-anchor=\"start\">mm</text><text class=\"tx-m\" x=\"190\" y=\"290\" text-anchor=\"middle\">średnia 26,8°C · amplituda 1°C · opady 2760 mm</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 80.625,
-       "y": 55.75,
-       "lx": 95,
-       "ly": 20,
+       "x": 85,
+       "y": 56,
+       "lx": 85,
+       "ly": 56,
        "n": "Temperatura",
        "d": "Ok. 26–27°C przez cały rok — amplituda roczna tylko ok. 1°C"
       },
       {
-       "x": 128.125,
-       "y": 103,
-       "lx": 150,
-       "ly": 90,
+       "x": 132,
+       "y": 101,
+       "lx": 132,
+       "ly": 101,
        "n": "Opady",
        "d": "Obfite w każdym miesiącu, suma ok. 2800 mm"
       },
       {
-       "x": 223.125,
-       "y": 160.75,
-       "lx": 190,
-       "ly": 120,
+       "x": 202,
+       "y": 159,
+       "lx": 202,
+       "ly": 159,
        "n": "Najsuchszy",
        "d": "Nawet najsuchszy miesiąc ma ponad 150 mm"
       },
       {
-       "x": 270.625,
-       "y": 197.5,
-       "lx": 200,
-       "ly": 200,
+       "x": 80,
+       "y": 198,
+       "lx": 80,
+       "ly": 198,
        "n": "Brak zimy",
        "d": "Temperatura nigdy nie zbliża się do 0°C"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s5bdd2eaa",
@@ -6259,42 +6263,43 @@
      "tytul": "Klimatogram: klimat śródziemnomorski",
      "opis": "Klimatogram autorski stacji w południowej Europie (dane przybliżone).",
      "uwaga": "Na półkuli N suche, gorące lato przypada na VI–VIII. Zimą strefa wiatrów zachodnich przesuwa się na południe i przynosi deszcze.",
-     "svg": "<path class=\"dash\" d=\"M45 250.0 H330\"/><path class=\"dash\" d=\"M45 180.0 H330\"/><path class=\"dash\" d=\"M45 110.0 H330\"/><path class=\"dash\" d=\"M45 40.0 H330\"/><rect class=\"gw2\" x=\"48.0\" y=\"110.0\" width=\"17.8\" height=\"140.0\"/><rect class=\"gw2\" x=\"71.8\" y=\"127.5\" width=\"17.8\" height=\"122.5\"/><rect class=\"gw2\" x=\"95.5\" y=\"153.8\" width=\"17.8\" height=\"96.2\"/><rect class=\"gw2\" x=\"119.2\" y=\"180.0\" width=\"17.8\" height=\"70.0\"/><rect class=\"gw2\" x=\"143.0\" y=\"206.2\" width=\"17.8\" height=\"43.8\"/><rect class=\"gw2\" x=\"166.8\" y=\"236.0\" width=\"17.8\" height=\"14.0\"/><rect class=\"gw2\" x=\"190.5\" y=\"246.5\" width=\"17.8\" height=\"3.5\"/><rect class=\"gw2\" x=\"214.2\" y=\"243.0\" width=\"17.8\" height=\"7.0\"/><rect class=\"gw2\" x=\"238.0\" y=\"206.2\" width=\"17.8\" height=\"43.8\"/><rect class=\"gw2\" x=\"261.8\" y=\"145.0\" width=\"17.8\" height=\"105.0\"/><rect class=\"gw2\" x=\"285.5\" y=\"101.2\" width=\"17.8\" height=\"148.8\"/><rect data-z=\"2\" class=\"gw2\" x=\"309.2\" y=\"92.5\" width=\"17.8\" height=\"157.5\"/><polyline class=\"hot\" fill=\"none\" points=\"56.9,180.0 80.6,173.0 104.4,159.0 128.1,145.0 151.9,117.0 175.6,89.0 199.4,68.0 223.1,68.0 246.9,89.0 270.6,117.0 294.4,152.0 318.1,173.0\"/><circle class=\"hotf\" cx=\"56.9\" cy=\"180.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"80.6\" cy=\"173.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"104.4\" cy=\"159.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"128.1\" cy=\"145.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"151.9\" cy=\"117.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"175.6\" cy=\"89.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"199.4\" cy=\"68.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"223.1\" cy=\"68.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"246.9\" cy=\"89.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"270.6\" cy=\"117.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"294.4\" cy=\"152.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"318.1\" cy=\"173.0\" r=\"2.4\"/><path class=\"s\" d=\"M45 40 V250 H330 V40\"/><path class=\"s\" d=\"M41 250.0 H45\"/><text class=\"ts\" x=\"39\" y=\"253.0\" text-anchor=\"end\">0</text><path class=\"s\" d=\"M41 180.0 H45\"/><text class=\"ts\" x=\"39\" y=\"183.0\" text-anchor=\"end\">10</text><path class=\"s\" d=\"M41 110.0 H45\"/><text class=\"ts\" x=\"39\" y=\"113.0\" text-anchor=\"end\">20</text><path class=\"s\" d=\"M41 40.0 H45\"/><text class=\"ts\" x=\"39\" y=\"43.0\" text-anchor=\"end\">30</text><path class=\"s\" d=\"M330 250.0 H334\"/><text class=\"ts\" x=\"336\" y=\"253.0\">0</text><path class=\"s\" d=\"M330 197.5 H334\"/><text class=\"ts\" x=\"336\" y=\"200.5\">30</text><path class=\"s\" d=\"M330 145.0 H334\"/><text class=\"ts\" x=\"336\" y=\"148.0\">60</text><path class=\"s\" d=\"M330 92.5 H334\"/><text class=\"ts\" x=\"336\" y=\"95.5\">90</text><path class=\"s\" d=\"M330 40.0 H334\"/><text class=\"ts\" x=\"336\" y=\"43.0\">120</text><text class=\"ts\" x=\"56.9\" y=\"263\" text-anchor=\"middle\">I</text><text class=\"ts\" x=\"80.6\" y=\"263\" text-anchor=\"middle\">F</text><text class=\"ts\" x=\"104.4\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"128.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"151.9\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"175.6\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"199.4\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"223.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"246.9\" y=\"263\" text-anchor=\"middle\">S</text><text class=\"ts\" x=\"270.6\" y=\"263\" text-anchor=\"middle\">O</text><text class=\"ts\" x=\"294.4\" y=\"263\" text-anchor=\"middle\">N</text><text class=\"ts\" x=\"318.1\" y=\"263\" text-anchor=\"middle\">D</text><text class=\"ts\" x=\"39\" y=\"32\" text-anchor=\"end\">°C</text><text class=\"ts\" x=\"336\" y=\"32\">mm</text><text class=\"tb\" x=\"188\" y=\"282\" text-anchor=\"middle\">średnia 17,5°C · amplituda 16°C · suma opadów 544 mm</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 197.5 L330 197.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 145.0 L330 145.0\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 92.5 L330 92.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 40.0 L330 40.0\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"52.0\" y=\"110.0\" width=\"19.3\" height=\"140.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"75.3\" y=\"127.5\" width=\"19.3\" height=\"122.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"98.7\" y=\"153.8\" width=\"19.3\" height=\"96.2\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"122.0\" y=\"180.0\" width=\"19.3\" height=\"70.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"145.3\" y=\"206.2\" width=\"19.3\" height=\"43.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"168.7\" y=\"236.0\" width=\"19.3\" height=\"14.0\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"1\"><rect class=\"w\" x=\"192.0\" y=\"246.5\" width=\"19.3\" height=\"3.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"215.3\" y=\"243.0\" width=\"19.3\" height=\"7.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"238.7\" y=\"206.2\" width=\"19.3\" height=\"43.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"262.0\" y=\"145.0\" width=\"19.3\" height=\"105.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"285.3\" y=\"101.2\" width=\"19.3\" height=\"148.8\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" x=\"308.7\" y=\"92.5\" width=\"19.3\" height=\"157.5\" rx=\"2\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3;fill:none;stroke-linejoin:round\" d=\"M61.7 197.5 L85.0 192.2 L108.3 181.8 L131.7 171.2 L155.0 150.2 L178.3 129.2 L201.7 113.5 L225.0 113.5 L248.3 129.2 L271.7 150.2 L295.0 176.5 L318.3 192.2\"/></g><g class=\"k-cze\" data-z=\"3\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"61.7\" cy=\"197.5\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"85.0\" cy=\"192.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"108.3\" cy=\"181.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"131.7\" cy=\"171.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"155.0\" cy=\"150.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"178.3\" cy=\"129.2\" r=\"3.5\"/></g><g class=\"k-cze\" data-z=\"0\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"201.7\" cy=\"113.5\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"225.0\" cy=\"113.5\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"248.3\" cy=\"129.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"271.7\" cy=\"150.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"295.0\" cy=\"176.5\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"318.3\" cy=\"192.2\" r=\"3.5\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 40 L50 250 L330 250 L330 40\"/></g><text class=\"tx-m\" x=\"44\" y=\"254.0\" text-anchor=\"end\">0</text><text class=\"tx-m\" x=\"336\" y=\"254.0\" text-anchor=\"start\">0</text><text class=\"tx-m\" x=\"44\" y=\"201.5\" text-anchor=\"end\">10</text><text class=\"tx-m\" x=\"336\" y=\"201.5\" text-anchor=\"start\">30</text><text class=\"tx-m\" x=\"44\" y=\"149.0\" text-anchor=\"end\">20</text><text class=\"tx-m\" x=\"336\" y=\"149.0\" text-anchor=\"start\">60</text><text class=\"tx-m\" x=\"44\" y=\"96.5\" text-anchor=\"end\">30</text><text class=\"tx-m\" x=\"336\" y=\"96.5\" text-anchor=\"start\">90</text><text class=\"tx-m\" x=\"44\" y=\"44.0\" text-anchor=\"end\">40</text><text class=\"tx-m\" x=\"336\" y=\"44.0\" text-anchor=\"start\">120</text><text class=\"tx-m\" x=\"61.666666666666664\" y=\"265\" text-anchor=\"middle\">I</text><text class=\"tx-m\" x=\"85.0\" y=\"265\" text-anchor=\"middle\">F</text><text class=\"tx-m\" x=\"108.33333333333333\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"131.66666666666666\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"155.0\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"178.33333333333331\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"201.66666666666666\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"225.0\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"248.33333333333331\" y=\"265\" text-anchor=\"middle\">S</text><text class=\"tx-m\" x=\"271.66666666666663\" y=\"265\" text-anchor=\"middle\">O</text><text class=\"tx-m\" x=\"295.0\" y=\"265\" text-anchor=\"middle\">N</text><text class=\"tx-m\" x=\"318.3333333333333\" y=\"265\" text-anchor=\"middle\">D</text><text class=\"tx-m\" x=\"44\" y=\"30\" text-anchor=\"end\">°C</text><text class=\"tx-m\" x=\"336\" y=\"30\" text-anchor=\"start\">mm</text><text class=\"tx-m\" x=\"190\" y=\"290\" text-anchor=\"middle\">średnia 17,5°C · amplituda 16°C · opady 544 mm</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 199.375,
-       "y": 68,
-       "lx": 200,
-       "ly": 30,
+       "x": 202,
+       "y": 114,
+       "lx": 202,
+       "ly": 114,
        "n": "Gorące lato",
        "d": "Lipiec i sierpień ok. 26°C"
       },
       {
-       "x": 199.375,
-       "y": 248,
-       "lx": 175,
-       "ly": 200,
+       "x": 202,
+       "y": 244,
+       "lx": 202,
+       "ly": 244,
        "n": "Susza letnia",
        "d": "Lipiec ok. 2 mm — dominuje wyż zwrotnikowy"
       },
       {
-       "x": 318.125,
-       "y": 92.5,
-       "lx": 230,
-       "ly": 140,
+       "x": 318,
+       "y": 90,
+       "lx": 318,
+       "ly": 90,
        "n": "Wilgotna zima",
        "d": "Najwięcej opadów XI–I — niże z zachodu"
       },
       {
-       "x": 56.875,
-       "y": 180,
-       "lx": 70,
-       "ly": 60,
+       "x": 62,
+       "y": 198,
+       "lx": 62,
+       "ly": 198,
        "n": "Łagodna zima",
        "d": "Brak miesięcy poniżej 0°C"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sa723a24b",
@@ -6302,34 +6307,35 @@
      "tytul": "Wiatry lokalne basenu Morza Śródziemnego (schemat)",
      "opis": "Uproszczony schemat wiatrów lokalnych nad Morzem Śródziemnym (bez skali) — rysunek autorski IndexLab.",
      "uwaga": "Wiatry lokalne powstają przez różnice ciśnienia między lądem a morzem i przez rzeźbę: zimne masy spływają z gór (mistral, bora), a gorące powietrze z pustyni napływa przed niżami (sirocco).",
-     "svg": "<rect class=\"gw\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl ol\" d=\"M0 0 H400 V120 C350 130 320 150 300 170 C280 160 260 150 250 170 C240 200 220 210 200 190 C180 160 160 150 140 170 C120 190 80 175 60 160 C40 150 20 160 0 165 Z\"/><path class=\"gp ol\" d=\"M0 250 C100 235 300 235 400 250 V300 H0 Z\"/><path data-z=\"0\" class=\"cold\" d=\"M140.0 60.0 L150.0 150.0\"/><path class=\"cold\" d=\"M146.6 143.9 L150.0 150.0 L152.0 143.3\"/><path data-z=\"1\" class=\"cold\" d=\"M255.0 100.0 L265.0 155.0\"/><path class=\"cold\" d=\"M261.2 149.1 L265.0 155.0 L266.5 148.2\"/><path data-z=\"2\" class=\"hot\" d=\"M200.0 245.0 L210.0 205.0\"/><path class=\"hot\" d=\"M211.1 211.9 L210.0 205.0 L205.8 210.6\"/><text class=\"ts\" x=\"200\" y=\"290\" text-anchor=\"middle\">Afryka Północna (Sahara)</text><text class=\"ts\" x=\"200\" y=\"20\" text-anchor=\"middle\">Europa</text>",
+     "svg": "<g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M10 176 C80 150 140 168 180 156 C196 128 214 104 240 110 C250 138 262 160 300 156 C340 152 370 160 392 176 C392 210 340 226 270 222 C200 232 120 236 40 226 C16 220 6 196 10 176Z\"/></g><text class=\"tx-m\" x=\"80\" y=\"60\" text-anchor=\"middle\">Francja</text><text class=\"tx-m\" x=\"300\" y=\"60\" text-anchor=\"middle\">Bałkany</text><text class=\"tx-m\" x=\"200\" y=\"276\" text-anchor=\"middle\">Sahara</text><text class=\"tx-m\" x=\"130\" y=\"200\" text-anchor=\"middle\">Morze Śródziemne</text><g class=\"k-nie\" data-z=\"0\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:4\" d=\"M110 40 L110 82 L122.2 141.2\"/><polygon class=\"p\" points=\"124.0,150.0 117.3,142.2 127.1,140.2\"/></g></g><g class=\"k-fio\" data-z=\"1\"><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:4\" d=\"M300 80 L252.7 122.0\"/><polygon class=\"p\" points=\"246.0,128.0 249.4,118.3 256.0,125.8\"/></g></g><g class=\"k-cze\" data-z=\"2\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:4\" d=\"M220 290 L220 240 L202.7 184.6\"/><polygon class=\"p\" points=\"200.0,176.0 207.5,183.1 197.9,186.1\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 145,
+       "x": 112,
        "y": 100,
-       "lx": 170,
+       "lx": 112,
        "ly": 100,
        "n": "Mistral",
        "d": "Zimny wiatr N doliną Rodanu nad Zatokę Lwią"
       },
       {
-       "x": 260,
-       "y": 130,
-       "lx": 340,
-       "ly": 100,
+       "x": 276,
+       "y": 102,
+       "lx": 276,
+       "ly": 102,
        "n": "Bora",
        "d": "Zimny, porywisty wiatr z gór nad Adriatyk"
       },
       {
-       "x": 205,
-       "y": 225,
-       "lx": 280,
-       "ly": 215,
+       "x": 216,
+       "y": 222,
+       "lx": 216,
+       "ly": 222,
        "n": "Sirocco",
        "d": "Gorący, pylisty wiatr z Sahary nad Włochy i Maltę"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s5fba5ed8",
@@ -6370,42 +6376,43 @@
      "tytul": "Klimatogram: klimat umiarkowany kontynentalny chłodny (tajga)",
      "opis": "Klimatogram autorski stacji we wschodniej Syberii (dane przybliżone).",
      "uwaga": "Mimo małych opadów klimat nie jest suchy: parowanie jest niewielkie, a wieczna zmarzlina zatrzymuje wodę w glebie — rośnie tajga.",
-     "svg": "<path class=\"dash\" d=\"M45 250.0 H330\"/><path class=\"dash\" d=\"M45 220.0 H330\"/><path class=\"dash\" d=\"M45 190.0 H330\"/><path class=\"dash\" d=\"M45 160.0 H330\"/><path class=\"dash\" d=\"M45 130.0 H330\"/><path class=\"dash\" d=\"M45 100.0 H330\"/><path class=\"dash\" d=\"M45 70.0 H330\"/><path class=\"dash\" d=\"M45 40.0 H330\"/><rect class=\"gw2\" x=\"48.0\" y=\"229.0\" width=\"17.8\" height=\"21.0\"/><rect class=\"gw2\" x=\"71.8\" y=\"234.2\" width=\"17.8\" height=\"15.8\"/><rect class=\"gw2\" x=\"95.5\" y=\"236.9\" width=\"17.8\" height=\"13.1\"/><rect class=\"gw2\" x=\"119.2\" y=\"229.0\" width=\"17.8\" height=\"21.0\"/><rect class=\"gw2\" x=\"143.0\" y=\"210.6\" width=\"17.8\" height=\"39.4\"/><rect class=\"gw2\" x=\"166.8\" y=\"171.2\" width=\"17.8\" height=\"78.8\"/><rect class=\"gw2\" x=\"190.5\" y=\"145.0\" width=\"17.8\" height=\"105.0\"/><rect data-z=\"2\" class=\"gw2\" x=\"214.2\" y=\"150.2\" width=\"17.8\" height=\"99.8\"/><rect class=\"gw2\" x=\"238.0\" y=\"192.2\" width=\"17.8\" height=\"57.8\"/><rect class=\"gw2\" x=\"261.8\" y=\"210.6\" width=\"17.8\" height=\"39.4\"/><rect class=\"gw2\" x=\"285.5\" y=\"218.5\" width=\"17.8\" height=\"31.5\"/><rect class=\"gw2\" x=\"309.2\" y=\"226.4\" width=\"17.8\" height=\"23.6\"/><polyline class=\"hot\" fill=\"none\" points=\"56.9,244.0 80.6,229.0 104.4,190.0 128.1,145.0 151.9,109.0 175.6,82.0 199.4,73.0 223.1,85.0 246.9,112.0 270.6,154.0 294.4,211.0 318.1,238.0\"/><circle class=\"hotf\" cx=\"56.9\" cy=\"244.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"80.6\" cy=\"229.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"104.4\" cy=\"190.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"128.1\" cy=\"145.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"151.9\" cy=\"109.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"175.6\" cy=\"82.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"199.4\" cy=\"73.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"223.1\" cy=\"85.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"246.9\" cy=\"112.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"270.6\" cy=\"154.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"294.4\" cy=\"211.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"318.1\" cy=\"238.0\" r=\"2.4\"/><path class=\"s\" d=\"M45 40 V250 H330 V40\"/><path class=\"s\" d=\"M41 250.0 H45\"/><text class=\"ts\" x=\"39\" y=\"253.0\" text-anchor=\"end\">-40</text><path class=\"s\" d=\"M41 220.0 H45\"/><text class=\"ts\" x=\"39\" y=\"223.0\" text-anchor=\"end\">-30</text><path class=\"s\" d=\"M41 190.0 H45\"/><text class=\"ts\" x=\"39\" y=\"193.0\" text-anchor=\"end\">-20</text><path class=\"s\" d=\"M41 160.0 H45\"/><text class=\"ts\" x=\"39\" y=\"163.0\" text-anchor=\"end\">-10</text><path class=\"s\" d=\"M41 130.0 H45\"/><text class=\"ts\" x=\"39\" y=\"133.0\" text-anchor=\"end\">0</text><path class=\"s\" d=\"M41 100.0 H45\"/><text class=\"ts\" x=\"39\" y=\"103.0\" text-anchor=\"end\">10</text><path class=\"s\" d=\"M41 70.0 H45\"/><text class=\"ts\" x=\"39\" y=\"73.0\" text-anchor=\"end\">20</text><path class=\"s\" d=\"M41 40.0 H45\"/><text class=\"ts\" x=\"39\" y=\"43.0\" text-anchor=\"end\">30</text><path class=\"s\" d=\"M330 250.0 H334\"/><text class=\"ts\" x=\"336\" y=\"253.0\">0</text><path class=\"s\" d=\"M330 197.5 H334\"/><text class=\"ts\" x=\"336\" y=\"200.5\">20</text><path class=\"s\" d=\"M330 145.0 H334\"/><text class=\"ts\" x=\"336\" y=\"148.0\">40</text><path class=\"s\" d=\"M330 92.5 H334\"/><text class=\"ts\" x=\"336\" y=\"95.5\">60</text><path class=\"s\" d=\"M330 40.0 H334\"/><text class=\"ts\" x=\"336\" y=\"43.0\">80</text><text class=\"ts\" x=\"56.9\" y=\"263\" text-anchor=\"middle\">I</text><text class=\"ts\" x=\"80.6\" y=\"263\" text-anchor=\"middle\">F</text><text class=\"ts\" x=\"104.4\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"128.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"151.9\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"175.6\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"199.4\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"223.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"246.9\" y=\"263\" text-anchor=\"middle\">S</text><text class=\"ts\" x=\"270.6\" y=\"263\" text-anchor=\"middle\">O</text><text class=\"ts\" x=\"294.4\" y=\"263\" text-anchor=\"middle\">N</text><text class=\"ts\" x=\"318.1\" y=\"263\" text-anchor=\"middle\">D</text><text class=\"ts\" x=\"39\" y=\"32\" text-anchor=\"end\">°C</text><text class=\"ts\" x=\"336\" y=\"32\">mm</text><text class=\"tb\" x=\"188\" y=\"282\" text-anchor=\"middle\">średnia -8,7°C · amplituda 57°C · suma opadów 208 mm</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 197.5 L330 197.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 145.0 L330 145.0\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 92.5 L330 92.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 40.0 L330 40.0\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"52.0\" y=\"229.0\" width=\"19.3\" height=\"21.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"75.3\" y=\"234.2\" width=\"19.3\" height=\"15.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"98.7\" y=\"236.9\" width=\"19.3\" height=\"13.1\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"122.0\" y=\"229.0\" width=\"19.3\" height=\"21.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"145.3\" y=\"210.6\" width=\"19.3\" height=\"39.4\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"168.7\" y=\"171.2\" width=\"19.3\" height=\"78.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"192.0\" y=\"145.0\" width=\"19.3\" height=\"105.0\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" x=\"215.3\" y=\"150.2\" width=\"19.3\" height=\"99.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"238.7\" y=\"192.2\" width=\"19.3\" height=\"57.8\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"262.0\" y=\"210.6\" width=\"19.3\" height=\"39.4\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"285.3\" y=\"218.5\" width=\"19.3\" height=\"31.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"308.7\" y=\"226.4\" width=\"19.3\" height=\"23.6\" rx=\"2\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:1.6;stroke-dasharray:6 4\" d=\"M50 145.0 L330 145.0\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3;fill:none;stroke-linejoin:round\" d=\"M61.7 244.8 L85.0 231.6 L108.3 197.5 L131.7 158.1 L155.0 126.6 L178.3 103.0 L201.7 95.1 L225.0 105.6 L248.3 129.2 L271.7 166.0 L295.0 215.9 L318.3 239.5\"/></g><g class=\"k-cze\" data-z=\"0\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"61.7\" cy=\"244.8\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"85.0\" cy=\"231.6\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"108.3\" cy=\"197.5\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"131.7\" cy=\"158.1\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"155.0\" cy=\"126.6\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"178.3\" cy=\"103.0\" r=\"3.5\"/></g><g class=\"k-cze\" data-z=\"1\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"201.7\" cy=\"95.1\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"225.0\" cy=\"105.6\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"248.3\" cy=\"129.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"271.7\" cy=\"166.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"295.0\" cy=\"215.9\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"318.3\" cy=\"239.5\" r=\"3.5\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 40 L50 250 L330 250 L330 40\"/></g><text class=\"tx-m\" x=\"44\" y=\"254.0\" text-anchor=\"end\">−40</text><text class=\"tx-m\" x=\"336\" y=\"254.0\" text-anchor=\"start\">0</text><text class=\"tx-m\" x=\"44\" y=\"201.5\" text-anchor=\"end\">−20</text><text class=\"tx-m\" x=\"336\" y=\"201.5\" text-anchor=\"start\">20</text><text class=\"tx-m\" x=\"44\" y=\"149.0\" text-anchor=\"end\">0</text><text class=\"tx-m\" x=\"336\" y=\"149.0\" text-anchor=\"start\">40</text><text class=\"tx-m\" x=\"44\" y=\"96.5\" text-anchor=\"end\">20</text><text class=\"tx-m\" x=\"336\" y=\"96.5\" text-anchor=\"start\">60</text><text class=\"tx-m\" x=\"44\" y=\"44.0\" text-anchor=\"end\">40</text><text class=\"tx-m\" x=\"336\" y=\"44.0\" text-anchor=\"start\">80</text><text class=\"tx-m\" x=\"61.666666666666664\" y=\"265\" text-anchor=\"middle\">I</text><text class=\"tx-m\" x=\"85.0\" y=\"265\" text-anchor=\"middle\">F</text><text class=\"tx-m\" x=\"108.33333333333333\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"131.66666666666666\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"155.0\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"178.33333333333331\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"201.66666666666666\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"225.0\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"248.33333333333331\" y=\"265\" text-anchor=\"middle\">S</text><text class=\"tx-m\" x=\"271.66666666666663\" y=\"265\" text-anchor=\"middle\">O</text><text class=\"tx-m\" x=\"295.0\" y=\"265\" text-anchor=\"middle\">N</text><text class=\"tx-m\" x=\"318.3333333333333\" y=\"265\" text-anchor=\"middle\">D</text><text class=\"tx-m\" x=\"44\" y=\"30\" text-anchor=\"end\">°C</text><text class=\"tx-m\" x=\"336\" y=\"30\" text-anchor=\"start\">mm</text><text class=\"tx-m\" x=\"190\" y=\"290\" text-anchor=\"middle\">średnia −8,7°C · amplituda 57°C · opady 208 mm</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 56.875,
-       "y": 244,
-       "lx": 90,
-       "ly": 222,
+       "x": 62,
+       "y": 245,
+       "lx": 62,
+       "ly": 245,
        "n": "Mroźna zima",
        "d": "Styczeń ok. −38°C (np. Jakuck)"
       },
       {
-       "x": 199.375,
-       "y": 73,
-       "lx": 200,
-       "ly": 30,
+       "x": 202,
+       "y": 95,
+       "lx": 202,
+       "ly": 95,
        "n": "Krótkie lato",
        "d": "Lipiec ok. 19°C; tylko 3–4 miesiące powyżej 10°C"
       },
       {
-       "x": 223.125,
-       "y": 150.25,
-       "lx": 190,
-       "ly": 110,
+       "x": 225,
+       "y": 148,
+       "lx": 225,
+       "ly": 148,
        "n": "Opady letnie",
        "d": "Maksimum latem, rocznie ok. 210 mm"
       },
       {
-       "x": 294.375,
-       "y": 211,
-       "lx": 230,
-       "ly": 200,
+       "x": 80,
+       "y": 145,
+       "lx": 80,
+       "ly": 145,
        "n": "Amplituda",
        "d": "Ok. 57°C — klimat skrajnie kontynentalny"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s01f80179",
@@ -6413,34 +6420,35 @@
      "tytul": "Klimatogram: klimat zwrotnikowy suchy (pustynia)",
      "opis": "Klimatogram autorski stacji na Saharze (dane przybliżone).",
      "uwaga": "Na pustyniach duża jest dobowa amplituda temperatury — nocą bezchmurne niebo pozwala na szybkie wypromieniowanie ciepła.",
-     "svg": "<path class=\"dash\" d=\"M45 250.0 H330\"/><path class=\"dash\" d=\"M45 197.5 H330\"/><path class=\"dash\" d=\"M45 145.0 H330\"/><path class=\"dash\" d=\"M45 92.5 H330\"/><path class=\"dash\" d=\"M45 40.0 H330\"/><rect class=\"gw2\" x=\"48.0\" y=\"218.5\" width=\"17.8\" height=\"31.5\"/><rect class=\"gw2\" x=\"71.8\" y=\"229.0\" width=\"17.8\" height=\"21.0\"/><rect class=\"gw2\" x=\"95.5\" y=\"229.0\" width=\"17.8\" height=\"21.0\"/><rect class=\"gw2\" x=\"119.2\" y=\"239.5\" width=\"17.8\" height=\"10.5\"/><rect class=\"gw2\" x=\"143.0\" y=\"250.0\" width=\"17.8\" height=\"0.0\"/><rect class=\"gw2\" x=\"166.8\" y=\"250.0\" width=\"17.8\" height=\"0.0\"/><rect class=\"gw2\" x=\"190.5\" y=\"250.0\" width=\"17.8\" height=\"0.0\"/><rect class=\"gw2\" x=\"214.2\" y=\"239.5\" width=\"17.8\" height=\"10.5\"/><rect class=\"gw2\" x=\"238.0\" y=\"250.0\" width=\"17.8\" height=\"0.0\"/><rect class=\"gw2\" x=\"261.8\" y=\"239.5\" width=\"17.8\" height=\"10.5\"/><rect class=\"gw2\" x=\"285.5\" y=\"229.0\" width=\"17.8\" height=\"21.0\"/><rect class=\"gw2\" x=\"309.2\" y=\"218.5\" width=\"17.8\" height=\"31.5\"/><polyline class=\"hot\" fill=\"none\" points=\"56.9,181.8 80.6,171.2 104.4,150.2 128.1,124.0 151.9,103.0 175.6,87.2 199.4,82.0 223.1,82.0 246.9,97.8 270.6,118.8 294.4,150.2 318.1,176.5\"/><circle class=\"hotf\" cx=\"56.9\" cy=\"181.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"80.6\" cy=\"171.2\" r=\"2.4\"/><circle class=\"hotf\" cx=\"104.4\" cy=\"150.2\" r=\"2.4\"/><circle class=\"hotf\" cx=\"128.1\" cy=\"124.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"151.9\" cy=\"103.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"175.6\" cy=\"87.2\" r=\"2.4\"/><circle class=\"hotf\" cx=\"199.4\" cy=\"82.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"223.1\" cy=\"82.0\" r=\"2.4\"/><circle class=\"hotf\" cx=\"246.9\" cy=\"97.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"270.6\" cy=\"118.8\" r=\"2.4\"/><circle class=\"hotf\" cx=\"294.4\" cy=\"150.2\" r=\"2.4\"/><circle class=\"hotf\" cx=\"318.1\" cy=\"176.5\" r=\"2.4\"/><path data-z=\"2\" class=\"s\" d=\"M45 40 V250 H330 V40\"/><path class=\"s\" d=\"M41 250.0 H45\"/><text class=\"ts\" x=\"39\" y=\"253.0\" text-anchor=\"end\">0</text><path class=\"s\" d=\"M41 197.5 H45\"/><text class=\"ts\" x=\"39\" y=\"200.5\" text-anchor=\"end\">10</text><path class=\"s\" d=\"M41 145.0 H45\"/><text class=\"ts\" x=\"39\" y=\"148.0\" text-anchor=\"end\">20</text><path class=\"s\" d=\"M41 92.5 H45\"/><text class=\"ts\" x=\"39\" y=\"95.5\" text-anchor=\"end\">30</text><path class=\"s\" d=\"M41 40.0 H45\"/><text class=\"ts\" x=\"39\" y=\"43.0\" text-anchor=\"end\">40</text><path class=\"s\" d=\"M330 250.0 H334\"/><text class=\"ts\" x=\"336\" y=\"253.0\">0</text><path class=\"s\" d=\"M330 197.5 H334\"/><text class=\"ts\" x=\"336\" y=\"200.5\">5</text><path class=\"s\" d=\"M330 145.0 H334\"/><text class=\"ts\" x=\"336\" y=\"148.0\">10</text><path class=\"s\" d=\"M330 92.5 H334\"/><text class=\"ts\" x=\"336\" y=\"95.5\">15</text><path class=\"s\" d=\"M330 40.0 H334\"/><text class=\"ts\" x=\"336\" y=\"43.0\">20</text><text class=\"ts\" x=\"56.9\" y=\"263\" text-anchor=\"middle\">I</text><text class=\"ts\" x=\"80.6\" y=\"263\" text-anchor=\"middle\">F</text><text class=\"ts\" x=\"104.4\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"128.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"151.9\" y=\"263\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"175.6\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"199.4\" y=\"263\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"223.1\" y=\"263\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"246.9\" y=\"263\" text-anchor=\"middle\">S</text><text class=\"ts\" x=\"270.6\" y=\"263\" text-anchor=\"middle\">O</text><text class=\"ts\" x=\"294.4\" y=\"263\" text-anchor=\"middle\">N</text><text class=\"ts\" x=\"318.1\" y=\"263\" text-anchor=\"middle\">D</text><text class=\"ts\" x=\"39\" y=\"32\" text-anchor=\"end\">°C</text><text class=\"ts\" x=\"336\" y=\"32\">mm</text><text class=\"tb\" x=\"188\" y=\"282\" text-anchor=\"middle\">średnia 23,4°C · amplituda 19°C · suma opadów 15 mm</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 197.5 L330 197.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 145.0 L330 145.0\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 92.5 L330 92.5\"/><path class=\"l\" style=\"stroke-width:1;opacity:.25\" d=\"M50 40.0 L330 40.0\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"52.0\" y=\"218.5\" width=\"19.3\" height=\"31.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"75.3\" y=\"229.0\" width=\"19.3\" height=\"21.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"98.7\" y=\"229.0\" width=\"19.3\" height=\"21.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"122.0\" y=\"239.5\" width=\"19.3\" height=\"10.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"145.3\" y=\"250.0\" width=\"19.3\" height=\"0.0\" rx=\"2\"/></g><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" x=\"168.7\" y=\"250.0\" width=\"19.3\" height=\"0.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"192.0\" y=\"250.0\" width=\"19.3\" height=\"0.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"215.3\" y=\"239.5\" width=\"19.3\" height=\"10.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"238.7\" y=\"250.0\" width=\"19.3\" height=\"0.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"262.0\" y=\"239.5\" width=\"19.3\" height=\"10.5\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"285.3\" y=\"229.0\" width=\"19.3\" height=\"21.0\" rx=\"2\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"308.7\" y=\"218.5\" width=\"19.3\" height=\"31.5\" rx=\"2\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3;fill:none;stroke-linejoin:round\" d=\"M61.7 181.8 L85.0 171.2 L108.3 150.2 L131.7 124.0 L155.0 103.0 L178.3 87.2 L201.7 82.0 L225.0 82.0 L248.3 97.8 L271.7 118.8 L295.0 150.2 L318.3 176.5\"/></g><g class=\"k-cze\" data-z=\"1\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"61.7\" cy=\"181.8\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"85.0\" cy=\"171.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"108.3\" cy=\"150.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"131.7\" cy=\"124.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"155.0\" cy=\"103.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"178.3\" cy=\"87.2\" r=\"3.5\"/></g><g class=\"k-cze\" data-z=\"0\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"201.7\" cy=\"82.0\" r=\"5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"225.0\" cy=\"82.0\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"248.3\" cy=\"97.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"271.7\" cy=\"118.8\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"295.0\" cy=\"150.2\" r=\"3.5\"/></g><g class=\"k-cze\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:1.5\" cx=\"318.3\" cy=\"176.5\" r=\"3.5\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 40 L50 250 L330 250 L330 40\"/></g><text class=\"tx-m\" x=\"44\" y=\"254.0\" text-anchor=\"end\">0</text><text class=\"tx-m\" x=\"336\" y=\"254.0\" text-anchor=\"start\">0</text><text class=\"tx-m\" x=\"44\" y=\"201.5\" text-anchor=\"end\">10</text><text class=\"tx-m\" x=\"336\" y=\"201.5\" text-anchor=\"start\">5</text><text class=\"tx-m\" x=\"44\" y=\"149.0\" text-anchor=\"end\">20</text><text class=\"tx-m\" x=\"336\" y=\"149.0\" text-anchor=\"start\">10</text><text class=\"tx-m\" x=\"44\" y=\"96.5\" text-anchor=\"end\">30</text><text class=\"tx-m\" x=\"336\" y=\"96.5\" text-anchor=\"start\">15</text><text class=\"tx-m\" x=\"44\" y=\"44.0\" text-anchor=\"end\">40</text><text class=\"tx-m\" x=\"336\" y=\"44.0\" text-anchor=\"start\">20</text><text class=\"tx-m\" x=\"61.666666666666664\" y=\"265\" text-anchor=\"middle\">I</text><text class=\"tx-m\" x=\"85.0\" y=\"265\" text-anchor=\"middle\">F</text><text class=\"tx-m\" x=\"108.33333333333333\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"131.66666666666666\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"155.0\" y=\"265\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"178.33333333333331\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"201.66666666666666\" y=\"265\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"225.0\" y=\"265\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"248.33333333333331\" y=\"265\" text-anchor=\"middle\">S</text><text class=\"tx-m\" x=\"271.66666666666663\" y=\"265\" text-anchor=\"middle\">O</text><text class=\"tx-m\" x=\"295.0\" y=\"265\" text-anchor=\"middle\">N</text><text class=\"tx-m\" x=\"318.3333333333333\" y=\"265\" text-anchor=\"middle\">D</text><text class=\"tx-m\" x=\"44\" y=\"30\" text-anchor=\"end\">°C</text><text class=\"tx-m\" x=\"336\" y=\"30\" text-anchor=\"start\">mm</text><text class=\"tx-m\" x=\"190\" y=\"290\" text-anchor=\"middle\">średnia 23,4°C · amplituda 19°C · opady 15 mm</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 199.375,
+       "x": 202,
        "y": 82,
-       "lx": 200,
-       "ly": 30,
+       "lx": 202,
+       "ly": 82,
        "n": "Upalne lato",
        "d": "Średnio ponad 30°C"
       },
       {
-       "x": 56.875,
-       "y": 181.75,
-       "lx": 95,
-       "ly": 90,
+       "x": 62,
+       "y": 182,
+       "lx": 62,
+       "ly": 182,
        "n": "Ciepła zima",
        "d": "Ok. 13°C"
       },
       {
-       "x": 175.625,
-       "y": 247,
-       "lx": 170,
-       "ly": 200,
+       "x": 178,
+       "y": 248,
+       "lx": 178,
+       "ly": 248,
        "n": "Brak opadów",
        "d": "Rocznie ok. 15 mm — wyż zwrotnikowy"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s229783ff",
@@ -6448,42 +6456,43 @@
      "tytul": "Monsun letni i zimowy w Azji Południowej",
      "opis": "Sezonowa zmiana kierunku wiatrów nad Azją Południową (schemat).",
      "uwaga": "Monsun wynika z różnic w nagrzewaniu lądu i oceanu oraz przesuwania się strefy zbieżności. Najwyższe opady na świecie notuje się na stokach Himalajów i wzgórz Khasi (Czerrapundżi).",
-     "svg": "<rect data-z=\"1\" class=\"gw2\" x=\"5\" y=\"20\" width=\"190\" height=\"230\"/><path data-z=\"0\" class=\"gl ol\" d=\"M5 20 H195 V110 L145 112 L115 125 L100 185 L85 125 L55 112 L5 110 Z\"/><path class=\"gs\" d=\"M25 60 Q100 30 175 60 L165 70 Q100 45 35 70 Z\"/><path class=\"s\" d=\"M45.0 215.0 L65.0 150.0\"/><path class=\"d\" d=\"M65.0 150.0 L66.2 157.9 L59.6 155.9 Z\"/><path class=\"s\" d=\"M100.0 215.0 L100.0 150.0\"/><path class=\"d\" d=\"M100.0 150.0 L103.5 157.2 L96.5 157.2 Z\"/><path class=\"s\" d=\"M155.0 215.0 L135.0 150.0\"/><path class=\"d\" d=\"M135.0 150.0 L140.4 155.9 L133.8 157.9 Z\"/><path data-z=\"2\" class=\"gk\" d=\"M117 112 q-10 0 -10 -8 q0 -9 11 -8 q4 -10 16 -7 q10 -6 17 3 q10 0 10 8 q0 8 -10 8 Z\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M119 118 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M129 118 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M139 118 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M149 118 l-3 10\"/><text class=\"tb\" x=\"100\" y=\"90\" text-anchor=\"middle\">N</text><text class=\"tb\" x=\"100\" y=\"240\" text-anchor=\"middle\">W</text><text class=\"tb\" x=\"100\" y=\"268\" text-anchor=\"middle\">LATO — monsun letni</text><rect class=\"gw2\" x=\"205\" y=\"20\" width=\"190\" height=\"230\"/><path data-z=\"3\" class=\"gl ol\" d=\"M205 20 H395 V110 L345 112 L315 125 L300 185 L285 125 L255 112 L205 110 Z\"/><path class=\"gs\" d=\"M225 60 Q300 30 375 60 L365 70 Q300 45 235 70 Z\"/><path class=\"s\" d=\"M265.0 150.0 L245.0 215.0\"/><path class=\"d\" d=\"M245.0 215.0 L243.8 207.1 L250.4 209.1 Z\"/><path class=\"s\" d=\"M300.0 150.0 L300.0 215.0\"/><path class=\"d\" d=\"M300.0 215.0 L296.5 207.8 L303.5 207.8 Z\"/><path class=\"s\" d=\"M335.0 150.0 L355.0 215.0\"/><path class=\"d\" d=\"M355.0 215.0 L349.6 209.1 L356.2 207.1 Z\"/><text class=\"tb\" x=\"300\" y=\"90\" text-anchor=\"middle\">W</text><text class=\"tb\" x=\"300\" y=\"240\" text-anchor=\"middle\">N</text><text class=\"tb\" x=\"300\" y=\"268\" text-anchor=\"middle\">ZIMA — monsun zimowy</text><text class=\"ts\" x=\"200\" y=\"290\" text-anchor=\"middle\">W — wyż, N — niż; strzałki — kierunek wiatru przy ziemi</text>",
+     "svg": "<g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none;opacity:.8\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.5\" d=\"M200 0 L200 300\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M2 0 L198 0 L198 110 L132 120 L100 196 L68 120 L2 112Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M202 0 L398 0 L398 110 L332 120 L300 196 L268 120 L202 112Z\"/></g><text class=\"tx-b\" x=\"16\" y=\"290\" text-anchor=\"start\">lato</text><text class=\"tx-b\" x=\"216\" y=\"290\" text-anchor=\"start\">zima</text><g class=\"k-cze\" data-z=\"0\"><circle class=\"w\" cx=\"100\" cy=\"50\" r=\"16\"/></g><text class=\"tx-b\" x=\"100\" y=\"56\" text-anchor=\"middle\">N</text><g class=\"k-nie\" data-z=\"1\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"100\" cy=\"250\" r=\"16\"/></g><text class=\"tx-b\" x=\"100\" y=\"256\" text-anchor=\"middle\">W</text><g class=\"k-nie\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M80 236 L61.8 148.8\"/><polygon class=\"p\" points=\"60.0,140.0 66.7,147.8 56.9,149.8\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M120 236 L138.2 148.8\"/><polygon class=\"p\" points=\"140.0,140.0 143.1,149.8 133.3,147.8\"/></g></g><g class=\"k-nie\" data-z=\"2\"><g class=\"k-neu\"><path class=\"l\" style=\"fill:var(--surface);stroke-width:2;stroke-linejoin:round\" d=\"M73.0 110.4 a9.9 9.9 0 0 1 1.8 -18.9 a14.4 14.4 0 0 1 26.1 -8.1 a10.8 10.8 0 0 1 20.7 10.8 a8.1 8.1 0 0 1 5.4 16.2Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M82 116 L77 134\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M92 116 L87 134\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M102 116 L97 134\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M112 116 L107 134\"/></g></g><g class=\"k-nie\" data-z=\"3\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"300\" cy=\"50\" r=\"16\"/></g><text class=\"tx-b\" x=\"300\" y=\"56\" text-anchor=\"middle\">W</text><g class=\"k-pom\"><g class=\"k-pom\"><path class=\"l\" style=\"stroke-width:3\" d=\"M286 70 L264.3 151.3\"/><polygon class=\"p\" points=\"262.0,160.0 259.5,150.0 269.2,152.6\"/></g><g class=\"k-pom\"><path class=\"l\" style=\"stroke-width:3\" d=\"M314 70 L335.7 151.3\"/><polygon class=\"p\" points=\"338.0,160.0 330.8,152.6 340.5,150.0\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 115,
-       "y": 88,
-       "lx": 130,
-       "ly": 32,
+       "x": 100,
+       "y": 50,
+       "lx": 100,
+       "ly": 50,
        "n": "Niż nad lądem",
        "d": "Latem ląd się nagrzewa — powstaje niż"
       },
       {
-       "x": 115,
-       "y": 238,
-       "lx": 140,
-       "ly": 225,
+       "x": 100,
+       "y": 250,
+       "lx": 100,
+       "ly": 250,
        "n": "Wyż nad oceanem",
        "d": "Chłodniejszy ocean latem"
       },
       {
-       "x": 130,
-       "y": 108,
-       "lx": 150,
-       "ly": 150,
+       "x": 100,
+       "y": 100,
+       "lx": 100,
+       "ly": 100,
        "n": "Ulewy",
        "d": "Wilgotne powietrze znad oceanu — pora deszczowa (VI–IX)"
       },
       {
-       "x": 312,
-       "y": 88,
-       "lx": 290,
-       "ly": 62,
+       "x": 300,
+       "y": 50,
+       "lx": 300,
+       "ly": 50,
        "n": "Wyż azjatycki",
        "d": "Zimą wychłodzony ląd — suche wiatry od lądu"
       }
-     ]
+     ],
+     "v2": true
     }
    ]
   }

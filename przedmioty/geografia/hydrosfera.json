@@ -1423,50 +1423,51 @@
      "tytul": "Profil dna oceanu: szelf, stok, rów",
      "opis": "Schematyczny przekrój przez brzeg kontynentu i dno oceanu (pionowo przesadzony) — rysunek autorski IndexLab.",
      "uwaga": "Szelf to podwodne przedłużenie kontynentu — najbardziej produktywna biologicznie i gospodarczo część oceanu (np. Morze Północne, Zatoka Perska). Rowy oceaniczne występują głównie wokół Pacyfiku.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"60\"/><rect class=\"gw\" x=\"0\" y=\"60\" width=\"400\" height=\"240\"/><path class=\"gl ol\" d=\"M0 40 H60 L66 75 H120 L150 85 L200 220 L240 240 H290 L305 290 L315 290 L330 200 L360 150 L400 130 V300 H0 Z\"/><path class=\"dash\" d=\"M0 60 H400\"/><text class=\"ts\" x=\"392\" y=\"56\" text-anchor=\"end\">poziom morza</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"60\"/><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"60\" width=\"400\" height=\"240\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.4;stroke-dasharray:6 4\" d=\"M0 60 L400 60\"/></g><text class=\"tx-m\" x=\"392\" y=\"54\" text-anchor=\"end\">poziom morza</text><g class=\"k-pom\"><path class=\"w\" d=\"M0 300 L0 40 L60 40 L66 75 L120 75 L150 85 L200 220 L240 240 L290 240 L305 290 L315 290 L330 200 L360 150 L400 130 L400 300Z\"/></g><g class=\"k-zie\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:4\" d=\"M66 75 L150 85\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4\" d=\"M150 85 L200 220\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4\" d=\"M240 240 L290 240\"/></g><g class=\"k-nie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4\" d=\"M290 240 L305 290 L315 290 L330 200\"/></g><g class=\"k-cze\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:4\" d=\"M330 200 L360 150 L400 130\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M0 40 L60 40 L66 75 L0 75Z\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 100,
-       "y": 75,
-       "lx": 140,
-       "ly": 110,
+       "x": 104,
+       "y": 80,
+       "lx": 104,
+       "ly": 80,
        "n": "Szelf",
        "d": "Płytka część dna do ok. 200 m — łowiska, ropa i gaz"
       },
       {
        "x": 175,
-       "y": 140,
-       "lx": 200,
-       "ly": 160,
+       "y": 152,
+       "lx": 175,
+       "ly": 152,
        "n": "Stok kontynentalny",
        "d": "Stromy spadek do głębi oceanicznej"
       },
       {
        "x": 265,
        "y": 240,
-       "lx": 150,
-       "ly": 260,
+       "lx": 265,
+       "ly": 240,
        "n": "Równina abisalna",
        "d": "Płaskie dno na głębokości 4–6 km"
       },
       {
        "x": 310,
-       "y": 288,
-       "lx": 285,
-       "ly": 280,
+       "y": 272,
+       "lx": 310,
+       "ly": 272,
        "n": "Rów oceaniczny",
        "d": "Najgłębsze miejsca nad strefą subdukcji (do ok. 11 km)"
       },
       {
        "x": 360,
        "y": 150,
-       "lx": 340,
-       "ly": 100,
+       "lx": 360,
+       "ly": 150,
        "n": "Łuk wysp / góry",
        "d": "Wypiętrzenie po drugiej stronie rowu"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sa0638aab",
@@ -1474,50 +1475,51 @@
      "tytul": "Wiry prądów oceanicznych (model oceanu)",
      "opis": "Model krążenia wód powierzchniowych w oceanie między dwoma kontynentami — rysunek autorski IndexLab.",
      "uwaga": "Wiry oceaniczne napędzają pasaty i wiatry zachodnie, a siła Coriolisa skręca ruch wody. Efekt: zachodnie wybrzeża kontynentów w strefie zwrotnikowej są chłodne i suche (pustynie nadbrzeżne), wschodnie — ciepłe i wilgotne.",
-     "svg": "<rect class=\"gw\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"dash\" d=\"M0 150 H400\"/><text class=\"ts\" x=\"4\" y=\"146\">równik</text><path class=\"gl ol\" d=\"M0 20 H40 C50 80 45 220 35 280 H0 Z\"/><path class=\"gl ol\" d=\"M400 20 H360 C350 80 355 220 365 280 H400 Z\"/><path data-z=\"0\" class=\"hot\" fill=\"none\" d=\"M80 135 C75 100 85 70 110 58\" style=\"stroke-width:2.4\"/><path class=\"hot\" d=\"M84.0 90.0 L92.0 74.0\"/><path class=\"hot\" d=\"M91.6 81.0 L92.0 74.0 L86.7 78.5\"/><path data-z=\"4\" class=\"s\" fill=\"none\" d=\"M110 58 C170 45 240 45 290 58\" style=\"stroke-width:2.4\"/><path class=\"s\" d=\"M190.0 49.0 L215.0 49.0\"/><path class=\"s\" d=\"M208.6 51.7 L215.0 49.0 L208.6 46.3\"/><path data-z=\"1\" class=\"cold\" fill=\"none\" d=\"M290 58 C315 70 325 100 320 135\" style=\"stroke-width:2.4\"/><path class=\"cold\" d=\"M320.0 105.0 L321.0 122.0\"/><path class=\"cold\" d=\"M317.9 115.7 L321.0 122.0 L323.3 115.4\"/><path class=\"hot\" fill=\"none\" d=\"M320 135 C250 142 150 142 80 135\" style=\"stroke-width:2.4\"/><path class=\"hot\" d=\"M220.0 141.0 L190.0 141.0\"/><path class=\"hot\" d=\"M196.4 138.3 L190.0 141.0 L196.4 143.7\"/><path class=\"hot\" fill=\"none\" d=\"M80 165 C75 200 85 230 110 242\" style=\"stroke-width:2.4\"/><path class=\"hot\" d=\"M84.0 210.0 L92.0 226.0\"/><path class=\"hot\" d=\"M86.7 221.5 L92.0 226.0 L91.6 219.0\"/><path data-z=\"3\" class=\"s\" fill=\"none\" d=\"M110 242 C170 255 240 255 290 242\" style=\"stroke-width:2.4\"/><path class=\"s\" d=\"M190.0 251.0 L215.0 251.0\"/><path class=\"s\" d=\"M208.6 253.7 L215.0 251.0 L208.6 248.3\"/><path class=\"cold\" fill=\"none\" d=\"M290 242 C315 230 325 200 320 165\" style=\"stroke-width:2.4\"/><path class=\"cold\" d=\"M321.0 195.0 L320.0 178.0\"/><path class=\"cold\" d=\"M323.1 184.3 L320.0 178.0 L317.7 184.6\"/><path class=\"hot\" fill=\"none\" d=\"M320 165 C250 158 150 158 80 165\" style=\"stroke-width:2.4\"/><path class=\"hot\" d=\"M220.0 159.0 L190.0 159.0\"/><path class=\"hot\" d=\"M196.4 156.3 L190.0 159.0 L196.4 161.7\"/><text class=\"tb\" x=\"20\" y=\"14\">kontynent W</text><text class=\"tb\" x=\"380\" y=\"14\" text-anchor=\"end\">kontynent E</text>",
+     "svg": "<g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none;opacity:.8\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M0 0 L56 0 L56 300 L0 300Z\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M344 0 L400 0 L400 300 L344 300Z\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;stroke-dasharray:4 4;opacity:.6\" d=\"M56 150 L344 150\"/></g><g class=\"k-cze\" data-z=\"0\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M84 126 L84.0 49.0\"/><polygon class=\"p\" points=\"84.0,40.0 89.0,49.0 79.0,49.0\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M84 174 L84.0 251.0\"/><polygon class=\"p\" points=\"84.0,260.0 79.0,251.0 89.0,251.0\"/></g></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.6\" d=\"M100 28 L291.0 28.0\"/><polygon class=\"p\" points=\"300.0,28.0 291.0,33.0 291.0,23.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.6\" d=\"M100 272 L291.0 272.0\"/><polygon class=\"p\" points=\"300.0,272.0 291.0,277.0 291.0,267.0\"/></g></g><g class=\"k-nie\" data-z=\"1\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M316 40 L316.0 117.0\"/><polygon class=\"p\" points=\"316.0,126.0 311.0,117.0 321.0,117.0\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M316 260 L316.0 183.0\"/><polygon class=\"p\" points=\"316.0,174.0 321.0,183.0 311.0,183.0\"/></g></g><g class=\"k-zie\" data-z=\"2\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M300 136 L109.0 136.0\"/><polygon class=\"p\" points=\"100.0,136.0 109.0,131.0 109.0,141.0\"/></g><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M300 164 L109.0 164.0\"/><polygon class=\"p\" points=\"100.0,164.0 109.0,159.0 109.0,169.0\"/></g></g><g class=\"k-neu\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:2;fill:none;stroke-dasharray:3 5\" d=\"M240 82 A40 26 0 1 1 236 72\"/><polygon class=\"p\" points=\"236,72 228,64 226,78\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:2;fill:none;stroke-dasharray:3 5\" d=\"M240 218 A40 26 0 1 0 236 228\"/><polygon class=\"p\" points=\"236,228 228,236 226,222\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 82,
-       "y": 100,
-       "lx": 100,
-       "ly": 95,
+       "x": 84,
+       "y": 84,
+       "lx": 84,
+       "ly": 84,
        "n": "Prąd ciepły przy E brzegu",
        "d": "Wschodnie wybrzeża kontynentów: ciepłe prądy (Golfsztrom, Brazylijski)"
       },
       {
-       "x": 321,
-       "y": 100,
-       "lx": 300,
-       "ly": 75,
+       "x": 316,
+       "y": 84,
+       "lx": 316,
+       "ly": 84,
        "n": "Prąd zimny przy W brzegu",
        "d": "Zachodnie wybrzeża: zimne prądy (Kanaryjski, Kalifornijski)"
       },
       {
        "x": 200,
-       "y": 141,
-       "lx": 120,
-       "ly": 125,
+       "y": 136,
+       "lx": 200,
+       "ly": 136,
        "n": "Prądy równikowe",
        "d": "Pasaty pchają wodę ze wschodu na zachód"
       },
       {
-       "x": 250,
-       "y": 250,
+       "x": 200,
+       "y": 218,
        "lx": 200,
-       "ly": 280,
+       "ly": 218,
        "n": "Wir półkuli S",
        "d": "Krąży przeciwnie do ruchu wskazówek zegara"
       },
       {
-       "x": 250,
-       "y": 50,
-       "lx": 260,
-       "ly": 25,
+       "x": 200,
+       "y": 82,
+       "lx": 200,
+       "ly": 82,
        "n": "Wir półkuli N",
        "d": "Krąży zgodnie z ruchem wskazówek zegara"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sdabb902f",
@@ -1525,42 +1527,43 @@
      "tytul": "Powstawanie atolu (teoria Darwina)",
      "opis": "Etapy przekształcania wyspy wulkanicznej w atol — rysunek autorski IndexLab.",
      "uwaga": "Koralowce żyją tylko w ciepłej, płytkiej i przejrzystej wodzie, dlatego rosną ku górze, gdy dno osiada. Atole są typowe dla Pacyfiku i Oceanu Indyjskiego (Malediwy).",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect data-z=\"2\" class=\"gw\" x=\"0\" y=\"140\" width=\"400\" height=\"160\"/><path data-z=\"0\" class=\"gs ol\" d=\"M15 290 L58 40 L82 40 L125 290 Z\"/><path class=\"gc ol\" d=\"M30 140 h14 v10 h-14 Z M96 140 h14 v10 h-14 Z\"/><path data-z=\"1\" class=\"gs ol\" d=\"M145 290 L188 85 L212 85 L255 290 Z\"/><path class=\"gc ol\" d=\"M160 140 h14 v10 h-14 Z M226 140 h14 v10 h-14 Z\"/><path class=\"gs ol\" d=\"M275 290 L318 170 L342 170 L385 290 Z\"/><path class=\"gc ol\" d=\"M290 140 h14 v10 h-14 Z M356 140 h14 v10 h-14 Z\"/><path data-z=\"3\" class=\"gc ol\" d=\"M288 130 h18 v12 h-18 Z M354 130 h18 v12 h-18 Z\"/><text class=\"ts\" x=\"70\" y=\"292\" text-anchor=\"middle\">1</text><text class=\"ts\" x=\"200\" y=\"292\" text-anchor=\"middle\">2</text><text class=\"ts\" x=\"330\" y=\"292\" text-anchor=\"middle\">3</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"150\"/><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"150\" width=\"400\" height=\"150\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.4\" d=\"M133 20 L133 280 M266 20 L266 280\"/></g><text class=\"tx-b\" x=\"66\" y=\"30\" text-anchor=\"middle\">1</text><text class=\"tx-b\" x=\"200\" y=\"30\" text-anchor=\"middle\">2</text><text class=\"tx-b\" x=\"333\" y=\"30\" text-anchor=\"middle\">3</text><g class=\"k-zie\" data-z=\"0\"><path class=\"w\" d=\"M10 150 L49.2 70 L82.8 70 L122 150Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M8 150 L16 142 L26 150Z M106 150 L116 142 L124 150Z\"/></g><g class=\"k-neu\"><path class=\"w\" style=\"opacity:.5\" d=\"M140 260 L180 120 L220 120 L260 260Z\"/></g><g class=\"k-zie\" data-z=\"1\"><path class=\"w\" d=\"M178 150 L192 124 L208 124 L222 150Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M146 150 L152 134 L160 134 L166 150Z M234 150 L240 134 L248 134 L254 150Z\"/></g><g class=\"k-neu\"><path class=\"w\" style=\"opacity:.5\" d=\"M276 270 L312 170 L354 170 L390 270Z\"/></g><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" style=\"fill:var(--sch-cyto)\" x=\"296\" y=\"140\" width=\"74\" height=\"10\"/></g><g class=\"k-pom\" data-z=\"3\"><path class=\"w\" d=\"M276 152 L284 134 L296 134 L298 152Z M370 152 L372 134 L384 134 L392 152Z\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 70,
-       "y": 60,
-       "lx": 120,
-       "ly": 30,
+       "x": 66,
+       "y": 100,
+       "lx": 66,
+       "ly": 100,
        "n": "Wyspa wulkaniczna",
        "d": "Rafa obrzeżająca rośnie przy brzegu"
       },
       {
        "x": 200,
-       "y": 110,
-       "lx": 240,
-       "ly": 70,
+       "y": 130,
+       "lx": 200,
+       "ly": 130,
        "n": "Wulkan osiada",
        "d": "Wyspa się zanurza, rafa rośnie ku górze — rafa barierowa"
       },
       {
-       "x": 330,
-       "y": 150,
-       "lx": 280,
-       "ly": 230,
+       "x": 333,
+       "y": 145,
+       "lx": 333,
+       "ly": 145,
        "n": "Laguna",
        "d": "Wulkan pod wodą — w środku płytka laguna"
       },
       {
-       "x": 300,
-       "y": 135,
-       "lx": 350,
-       "ly": 95,
+       "x": 384,
+       "y": 130,
+       "lx": 384,
+       "ly": 130,
        "n": "Atol",
        "d": "Pierścień raf wystający nad poziom morza"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s7b248a3e",
@@ -1568,42 +1571,43 @@
      "tytul": "Pływy syzygijne i kwadraturowe",
      "opis": "Uproszczony układ Słońce–Ziemia–Księżyc (bez skali) i kształt „garbu” pływowego — rysunek autorski IndexLab.",
      "uwaga": "Pływy syzygijne występują dwa razy w miesiącu (nów i pełnia), kwadraturowe — w pierwszej i ostatniej kwadrze. W Bałtyku pływy są bardzo małe (kilka cm).",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><circle data-z=\"3\" class=\"hotf\" cx=\"30\" cy=\"80\" r=\"22\"/><circle class=\"hotf\" cx=\"30\" cy=\"225\" r=\"22\"/><ellipse class=\"gw ol\" cx=\"190\" cy=\"80\" rx=\"48\" ry=\"36\"/><circle class=\"gl ol\" cx=\"190\" cy=\"80\" r=\"26\"/><circle data-z=\"0\" class=\"gs2 ol\" cx=\"300\" cy=\"80\" r=\"10\"/><ellipse class=\"gw ol\" cx=\"190\" cy=\"225\" rx=\"36\" ry=\"46\"/><circle class=\"gl ol\" cx=\"190\" cy=\"225\" r=\"26\"/><circle data-z=\"1\" class=\"gs2 ol\" cx=\"190\" cy=\"160\" r=\"10\"/><path data-z=\"2\" class=\"dash\" d=\"M52 80 H290\"/><path class=\"dash\" d=\"M52 225 H160 M190 199 V170\"/><text class=\"tb\" x=\"390\" y=\"18\" text-anchor=\"end\">pływy syzygijne (nów, pełnia)</text><text class=\"tb\" x=\"390\" y=\"270\" text-anchor=\"end\">pływy kwadraturowe (kwadry)</text>",
+     "svg": "<g class=\"k-zol\" data-z=\"3\"><circle class=\"w\" cx=\"-10\" cy=\"150\" r=\"56\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;stroke-dasharray:4 6;opacity:.6\" d=\"M46 80 L360 80\"/></g><g class=\"k-nie\" data-z=\"2\"><ellipse class=\"w\" style=\"opacity:.9\" cx=\"200\" cy=\"80\" rx=\"46\" ry=\"30\"/></g><g class=\"k-zie\"><circle class=\"w\" cx=\"200\" cy=\"80\" r=\"26\"/></g><g class=\"k-neu\" data-z=\"0\"><circle class=\"w\" cx=\"340\" cy=\"80\" r=\"12\"/></g><g class=\"k-nie\"><ellipse class=\"w\" style=\"opacity:.9\" cx=\"200\" cy=\"216\" rx=\"38\" ry=\"32\"/></g><g class=\"k-zie\"><circle class=\"w\" cx=\"200\" cy=\"216\" r=\"26\"/></g><g class=\"k-neu\" data-z=\"1\"><circle class=\"w\" cx=\"200\" cy=\"284\" r=\"12\"/></g><text class=\"tx-m\" x=\"390\" y=\"30\" text-anchor=\"end\">syzygia</text><text class=\"tx-m\" x=\"390\" y=\"210\" text-anchor=\"end\">kwadratura</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 300,
+       "x": 340,
        "y": 80,
-       "lx": 275,
-       "ly": 120,
+       "lx": 340,
+       "ly": 80,
        "n": "Księżyc w linii",
        "d": "Przyciąganie Księżyca i Słońca sumuje się — największe pływy"
       },
       {
-       "x": 190,
-       "y": 160,
-       "lx": 165,
-       "ly": 170,
+       "x": 200,
+       "y": 284,
+       "lx": 200,
+       "ly": 284,
        "n": "Księżyc pod kątem 90°",
        "d": "Siły częściowo się znoszą — najmniejsze pływy"
       },
       {
-       "x": 238,
+       "x": 252,
        "y": 80,
-       "lx": 270,
-       "ly": 45,
+       "lx": 252,
+       "ly": 80,
        "n": "Wybrzuszenie wody",
        "d": "Ocean wydłużony wzdłuż linii przyciągania"
       },
       {
-       "x": 30,
-       "y": 80,
-       "lx": 60,
-       "ly": 30,
+       "x": 36,
+       "y": 150,
+       "lx": 36,
+       "ly": 150,
        "n": "Słońce",
        "d": "Wpływ ok. 2 razy słabszy niż Księżyca"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sdab9ba9d",
@@ -1611,50 +1615,51 @@
      "tytul": "Bałtyk w przekroju — haloklina i wlewy",
      "opis": "Uproszczony przekrój Bałtyku od Cieśnin Duńskich do Głębi Gotlandzkiej (głębokości przesadzone) — rysunek autorski IndexLab.",
      "uwaga": "Bałtyk jest morzem śródlądowym o słabej wymianie wód. Duże wlewy zdarzają się rzadko (co kilka–kilkanaście lat), dlatego w głębiach rozwijają się strefy beztlenowe, nasilane eutrofizacją.",
-     "svg": "<rect class=\"gk\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path data-z=\"0\" class=\"gw ol\" d=\"M0 60 H400 V150 C330 200 300 230 250 240 C200 250 150 200 100 180 C60 170 30 150 0 140 Z\"/><path data-z=\"2\" class=\"gw2\" d=\"M0 128 C60 150 100 168 140 190 C180 215 230 238 260 236 C300 220 340 190 400 152 V150 C380 140 300 135 260 140 C200 142 120 125 0 115 Z\"/><path data-z=\"1\" class=\"dash\" d=\"M0 118 C120 128 200 142 260 140 C300 136 380 140 400 150\"/><path class=\"gs ol\" d=\"M0 140 C30 150 60 170 100 180 C150 200 200 250 250 240 C300 230 330 200 400 150 V300 H0 Z\"/><path data-z=\"3\" class=\"hot\" d=\"M20.0 135.0 L120.0 170.0\"/><path class=\"hot\" d=\"M113.0 170.4 L120.0 170.0 L114.8 165.3\"/><path data-z=\"4\" class=\"cold\" d=\"M300.0 80.0 L60.0 80.0\"/><path class=\"cold\" d=\"M66.4 77.3 L60.0 80.0 L66.4 82.7\"/><text class=\"ts\" x=\"8\" y=\"52\">Cieśniny Duńskie</text><text class=\"ts\" x=\"300\" y=\"52\">Głębia Gotlandzka</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"60\"/><g class=\"k-nie\" data-z=\"0\"><rect class=\"w\" style=\"stroke:none;opacity:.8\" x=\"0\" y=\"60\" width=\"400\" height=\"90\"/></g><g class=\"k-fio\" data-z=\"2\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"150\" width=\"400\" height=\"150\"/></g><g class=\"k-fio\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:2.4;stroke-dasharray:7 4\" d=\"M120 150 L400 150\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 300 L0 120 L60 128 L90 112 L130 150 L200 200 L260 262 L320 272 L360 232 L400 205 L400 300Z\"/></g><g class=\"k-zie\" data-z=\"3\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M6 104 L88 104 L130 150 L202.9 206.5\"/><polygon class=\"p\" points=\"210.0,212.0 199.8,210.4 205.9,202.5\"/></g></g><g class=\"k-nie\" data-z=\"4\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M330 76 L49.0 76.0\"/><polygon class=\"p\" points=\"40.0,76.0 49.0,71.0 49.0,81.0\"/></g></g><text class=\"tx-m\" x=\"6\" y=\"50\" text-anchor=\"start\">Cieśniny Duńskie</text><text class=\"tx-m\" x=\"392\" y=\"50\" text-anchor=\"end\">Głębia Gotlandzka</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 200,
-       "y": 90,
-       "lx": 230,
-       "ly": 105,
+       "x": 250,
+       "y": 110,
+       "lx": 250,
+       "ly": 110,
        "n": "Wody powierzchniowe",
        "d": "Wysłodzone (ok. 7‰) — dopływ rzek, mały ubytek przez parowanie"
       },
       {
-       "x": 230,
-       "y": 140,
-       "lx": 160,
-       "ly": 115,
+       "x": 300,
+       "y": 150,
+       "lx": 300,
+       "ly": 150,
        "n": "Haloklina",
        "d": "Ok. 60–80 m — skok zasolenia, utrudnia mieszanie wód"
       },
       {
-       "x": 250,
-       "y": 215,
-       "lx": 225,
-       "ly": 260,
+       "x": 300,
+       "y": 220,
+       "lx": 300,
+       "ly": 220,
        "n": "Wody przydenne",
        "d": "Słone, często beztlenowe (siarkowodór) — martwe strefy"
       },
       {
-       "x": 70,
-       "y": 155,
-       "lx": 95,
-       "ly": 210,
+       "x": 120,
+       "y": 136,
+       "lx": 120,
+       "ly": 136,
        "n": "Wlew słonych wód",
        "d": "Z Morza Północnego przy silnych wiatrach zachodnich — dotlenia głębie"
       },
       {
-       "x": 180,
-       "y": 80,
-       "lx": 205,
-       "ly": 22,
+       "x": 186,
+       "y": 76,
+       "lx": 186,
+       "ly": 76,
        "n": "Odpływ wód wysłodzonych",
        "d": "Powierzchnią przez cieśniny do Morza Północnego"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s95082623",
@@ -1662,42 +1667,43 @@
      "tytul": "Upwelling u wybrzeży Peru (przekrój)",
      "opis": "Uproszczony przekrój przez strefę upwellingu przy zachodnim wybrzeżu Ameryki Pd. — rysunek autorski IndexLab.",
      "uwaga": "Zimne wody ochładzają powietrze nad wybrzeżem — brak konwekcji i opadów, stąd pustynia Atakama. Podczas El Niño upwelling słabnie, a połowy gwałtownie spadają.",
-     "svg": "<rect class=\"gk\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gw ol\" d=\"M0 100 H300 V300 H0 Z\"/><path data-z=\"3\" class=\"coldf\" d=\"M180 100 H300 V200 C260 190 220 150 180 100 Z\" style=\"opacity:.7\"/><path class=\"gl ol\" d=\"M300 100 L300 80 H400 V300 H300 L280 280 C260 260 290 200 300 100 Z\"/><path class=\"s\" d=\"M380.0 70.0 L320.0 70.0\"/><path class=\"s\" d=\"M326.4 67.3 L320.0 70.0 L326.4 72.7\"/><path data-z=\"1\" class=\"s\" d=\"M250.0 110.0 L120.0 110.0\"/><path class=\"s\" d=\"M126.4 107.3 L120.0 110.0 L126.4 112.7\"/><path data-z=\"2\" class=\"cold\" d=\"M200.0 260.0 L260.0 200.0\"/><path class=\"cold\" d=\"M257.4 206.5 L260.0 200.0 L253.5 202.6\"/><path class=\"cold\" d=\"M265.0 190.0 L270.0 125.0\"/><path class=\"cold\" d=\"M272.2 131.6 L270.0 125.0 L266.8 131.2\"/><text class=\"ts\" x=\"310\" y=\"95\">pustynia Atakama</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"90\"/><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"90\" width=\"400\" height=\"210\"/></g><g class=\"k-cze\"><path class=\"w\" style=\"stroke:none;opacity:.9\" d=\"M0 90 L300 90 L250 120 L0 130Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M250 300 C280 260 296 200 300 90 L330 70 L360 30 L380 50 L400 40 L400 300Z\"/></g><g class=\"k-neu\" data-z=\"0\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M330 40 L159.0 40.0\"/><polygon class=\"p\" points=\"150.0,40.0 159.0,35.0 159.0,45.0\"/></g></g><g class=\"k-cze\" data-z=\"1\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M240 108 L69.0 108.0\"/><polygon class=\"p\" points=\"60.0,108.0 69.0,103.0 69.0,113.0\"/></g></g><g class=\"k-nie\" data-z=\"2\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M120 270 L230 240 L276.0 148.0\"/><polygon class=\"p\" points=\"280.0,140.0 280.4,150.3 271.5,145.8\"/></g></g><g class=\"k-zie\" data-z=\"3\"><path class=\"w\" d=\"M236 150 q10 -7 20 0 q-10 7 -20 0Z M256 150 l6 -5 l0 10Z\"/><path class=\"w\" d=\"M250 168 q10 -7 20 0 q-10 7 -20 0Z M270 168 l6 -5 l0 10Z\"/><path class=\"w\" d=\"M220 176 q10 -7 20 0 q-10 7 -20 0Z M240 176 l6 -5 l0 10Z\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 350,
-       "y": 70,
-       "lx": 340,
-       "ly": 18,
+       "x": 230,
+       "y": 40,
+       "lx": 230,
+       "ly": 40,
        "n": "Wiatr od lądu",
        "d": "Pasat odpycha wody powierzchniowe od brzegu"
       },
       {
-       "x": 185,
-       "y": 110,
-       "lx": 210,
-       "ly": 50,
+       "x": 130,
+       "y": 108,
+       "lx": 130,
+       "ly": 108,
        "n": "Odpływ wód powierzchniowych",
        "d": "Ciepła woda przemieszcza się w głąb oceanu"
       },
       {
-       "x": 230,
-       "y": 230,
-       "lx": 150,
-       "ly": 270,
+       "x": 196,
+       "y": 246,
+       "lx": 196,
+       "ly": 246,
        "n": "Wypływ zimnych wód",
        "d": "Z głębin, bogatych w składniki pokarmowe"
       },
       {
-       "x": 240,
-       "y": 150,
-       "lx": 120,
-       "ly": 180,
+       "x": 246,
+       "y": 164,
+       "lx": 246,
+       "ly": 164,
        "n": "Bogate łowiska",
        "d": "Plankton → ławice sardeli"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s68b5883f",
@@ -1705,50 +1711,51 @@
      "tytul": "Prądy morskie Atlantyku Północnego",
      "opis": "Uproszczony układ głównych prądów Atlantyku Północnego (czerwone — ciepłe, niebieskie — zimne).",
      "uwaga": "Prądy w strefie zwrotnikowej tworzą wir krążący zgodnie z ruchem wskazówek zegara (półkula N). Zimne prądy wzdłuż zachodnich wybrzeży kontynentów sprzyjają pustyniom nadbrzeżnym.",
-     "svg": "<rect class=\"gw\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl ol\" d=\"M0 0 H118 L140 38 L114 78 L130 118 L96 158 L72 196 L40 226 L0 236 Z\"/><ellipse class=\"gi\" cx=\"160\" cy=\"22\" rx=\"30\" ry=\"18\"/><path class=\"gl ol\" d=\"M262 0 H400 V128 L334 120 L302 110 L282 80 L302 60 L282 30 Z\"/><path class=\"gl ol\" d=\"M300 132 L400 132 V300 L332 300 L302 258 L272 220 L266 182 Z\"/><path class=\"gl ol\" d=\"M92 262 L150 250 L176 300 H84 Z\"/><path class=\"dash\" d=\"M0 252 H400\"/><text class=\"ts\" x=\"395\" y=\"248\" text-anchor=\"end\">równik</text><path class=\"dash\" d=\"M0 175 H400\" style=\"opacity:.6\"/><text class=\"ts\" x=\"395\" y=\"171\" text-anchor=\"end\">23°27′N</text><path class=\"hot\" d=\"M95 192 C120 175 135 150 150 128 C180 100 230 80 270 62 C290 52 300 42 305 30\" style=\"stroke-width:3.2\"/><path class=\"hotf\" d=\"M305 30 l-9 2 l5 -9 Z\"/><path data-z=\"4\" class=\"hot\" d=\"M262 218 C220 222 170 215 110 200\" style=\"stroke-width:2.6\"/><path class=\"hotf\" d=\"M110 200 l9 -4 l-2 8 Z\"/><path data-z=\"2\" class=\"cold\" d=\"M300 118 C292 140 280 160 276 196\" style=\"stroke-width:3\"/><path class=\"coldf\" d=\"M276 200 l-4 -9 l9 1 Z\"/><path data-z=\"3\" class=\"cold\" d=\"M175 40 C160 55 145 70 132 96\" style=\"stroke-width:3\"/><path class=\"coldf\" d=\"M130 100 l0 -10 l8 4 Z\"/><rect class=\"hotf\" x=\"8\" y=\"270\" width=\"12\" height=\"4\"/><text class=\"ts\" x=\"24\" y=\"275\">ciepły</text><rect class=\"coldf\" x=\"8\" y=\"284\" width=\"12\" height=\"4\"/><text class=\"ts\" x=\"24\" y=\"289\">zimny</text>",
+     "svg": "<g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none;opacity:.8\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M0 0 L140 0 L130 40 L110 90 L86 140 L80 200 L46 260 L0 260Z\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M150 0 L222 0 L204 30 L170 42Z\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M400 0 L330 0 L300 50 L320 100 L300 130 L290 170 L320 220 L350 300 L400 300Z\"/></g><g class=\"k-cze\" data-z=\"0\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M96 220 L120 140 L148.9 117.5\"/><polygon class=\"p\" points=\"156.0,112.0 152.0,121.5 145.8,113.6\"/></g></g><g class=\"k-cze\" data-z=\"1\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M170 104 L240 80 L292.5 45.0\"/><polygon class=\"p\" points=\"300.0,40.0 295.3,49.2 289.7,40.8\"/></g></g><g class=\"k-nie\" data-z=\"2\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M296 140 L278.5 201.3\"/><polygon class=\"p\" points=\"276.0,210.0 273.7,200.0 283.3,202.7\"/></g></g><g class=\"k-nie\" data-z=\"3\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M156 46 L124.7 96.4\"/><polygon class=\"p\" points=\"120.0,104.0 120.5,93.7 129.0,99.0\"/></g></g><g class=\"k-cze\" data-z=\"4\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M280 240 L119.0 236.2\"/><polygon class=\"p\" points=\"110.0,236.0 119.1,231.2 118.9,241.2\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 140,
-       "y": 140,
-       "lx": 160,
-       "ly": 175,
+       "x": 110,
+       "y": 170,
+       "lx": 110,
+       "ly": 170,
        "n": "Golfsztrom",
        "d": "Ciepły — z Zatoki Meksykańskiej wzdłuż wybrzeży USA"
       },
       {
-       "x": 240,
-       "y": 75,
-       "lx": 200,
-       "ly": 110,
+       "x": 234,
+       "y": 82,
+       "lx": 234,
+       "ly": 82,
        "n": "Północnoatlantycki",
        "d": "Ciepły — ogrzewa Europę Zachodnią i Norwegię (porty niezamarzające)"
       },
       {
-       "x": 285,
-       "y": 160,
-       "lx": 225,
-       "ly": 150,
+       "x": 286,
+       "y": 176,
+       "lx": 286,
+       "ly": 176,
        "n": "Kanaryjski",
        "d": "Zimny — wzdłuż Afryki; pustynia nadbrzeżna Sahara Zachodnia"
       },
       {
-       "x": 150,
-       "y": 70,
-       "lx": 190,
-       "ly": 80,
+       "x": 138,
+       "y": 74,
+       "lx": 138,
+       "ly": 74,
        "n": "Labradorski",
        "d": "Zimny — z Arktyki, niesie góry lodowe"
       },
       {
-       "x": 190,
-       "y": 214,
-       "lx": 170,
-       "ly": 235,
+       "x": 196,
+       "y": 238,
+       "lx": 196,
+       "ly": 238,
        "n": "Pasatowy Północny",
        "d": "Ciepły — pędzony przez pasaty na zachód"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "se4537375",
@@ -1756,50 +1763,51 @@
      "tytul": "Warunki normalne i El Niño na Pacyfiku",
      "opis": "Przekrój przez równikowy Pacyfik w warunkach normalnych i w czasie El Niño.",
      "uwaga": "El Niño występuje co 2–7 lat. Zanika upwelling przy Peru — spadają połowy sardeli; w Australii i Indonezji susze i pożary, w Peru i Ekwadorze ulewy i powodzie.",
-     "svg": "<rect class=\"gn\" x=\"5\" y=\"20\" width=\"190\" height=\"80\"/><rect class=\"gw2\" x=\"5\" y=\"100\" width=\"190\" height=\"140\"/><path class=\"gl ol\" d=\"M5 100 L27 100 L23 240 L5 240 Z\"/><path class=\"gl ol\" d=\"M195 100 L173 100 L179 240 L195 240 Z\"/><path data-z=\"1\" class=\"gm2\" d=\"M27 100 L173 100 L173 108 Q95 125 25 165 Z\" opacity=\"0.85\"/><path class=\"dash\" d=\"M25 168 Q95 128 173 110\"/><path class=\"s\" d=\"M115.0 70.0 L75.0 70.0\"/><path class=\"d\" d=\"M75.0 70.0 L81.3 67.0 L81.3 73.0 Z\"/><path class=\"s\" d=\"M170.0 70.0 L130.0 70.0\"/><path class=\"d\" d=\"M130.0 70.0 L136.3 67.0 L136.3 73.0 Z\"/><path class=\"gk\" d=\"M35 60 q-8 0 -8 -7 q0 -7 9 -7 q3 -8 13 -6 q8 -5 13 2 q8 0 8 7 q0 7 -8 7 Z\"/><path class=\"cold\" d=\"M155.0 140.0 L155.0 112.0\"/><path class=\"coldf\" d=\"M155.0 112.0 L157.6 117.4 L152.4 117.4 Z\"/><text class=\"tb\" x=\"100\" y=\"258\" text-anchor=\"middle\">warunki normalne</text><text class=\"ts\" x=\"9\" y=\"275\">Australia</text><text class=\"ts\" x=\"191\" y=\"275\" text-anchor=\"end\">Peru</text><rect class=\"gn\" x=\"205\" y=\"20\" width=\"190\" height=\"80\"/><rect class=\"gw2\" x=\"205\" y=\"100\" width=\"190\" height=\"140\"/><path class=\"gl ol\" d=\"M205 100 L227 100 L223 240 L205 240 Z\"/><path class=\"gl ol\" d=\"M395 100 L373 100 L379 240 L395 240 Z\"/><path class=\"gm2\" d=\"M227 100 L373 100 L373 132 Q295 138 225 140 Z\" opacity=\"0.85\"/><path class=\"dash\" d=\"M225 143 Q295 141 373 135\"/><path class=\"s\" d=\"M265.0 70.0 L305.0 70.0\"/><path class=\"d\" d=\"M305.0 70.0 L298.7 73.0 L298.7 67.0 Z\"/><path data-z=\"4\" class=\"gk\" d=\"M345 60 q-8 0 -8 -7 q0 -7 9 -7 q3 -8 13 -6 q8 -5 13 2 q8 0 8 7 q0 7 -8 7 Z\"/><text class=\"tb\" x=\"300\" y=\"258\" text-anchor=\"middle\">El Niño</text><text class=\"ts\" x=\"209\" y=\"275\">Australia</text><text class=\"ts\" x=\"391\" y=\"275\" text-anchor=\"end\">Peru</text><text class=\"ts\" x=\"200\" y=\"292\" text-anchor=\"middle\">przekrój wzdłuż równika; linia przerywana — termoklina</text>",
+     "svg": "<g class=\"k-neu\"><rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"86\" width=\"400\" height=\"60\"/></g><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"236\" width=\"400\" height=\"60\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"w\" style=\"stroke:none\" d=\"M30 86 L270 86 C200 100 110 116 30 130Z\"/></g><g class=\"k-cze\"><path class=\"w\" style=\"stroke:none\" d=\"M30 236 L370 236 L370 254 C260 262 120 262 30 256Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 70 L30 70 L30 130 L0 130Z M370 70 L400 70 L400 130 L370 130Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 220 L30 220 L30 280 L0 280Z M370 220 L400 220 L400 280 L370 280Z\"/></g><text class=\"tx-b\" x=\"12\" y=\"22\" text-anchor=\"start\">warunki normalne</text><text class=\"tx-b\" x=\"12\" y=\"172\" text-anchor=\"start\">El Niño</text><g class=\"k-neu\" data-z=\"0\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M330 56 L99.0 56.0\"/><polygon class=\"p\" points=\"90.0,56.0 99.0,51.0 99.0,61.0\"/></g></g><g class=\"k-nie\" data-z=\"2\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M310 140 L344.1 100.8\"/><polygon class=\"p\" points=\"350.0,94.0 347.9,104.1 340.3,97.5\"/></g></g><g class=\"k-cze\" data-z=\"3\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M110 222 L291.0 222.0\"/><polygon class=\"p\" points=\"300.0,222.0 291.0,227.0 291.0,217.0\"/></g></g><g class=\"k-nie\" data-z=\"4\"><g class=\"k-neu\"><path class=\"l\" style=\"fill:var(--surface);stroke-width:2;stroke-linejoin:round\" d=\"M323.0 200.4 a9.9 9.9 0 0 1 1.8 -18.9 a14.4 14.4 0 0 1 26.1 -8.1 a10.8 10.8 0 0 1 20.7 10.8 a8.1 8.1 0 0 1 5.4 16.2Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M334 206 L329 220\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M344 206 L339 220\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M354 206 L349 220\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M364 206 L359 220\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 80,
-       "y": 70,
-       "lx": 60,
-       "ly": 30,
+       "x": 210,
+       "y": 56,
+       "lx": 210,
+       "ly": 56,
        "n": "Pasaty",
        "d": "Silne — spychają ciepłą wodę na zachód"
       },
       {
-       "x": 60,
-       "y": 120,
-       "lx": 70,
-       "ly": 200,
+       "x": 100,
+       "y": 100,
+       "lx": 100,
+       "ly": 100,
        "n": "Ciepła woda",
        "d": "Gromadzi się przy Indonezji — opady"
       },
       {
-       "x": 155,
-       "y": 126,
-       "lx": 120,
-       "ly": 160,
+       "x": 330,
+       "y": 117,
+       "lx": 330,
+       "ly": 117,
        "n": "Upwelling",
        "d": "Zimne wody wypływają przy Peru — bogate łowiska"
       },
       {
-       "x": 285,
-       "y": 70,
-       "lx": 270,
-       "ly": 30,
+       "x": 205,
+       "y": 222,
+       "lx": 205,
+       "ly": 222,
        "n": "Osłabienie pasatów",
        "d": "Ciepła woda przesuwa się na wschód"
       },
       {
-       "x": 360,
-       "y": 60,
-       "lx": 345,
-       "ly": 160,
+       "x": 350,
+       "y": 182,
+       "lx": 350,
+       "ly": 182,
        "n": "Ulewy w Peru",
        "d": "Powodzie w Ameryce Płd., susze w Australii i Indonezji"
       }
-     ]
+     ],
+     "v2": true
     }
    ]
   },
