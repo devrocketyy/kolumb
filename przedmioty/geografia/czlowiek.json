@@ -1788,50 +1788,51 @@
      "tytul": "Lej depresyjny wokół kopalni odkrywkowej",
      "opis": "Przekrój przez odkrywkę węgla brunatnego (np. Bełchatów) z rysunkiem autorskim IndexLab.",
      "uwaga": "Lej depresyjny powiększa się wraz z pogłębianiem wyrobiska. Skutki: zanik studni, przesuszenie gleb i lasów, osiadanie terenu. Po zakończeniu wydobycia wyrobisko zalewa się (np. jezioro Bełchatów).",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gg ol\" d=\"M0 90 H140 L165 175 H235 L260 90 H400 V300 H0 Z\"/><path class=\"gs ol\" d=\"M0 250 H400 V300 H0 Z\"/><path class=\"gw2\" d=\"M0 120 C70 122 120 150 160 195 H240 C280 150 330 122 400 120 V250 H0 Z\" style=\"opacity:.55\"/><path class=\"cold\" d=\"M0 120 C70 122 120 150 160 195 H240 C280 150 330 122 400 120\" style=\"stroke-width:2.2\"/><path class=\"dash\" d=\"M0 108 H400\"/><path class=\"gm2 ol\" d=\"M175 160 h50 v15 h-50 Z\"/><rect class=\"gs2 ol\" x=\"196\" y=\"120\" width=\"8\" height=\"70\"/><path class=\"cold\" d=\"M200.0 125.0 L200.0 70.0\"/><path class=\"cold\" d=\"M202.7 76.4 L200.0 70.0 L197.3 76.4\"/><text class=\"ts\" x=\"392\" y=\"290\" text-anchor=\"end\">skała nieprzepuszczalna</text><rect class=\"gs2 ol\" x=\"50\" y=\"70\" width=\"6\" height=\"22\"/><path class=\"s\" d=\"M53 70 v-10\"/><rect class=\"gs2 ol\" x=\"340\" y=\"70\" width=\"6\" height=\"22\"/><path class=\"s\" d=\"M343 70 v-10\"/>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"80\"/><g class=\"k-zol\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"80\" width=\"400\" height=\"90\"/></g><g class=\"k-neu\" data-z=\"0\"><rect class=\"p\" style=\"stroke:none;opacity:.75\" x=\"0\" y=\"170\" width=\"400\" height=\"30\"/></g><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"200\" width=\"400\" height=\"100\"/></g><g class=\"k-neu\"><path style=\"fill:var(--sch-cyto);stroke:var(--k);stroke-width:2\" d=\"M130 80 L160 176 L240 176 L270 80Z\"/></g><g class=\"k-nie\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:2;stroke-dasharray:6 4\" d=\"M0 100 L400 100\"/></g><g class=\"k-nie\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M0 104 C80 108 130 150 158 192 M242 192 C270 150 320 108 400 104\"/></g><g class=\"k-neu\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3\" d=\"M146 78 L146 196 M254 78 L254 196\"/><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:2\" d=\"M140 190 L140.0 109.0\"/><polygon class=\"p\" points=\"140.0,100.0 145.0,109.0 135.0,109.0\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:2\" d=\"M260 190 L260.0 109.0\"/><polygon class=\"p\" points=\"260.0,100.0 265.0,109.0 255.0,109.0\"/></g></g><g class=\"k-neu\" data-z=\"3\"><path class=\"w\" d=\"M40 80 L40 64 L49.0 56 L58 64 L58 80Z\"/><path class=\"l\" style=\"stroke-width:2.4\" d=\"M70 80 L70 118 M64 80 L76 80\"/></g><text class=\"tx-m\" x=\"200\" y=\"150\" text-anchor=\"middle\">odkrywka</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 200,
-       "y": 168,
-       "lx": 290,
-       "ly": 40,
+       "y": 186,
+       "lx": 200,
+       "ly": 186,
        "n": "Pokład węgla",
        "d": "Złoże pod wodonośnymi piaskami — trzeba je osuszyć"
       },
       {
-       "x": 200,
-       "y": 95,
-       "lx": 225,
-       "ly": 18,
+       "x": 146,
+       "y": 66,
+       "lx": 146,
+       "ly": 66,
        "n": "Pompy odwadniające",
        "d": "Studnie wypompowują wodę z wyrobiska"
       },
       {
-       "x": 130,
-       "y": 160,
-       "lx": 155,
-       "ly": 210,
+       "x": 110,
+       "y": 140,
+       "lx": 110,
+       "ly": 140,
        "n": "Lej depresyjny",
        "d": "Zwierciadło wód obniża się stożkowo ku odkrywce"
       },
       {
-       "x": 53,
-       "y": 85,
-       "lx": 78,
-       "ly": 135,
+       "x": 70,
+       "y": 108,
+       "lx": 70,
+       "ly": 108,
        "n": "Wysychające studnie",
        "d": "Studnie i mokradła w zasięgu leja tracą wodę"
       },
       {
-       "x": 300,
-       "y": 108,
-       "lx": 275,
-       "ly": 245,
+       "x": 340,
+       "y": 100,
+       "lx": 340,
+       "ly": 100,
        "n": "Dawny poziom wód",
        "d": "Przerywana linia — zwierciadło przed eksploatacją"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s84343de7",
@@ -1839,50 +1840,51 @@
      "tytul": "Mała retencja w krajobrazie rolniczym",
      "opis": "Elementy małej retencji w zlewni rolniczej — rysunek autorski IndexLab.",
      "uwaga": "Mała retencja to tanie, rozproszone sposoby zatrzymywania wody tam, gdzie spadła. Łagodzi susze i spłaszcza fale powodziowe. W Polsce szczególnie ważna ze względu na małe zasoby wodne.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gt ol\" d=\"M0 120 C100 130 200 180 400 200 V300 H0 Z\"/><path class=\"gg\" d=\"M0 230 C120 240 250 260 400 265 V300 H0 Z\" style=\"opacity:.6\"/><path class=\"gf ol\" d=\"M20 124 l9 -28 l9 28 Z\"/><path class=\"gf ol\" d=\"M45 126 l9 -28 l9 28 Z\"/><path class=\"gf ol\" d=\"M70 129 l9 -28 l9 28 Z\"/><ellipse class=\"gw ol\" cx=\"170\" cy=\"160\" rx=\"30\" ry=\"7\"/><path class=\"gw2\" d=\"M240 178 C270 182 300 192 330 197\" style=\"fill:none;stroke-width:4\"/><rect class=\"gs2 ol\" x=\"285\" y=\"180\" width=\"6\" height=\"18\"/><path class=\"gw ol\" d=\"M340 205 h40 v10 h-40 Z\"/><rect class=\"gl2 ol\" x=\"95\" y=\"95\" width=\"30\" height=\"25\"/><path class=\"gs ol\" d=\"M92 95 L110 80 L128 95 Z\"/><path class=\"gw ol\" d=\"M128 115 h8 v15 h-8 Z\"/><path class=\"cold\" d=\"M150.0 40.0 L150.0 80.0\"/><path class=\"cold\" d=\"M147.3 73.6 L150.0 80.0 L152.7 73.6\"/><path class=\"cold\" d=\"M260.0 40.0 L260.0 80.0\"/><path class=\"cold\" d=\"M257.3 73.6 L260.0 80.0 L262.7 73.6\"/>",
+     "svg": "<g class=\"k-zol\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.35\" d=\"M0 100 L400 100 M140 0 L140 300 M260 100 L260 300\"/></g><g class=\"k-zie\" data-z=\"0\"><circle class=\"w\" cx=\"160\" cy=\"40\" r=\"12\"/><circle class=\"w\" cx=\"188\" cy=\"40\" r=\"12\"/><circle class=\"w\" cx=\"216\" cy=\"40\" r=\"12\"/><circle class=\"w\" cx=\"244\" cy=\"40\" r=\"12\"/><circle class=\"w\" cx=\"272\" cy=\"40\" r=\"12\"/><circle class=\"w\" cx=\"300\" cy=\"40\" r=\"12\"/><circle class=\"w\" cx=\"328\" cy=\"40\" r=\"12\"/><circle class=\"w\" cx=\"356\" cy=\"40\" r=\"12\"/><circle class=\"w\" cx=\"384\" cy=\"40\" r=\"12\"/></g><g class=\"k-neu\" data-z=\"1\"><path class=\"w\" d=\"M30 70 L30 44 L47.0 36 L64 44 L64 70Z\"/><rect class=\"w\" style=\"fill:var(--sch-nie-s)\" x=\"70\" y=\"54\" width=\"16\" height=\"16\" rx=\"3\"/></g><g class=\"k-nie\" data-z=\"2\"><ellipse class=\"w\" cx=\"200\" cy=\"170\" rx=\"42\" ry=\"24\"/></g><g class=\"k-nie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4\" d=\"M0 270 L400 270\"/><rect class=\"w\" style=\"fill:var(--surface)\" x=\"190\" y=\"258\" width=\"10\" height=\"24\"/></g><g class=\"k-zie\" data-z=\"4\"><path class=\"w\" style=\"stroke-dasharray:4 3\" d=\"M290 150 C320 130 380 140 384 180 C380 220 320 226 300 210 C280 196 276 166 290 150Z\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M310 190 L310 176 M306 192 L304 180\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M330 190 L330 176 M326 192 L324 180\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M350 190 L350 176 M346 192 L344 180\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M366 190 L366 176 M362 192 L360 180\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 45,
-       "y": 110,
-       "lx": 70,
-       "ly": 60,
+       "x": 220,
+       "y": 40,
+       "lx": 220,
+       "ly": 40,
        "n": "Zadrzewienia",
        "d": "Zatrzymują opad, ograniczają spływ i erozję"
       },
       {
-       "x": 132,
-       "y": 122,
-       "lx": 157,
-       "ly": 170,
+       "x": 78,
+       "y": 62,
+       "lx": 78,
+       "ly": 62,
        "n": "Zbiornik na deszczówkę",
        "d": "Woda z dachów do podlewania"
       },
       {
-       "x": 170,
-       "y": 160,
+       "x": 200,
+       "y": 170,
        "lx": 200,
-       "ly": 110,
+       "ly": 170,
        "n": "Oczko wodne",
        "d": "Gromadzi wodę i zasila wody gruntowe"
       },
       {
-       "x": 288,
-       "y": 185,
-       "lx": 263,
-       "ly": 140,
+       "x": 195,
+       "y": 270,
+       "lx": 195,
+       "ly": 270,
        "n": "Zastawka na rowie",
        "d": "Spowalnia odpływ wody z pól"
       },
       {
-       "x": 360,
-       "y": 210,
-       "lx": 330,
-       "ly": 250,
+       "x": 336,
+       "y": 170,
+       "lx": 336,
+       "ly": 170,
        "n": "Mokradło",
        "d": "Naturalny „magazyn wody” i siedlisko"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s01e3f703",
@@ -1890,50 +1892,51 @@
      "tytul": "Gospodarka liniowa a gospodarka o obiegu zamkniętym",
      "opis": "Porównanie dwóch modeli gospodarki — rysunek autorski IndexLab.",
      "uwaga": "Gospodarka o obiegu zamkniętym (cyrkularna) to cel polityki UE. Przykłady: kaucja za butelki, prawo do naprawy, recykling elektroodpadów (odzysk metali z telefonów).",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect class=\"gs2 ol\" x=\"20\" y=\"30\" width=\"80\" height=\"30\" rx=\"6\"/><text class=\"tb\" x=\"60\" y=\"50\" text-anchor=\"middle\">surowce</text><path class=\"s\" d=\"M102.0 45.0 L113.0 45.0\"/><path class=\"s\" d=\"M106.6 47.7 L113.0 45.0 L106.6 42.3\"/><rect class=\"gs2 ol\" x=\"115\" y=\"30\" width=\"80\" height=\"30\" rx=\"6\"/><text class=\"tb\" x=\"155\" y=\"50\" text-anchor=\"middle\">produkcja</text><path class=\"s\" d=\"M197.0 45.0 L208.0 45.0\"/><path class=\"s\" d=\"M201.6 47.7 L208.0 45.0 L201.6 42.3\"/><rect class=\"gs2 ol\" x=\"210\" y=\"30\" width=\"80\" height=\"30\" rx=\"6\"/><text class=\"tb\" x=\"250\" y=\"50\" text-anchor=\"middle\">użycie</text><path class=\"s\" d=\"M292.0 45.0 L303.0 45.0\"/><path class=\"s\" d=\"M296.6 47.7 L303.0 45.0 L296.6 42.3\"/><rect class=\"gs2 ol\" x=\"305\" y=\"30\" width=\"80\" height=\"30\" rx=\"6\"/><text class=\"tb\" x=\"345\" y=\"50\" text-anchor=\"middle\">odpady</text><rect class=\"gt ol\" x=\"162\" y=\"102\" width=\"76\" height=\"26\" rx=\"6\"/><text class=\"tb\" x=\"200\" y=\"120\" text-anchor=\"middle\">projekt</text><circle class=\"hotf\" cx=\"244\" cy=\"129\" r=\"4\"/><rect class=\"gt ol\" x=\"233\" y=\"154\" width=\"76\" height=\"26\" rx=\"6\"/><text class=\"tb\" x=\"271\" y=\"172\" text-anchor=\"middle\">produkcja</text><circle class=\"hotf\" cx=\"271\" cy=\"213\" r=\"4\"/><rect class=\"gt ol\" x=\"206\" y=\"238\" width=\"76\" height=\"26\" rx=\"6\"/><text class=\"tb\" x=\"244\" y=\"256\" text-anchor=\"middle\">użycie</text><circle class=\"hotf\" cx=\"200\" cy=\"265\" r=\"4\"/><rect class=\"gt ol\" x=\"118\" y=\"238\" width=\"76\" height=\"26\" rx=\"6\"/><text class=\"tb\" x=\"156\" y=\"256\" text-anchor=\"middle\">naprawa</text><circle class=\"hotf\" cx=\"129\" cy=\"213\" r=\"4\"/><rect class=\"gt ol\" x=\"91\" y=\"154\" width=\"76\" height=\"26\" rx=\"6\"/><text class=\"tb\" x=\"129\" y=\"172\" text-anchor=\"middle\">recykling</text><circle class=\"hotf\" cx=\"156\" cy=\"129\" r=\"4\"/><circle class=\"dash\" cx=\"200\" cy=\"190\" r=\"75\" style=\"fill:none\"/><text class=\"ts\" x=\"200\" y=\"22\" text-anchor=\"middle\">gospodarka liniowa</text><text class=\"ts\" x=\"200\" y=\"296\" text-anchor=\"middle\">gospodarka o obiegu zamkniętym</text>",
+     "svg": "<text class=\"tx-b\" x=\"10\" y=\"20\" text-anchor=\"start\">liniowa</text><text class=\"tx-b\" x=\"10\" y=\"140\" text-anchor=\"start\">o obiegu zamkniętym</text><g class=\"k-neu\" transform=\"translate(50 70)\"><circle class=\"w\" style=\"fill:var(--surface)\" r=\"22\"/><path class=\"w\" d=\"M-14 10 L0 -12 L14 10Z\"/></g><g class=\"k-neu\" transform=\"translate(150 70)\"><circle class=\"w\" style=\"fill:var(--surface)\" r=\"22\"/><path class=\"w\" d=\"M-14 10 L-14 -4 L-6 2 L-6 -4 L2 2 L2 -12 L8 -12 L8 2 L14 2 L14 10Z\"/></g><g class=\"k-neu\" transform=\"translate(250 70)\"><circle class=\"w\" style=\"fill:var(--surface)\" r=\"22\"/><path class=\"w\" d=\"M-11 -6 L11 -6 L13 11 L-13 11Z M-5 -6 C-5 -14 5 -14 5 -6\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M74 70 L115.0 70.0\"/><polygon class=\"p\" points=\"124.0,70.0 115.0,75.0 115.0,65.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M174 70 L215.0 70.0\"/><polygon class=\"p\" points=\"224.0,70.0 215.0,75.0 215.0,65.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M274 70 L313.0 70.0\"/><polygon class=\"p\" points=\"322.0,70.0 313.0,75.0 313.0,65.0\"/></g></g><g class=\"k-cze\" data-z=\"0\"><g class=\"k-cze\" transform=\"translate(350 70)\"><circle class=\"w\" style=\"fill:var(--surface)\" r=\"22\"/><path class=\"w\" d=\"M-16 12 C-12 -6 -4 -12 2 -10 C8 -14 16 -2 16 12Z\"/></g></g><g class=\"k-zie\"><circle class=\"l\" style=\"fill:none;stroke-width:2.4;stroke-dasharray:8 5\" cx=\"250\" cy=\"222\" r=\"56\"/></g><g class=\"k-fio\" data-z=\"1\"><g class=\"k-fio\" transform=\"translate(250 166)\"><circle class=\"w\" style=\"fill:var(--surface)\" r=\"22\"/><path class=\"w\" d=\"M-12 10 L-14 14 L-10 12 L10 -8 L6 -12 L-12 6Z\"/></g></g><g class=\"k-pom\" data-z=\"2\"><g class=\"k-pom\" transform=\"translate(306 222)\"><circle class=\"w\" style=\"fill:var(--surface)\" r=\"22\"/><path class=\"w\" d=\"M-12 12 L4 -4 A7 7 0 1 1 10 2 L-6 18Z\"/></g></g><g class=\"k-zie\" data-z=\"3\"><g class=\"k-zie\" transform=\"translate(194 222)\"><circle class=\"w\" style=\"fill:var(--surface)\" r=\"22\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M11.0 0.0 A11 11 0 0 1 0.0 11.0\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M-5.5 9.5 A11 11 0 0 1 -9.5 -5.5\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M-5.5 -9.5 A11 11 0 0 1 9.5 -5.5\"/></g></g><g class=\"k-neu\"><g class=\"k-neu\" transform=\"translate(250 278)\"><circle class=\"w\" style=\"fill:var(--surface)\" r=\"22\"/><path class=\"w\" d=\"M-11 -6 L11 -6 L13 11 L-13 11Z M-5 -6 C-5 -14 5 -14 5 -6\"/></g></g><g class=\"k-nie\" data-z=\"4\"><g class=\"k-nie\" transform=\"translate(70 222)\"><circle class=\"w\" style=\"fill:var(--surface)\" r=\"22\"/><path class=\"w\" d=\"M-14 10 L0 -12 L14 10Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M94 222 L159.0 222.0\"/><polygon class=\"p\" points=\"168.0,222.0 159.0,227.0 159.0,217.0\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 345,
-       "y": 45,
-       "lx": 330,
-       "ly": 85,
+       "x": 350,
+       "y": 70,
+       "lx": 350,
+       "ly": 70,
        "n": "Odpady na końcu",
        "d": "Model „weź–wyprodukuj–wyrzuć” — rosnące składowiska"
       },
       {
-       "x": 238,
-       "y": 115,
-       "lx": 300,
-       "ly": 125,
+       "x": 250,
+       "y": 166,
+       "lx": 250,
+       "ly": 166,
        "n": "Projekt",
        "d": "Produkt projektuje się tak, by dało się go naprawić i odzyskać"
       },
       {
-       "x": 153,
-       "y": 251,
-       "lx": 70,
-       "ly": 285,
+       "x": 306,
+       "y": 222,
+       "lx": 306,
+       "ly": 222,
        "n": "Naprawa",
        "d": "Wydłużenie życia produktu zamiast kupna nowego"
       },
       {
-       "x": 128,
-       "y": 167,
-       "lx": 153,
-       "ly": 140,
+       "x": 194,
+       "y": 222,
+       "lx": 194,
+       "ly": 222,
        "n": "Recykling",
        "d": "Odzysk surowców wtórnych — zamyka obieg"
       },
       {
-       "x": 200,
-       "y": 190,
-       "lx": 182,
-       "ly": 215,
+       "x": 70,
+       "y": 222,
+       "lx": 70,
+       "ly": 222,
        "n": "Mniej surowców pierwotnych",
        "d": "Obieg zmniejsza wydobycie i ilość odpadów"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sfb1665b5",
@@ -1941,50 +1944,51 @@
      "tytul": "Obieg węgla w przyrodzie",
      "opis": "Uproszczony schemat obiegu węgla między atmosferą, biosferą, oceanem i litosferą — rysunek autorski IndexLab.",
      "uwaga": "Spalanie paliw kopalnych i wylesianie zaburzają obieg węgla — rośnie stężenie CO₂ w atmosferze (z ok. 280 do ponad 420 ppm) i nasila się efekt cieplarniany.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect class=\"gk ol\" x=\"141\" y=\"25\" width=\"118\" height=\"30\" rx=\"8\"/><text class=\"tb\" x=\"200\" y=\"45\" text-anchor=\"middle\">atmosfera (CO₂)</text><rect class=\"gt ol\" x=\"-2\" y=\"135\" width=\"144\" height=\"30\" rx=\"8\"/><text class=\"tb\" x=\"70\" y=\"155\" text-anchor=\"middle\">rośliny i zwierzęta</text><rect class=\"gs2 ol\" x=\"144\" y=\"235\" width=\"111\" height=\"30\" rx=\"8\"/><text class=\"tb\" x=\"200\" y=\"255\" text-anchor=\"middle\">paliwa kopalne</text><rect class=\"gw2 ol\" x=\"304\" y=\"135\" width=\"52\" height=\"30\" rx=\"8\"/><text class=\"tb\" x=\"330\" y=\"155\" text-anchor=\"middle\">ocean</text><path class=\"cold\" d=\"M150.0 50.0 L90.0 133.0\"/><path class=\"cold\" d=\"M91.6 126.2 L90.0 133.0 L96.0 129.4\"/><path class=\"s\" d=\"M105.0 133.0 L165.0 58.0\"/><path class=\"s\" d=\"M163.1 64.7 L165.0 58.0 L158.8 61.3\"/><path class=\"cold\" d=\"M250.0 58.0 L315.0 133.0\"/><path class=\"cold\" d=\"M308.7 129.9 L315.0 133.0 L312.8 126.3\"/><path class=\"s\" d=\"M300.0 133.0 L230.0 58.0\"/><path class=\"s\" d=\"M236.4 60.9 L230.0 58.0 L232.4 64.6\"/><path class=\"hot\" d=\"M200.0 233.0 L200.0 60.0\"/><path class=\"hot\" d=\"M202.7 66.4 L200.0 60.0 L197.3 66.4\"/><path class=\"s\" d=\"M90.0 168.0 L170.0 238.0\"/><path class=\"s\" d=\"M163.4 235.8 L170.0 238.0 L166.9 231.7\"/>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"200\"/><g class=\"k-pom\"><path class=\"w\" d=\"M0 200 L260 200 L260 300 L0 300Z\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"260\" y=\"190\" width=\"140\" height=\"110\"/></g><g class=\"k-neu\"><rect class=\"p\" style=\"stroke:none;opacity:.3\" x=\"0\" y=\"262\" width=\"260\" height=\"38\"/></g><g class=\"k-neu\"><rect class=\"w\" style=\"fill:var(--surface)\" x=\"150\" y=\"20\" width=\"100\" height=\"34\" rx=\"17\"/></g><text class=\"tx-b\" x=\"200\" y=\"43\" text-anchor=\"middle\">CO₂</text><g class=\"k-zie\"><path class=\"w\" d=\"M44 200 L44 160 M44 160 m-26 0 a26 26 0 1 0 52 0 a26 26 0 1 0 -52 0\"/><rect class=\"p\" x=\"40\" y=\"168\" width=\"8\" height=\"32\"/></g><g class=\"k-zie\" data-z=\"0\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M96 52 L64.2 112.0\"/><polygon class=\"p\" points=\"60.0,120.0 59.8,109.7 68.6,114.4\"/></g></g><g class=\"k-pom\" data-z=\"1\"><g class=\"k-pom\"><path class=\"l\" style=\"stroke-width:3\" d=\"M110 190 L145.4 74.6\"/><polygon class=\"p\" points=\"148.0,66.0 150.1,76.1 140.6,73.1\"/></g></g><g class=\"k-neu\" data-z=\"2\"><path class=\"w\" d=\"M180 200 L180 160 L200 170 L200 160 L220 170 L220 140 L232 140 L232 200Z\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M226 132 L215.6 74.9\"/><polygon class=\"p\" points=\"214.0,66.0 220.5,74.0 210.7,75.7\"/></g></g><g class=\"k-nie\" data-z=\"3\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M256 52 L312.2 171.9\"/><polygon class=\"p\" points=\"316.0,180.0 307.7,174.0 316.7,169.7\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M336 180 L279.8 58.2\"/><polygon class=\"p\" points=\"276.0,50.0 284.3,56.1 275.2,60.3\"/></g></g><g class=\"k-neu\" data-z=\"4\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M60 216 L60.0 249.0\"/><polygon class=\"p\" points=\"60.0,258.0 55.0,249.0 65.0,249.0\"/></g></g><text class=\"tx-m\" x=\"130\" y=\"286\" text-anchor=\"middle\">węgiel, ropa, gaz</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 120,
-       "y": 90,
-       "lx": 145,
-       "ly": 95,
+       "x": 78,
+       "y": 86,
+       "lx": 78,
+       "ly": 86,
        "n": "Fotosynteza",
        "d": "Rośliny pobierają CO₂ z atmosfery"
       },
       {
-       "x": 135,
-       "y": 95,
-       "lx": 160,
-       "ly": 125,
+       "x": 129,
+       "y": 128,
+       "lx": 129,
+       "ly": 128,
        "n": "Oddychanie i rozkład",
        "d": "Organizmy oddają CO₂ do atmosfery"
       },
       {
-       "x": 200,
-       "y": 150,
-       "lx": 230,
-       "ly": 160,
+       "x": 220,
+       "y": 100,
+       "lx": 220,
+       "ly": 100,
        "n": "Spalanie paliw",
        "d": "Człowiek uwalnia węgiel zmagazynowany przez miliony lat"
       },
       {
-       "x": 282,
-       "y": 95,
-       "lx": 257,
-       "ly": 205,
+       "x": 296,
+       "y": 116,
+       "lx": 296,
+       "ly": 116,
        "n": "Wymiana z oceanem",
        "d": "Ocean pochłania ok. 1/4 emisji CO₂ (zakwaszenie)"
       },
       {
-       "x": 130,
-       "y": 203,
-       "lx": 100,
-       "ly": 225,
+       "x": 60,
+       "y": 238,
+       "lx": 60,
+       "ly": 238,
        "n": "Fosylizacja",
        "d": "Szczątki organizmów → węgiel, ropa, gaz (bardzo powoli)"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "scce45d98",

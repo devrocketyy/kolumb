@@ -1575,46 +1575,46 @@
      "tytul": "Hamowanie kompetycyjne i niekompetycyjne",
      "opis": "Po lewej — inhibitor zajmuje centrum aktywne; po prawej — zmienia kształt enzymu.",
      "uwaga": "Zwiększenie stężenia substratu znosi hamowanie kompetycyjne, ale nie niekompetycyjne.",
-     "svg": "<path class=\"f\" d=\"M30 200 L30 120 L70 120 L70 150 L100 150 L100 120 L150 120 L150 200 Z\"/><path class=\"f2\" d=\"M72 152 L98 152 L98 118 L72 118 Z\" transform=\"translate(0 -40)\"/><path class=\"f2\" d=\"M72 112 L98 112 L98 150 L72 150 Z\"/><text class=\"t\" x=\"40\" y=\"230\">kompetycyjne</text><path class=\"f\" d=\"M230 200 L230 130 L270 140 L270 150 L300 150 L300 140 L350 130 L350 200 Z\"/><path class=\"f2\" d=\"M300 200 L320 200 L320 214 L300 214 Z\"/><path class=\"f2\" d=\"M268 60 L296 60 L296 96 L268 96 Z\"/><path class=\"s2\" d=\"M282 100 L285 136\"/><text class=\"t\" x=\"240\" y=\"240\">niekompetycyjne</text>",
-     "viewBox": "0 40 400 220",
+     "svg": "<g class=\"k-nie\" data-z=\"0\"><path class=\"w\" d=\"M30 180 L30 112 Q30 92 50 92 L80 92 L90 114 L110 114 L120 92 L150 92 Q170 92 170 112 L170 180 Z\"/><path class=\"w\" d=\"M230 180 L230 112 Q230 92 250 92 L278 92 L296 108 L304 100 L322 92 L350 92 Q370 92 370 112 L370 128 L360 140 L370 152 L370 180 Z\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"w\" d=\"M80 74 Q100 62 120 74 L118 92 L108 112 L92 112 L82 92 Z\"/></g><g class=\"k-zie\" data-z=\"2\"><polygon class=\"w\" points=\"82,32 118,32 108,54 92,54\"/><polygon class=\"w\" points=\"282,32 318,32 308,54 292,54\"/></g><g class=\"k-pom\" data-z=\"3\"><circle class=\"w\" cx=\"370\" cy=\"140\" r=\"12\"/></g><g class=\"k-neu\" data-z=\"4\"><rect x=\"274\" y=\"86\" width=\"52\" height=\"26\" style=\"fill:transparent;stroke:var(--text-2);stroke-width:1.2;stroke-dasharray:3 3\"/></g><text class=\"tx-m\" x=\"100\" y=\"206\" text-anchor=\"middle\">kompetycyjne</text><text class=\"tx-m\" x=\"300\" y=\"206\" text-anchor=\"middle\">niekompetycyjne</text>",
+     "viewBox": "0 10 400 210",
      "znaczniki": [
       {
-       "x": 90,
-       "y": 160,
-       "lx": 20,
-       "ly": 90,
+       "x": 100,
+       "y": 150,
+       "lx": 100,
+       "ly": 150,
        "n": "Enzym",
-       "d": ""
+       "d": "białko katalizujące reakcję"
       },
       {
-       "x": 85,
-       "y": 130,
-       "lx": 150,
-       "ly": 60,
+       "x": 100,
+       "y": 92,
+       "lx": 100,
+       "ly": 92,
        "n": "Inhibitor kompetycyjny w centrum aktywnym",
        "d": "podobny do substratu"
       },
       {
-       "x": 85,
-       "y": 92,
-       "lx": 40,
-       "ly": 60,
+       "x": 100,
+       "y": 42,
+       "lx": 100,
+       "ly": 42,
        "n": "Substrat",
        "d": "nie może wejść do centrum aktywnego"
       },
       {
-       "x": 310,
-       "y": 207,
+       "x": 370,
+       "y": 140,
        "lx": 370,
-       "ly": 240,
+       "ly": 140,
        "n": "Inhibitor niekompetycyjny",
        "d": "wiąże się poza centrum aktywnym"
       },
       {
-       "x": 285,
-       "y": 145,
-       "lx": 370,
-       "ly": 120,
+       "x": 300,
+       "y": 99,
+       "lx": 300,
+       "ly": 99,
        "n": "Zmienione centrum aktywne",
        "d": "substrat do niego nie pasuje"
       }

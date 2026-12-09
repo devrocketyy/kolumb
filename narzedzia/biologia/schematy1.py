@@ -269,3 +269,10 @@ S['b-jadro'] = [
                 ('Modyfikacja w aparacie Golgiego', 'np. dołączenie reszt cukrowych'), ('Pęcherzyk wydzielniczy'), ('Egzocytoza', 'uwolnienie białka na zewnątrz')],
          uwaga='Typowe zadanie: znakowany radioaktywnie aminokwas pojawia się kolejno w ER szorstkim, aparacie Golgiego, pęcherzykach i poza komórką.'),
 ]
+
+# Rysunki przerysowane w stylu v2 (diagramy_anatomia.py) zastępują wersje powyżej — ten sam tytuł i nazwy.
+from diagramy_anatomia import NOWE as _NOWE  # noqa: E402
+for _lst in S.values():
+    for _x in _lst:
+        if _x['tytul'] in _NOWE:
+            _x.update({'viewBox': '0 0 400 300', **_NOWE[_x['tytul']]})

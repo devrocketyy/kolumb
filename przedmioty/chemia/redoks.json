@@ -2892,54 +2892,54 @@
      "tytul": "Ogniwo Daniella",
      "opis": "Ogniwo cynkowo-miedziowe: Zn | Zn²⁺ || Cu²⁺ | Cu.",
      "uwaga": "W ogniwie anoda jest ujemna, w elektrolizerze — dodatnia. W obu przypadkach na anodzie zachodzi utlenianie.",
-     "svg": "<path class=\"s\" d=\"M40 140 v100 h110 v-100\"/><rect class=\"f\" x=\"41\" y=\"170.0\" width=\"108\" height=\"69.0\"/><path class=\"s\" d=\"M250 140 v100 h110 v-100\"/><rect class=\"f\" x=\"251\" y=\"170.0\" width=\"108\" height=\"69.0\"/><rect class=\"f2\" x=\"80\" y=\"100\" width=\"18\" height=\"120\"/><rect class=\"f\" x=\"300\" y=\"100\" width=\"18\" height=\"120\"/><path class=\"s\" d=\"M89 100 V40 H309 V100\"/><circle class=\"f\" cx=\"199\" cy=\"40\" r=\"16\"/><text class=\"t\" x=\"193\" y=\"44\">V</text><path class=\"s\" d=\"M120 175 V120 H280 V175 M135 175 V135 H265 V175\"/><text class=\"t\" x=\"60\" y=\"90\">anoda (−)</text><text class=\"t\" x=\"300\" y=\"90\">katoda (+)</text><text class=\"t\" x=\"130\" y=\"28\">e⁻ →</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.8\" d=\"M108 120 L108 50 L180 50 M220 50 L292 50 L292 120\"/></g><text class=\"tx-m\" x=\"140\" y=\"40\" text-anchor=\"middle\">e⁻ →</text><g class=\"k-neu\" data-z=\"1\"><rect style=\"fill:var(--sch-cyto)\" x=\"52\" y=\"172\" width=\"116\" height=\"90\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M50 150 L50 264 L170 264 L170 150\"/></g></g><g class=\"k-nie\" data-z=\"3\"><rect style=\"fill:var(--sch-nie-s)\" x=\"232\" y=\"172\" width=\"116\" height=\"90\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M230 150 L230 264 L350 264 L350 150\"/></g></g><g class=\"k-zol\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:16;fill:none\" d=\"M150 196 L150 110 L250 110 L250 196\"/><path class=\"l\" style=\"stroke:var(--kk);stroke-width:11;fill:none\" d=\"M150 196 L150 110 L250 110 L250 196\"/></g><g class=\"k-neu\" data-z=\"0\"><rect class=\"w\" style=\"fill:color-mix(in srgb,var(--text) 35%,var(--surface))\" x=\"100\" y=\"118\" width=\"16\" height=\"124\" rx=\"2\"/></g><g class=\"k-pom\" data-z=\"2\"><rect class=\"w\" style=\"fill:var(--sch-pom)\" x=\"284\" y=\"118\" width=\"16\" height=\"124\" rx=\"2\"/></g><g class=\"k-neu\" data-z=\"5\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"200\" cy=\"50\" r=\"20\"/></g><text class=\"tx-b\" x=\"200\" y=\"55\" text-anchor=\"middle\">V</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 89,
-       "y": 190,
-       "lx": 30,
-       "ly": 270,
+       "x": 108,
+       "y": 210,
+       "lx": 108,
+       "ly": 210,
        "n": "Anoda: Zn",
        "d": "utlenianie: Zn → Zn²⁺ + 2e⁻; masa maleje"
       },
       {
-       "x": 95,
-       "y": 230,
-       "lx": 120,
-       "ly": 280,
+       "x": 72,
+       "y": 236,
+       "lx": 72,
+       "ly": 236,
        "n": "Roztwór ZnSO₄",
        "d": "rośnie stężenie Zn²⁺"
       },
       {
-       "x": 309,
-       "y": 190,
-       "lx": 370,
-       "ly": 270,
+       "x": 292,
+       "y": 210,
+       "lx": 292,
+       "ly": 210,
        "n": "Katoda: Cu",
        "d": "redukcja: Cu²⁺ + 2e⁻ → Cu; masa rośnie"
       },
       {
-       "x": 305,
-       "y": 230,
-       "lx": 280,
-       "ly": 280,
+       "x": 328,
+       "y": 236,
+       "lx": 328,
+       "ly": 236,
        "n": "Roztwór CuSO₄",
        "d": "maleje stężenie Cu²⁺, barwa słabnie"
       },
       {
        "x": 200,
-       "y": 125,
+       "y": 110,
        "lx": 200,
-       "ly": 160,
+       "ly": 110,
        "n": "Klucz elektrolityczny",
        "d": "np. KNO₃ — zamyka obwód, wyrównuje ładunki"
       },
       {
-       "x": 199,
-       "y": 40,
-       "lx": 250,
-       "ly": 18,
+       "x": 200,
+       "y": 50,
+       "lx": 200,
+       "ly": 50,
        "n": "Woltomierz",
        "d": "SEM = E°(katody) − E°(anody) = 0,34 − (−0,76) = 1,10 V"
       }
@@ -3882,38 +3882,38 @@
      "tytul": "Elektroliza wodnego roztworu NaCl",
      "opis": "Elektrolizer z elektrodami grafitowymi.",
      "uwaga": "Kationy Na⁺ (metale aktywne) nie redukują się w roztworze wodnym — zamiast nich redukuje się woda.",
-     "svg": "<path class=\"s\" d=\"M90 120 v140 h220 v-140\"/><rect class=\"f\" x=\"91\" y=\"155.0\" width=\"218\" height=\"104.0\"/><rect class=\"f2\" x=\"140\" y=\"80\" width=\"14\" height=\"150\"/><rect class=\"f2\" x=\"246\" y=\"80\" width=\"14\" height=\"150\"/><path class=\"s\" d=\"M147 80 V40 H175 M225 40 H253 V80\"/><path class=\"s\" d=\"M175 30 v20 M185 36 v8 M215 30 v20 M225 36 v8\"/><path class=\"s\" d=\"M185 40 H215\"/><text class=\"t\" x=\"164\" y=\"24\">−</text><text class=\"t\" x=\"218\" y=\"24\">+</text><circle class=\"s2\" cx=\"136\" cy=\"200\" r=\"3\"/><circle class=\"s2\" cx=\"159\" cy=\"180\" r=\"3\"/><circle class=\"s2\" cx=\"138\" cy=\"160\" r=\"3\"/><circle class=\"s2\" cx=\"241\" cy=\"205\" r=\"3\"/><circle class=\"s2\" cx=\"264\" cy=\"175\" r=\"3\"/><circle class=\"s2\" cx=\"243\" cy=\"150\" r=\"3\"/>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.8\" d=\"M147 120 L147 50 L188 50 M212 50 L253 50 L253 120\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3\" d=\"M188 34 L188 66 M212 42 L212 58\"/><rect x=\"180\" y=\"30\" width=\"40\" height=\"40\" style=\"fill:transparent\"/></g><text class=\"tx-b\" x=\"176\" y=\"30\" text-anchor=\"middle\">−</text><text class=\"tx-b\" x=\"224\" y=\"30\" text-anchor=\"middle\">+</text><g class=\"k-neu\" data-z=\"2\"><rect style=\"fill:var(--sch-cyto)\" x=\"92\" y=\"172\" width=\"216\" height=\"90\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M90 150 L90 264 L310 264 L310 150\"/></g></g><g class=\"k-neu\" data-z=\"0\"><rect class=\"w\" style=\"fill:color-mix(in srgb,var(--text) 55%,var(--surface))\" x=\"140\" y=\"118\" width=\"14\" height=\"124\" rx=\"2\"/></g><g class=\"k-neu\" data-z=\"1\"><rect class=\"w\" style=\"fill:color-mix(in srgb,var(--text) 55%,var(--surface))\" x=\"246\" y=\"118\" width=\"14\" height=\"124\" rx=\"2\"/></g><g class=\"k-neu\"><circle class=\"l\" style=\"stroke-width:1.2;fill:none\" cx=\"162\" cy=\"226\" r=\"3.5\"/><circle class=\"l\" style=\"stroke-width:1.2;fill:none\" cx=\"166\" cy=\"206\" r=\"3.5\"/><circle class=\"l\" style=\"stroke-width:1.2;fill:none\" cx=\"160\" cy=\"188\" r=\"3.5\"/><circle class=\"l\" style=\"stroke-width:1.2;fill:none\" cx=\"164\" cy=\"176\" r=\"3.5\"/></g><g class=\"k-zie\"><circle class=\"l\" style=\"stroke-width:1.4;fill:var(--kk)\" cx=\"238\" cy=\"224\" r=\"4\"/><circle class=\"l\" style=\"stroke-width:1.4;fill:var(--kk)\" cx=\"236\" cy=\"204\" r=\"4\"/><circle class=\"l\" style=\"stroke-width:1.4;fill:var(--kk)\" cx=\"240\" cy=\"186\" r=\"4\"/><circle class=\"l\" style=\"stroke-width:1.4;fill:var(--kk)\" cx=\"234\" cy=\"176\" r=\"4\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 147,
-       "y": 190,
-       "lx": 50,
-       "ly": 190,
+       "y": 214,
+       "lx": 147,
+       "ly": 214,
        "n": "Katoda (−)",
        "d": "redukcja; w roztworze NaCl: 2H₂O + 2e⁻ → H₂ + 2OH⁻"
       },
       {
        "x": 253,
-       "y": 190,
-       "lx": 350,
-       "ly": 190,
+       "y": 214,
+       "lx": 253,
+       "ly": 214,
        "n": "Anoda (+)",
        "d": "utlenianie; 2Cl⁻ → Cl₂ + 2e⁻"
       },
       {
        "x": 200,
-       "y": 230,
+       "y": 236,
        "lx": 200,
-       "ly": 285,
+       "ly": 236,
        "n": "Elektrolit",
        "d": "wodny roztwór NaCl; przy katodzie odczyn zasadowy"
       },
       {
        "x": 200,
-       "y": 35,
-       "lx": 280,
-       "ly": 18,
+       "y": 50,
+       "lx": 200,
+       "ly": 50,
        "n": "Źródło prądu stałego",
        "d": "wymusza reakcję niesamorzutną"
       }

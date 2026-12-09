@@ -262,7 +262,7 @@ const EBOOKI = [
   { id: 'olimpiady', tytul: '20 najlepszych olimpiad 2026/2027', opis: 'Uprawnienia na 31 uczelniach, kalendarz etapów i ocena trudności każdej olimpiady.', okladka: 'img/ebook-okladka.webp', gotowy: true,
     kicker: 'Darmowy e-book · edycja 2026/2027', h2: '20 najlepszych olimpiad, które otwierają drzwi na studia',
     sub: 'Przewodnik po olimpiadach interdyscyplinarnych i tematycznych: uprawnienia na 31 uczelniach, typowy kalendarz etapów, ocena trudności i linki do oficjalnych stron.',
-    fakty: [['20', 'olimpiad i konkursów'], ['31', 'uczelni przeanalizowanych'], ['4', 'grupy tematyczne'], ['1–5', 'ocena dostępności']],
+    fakty: [['20', 'olimpiad i konkursów'], ['31', 'uczelni przeanalizowanych'], ['4', 'grupy tematyczne'], ['1<i>–</i>5', 'ocena dostępności']],
     grupy: EB_OLIMPIADY, nota: 'PDF · stan danych: grudzień 2026' },
   { id: 'motywy', tytul: 'Motywy literackie w pigułce', opis: '20 motywów ze scenami z lektur, kontekstami i tezami. Zgodnie z zasadami CKE.', okladka: 'img/ebook-motywy-okladka.webp', gotowy: true, nowy: true,
     kicker: 'Darmowy e-book · matura z polskiego', h2: 'Motywy literackie w pigułce: argumenty na wypracowanie i ustny',
@@ -281,7 +281,7 @@ const pokazEbook = (id) => {
   eb = EBOOKI.find((e) => e.id === id && e.gotowy) || EBOOKI[0]; eg = 0;
   const img = $('#e-okl'); img.src = eb.okladka; img.alt = `Okładka e-booka „${eb.tytul}”`;
   $('#e-kick').textContent = eb.kicker; $('#e-tyt').textContent = eb.h2; $('#e-sub').textContent = eb.sub;
-  $('#e-fakty').innerHTML = eb.fakty.map(([b, t]) => `<div><b>${b}</b><span>${t}</span></div>`).join('');
+  $('#e-fakty').innerHTML = eb.fakty.map(([b, t]) => `<div><b${b.includes('<i>') ? ' class="ocena"' : ''}>${b}</b><span>${t}</span></div>`).join('');
   $('#e-nota').textContent = eb.nota;
   if ($('#e-ebook')) $('#e-ebook').value = eb.id;
   document.querySelectorAll('.ek').forEach((k) => k.classList.toggle('wyb', k.dataset.id === eb.id));

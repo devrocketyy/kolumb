@@ -130,3 +130,12 @@ S['b-wydalanie'] = [
          opis='Nefron — podstawowa jednostka czynnościowa nerki.',
          uwaga='Ciałko nerkowe (kłębuszek z torebką) leży w korze nerki, pętla Henlego sięga do rdzenia.'),
 ]
+
+# Rysunki przerysowane w stylu v2 (diagramy_anatomia.py) zastępują wersje powyżej — ten sam tytuł i nazwy.
+import os as _os2, sys as _sys2  # noqa: E401,E402
+_sys2.path.insert(0, _os2.path.dirname(_os2.path.abspath(__file__)))
+from diagramy_anatomia import NOWE as _NOWE  # noqa: E402
+for _lst in S.values():
+    for _x in _lst:
+        if _x['tytul'] in _NOWE:
+            _x.update({'viewBox': '0 0 400 300', **_NOWE[_x['tytul']]})

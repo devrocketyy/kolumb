@@ -39,7 +39,7 @@ Bez `APP_URLS` funkcje działają dokładnie jak dotąd (tylko `APP_URL`).
 - Netlify: projekt `indexlab-kursy`, domena kursy.indexlab.pl. Przed premierą: „Make public” i `PRYWATNE.wlaczone = false`.
 
 ## Do zrobienia później
-- PDF-y modułów: kompresja (cel 3–5 MB na moduł). Wgrane są oryginały 11–26 MB, więc limit transferu na darmowym planie Supabase może się szybko skończyć.
+- PDF-y modułów: kompresja (cel 3–5 MB na moduł). Wgrane są oryginały 11–26 MB, więc limit transferu na darmowym planie Supabase może się szybko skończyć. Skrypt: `pip install pikepdf pillow`, potem `python3 -I narzedzia/kursy/kompresuj-pdf.py <PDF-y> <wynik>` (obrazy do 1600 px, JPEG 72; test: 13,6 → 2,2 MB), a następnie wgraj folder wynikowy przez `wgraj-kurs.mjs`.
 - Mail powitalny po zakupie (Resend) i maile opieki z docs/26.
 - Filtr „tylko rdzeń ★”, bank pytań ABCD, arkusze interaktywne, arkusze centralne (docs/26).
 - Strona `indexlab.pl`: przycisk „Kup kurs” → `https://kursy.indexlab.pl/#/plany`.

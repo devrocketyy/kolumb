@@ -480,6 +480,456 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/chemia-05-atom.json",
   "pytania": "podcast/pytania/chemia-05-atom.json"
  },
+ "chemia/p/c-konfiguracja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-06-konfiguracja.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/chemia-06-konfiguracja.json",
+  "pytania": "podcast/pytania/chemia-06-konfiguracja.json"
+ },
+ "chemia/p/c-okresowosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-07-okresowosc.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/chemia-07-okresowosc.json",
+  "pytania": "podcast/pytania/chemia-07-okresowosc.json"
+ },
+ "chemia/p/c-promieniotworczosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-08-promieniotworczosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-08-promieniotworczosc.json",
+  "pytania": "podcast/pytania/chemia-08-promieniotworczosc.json"
+ },
+ "chemia/d/atom": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-09-powtorka-atom.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-09-powtorka-atom.json",
+  "pytania": "podcast/pytania/chemia-09-powtorka-atom.json"
+ },
+ "chemia/p/c-wiazania": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-10-wiazania.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-10-wiazania.json",
+  "pytania": "podcast/pytania/chemia-10-wiazania.json"
+ },
+ "chemia/p/c-geometria": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-11-geometria.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-11-geometria.json",
+  "pytania": "podcast/pytania/chemia-11-geometria.json"
+ },
+ "chemia/p/c-oddzialywania": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-12-oddzialywania.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-12-oddzialywania.json",
+  "pytania": "podcast/pytania/chemia-12-oddzialywania.json"
+ },
+ "chemia/d/wiazania": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-13-powtorka-wiazania.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-13-powtorka-wiazania.json",
+  "pytania": "podcast/pytania/chemia-13-powtorka-wiazania.json"
+ },
+ "chemia/p/c-mol": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-14-mol.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-14-mol.json",
+  "pytania": "podcast/pytania/chemia-14-mol.json"
+ },
+ "chemia/p/c-wzory": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-15-wzory.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-15-wzory.json",
+  "pytania": "podcast/pytania/chemia-15-wzory.json"
+ },
+ "chemia/p/c-stechiometria": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-16-stechiometria.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-16-stechiometria.json",
+  "pytania": "podcast/pytania/chemia-16-stechiometria.json"
+ },
+ "chemia/d/stechiometria": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-17-powtorka-stechiometria.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-17-powtorka-stechiometria.json",
+  "pytania": "podcast/pytania/chemia-17-powtorka-stechiometria.json"
+ },
+ "chemia/p/c-energetyka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-18-energetyka.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-18-energetyka.json",
+  "pytania": "podcast/pytania/chemia-18-energetyka.json"
+ },
+ "chemia/p/c-szybkosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-19-szybkosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-19-szybkosc.json",
+  "pytania": "podcast/pytania/chemia-19-szybkosc.json"
+ },
+ "chemia/p/c-rownowaga": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-20-rownowaga.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-20-rownowaga.json",
+  "pytania": "podcast/pytania/chemia-20-rownowaga.json"
+ },
+ "chemia/d/kinetyka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-21-powtorka-kinetyka.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-21-powtorka-kinetyka.json",
+  "pytania": "podcast/pytania/chemia-21-powtorka-kinetyka.json"
+ },
+ "chemia/p/c-stezenia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-22-stezenia.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-22-stezenia.json",
+  "pytania": "podcast/pytania/chemia-22-stezenia.json"
+ },
+ "chemia/p/c-rozpuszczalnosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-23-rozpuszczalnosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-23-rozpuszczalnosc.json",
+  "pytania": "podcast/pytania/chemia-23-rozpuszczalnosc.json"
+ },
+ "chemia/p/c-mieszanie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-24-mieszanie.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-24-mieszanie.json",
+  "pytania": "podcast/pytania/chemia-24-mieszanie.json"
+ },
+ "chemia/d/roztwory": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-25-powtorka-roztwory.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-25-powtorka-roztwory.json",
+  "pytania": "podcast/pytania/chemia-25-powtorka-roztwory.json"
+ },
+ "chemia/p/c-kwasy-zasady": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-26-kwasy-zasady.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/chemia-26-kwasy-zasady.json",
+  "pytania": "podcast/pytania/chemia-26-kwasy-zasady.json"
+ },
+ "chemia/p/c-ph": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-27-ph.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-27-ph.json",
+  "pytania": "podcast/pytania/chemia-27-ph.json"
+ },
+ "chemia/p/c-hydroliza": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-28-hydroliza.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-28-hydroliza.json",
+  "pytania": "podcast/pytania/chemia-28-hydroliza.json"
+ },
+ "chemia/p/c-jonowe": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-29-jonowe.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-29-jonowe.json",
+  "pytania": "podcast/pytania/chemia-29-jonowe.json"
+ },
+ "chemia/d/roztwory-wodne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-30-powtorka-roztwory-wodne.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-30-powtorka-roztwory-wodne.json",
+  "pytania": "podcast/pytania/chemia-30-powtorka-roztwory-wodne.json"
+ },
+ "chemia/p/c-tlenki": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-31-tlenki.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-31-tlenki.json",
+  "pytania": "podcast/pytania/chemia-31-tlenki.json"
+ },
+ "chemia/p/c-wodorotlenki-kwasy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-32-wodorotlenki-kwasy.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-32-wodorotlenki-kwasy.json",
+  "pytania": "podcast/pytania/chemia-32-wodorotlenki-kwasy.json"
+ },
+ "chemia/p/c-sole": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-33-sole.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-33-sole.json",
+  "pytania": "podcast/pytania/chemia-33-sole.json"
+ },
+ "chemia/p/c-metale": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-34-metale.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-34-metale.json",
+  "pytania": "podcast/pytania/chemia-34-metale.json"
+ },
+ "chemia/p/c-niemetale": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-35-niemetale.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-35-niemetale.json",
+  "pytania": "podcast/pytania/chemia-35-niemetale.json"
+ },
+ "chemia/d/nieorganiczne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-36-powtorka-nieorganiczne.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-36-powtorka-nieorganiczne.json",
+  "pytania": "podcast/pytania/chemia-36-powtorka-nieorganiczne.json"
+ },
+ "chemia/p/c-stopnie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-37-stopnie.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-37-stopnie.json",
+  "pytania": "podcast/pytania/chemia-37-stopnie.json"
+ },
+ "chemia/p/c-bilans": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-38-bilans.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-38-bilans.json",
+  "pytania": "podcast/pytania/chemia-38-bilans.json"
+ },
+ "chemia/p/c-ogniwa": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-39-ogniwa.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-39-ogniwa.json",
+  "pytania": "podcast/pytania/chemia-39-ogniwa.json"
+ },
+ "chemia/p/c-elektroliza": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-40-elektroliza.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-40-elektroliza.json",
+  "pytania": "podcast/pytania/chemia-40-elektroliza.json"
+ },
+ "chemia/d/redoks": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-41-powtorka-redoks.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-41-powtorka-redoks.json",
+  "pytania": "podcast/pytania/chemia-41-powtorka-redoks.json"
+ },
+ "chemia/p/c-izomeria": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-42-izomeria.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-42-izomeria.json",
+  "pytania": "podcast/pytania/chemia-42-izomeria.json"
+ },
+ "chemia/p/c-alkany": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-43-alkany.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-43-alkany.json",
+  "pytania": "podcast/pytania/chemia-43-alkany.json"
+ },
+ "chemia/p/c-alkeny": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-44-alkeny.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-44-alkeny.json",
+  "pytania": "podcast/pytania/chemia-44-alkeny.json"
+ },
+ "chemia/p/c-areny": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-45-areny.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-45-areny.json",
+  "pytania": "podcast/pytania/chemia-45-areny.json"
+ },
+ "chemia/d/organiczna": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-46-powtorka-organiczna.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-46-powtorka-organiczna.json",
+  "pytania": "podcast/pytania/chemia-46-powtorka-organiczna.json"
+ },
+ "chemia/p/c-alkohole": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-47-alkohole.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-47-alkohole.json",
+  "pytania": "podcast/pytania/chemia-47-alkohole.json"
+ },
+ "chemia/p/c-karbonylowe": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-48-karbonylowe.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-48-karbonylowe.json",
+  "pytania": "podcast/pytania/chemia-48-karbonylowe.json"
+ },
+ "chemia/p/c-karboksylowe": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-49-karboksylowe.mp3",
+  "min": 4,
+  "czasy": "podcast/mp3/chemia-49-karboksylowe.json",
+  "pytania": "podcast/pytania/chemia-49-karboksylowe.json"
+ },
+ "chemia/p/c-estry": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-50-estry.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-50-estry.json",
+  "pytania": "podcast/pytania/chemia-50-estry.json"
+ },
+ "chemia/d/tlenowe": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-51-powtorka-tlenowe.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-51-powtorka-tlenowe.json",
+  "pytania": "podcast/pytania/chemia-51-powtorka-tlenowe.json"
+ },
+ "chemia/p/c-aminy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-52-aminy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-52-aminy.json",
+  "pytania": "podcast/pytania/chemia-52-aminy.json"
+ },
+ "chemia/p/c-aminokwasy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-53-aminokwasy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-53-aminokwasy.json",
+  "pytania": "podcast/pytania/chemia-53-aminokwasy.json"
+ },
+ "chemia/p/c-cukry": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-54-cukry.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-54-cukry.json",
+  "pytania": "podcast/pytania/chemia-54-cukry.json"
+ },
+ "chemia/d/azotowe-cukry": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-55-powtorka-azotowe-cukry.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-55-powtorka-azotowe-cukry.json",
+  "pytania": "podcast/pytania/chemia-55-powtorka-azotowe-cukry.json"
+ },
+ "chemia/p/c-chemia-zycia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-56-chemia-zycia.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-56-chemia-zycia.json",
+  "pytania": "podcast/pytania/chemia-56-chemia-zycia.json"
+ },
+ "chemia/p/c-srodowisko": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-57-srodowisko.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/chemia-57-srodowisko.json",
+  "pytania": "podcast/pytania/chemia-57-srodowisko.json"
+ },
+ "chemia/d/chemia-zycia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/chemia-58-powtorka-chemia-zycia.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/chemia-58-powtorka-chemia-zycia.json",
+  "pytania": "podcast/pytania/chemia-58-powtorka-chemia-zycia.json"
+ },
+ "geografia/d/g-skala": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-01-skala.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-01-skala.json",
+  "pytania": "podcast/pytania/geografia-01-skala.json"
+ },
+ "geografia/d/g-wspolrzedne": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-02-wspolrzedne.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-02-wspolrzedne.json",
+  "pytania": "podcast/pytania/geografia-02-wspolrzedne.json"
+ },
+ "geografia/d/g-poziomice": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-03-poziomice.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-03-poziomice.json",
+  "pytania": "podcast/pytania/geografia-03-poziomice.json"
+ },
+ "geografia/d/g-orientacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-04-orientacja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-04-orientacja.json",
+  "pytania": "podcast/pytania/geografia-04-orientacja.json"
+ },
+ "geografia/d/g-gis": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-05-gis.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-05-gis.json",
+  "pytania": "podcast/pytania/geografia-05-gis.json"
+ },
+ "geografia/d/mapa": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-06-powtorka-mapa.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-06-powtorka-mapa.json",
+  "pytania": "podcast/pytania/geografia-06-powtorka-mapa.json"
+ },
+ "geografia/d/g-obrotowy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-07-obrotowy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-07-obrotowy.json",
+  "pytania": "podcast/pytania/geografia-07-obrotowy.json"
+ },
+ "geografia/d/g-obiegowy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-08-obiegowy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-08-obiegowy.json",
+  "pytania": "podcast/pytania/geografia-08-obiegowy.json"
+ },
+ "geografia/d/g-slonce": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-09-slonce.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-09-slonce.json",
+  "pytania": "podcast/pytania/geografia-09-slonce.json"
+ },
+ "geografia/d/ziemia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-10-powtorka-ziemia.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-10-powtorka-ziemia.json",
+  "pytania": "podcast/pytania/geografia-10-powtorka-ziemia.json"
+ },
+ "geografia/d/g-atmosfera": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-11-atmosfera.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-11-atmosfera.json",
+  "pytania": "podcast/pytania/geografia-11-atmosfera.json"
+ },
+ "geografia/d/g-cisnienie": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-12-cisnienie.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-12-cisnienie.json",
+  "pytania": "podcast/pytania/geografia-12-cisnienie.json"
+ },
+ "geografia/d/g-pogoda": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-13-pogoda.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-13-pogoda.json",
+  "pytania": "podcast/pytania/geografia-13-pogoda.json"
+ },
+ "geografia/d/g-klimaty": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-14-klimaty.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-14-klimaty.json",
+  "pytania": "podcast/pytania/geografia-14-klimaty.json"
+ },
+ "geografia/d/atmosfera": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-15-powtorka-atmosfera.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-15-powtorka-atmosfera.json",
+  "pytania": "podcast/pytania/geografia-15-powtorka-atmosfera.json"
+ },
+ "geografia/d/g-oceany": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-16-oceany.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-16-oceany.json",
+  "pytania": "podcast/pytania/geografia-16-oceany.json"
+ },
+ "geografia/d/g-rzeki": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-17-rzeki.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-17-rzeki.json",
+  "pytania": "podcast/pytania/geografia-17-rzeki.json"
+ },
+ "geografia/d/g-lodowce": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-18-lodowce.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-18-lodowce.json",
+  "pytania": "podcast/pytania/geografia-18-lodowce.json"
+ },
+ "geografia/d/hydrosfera": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-19-powtorka-hydrosfera.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-19-powtorka-hydrosfera.json",
+  "pytania": "podcast/pytania/geografia-19-powtorka-hydrosfera.json"
+ },
+ "geografia/d/g-tektonika": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-20-tektonika.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-20-tektonika.json",
+  "pytania": "podcast/pytania/geografia-20-tektonika.json"
+ },
+ "geografia/d/g-skaly": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-21-skaly.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-21-skaly.json",
+  "pytania": "podcast/pytania/geografia-21-skaly.json"
+ },
+ "geografia/d/g-rzezba": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-22-rzezba.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-22-rzezba.json",
+  "pytania": "podcast/pytania/geografia-22-rzezba.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,

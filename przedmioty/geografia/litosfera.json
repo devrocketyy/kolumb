@@ -1401,66 +1401,67 @@
      "tytul": "Przekrój stratowulkanu",
      "opis": "Budowa wulkanu warstwowego (stratowulkanu).",
      "uwaga": "Stratowulkany powstają głównie w strefach subdukcji: lawa jest lepka, a erupcje wybuchowe (np. Etna, Fudżi, Wezuwiusz).",
-     "svg": "<defs><clipPath id=\"g1st\"><path d=\"M15 250 L125 72 L165 72 L275 250 Z\"/></clipPath></defs><rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"250\"/><g clip-path=\"url(#g1st)\"><path class=\"gm2\" style=\"stroke:none\" d=\"M0 250 Q145 170 290 250 V268 Q145 188 0 268 Z\"/><path class=\"gs\" style=\"stroke:none\" d=\"M0 232 Q145 152 290 232 V250 Q145 170 0 250 Z\"/><path class=\"gm2\" style=\"stroke:none\" d=\"M0 214 Q145 134 290 214 V232 Q145 152 0 232 Z\"/><path class=\"gs\" style=\"stroke:none\" d=\"M0 196 Q145 116 290 196 V214 Q145 134 0 214 Z\"/><path class=\"gm2\" style=\"stroke:none\" d=\"M0 178 Q145 98 290 178 V196 Q145 116 0 196 Z\"/><path class=\"gs\" style=\"stroke:none\" d=\"M0 160 Q145 80 290 160 V178 Q145 98 0 178 Z\"/><path class=\"gm2\" style=\"stroke:none\" d=\"M0 142 Q145 62 290 142 V160 Q145 80 0 160 Z\"/><path class=\"gs\" style=\"stroke:none\" d=\"M0 124 Q145 44 290 124 V142 Q145 62 0 142 Z\"/><path class=\"gm2\" style=\"stroke:none\" d=\"M0 106 Q145 26 290 106 V124 Q145 44 0 124 Z\"/><path class=\"gs\" style=\"stroke:none\" d=\"M0 88 Q145 8 290 88 V106 Q145 26 0 106 Z\"/><path class=\"gm2\" style=\"stroke:none\" d=\"M0 70 Q145 -10 290 70 V88 Q145 8 0 88 Z\"/><path class=\"gs\" style=\"stroke:none\" d=\"M0 52 Q145 -28 290 52 V70 Q145 -10 0 70 Z\"/></g><path class=\"s\" d=\"M15 250 L125 72 L165 72 L275 250\"/><rect class=\"gs2\" x=\"0\" y=\"250\" width=\"400\" height=\"50\"/><ellipse class=\"gm\" cx=\"145\" cy=\"282\" rx=\"75\" ry=\"15\"/><path class=\"gm\" d=\"M139 270 L141 74 L149 74 L151 270 Z\"/><path class=\"gm\" d=\"M146 160 L189 114 L194 119 L150 168 Z\"/><path class=\"gs2 ol\" d=\"M182 124 L192 106 L202 124 Z\"/><path class=\"gm\" d=\"M189 108 L192 104 L195 108 Z\"/><path class=\"gm\" d=\"M126 74 L84 140 L91 142 L131 77 Z\"/><g transform=\"translate(-55 0)\"><path class=\"gk\" d=\"M175 70 C150 70 140 52 158 44 C150 22 180 10 196 22 C205 2 240 6 240 26 C262 20 275 42 258 54 C270 70 245 78 230 70 Z\" opacity=\"0.95\"/></g><circle class=\"d\" cx=\"95\" cy=\"90\" r=\"2\"/><circle class=\"d\" cx=\"205\" cy=\"85\" r=\"2\"/><circle class=\"d\" cx=\"85\" cy=\"60\" r=\"2\"/><circle class=\"d\" cx=\"215\" cy=\"64\" r=\"2\"/><circle class=\"d\" cx=\"115\" cy=\"48\" r=\"2\"/><text class=\"ts\" x=\"8\" y=\"296\">skorupa ziemska</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"240\"/><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"240\" width=\"400\" height=\"60\"/></g><g class=\"k-pom\" data-z=\"4\"><path class=\"w\" d=\"M40 240 L180 64 L220 64 L360 240Z\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7;fill:none\" d=\"M64 240 L185 94 L215 94 L336 240\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7;fill:none\" d=\"M88 240 L190 124 L210 124 L312 240\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7;fill:none\" d=\"M112 240 L194 154 L206 154 L288 240\"/></g><g class=\"k-pom\" data-z=\"2\"><path class=\"w\" d=\"M262 180 L280 156 L296 156 L312 176Z\"/></g><g class=\"k-cze\" data-z=\"6\"><ellipse class=\"w\" cx=\"200\" cy=\"272\" rx=\"70\" ry=\"20\"/></g><g class=\"k-cze\" data-z=\"5\"><path class=\"l\" style=\"stroke-width:7\" d=\"M200 254 L200 66\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M200 200 C230 190 270 180 288 158\"/></g><g class=\"k-neu\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M180 64 L190 74 L210 74 L220 64\"/></g><g class=\"k-cze\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:5;fill:none\" d=\"M184 70 C170 110 140 150 100 214\"/></g><g class=\"k-neu\" data-z=\"0\"><g class=\"k-neu\"><path class=\"l\" style=\"fill:var(--surface);stroke-width:2;stroke-linejoin:round\" d=\"M158.0 52.4 a15.4 15.4 0 0 1 2.8 -29.4 a22.4 22.4 0 0 1 40.6 -12.6 a16.8 16.8 0 0 1 32.2 16.8 a12.6 12.6 0 0 1 8.4 25.2Z\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 150,
-       "y": 35,
-       "lx": 268,
-       "ly": 22,
+       "x": 200,
+       "y": 26,
+       "lx": 200,
+       "ly": 26,
        "n": "Chmura erupcyjna",
        "d": "Gazy, popiół i bomby wulkaniczne"
       },
       {
-       "x": 145,
-       "y": 74,
-       "lx": 285,
-       "ly": 55,
+       "x": 200,
+       "y": 70,
+       "lx": 200,
+       "ly": 70,
        "n": "Krater",
        "d": "Otwór na szczycie stożka"
       },
       {
-       "x": 192,
-       "y": 110,
-       "lx": 285,
-       "ly": 88,
+       "x": 288,
+       "y": 166,
+       "lx": 288,
+       "ly": 166,
        "n": "Stożek boczny",
        "d": "Pasożytniczy — erupcja z komina bocznego"
       },
       {
-       "x": 100,
-       "y": 118,
-       "lx": 285,
-       "ly": 121,
+       "x": 130,
+       "y": 166,
+       "lx": 130,
+       "ly": 166,
        "n": "Potok lawy",
        "d": "Lepka lawa andezytowa spływa na krótkim odcinku"
       },
       {
-       "x": 230,
-       "y": 205,
-       "lx": 285,
-       "ly": 154,
+       "x": 300,
+       "y": 210,
+       "lx": 300,
+       "ly": 210,
        "n": "Lawa i popiół",
        "d": "Warstwy na przemian — stąd nazwa wulkanu warstwowego"
       },
       {
-       "x": 145,
-       "y": 215,
-       "lx": 285,
-       "ly": 200,
+       "x": 200,
+       "y": 150,
+       "lx": 200,
+       "ly": 150,
        "n": "Komin główny",
        "d": "Droga magmy na powierzchnię"
       },
       {
-       "x": 190,
-       "y": 282,
-       "lx": 285,
-       "ly": 268,
+       "x": 200,
+       "y": 272,
+       "lx": 200,
+       "ly": 272,
        "n": "Komora magmowa",
        "d": "Zbiornik magmy w skorupie pod wulkanem"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s2ea874a1",
@@ -1468,42 +1469,43 @@
      "tytul": "Fałd: antyklina i synklina",
      "opis": "Przekrój przez sfałdowane warstwy skał osadowych (rysunek autorski IndexLab).",
      "uwaga": "Fałdowanie to deformacja ciągła (warstwy nie pękają). Na mapie geologicznej antyklinę rozpoznasz po najstarszych skałach w osi, synklinę — po najmłodszych. Przykład w Polsce: Góry Świętokrzyskie, Pieniny, Karpaty fliszowe.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gs ol\" d=\"M0 150 C60 150 70 70 130 70 C190 70 200 230 270 230 C340 230 350 150 400 150 L400 178 C350 178 340 258 270 258 C200 258 190 98 130 98 C70 98 60 178 0 178 Z\"/><path class=\"gc ol\" d=\"M0 178 C60 178 70 98 130 98 C190 98 200 258 270 258 C340 258 350 178 400 178 L400 206 C350 206 340 286 270 286 C200 286 190 126 130 126 C70 126 60 206 0 206 Z\"/><path class=\"gp ol\" d=\"M0 206 C60 206 70 126 130 126 C190 126 200 286 270 286 C340 286 350 206 400 206 L400 234 C350 234 340 314 270 314 C200 314 190 154 130 154 C70 154 60 234 0 234 Z\"/><path class=\"gs2 ol\" d=\"M0 234 C60 234 70 154 130 154 C190 154 200 314 270 314 C340 314 350 234 400 234 L400 262 C350 262 340 342 270 342 C200 342 190 182 130 182 C70 182 60 262 0 262 Z\"/><path class=\"gl ol\" d=\"M0 150 C60 150 70 70 130 70 C190 70 200 230 270 230 C340 230 350 150 400 150 V0 H0 Z\" style=\"opacity:.0\"/><path class=\"dash\" d=\"M130 40 V290\"/><path class=\"dash\" d=\"M270 40 V290\"/><text class=\"tb\" x=\"130\" y=\"32\" text-anchor=\"middle\">oś antykliny</text><text class=\"tb\" x=\"270\" y=\"32\" text-anchor=\"middle\">oś synkliny</text><path class=\"s\" d=\"M20.0 280.0 L70.0 280.0\"/><path class=\"s\" d=\"M63.6 282.7 L70.0 280.0 L63.6 277.3\"/><path class=\"s\" d=\"M380.0 280.0 L330.0 280.0\"/><path class=\"s\" d=\"M336.4 277.3 L330.0 280.0 L336.4 282.7\"/>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-zol\"><path class=\"w\" style=\"stroke-width:1.2\" d=\"M0 123.9 L10 116.7 L20 108.4 L30 99.4 L40 90.0 L50 80.6 L60 71.6 L70 63.3 L80 56.1 L90 50.1 L100 45.7 L110 42.9 L120 42.0 L130 42.9 L140 45.7 L150 50.1 L160 56.1 L170 63.3 L180 71.6 L190 80.6 L200 90.0 L210 99.4 L220 108.4 L230 116.7 L240 123.9 L250 129.9 L260 134.3 L270 137.1 L280 138.0 L290 137.1 L300 134.3 L310 129.9 L320 123.9 L330 116.7 L340 108.4 L350 99.4 L360 90.0 L370 80.6 L380 71.6 L390 63.3 L400 56.1 L400 90.1 L390 97.3 L380 105.6 L370 114.6 L360 124.0 L350 133.4 L340 142.4 L330 150.7 L320 157.9 L310 163.9 L300 168.3 L290 171.1 L280 172.0 L270 171.1 L260 168.3 L250 163.9 L240 157.9 L230 150.7 L220 142.4 L210 133.4 L200 124.0 L190 114.6 L180 105.6 L170 97.3 L160 90.1 L150 84.1 L140 79.7 L130 76.9 L120 76.0 L110 76.9 L100 79.7 L90 84.1 L80 90.1 L70 97.3 L60 105.6 L50 114.6 L40 124.0 L30 133.4 L20 142.4 L10 150.7 L0 157.9Z\"/></g><g class=\"k-pom\"><path class=\"w\" style=\"stroke-width:1.2\" d=\"M0 157.9 L10 150.7 L20 142.4 L30 133.4 L40 124.0 L50 114.6 L60 105.6 L70 97.3 L80 90.1 L90 84.1 L100 79.7 L110 76.9 L120 76.0 L130 76.9 L140 79.7 L150 84.1 L160 90.1 L170 97.3 L180 105.6 L190 114.6 L200 124.0 L210 133.4 L220 142.4 L230 150.7 L240 157.9 L250 163.9 L260 168.3 L270 171.1 L280 172.0 L290 171.1 L300 168.3 L310 163.9 L320 157.9 L330 150.7 L340 142.4 L350 133.4 L360 124.0 L370 114.6 L380 105.6 L390 97.3 L400 90.1 L400 124.1 L390 131.3 L380 139.6 L370 148.6 L360 158.0 L350 167.4 L340 176.4 L330 184.7 L320 191.9 L310 197.9 L300 202.3 L290 205.1 L280 206.0 L270 205.1 L260 202.3 L250 197.9 L240 191.9 L230 184.7 L220 176.4 L210 167.4 L200 158.0 L190 148.6 L180 139.6 L170 131.3 L160 124.1 L150 118.1 L140 113.7 L130 110.9 L120 110.0 L110 110.9 L100 113.7 L90 118.1 L80 124.1 L70 131.3 L60 139.6 L50 148.6 L40 158.0 L30 167.4 L20 176.4 L10 184.7 L0 191.9Z\"/></g><g class=\"k-zie\"><path class=\"w\" style=\"stroke-width:1.2\" d=\"M0 191.9 L10 184.7 L20 176.4 L30 167.4 L40 158.0 L50 148.6 L60 139.6 L70 131.3 L80 124.1 L90 118.1 L100 113.7 L110 110.9 L120 110.0 L130 110.9 L140 113.7 L150 118.1 L160 124.1 L170 131.3 L180 139.6 L190 148.6 L200 158.0 L210 167.4 L220 176.4 L230 184.7 L240 191.9 L250 197.9 L260 202.3 L270 205.1 L280 206.0 L290 205.1 L300 202.3 L310 197.9 L320 191.9 L330 184.7 L340 176.4 L350 167.4 L360 158.0 L370 148.6 L380 139.6 L390 131.3 L400 124.1 L400 158.1 L390 165.3 L380 173.6 L370 182.6 L360 192.0 L350 201.4 L340 210.4 L330 218.7 L320 225.9 L310 231.9 L300 236.3 L290 239.1 L280 240.0 L270 239.1 L260 236.3 L250 231.9 L240 225.9 L230 218.7 L220 210.4 L210 201.4 L200 192.0 L190 182.6 L180 173.6 L170 165.3 L160 158.1 L150 152.1 L140 147.7 L130 144.9 L120 144.0 L110 144.9 L100 147.7 L90 152.1 L80 158.1 L70 165.3 L60 173.6 L50 182.6 L40 192.0 L30 201.4 L20 210.4 L10 218.7 L0 225.9Z\"/></g><g class=\"k-neu\"><path class=\"w\" style=\"stroke-width:1.2\" d=\"M0 225.9 L10 218.7 L20 210.4 L30 201.4 L40 192.0 L50 182.6 L60 173.6 L70 165.3 L80 158.1 L90 152.1 L100 147.7 L110 144.9 L120 144.0 L130 144.9 L140 147.7 L150 152.1 L160 158.1 L170 165.3 L180 173.6 L190 182.6 L200 192.0 L210 201.4 L220 210.4 L230 218.7 L240 225.9 L250 231.9 L260 236.3 L270 239.1 L280 240.0 L290 239.1 L300 236.3 L310 231.9 L320 225.9 L330 218.7 L340 210.4 L350 201.4 L360 192.0 L370 182.6 L380 173.6 L390 165.3 L400 158.1 L400 192.1 L390 199.3 L380 207.6 L370 216.6 L360 226.0 L350 235.4 L340 244.4 L330 252.7 L320 259.9 L310 265.9 L300 270.3 L290 273.1 L280 274.0 L270 273.1 L260 270.3 L250 265.9 L240 259.9 L230 252.7 L220 244.4 L210 235.4 L200 226.0 L190 216.6 L180 207.6 L170 199.3 L160 192.1 L150 186.1 L140 181.7 L130 178.9 L120 178.0 L110 178.9 L100 181.7 L90 186.1 L80 192.1 L70 199.3 L60 207.6 L50 216.6 L40 226.0 L30 235.4 L20 244.4 L10 252.7 L0 259.9Z\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.2;stroke-dasharray:4 4;opacity:.7\" d=\"M120 20 L120 280 M280 20 L280 280\"/></g><g class=\"k-neu\" data-z=\"0\"><circle class=\"p\" cx=\"120\" cy=\"42\" r=\"6\"/></g><g class=\"k-neu\" data-z=\"1\"><circle class=\"p\" cx=\"280\" cy=\"138\" r=\"6\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4\" d=\"M180 70 L220 108\"/></g><g class=\"k-cze\" data-z=\"3\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M4 270 L51.0 270.0\"/><polygon class=\"p\" points=\"60.0,270.0 51.0,275.0 51.0,265.0\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M396 270 L349.0 270.0\"/><polygon class=\"p\" points=\"340.0,270.0 349.0,265.0 349.0,275.0\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 130,
-       "y": 85,
-       "lx": 155,
-       "ly": 55,
+       "x": 120,
+       "y": 42,
+       "lx": 120,
+       "ly": 42,
        "n": "Antyklina",
        "d": "Siodło — warstwy wygięte ku górze; w jądrze najstarsze skały"
       },
       {
-       "x": 270,
-       "y": 245,
-       "lx": 330,
-       "ly": 80,
+       "x": 280,
+       "y": 138,
+       "lx": 280,
+       "ly": 138,
        "n": "Synklina",
        "d": "Łęk — warstwy wygięte w dół; w jądrze najmłodsze skały"
       },
       {
        "x": 200,
-       "y": 160,
-       "lx": 230,
-       "ly": 120,
+       "y": 90,
+       "lx": 200,
+       "ly": 90,
        "n": "Skrzydło fałdu",
        "d": "Nachylona część warstw między osiami"
       },
       {
-       "x": 45,
-       "y": 280,
-       "lx": 60,
-       "ly": 230,
+       "x": 32,
+       "y": 270,
+       "lx": 32,
+       "ly": 270,
        "n": "Kompresja",
        "d": "Ściskanie poziome przy zderzeniu płyt fałduje warstwy"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s2d803c2e",
@@ -1511,50 +1513,51 @@
      "tytul": "Grzbiet śródoceaniczny i spreading",
      "opis": "Przekrój przez granicę rozbieżną na dnie oceanu (rysunek autorski IndexLab).",
      "uwaga": "Przykład: Grzbiet Śródatlantycki i Islandia. Symetryczne pasy wieku i namagnesowania skał po obu stronach grzbietu to dowód rozrastania się dna oceanicznego (spreadingu).",
-     "svg": "<rect class=\"gw\" x=\"0\" y=\"0\" width=\"400\" height=\"120\"/><path class=\"gm ol\" d=\"M0 300 V180 H400 V300 Z\"/><path class=\"gs ol\" d=\"M0 120 L0 180 L40 180 L40 120 Z\"/><path class=\"gs ol\" d=\"M400 120 L400 180 L360 180 L360 120 Z\"/><path class=\"gs2 ol\" d=\"M40 120 L40 180 L80 180 L80 120 Z\"/><path class=\"gs2 ol\" d=\"M360 120 L360 180 L320 180 L320 120 Z\"/><path class=\"gc ol\" d=\"M80 120 L80 180 L120 180 L120 120 Z\"/><path class=\"gc ol\" d=\"M320 120 L320 180 L280 180 L280 120 Z\"/><path class=\"gs2 ol\" d=\"M120 120 L120 180 L160 180 L160 120 Z\"/><path class=\"gs2 ol\" d=\"M280 120 L280 180 L240 180 L240 120 Z\"/><path class=\"gs ol\" d=\"M160 120 L160 180 L200 180 L200 120 Z\"/><path class=\"gs ol\" d=\"M240 120 L240 180 L200 180 L200 120 Z\"/><path class=\"gs ol\" d=\"M0 120 L170 110 L190 85 L200 100 L210 85 L230 110 L400 120 V122 H0 Z\"/><path class=\"gm2\" d=\"M195 180 L190 120 H210 L205 180 Z\"/><path class=\"hot\" fill=\"none\" d=\"M200 290 C200 240 200 220 200 185\"/><path class=\"hot\" fill=\"none\" d=\"M200 260 C150 255 90 240 60 210\"/><path class=\"hot\" fill=\"none\" d=\"M200 260 C250 255 310 240 340 210\"/><path class=\"s\" d=\"M150.0 150.0 L70.0 150.0\"/><path class=\"s\" d=\"M76.4 147.3 L70.0 150.0 L76.4 152.7\"/><path class=\"s\" d=\"M250.0 150.0 L330.0 150.0\"/><path class=\"s\" d=\"M323.6 152.7 L330.0 150.0 L323.6 147.3\"/><text class=\"ts\" x=\"8\" y=\"114\">ocean</text><text class=\"ts\" x=\"8\" y=\"296\">płaszcz (astenosfera)</text>",
+     "svg": "<g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"0\" width=\"400\" height=\"90\"/></g><g class=\"k-cze\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"140\" width=\"400\" height=\"160\"/></g><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none;opacity:0.35\" x=\"144\" y=\"96\" width=\"40\" height=\"44\"/><rect class=\"w\" style=\"stroke:none;opacity:0.35\" x=\"216\" y=\"96\" width=\"40\" height=\"44\"/></g><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none;opacity:0.55\" x=\"104\" y=\"96\" width=\"40\" height=\"44\"/><rect class=\"w\" style=\"stroke:none;opacity:0.55\" x=\"256\" y=\"96\" width=\"40\" height=\"44\"/></g><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none;opacity:0.75\" x=\"64\" y=\"96\" width=\"40\" height=\"44\"/><rect class=\"w\" style=\"stroke:none;opacity:0.75\" x=\"296\" y=\"96\" width=\"40\" height=\"44\"/></g><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none;opacity:0.9500000000000001\" x=\"24\" y=\"96\" width=\"40\" height=\"44\"/><rect class=\"w\" style=\"stroke:none;opacity:0.9500000000000001\" x=\"336\" y=\"96\" width=\"40\" height=\"44\"/></g><g class=\"k-pom\"><path class=\"l\" style=\"stroke-width:2;fill:none\" d=\"M0 96 L180 90 L190 104 L210 104 L220 90 L400 96 M0 140 L400 140\"/></g><g class=\"k-neu\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:3.4;fill:none\" d=\"M180 90 L190 104 L210 104 L220 90\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"p\" style=\"stroke:none\" d=\"M192 104 L208 104 L214 300 L186 300Z\"/></g><g class=\"k-neu\" data-z=\"2\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M150 116 L99.0 116.0\"/><polygon class=\"p\" points=\"90.0,116.0 99.0,111.0 99.0,121.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M250 116 L301.0 116.0\"/><polygon class=\"p\" points=\"310.0,116.0 301.0,121.0 301.0,111.0\"/></g></g><g class=\"k-pom\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:2.6;fill:none\" d=\"M180 270 C80 270 60 170 150 168\"/><path class=\"l\" style=\"stroke-width:2.6;fill:none\" d=\"M220 270 C320 270 340 170 250 168\"/><polygon class=\"p\" points=\"160,168 148,162 148,174\"/><polygon class=\"p\" points=\"240,168 252,162 252,174\"/></g><g class=\"k-pom\" data-z=\"4\"><rect class=\"l\" style=\"fill:none;stroke-width:3\" x=\"2\" y=\"96\" width=\"22\" height=\"44\"/><rect class=\"l\" style=\"fill:none;stroke-width:3\" x=\"376\" y=\"96\" width=\"22\" height=\"44\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 200,
-       "y": 92,
-       "lx": 260,
-       "ly": 50,
+       "y": 96,
+       "lx": 200,
+       "ly": 96,
        "n": "Ryft",
        "d": "Dolina w osi grzbietu — tu powstaje nowa skorupa"
       },
       {
        "x": 200,
-       "y": 150,
-       "lx": 290,
-       "ly": 205,
+       "y": 200,
+       "lx": 200,
+       "ly": 200,
        "n": "Magma",
        "d": "Wypływa ze szczeliny i krzepnie jako bazalt"
       },
       {
-       "x": 100,
-       "y": 150,
-       "lx": 125,
-       "ly": 60,
+       "x": 120,
+       "y": 116,
+       "lx": 120,
+       "ly": 116,
        "n": "Rozsuwanie płyt",
        "d": "Płyty oddalają się o kilka cm rocznie"
       },
       {
-       "x": 60,
-       "y": 210,
-       "lx": 85,
-       "ly": 255,
+       "x": 96,
+       "y": 230,
+       "lx": 96,
+       "ly": 230,
        "n": "Prądy konwekcyjne",
        "d": "Rozbieżne prądy w płaszczu ciągną płyty na boki"
       },
       {
-       "x": 20,
-       "y": 150,
-       "lx": 110,
-       "ly": 210,
+       "x": 13,
+       "y": 118,
+       "lx": 13,
+       "ly": 118,
        "n": "Najstarsze skały",
        "d": "Wiek dna rośnie symetrycznie z odległością od ryftu"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sd6c81048",
@@ -1562,50 +1565,51 @@
      "tytul": "Kolizja kontynentów: powstanie Himalajów",
      "opis": "Uproszczony przekrój przez strefę kolizji płyty indyjskiej z euroazjatycką — rysunek autorski IndexLab.",
      "uwaga": "Przy kolizji dwóch płyt kontynentalnych nie ma wulkanizmu typowego dla subdukcji, ale są silne trzęsienia ziemi (Nepal 2015). Podobnie powstały Alpy (płyta afrykańska) i Kaukaz.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gm\" d=\"M0 230 H400 V300 H0 Z\"/><path class=\"gl ol\" d=\"M0 150 H120 L140 175 L150 230 H0 Z\"/><path class=\"gs2 ol\" d=\"M120 150 C150 140 170 160 185 215 L150 230 L140 175 Z\"/><path class=\"gl2 ol\" d=\"M150 230 C170 120 190 40 220 45 C250 50 260 110 290 130 H400 V230 Z\"/><path class=\"gs ol\" d=\"M175 150 C190 120 205 95 220 90 C235 95 240 120 250 140\" style=\"fill:none\"/><path class=\"gi\" d=\"M205 55 L220 45 L235 55 C225 60 215 60 205 55 Z\"/><path class=\"s\" d=\"M30.0 190.0 L110.0 190.0\"/><path class=\"s\" d=\"M103.6 192.7 L110.0 190.0 L103.6 187.3\"/><text class=\"tb\" x=\"40\" y=\"140\">płyta indyjska</text><text class=\"tb\" x=\"300\" y=\"122\">płyta euroazjatycka</text><text class=\"ts\" x=\"8\" y=\"292\">płaszcz</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-cze\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"190\" width=\"400\" height=\"110\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 150 L120 150 L160 120 L180 70 L200 100 L220 60 L240 110 L270 104 L400 104 L400 160 L320 170 L240 230 L170 250 L120 190 L0 190Z\"/></g><g class=\"k-zol\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:2.6;fill:none\" d=\"M150 140 L166 120 L180 140 L196 118 L212 140 L228 118 L244 140\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M120 190 L170 250 L240 230 L320 170\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"w\" style=\"fill:var(--surface)\" d=\"M172 84 L180 70 L188 86Z M212 76 L220 60 L228 78Z\"/></g><g class=\"k-zie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4\" d=\"M270 104 L396 104\"/></g><g class=\"k-cze\" data-z=\"0\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M20 170 L91.0 170.0\"/><polygon class=\"p\" points=\"100.0,170.0 91.0,175.0 91.0,165.0\"/></g></g><text class=\"tx-m\" x=\"40\" y=\"140\" text-anchor=\"start\">płyta indyjska</text><text class=\"tx-m\" x=\"392\" y=\"96\" text-anchor=\"end\">płyta euroazjatycka</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 70,
-       "y": 190,
-       "lx": 95,
-       "ly": 260,
+       "x": 60,
+       "y": 170,
+       "lx": 60,
+       "ly": 170,
        "n": "Ruch płyty indyjskiej",
        "d": "Ok. 4–5 cm rocznie ku północy"
       },
       {
-       "x": 165,
-       "y": 190,
-       "lx": 190,
-       "ly": 215,
+       "x": 200,
+       "y": 236,
+       "lx": 200,
+       "ly": 236,
        "n": "Pogrubienie skorupy",
        "d": "Lekka skorupa kontynentalna nie zanurza się głęboko — piętrzy się"
       },
       {
        "x": 220,
-       "y": 50,
-       "lx": 195,
-       "ly": 30,
+       "y": 66,
+       "lx": 220,
+       "ly": 66,
        "n": "Najwyższe szczyty",
        "d": "Mount Everest 8849 m — góry wciąż rosną"
       },
       {
-       "x": 320,
-       "y": 140,
-       "lx": 295,
-       "ly": 180,
+       "x": 334,
+       "y": 104,
+       "lx": 334,
+       "ly": 104,
        "n": "Wyżyna Tybetańska",
        "d": "Wypiętrzona na ok. 4500 m za pasmem Himalajów"
       },
       {
-       "x": 210,
-       "y": 100,
-       "lx": 120,
-       "ly": 100,
+       "x": 196,
+       "y": 130,
+       "lx": 196,
+       "ly": 130,
        "n": "Sfałdowane osady",
        "d": "Skały dawnego oceanu Tetydy — skamieniałości morskie na szczytach"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s3226259e",
@@ -1613,50 +1617,51 @@
      "tytul": "Pacyficzny Pierścień Ognia (schemat)",
      "opis": "Uproszczony schemat strefy wulkanów i trzęsień ziemi wokół Pacyfiku — rysunek autorski IndexLab (bez skali i odwzorowania).",
      "uwaga": "Ok. 75% czynnych wulkanów i ok. 90% trzęsień ziemi występuje wokół Pacyfiku, gdzie płyty oceaniczne wsuwają się pod inne płyty (subdukcja). Tu powstają też tsunami.",
-     "svg": "<rect class=\"gw\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl ol\" d=\"M0 0 H120 C110 60 90 120 70 160 C60 200 80 250 60 300 H0 Z\"/><path class=\"gl ol\" d=\"M400 0 H300 C310 60 330 110 320 150 C310 200 330 250 340 300 H400 Z\"/><path class=\"gl ol\" d=\"M120 0 C160 10 240 10 300 0 Z\"/><path class=\"hot\" fill=\"none\" d=\"M100 270 C110 200 100 120 130 40 C180 20 250 20 290 40 C315 110 310 200 325 270\" style=\"stroke-width:3;stroke-dasharray:6 4\"/><path class=\"gm ol\" d=\"M106 235 L112 224 L118 235 Z\"/><path class=\"gm ol\" d=\"M102 165 L108 154 L114 165 Z\"/><path class=\"gm ol\" d=\"M116 95 L122 84 L128 95 Z\"/><path class=\"gm ol\" d=\"M164 37 L170 26 L176 37 Z\"/><path class=\"gm ol\" d=\"M234 35 L240 24 L246 35 Z\"/><path class=\"gm ol\" d=\"M289 75 L295 64 L301 75 Z\"/><path class=\"gm ol\" d=\"M306 145 L312 134 L318 145 Z\"/><path class=\"gm ol\" d=\"M312 215 L318 204 L324 215 Z\"/><text class=\"tb\" x=\"210\" y=\"160\" text-anchor=\"middle\">Ocean Spokojny</text>",
+     "svg": "<g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none;opacity:.8\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M0 0 L110 0 L96 60 L80 120 L60 160 L40 200 L0 210Z\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M290 0 L400 0 L400 300 L340 300 L330 240 L310 190 L300 130 L280 70 L270 30Z\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M30 250 L110 236 L120 280 L40 290Z\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M120 0 L200 0 L230 30 L170 34 L130 20Z\"/></g><g class=\"k-cze\" data-z=\"0\"><path class=\"p\" style=\"stroke:none\" d=\"M99 74 L104 65 L109 74Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M93 94 L98 85 L103 94Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M89 114 L94 105 L99 114Z\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"p\" style=\"stroke:none\" d=\"M145 44 L150 35 L155 44Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M175 48 L180 39 L185 48Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M205 44 L210 35 L215 44Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M235 38 L240 29 L245 38Z\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"p\" style=\"stroke:none\" d=\"M281 84 L286 75 L291 84Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M291 124 L296 115 L301 124Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M299 164 L304 155 L309 164Z\"/></g><g class=\"k-cze\" data-z=\"3\"><path class=\"p\" style=\"stroke:none\" d=\"M75 154 L80 145 L85 154Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M67 184 L72 175 L77 184Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M87 200 L92 191 L97 200Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M109 224 L114 215 L119 224Z\"/></g><g class=\"k-cze\" data-z=\"4\"><path class=\"p\" style=\"stroke:none\" d=\"M315 214 L320 205 L325 214Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M323 244 L328 235 L333 244Z\"/><path class=\"p\" style=\"stroke:none\" d=\"M327 272 L332 263 L337 272Z\"/></g><text class=\"tx-m\" x=\"200\" y=\"160\" text-anchor=\"middle\">Ocean Spokojny</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 122,
+       "x": 110,
        "y": 90,
-       "lx": 180,
+       "lx": 110,
        "ly": 90,
        "n": "Japonia i Kuryle",
        "d": "Subdukcja płyty pacyficznej — łuki wysp"
       },
       {
-       "x": 240,
-       "y": 30,
-       "lx": 260,
-       "ly": 70,
+       "x": 196,
+       "y": 52,
+       "lx": 196,
+       "ly": 52,
        "n": "Aleuty i Alaska",
        "d": "Rowy oceaniczne i wulkany na północy Pacyfiku"
       },
       {
-       "x": 312,
-       "y": 140,
-       "lx": 250,
-       "ly": 130,
+       "x": 308,
+       "y": 120,
+       "lx": 308,
+       "ly": 120,
        "n": "Kordyliery i Andy",
        "d": "Subdukcja pod kontynenty amerykańskie"
       },
       {
-       "x": 108,
-       "y": 160,
-       "lx": 160,
-       "ly": 200,
+       "x": 92,
+       "y": 178,
+       "lx": 92,
+       "ly": 178,
        "n": "Filipiny i Indonezja",
        "d": "Liczne wulkany i silne trzęsienia ziemi"
       },
       {
-       "x": 318,
-       "y": 210,
-       "lx": 260,
-       "ly": 240,
+       "x": 316,
+       "y": 248,
+       "lx": 316,
+       "ly": 248,
        "n": "Chile",
        "d": "Najsilniejsze zmierzone trzęsienie (1960, M 9,5)"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "scd7b8862",
@@ -1664,42 +1669,43 @@
      "tytul": "Wulkan tarczowy a stratowulkan — porównanie",
      "opis": "Porównanie dwóch głównych typów wulkanów (bez zachowania skali) — rysunek autorski IndexLab.",
      "uwaga": "Tarczowe: plamy gorąca i ryfty (Hawaje, Islandia), erupcje wylewne. Stratowulkany: strefy subdukcji (Fudżi, Etna, Andy), erupcje wybuchowe i największe zagrożenie dla ludzi.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gm2 ol\" d=\"M10 240 C60 200 120 170 150 165 C180 170 220 200 260 240 Z\" style=\"opacity:.9\"/><path class=\"gs ol\" d=\"M250 240 L320 70 L330 70 L395 240 Z\"/><path class=\"s\" d=\"M264 206 L382 206\" style=\"stroke-width:.8\"/><path class=\"s\" d=\"M278 172 L369 172\" style=\"stroke-width:.8\"/><path class=\"s\" d=\"M292 138 L356 138\" style=\"stroke-width:.8\"/><path class=\"s\" d=\"M306 104 L343 104\" style=\"stroke-width:.8\"/><path class=\"gm\" d=\"M321 70 L323 240 L327 240 L329 70 Z\"/><path class=\"gm\" d=\"M147 165 L149 240 L152 240 L154 165 Z\"/><path class=\"gk ol\" d=\"M300 40 C310 20 340 20 350 40 C365 45 355 60 340 58 C330 66 312 62 305 55 C290 55 290 42 300 40 Z\"/><path class=\"gt ol\" d=\"M0 240 H400 V300 H0 Z\"/><text class=\"tb\" x=\"135\" y=\"275\" text-anchor=\"middle\">wulkan tarczowy</text><text class=\"tb\" x=\"323\" y=\"275\" text-anchor=\"middle\">stratowulkan</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"240\"/><g class=\"k-pom\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"240\" width=\"400\" height=\"60\"/></g><g class=\"k-zie\" data-z=\"0\"><path class=\"w\" d=\"M4 240 C40 200 70 180 100 176 C130 180 160 200 196 240Z\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M100 176 C80 190 60 210 30 236\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"w\" d=\"M220 240 L284 96 L316 96 L380 240Z\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7;fill:none\" d=\"M238 240 L288 128 L312 128 L362 240\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7;fill:none\" d=\"M256 240 L292 161 L308 161 L344 240\"/></g><g class=\"k-cze\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:6\" d=\"M300 262 L300 98\"/></g><g class=\"k-neu\" data-z=\"2\"><g class=\"k-neu\"><path class=\"l\" style=\"fill:var(--surface);stroke-width:2;stroke-linejoin:round\" d=\"M261.0 78.8 a14.3 14.3 0 0 1 2.6 -27.3 a20.8 20.8 0 0 1 37.7 -11.7 a15.6 15.6 0 0 1 29.9 15.6 a11.7 11.7 0 0 1 7.8 23.4Z\"/></g></g><text class=\"tx-b\" x=\"100\" y=\"276\" text-anchor=\"middle\">tarczowy</text><text class=\"tx-b\" x=\"300\" y=\"276\" text-anchor=\"middle\">stratowulkan</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 80,
-       "y": 200,
-       "lx": 105,
-       "ly": 150,
+       "x": 60,
+       "y": 206,
+       "lx": 60,
+       "ly": 206,
        "n": "Łagodne stoki",
        "d": "Rzadka lawa bazaltowa rozlewa się szeroko (Mauna Loa)"
       },
       {
-       "x": 300,
-       "y": 140,
-       "lx": 230,
-       "ly": 110,
+       "x": 348,
+       "y": 200,
+       "lx": 348,
+       "ly": 200,
        "n": "Warstwy lawy i popiołów",
        "d": "Lepka lawa i materiał piroklastyczny na zmianę"
       },
       {
-       "x": 325,
-       "y": 45,
-       "lx": 260,
-       "ly": 30,
+       "x": 300,
+       "y": 54,
+       "lx": 300,
+       "ly": 54,
        "n": "Chmura erupcyjna",
        "d": "Wybuchowe erupcje — popioły, lawiny piroklastyczne"
       },
       {
-       "x": 150,
-       "y": 200,
-       "lx": 200,
-       "ly": 200,
+       "x": 300,
+       "y": 180,
+       "lx": 300,
+       "ly": 180,
        "n": "Komin",
        "d": "Droga magmy z ogniska do krateru"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sedc6acdc",
@@ -1707,42 +1713,43 @@
      "tytul": "Budowa wnętrza Ziemi (przekrój)",
      "opis": "Uproszczony przekrój przez wnętrze Ziemi (grubości warstw nie w skali — skorupa powiększona) — rysunek autorski IndexLab.",
      "uwaga": "Litosfera = skorupa + najwyższa, sztywna część płaszcza; pod nią astenosfera, po której przesuwają się płyty. Granicę skorupa–płaszcz nazywamy nieciągłością Moho.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl ol\" d=\"M-120 300 A270 270 0 0 1 420 300 Z\"/><path class=\"gm ol\" d=\"M-105 300 A255 255 0 0 1 405 300 Z\"/><path class=\"hotf ol\" d=\"M0 300 A150 150 0 0 1 300 300 Z\"/><path class=\"gi ol\" d=\"M80 300 A70 70 0 0 1 220 300 Z\"/>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-pom\" data-z=\"0\"><path class=\"w\" d=\"M-120 300 A270 270 0 0 1 420 300Z\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"w\" style=\"opacity:.85\" d=\"M-105 300 A255 255 0 0 1 405 300Z\"/></g><g class=\"k-zol\" data-z=\"2\"><path class=\"w\" d=\"M0 300 A150 150 0 0 1 300 300Z\"/></g><g class=\"k-cze\" data-z=\"3\"><path class=\"p\" style=\"opacity:.85\" d=\"M80 300 A70 70 0 0 1 220 300Z\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 150,
        "y": 38,
-       "lx": 125,
-       "ly": 25,
+       "lx": 150,
+       "ly": 38,
        "n": "Skorupa ziemska",
        "d": "Kontynentalna 30–70 km, oceaniczna 5–10 km"
       },
       {
        "x": 60,
        "y": 120,
-       "lx": 300,
-       "ly": 80,
+       "lx": 60,
+       "ly": 120,
        "n": "Płaszcz",
        "d": "Do ok. 2900 km; w górnej części astenosfera — plastyczna"
       },
       {
        "x": 150,
        "y": 190,
-       "lx": 125,
-       "ly": 150,
+       "lx": 150,
+       "ly": 190,
        "n": "Jądro zewnętrzne",
        "d": "Ciekłe (żelazo, nikiel) — źródło pola magnetycznego"
       },
       {
        "x": 150,
        "y": 262,
-       "lx": 125,
-       "ly": 230,
+       "lx": 150,
+       "ly": 262,
        "n": "Jądro wewnętrzne",
        "d": "Stałe, temperatura ok. 5000–6000°C"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s271679e8",
@@ -1750,42 +1757,43 @@
      "tytul": "Ryft kontynentalny — rozrywanie kontynentu",
      "opis": "Przekrój przez ryft kontynentalny na granicy rozbieżnej — rysunek autorski IndexLab.",
      "uwaga": "Wielki Rów Wschodnioafrykański to ryft w początkowym stadium. Gdy rozerwanie się pogłębi, wkracza morze (Morze Czerwone), a w końcu powstaje ocean z grzbietem śródoceanicznym (Atlantyk).",
-     "svg": "<rect class=\"gk\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl ol\" d=\"M0 110 H150 L175 180 H225 L250 110 H400 V170 H0 Z\"/><path class=\"gs ol\" d=\"M0 170 H400 V230 H0 Z\"/><path class=\"hotf ol\" d=\"M0 230 H400 V300 H0 Z\"/><path class=\"hotf ol\" d=\"M180 230 C185 210 195 200 200 180 C205 200 215 210 220 230 Z\"/><path class=\"gw ol\" d=\"M178 180 H222 V172 H178 Z\"/><path class=\"s\" d=\"M150 110 L175 180 M250 110 L225 180\" style=\"stroke-width:2\"/><path class=\"s\" d=\"M140.0 140.0 L60.0 140.0\"/><path class=\"s\" d=\"M66.4 137.3 L60.0 140.0 L66.4 142.7\"/><path class=\"s\" d=\"M260.0 140.0 L340.0 140.0\"/><path class=\"s\" d=\"M333.6 142.7 L340.0 140.0 L333.6 137.3\"/><path class=\"hot\" d=\"M160.0 270.0 L80.0 270.0\"/><path class=\"hot\" d=\"M86.4 267.3 L80.0 270.0 L86.4 272.7\"/><path class=\"hot\" d=\"M240.0 270.0 L320.0 270.0\"/><path class=\"hot\" d=\"M313.6 272.7 L320.0 270.0 L313.6 267.3\"/>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-cze\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"200\" width=\"400\" height=\"100\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 100 L150 100 L176 200 L0 200Z\"/><path class=\"w\" d=\"M400 100 L250 100 L224 200 L400 200Z\"/></g><g class=\"k-pom\" data-z=\"0\"><path class=\"w\" d=\"M156 140 L244 140 L226 200 L174 200Z\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M166 140 L234 140 L230 152 L170 152Z\"/></g><g class=\"k-neu\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3\" d=\"M150 100 L176 200 M250 100 L224 200\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"p\" style=\"stroke:none\" d=\"M186 200 C190 230 180 270 170 300 L230 300 C220 270 210 230 214 200Z\"/></g><g class=\"k-neu\" data-z=\"3\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M110 250 L39.0 250.0\"/><polygon class=\"p\" points=\"30.0,250.0 39.0,245.0 39.0,255.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M290 250 L361.0 250.0\"/><polygon class=\"p\" points=\"370.0,250.0 361.0,255.0 361.0,245.0\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 200,
-       "y": 176,
-       "lx": 230,
-       "ly": 40,
+       "y": 170,
+       "lx": 200,
+       "ly": 170,
        "n": "Rów ryftowy",
        "d": "Zapadlisko między uskokami, często z jeziorami (Tanganika, Bajkał)"
       },
       {
-       "x": 162,
-       "y": 145,
-       "lx": 130,
-       "ly": 40,
+       "x": 163,
+       "y": 150,
+       "lx": 163,
+       "ly": 150,
        "n": "Uskoki normalne",
        "d": "Bloki skorupy zsuwają się w dół"
       },
       {
        "x": 200,
-       "y": 215,
-       "lx": 240,
-       "ly": 205,
+       "y": 250,
+       "lx": 200,
+       "ly": 250,
        "n": "Magma",
        "d": "Wznosi się pod ryftem — wulkany (Kilimandżaro)"
       },
       {
-       "x": 170,
-       "y": 270,
-       "lx": 160,
-       "ly": 205,
+       "x": 70,
+       "y": 250,
+       "lx": 70,
+       "ly": 250,
        "n": "Rozchodzenie się płyt",
        "d": "Prądy konwekcyjne w płaszczu rozciągają skorupę"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s64a3b173",
@@ -1793,58 +1801,59 @@
      "tytul": "Subdukcja na granicy płyt",
      "opis": "Zbieżna granica płyty oceanicznej i kontynentalnej (np. Andy).",
      "uwaga": "Przy subdukcji powstają rowy oceaniczne, łańcuchy wulkanów i silne trzęsienia ziemi; ogniska trzęsień układają się w pochyłą strefę.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"60\"/><path class=\"gm2\" d=\"M0 120 H400 V300 H0 Z\" opacity=\"0.8\"/><path class=\"gw2\" d=\"M0 60 H170 L185 100 L0 100 Z\"/><path class=\"gs2\" d=\"M0 100 H185 L210 112 L330 300 L280 300 L180 130 H0 Z\"/><path class=\"gl\" d=\"M185 100 L196 70 L240 60 L270 30 L290 55 L320 45 L400 58 V160 L330 160 L260 140 L210 112 Z\"/><path class=\"gm\" d=\"M262 170 C266 120 272 80 276 40 L282 40 C280 80 274 125 272 175 Z\"/><ellipse class=\"gm\" cx=\"268\" cy=\"185\" rx=\"18\" ry=\"9\"/><path class=\"gm\" d=\"M270 30 L276 24 L282 30 Z\"/><circle class=\"hotf\" cx=\"200\" cy=\"118\" r=\"2.6\"/><circle class=\"hotf\" cx=\"215\" cy=\"130\" r=\"2.6\"/><circle class=\"hotf\" cx=\"232\" cy=\"150\" r=\"2.6\"/><circle class=\"hotf\" cx=\"248\" cy=\"175\" r=\"2.6\"/><circle class=\"hotf\" cx=\"262\" cy=\"200\" r=\"2.6\"/><circle class=\"hotf\" cx=\"276\" cy=\"225\" r=\"2.6\"/><circle class=\"hotf\" cx=\"290\" cy=\"250\" r=\"2.6\"/><path class=\"cold\" d=\"M40.0 85.0 L120.0 85.0\"/><path class=\"coldf\" d=\"M120.0 85.0 L112.8 88.5 L112.8 81.5 Z\"/><text class=\"ts\" x=\"8\" y=\"290\">astenosfera</text><text class=\"ts\" x=\"20\" y=\"118\">skorupa oceaniczna</text><text class=\"ts\" x=\"320\" y=\"150\">skorupa kontynentalna</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-nie\"><path class=\"w\" style=\"stroke:none\" d=\"M0 80 L180 80 L180 120 L0 110Z\"/></g><g class=\"k-cze\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"150\" width=\"400\" height=\"150\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M190 120 L210 80 L240 76 L270 50 L290 76 L330 40 L360 74 L400 70 L400 190 C320 200 260 170 200 136Z\"/></g><g class=\"k-neu\" data-z=\"0\"><path class=\"w\" style=\"fill:color-mix(in srgb,var(--text) 30%,var(--surface))\" d=\"M0 110 L180 120 C260 140 330 200 390 290 L360 300 C300 210 250 170 180 146 L0 140Z\"/></g><g class=\"k-nie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M170 120 L184 132 L196 122\"/></g><g class=\"k-cze\" data-z=\"3\"><ellipse class=\"w\" cx=\"290\" cy=\"150\" rx=\"22\" ry=\"10\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3\" d=\"M290 140 L290 56\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"w\" d=\"M276 60 L290 44 L304 60Z\"/></g><g class=\"k-zol\" data-z=\"4\"><circle class=\"w\" cx=\"220\" cy=\"150\" r=\"5\"/><circle class=\"w\" cx=\"260\" cy=\"172\" r=\"5\"/><circle class=\"w\" cx=\"300\" cy=\"204\" r=\"5\"/><circle class=\"w\" cx=\"336\" cy=\"240\" r=\"5\"/></g><g class=\"k-pom\" data-z=\"5\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M320 46 L330 40 L360 74 L400 70\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 100,
-       "y": 112,
-       "lx": 110,
-       "ly": 160,
+       "x": 90,
+       "y": 126,
+       "lx": 90,
+       "ly": 126,
        "n": "Płyta oceaniczna",
        "d": "Cięższa (bazalt) — zanurza się pod kontynentalną"
       },
       {
-       "x": 187,
-       "y": 98,
-       "lx": 150,
-       "ly": 30,
+       "x": 184,
+       "y": 128,
+       "lx": 184,
+       "ly": 128,
        "n": "Rów oceaniczny",
        "d": "Głębokie obniżenie dna (np. Rów Atakamski)"
       },
       {
        "x": 290,
-       "y": 45,
-       "lx": 330,
-       "ly": 22,
+       "y": 52,
+       "lx": 290,
+       "ly": 52,
        "n": "Wulkan",
        "d": "Magma z topniejącej płyty wznosi się ku powierzchni"
       },
       {
-       "x": 268,
-       "y": 185,
-       "lx": 250,
-       "ly": 205,
+       "x": 290,
+       "y": 150,
+       "lx": 290,
+       "ly": 150,
        "n": "Ognisko magmy",
        "d": "Topnienie skał nad zanurzającą się płytą"
       },
       {
-       "x": 248,
-       "y": 175,
-       "lx": 180,
-       "ly": 230,
+       "x": 300,
+       "y": 204,
+       "lx": 300,
+       "ly": 204,
        "n": "Ogniska trzęsień",
        "d": "Coraz głębsze w głąb lądu (strefa Benioffa)"
       },
       {
-       "x": 350,
-       "y": 80,
-       "lx": 355,
-       "ly": 110,
+       "x": 360,
+       "y": 62,
+       "lx": 360,
+       "ly": 62,
        "n": "Góry",
        "d": "Fałdowe góry na krawędzi kontynentu (Andy)"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sb1361e8c",
@@ -1852,50 +1861,51 @@
      "tytul": "Plama gorąca i łańcuch wysp",
      "opis": "Powstawanie łańcucha wysp wulkanicznych nad plamą gorąca (wiek wysp przybliżony).",
      "uwaga": "Wiek wysp rośnie w kierunku ruchu płyty — to jeden z dowodów na przesuwanie się płyt. Starsze wyspy są niższe: wulkany wygasają, erodują i osiadają.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect class=\"gw2\" x=\"0\" y=\"110\" width=\"400\" height=\"40\"/><path class=\"gs2\" d=\"M0 150 H400 V190 H0 Z\"/><path class=\"gs\" d=\"M0 150 H400 V158 H0 Z\" opacity=\"0.8\"/><rect class=\"gm2\" x=\"0\" y=\"190\" width=\"400\" height=\"110\"/><path class=\"gm\" d=\"M300 300 C292 250 310 215 312 190 L328 190 C330 215 348 250 340 300 Z\"/><path class=\"gm\" d=\"M316 190 L318 110 L322 110 L324 190 Z\"/><path class=\"gs2 ol\" d=\"M34 150 Q40 98 46 150 Z\"/><text class=\"ts\" x=\"40\" y=\"205\" text-anchor=\"middle\">atol</text><path class=\"gs2 ol\" d=\"M101 150 Q115 82 129 150 Z\"/><text class=\"ts\" x=\"115\" y=\"205\" text-anchor=\"middle\">5 mln lat</text><path class=\"gs2 ol\" d=\"M161 150 Q185 62 209 150 Z\"/><text class=\"ts\" x=\"185\" y=\"205\" text-anchor=\"middle\">3 mln lat</text><path class=\"gs2 ol\" d=\"M216 150 Q250 42 284 150 Z\"/><text class=\"ts\" x=\"250\" y=\"205\" text-anchor=\"middle\">1 mln lat</text><path class=\"gs2 ol\" d=\"M268 150 Q320 6 372 150 Z\"/><text class=\"ts\" x=\"320\" y=\"205\" text-anchor=\"middle\">0</text><ellipse class=\"gp\" cx=\"40\" cy=\"110\" rx=\"14\" ry=\"3\"/><path class=\"gm\" d=\"M316 12 L320 6 L324 12 Z\"/><path class=\"gm\" d=\"M320 12 C334 40 338 70 346 108 L340 110 C332 72 328 44 318 14 Z\" opacity=\"0.9\"/><path class=\"gk\" d=\"M300 14 q-8 -10 6 -14 q10 -8 20 2 q14 -2 12 10 q-6 8 -20 4 q-10 6 -18 -2 Z\"/><path class=\"s\" d=\"M250.0 232.0 L150.0 232.0\"/><path class=\"d\" d=\"M150.0 232.0 L157.2 228.5 L157.2 235.5 Z\"/><text class=\"ts\" x=\"200\" y=\"248\" text-anchor=\"middle\">ruch płyty ~8 cm/rok</text><text class=\"ts\" x=\"8\" y=\"292\">płaszcz (astenosfera)</text><text class=\"ts\" x=\"8\" y=\"145\">dno oceanu</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"120\"/><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"120\" width=\"400\" height=\"40\"/></g><g class=\"k-pom\"><rect class=\"w\" x=\"0\" y=\"160\" width=\"400\" height=\"36\"/></g><g class=\"k-cze\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"196\" width=\"400\" height=\"104\"/></g><g class=\"k-cze\" data-z=\"3\"><path class=\"p\" style=\"stroke:none;opacity:.9\" d=\"M300 300 C306 260 290 230 290 210 C300 196 340 196 350 210 C350 230 334 260 340 300Z\"/></g><g class=\"k-pom\" data-z=\"0\"><path class=\"w\" d=\"M260 160 L300 90 L340 160Z\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:4\" d=\"M320 196 L302 96\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"w\" d=\"M170 160 L200 118 L230 160Z\"/></g><g class=\"k-zie\" data-z=\"2\"><path class=\"w\" d=\"M60 120 L66 112 L74 120Z M110 120 L116 112 L124 120Z\"/><path class=\"w\" style=\"opacity:.5\" d=\"M66 160 L82 126 L106 126 L118 160Z\"/></g><g class=\"k-neu\" data-z=\"4\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M380 178 L269.0 178.0\"/><polygon class=\"p\" points=\"260.0,178.0 269.0,173.0 269.0,183.0\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 320,
-       "y": 50,
-       "lx": 240,
-       "ly": 30,
+       "x": 300,
+       "y": 110,
+       "lx": 300,
+       "ly": 110,
        "n": "Czynny wulkan",
        "d": "Nad plamą gorąca — tarczowy, lawa rzadka (np. Hawaje)"
       },
       {
-       "x": 250,
-       "y": 85,
-       "lx": 180,
-       "ly": 60,
+       "x": 200,
+       "y": 130,
+       "lx": 200,
+       "ly": 130,
        "n": "Wygasły wulkan",
        "d": "Przesunięty z płytą poza plamę"
       },
       {
-       "x": 40,
-       "y": 108,
-       "lx": 60,
-       "ly": 88,
+       "x": 92,
+       "y": 116,
+       "lx": 92,
+       "ly": 116,
        "n": "Atol",
        "d": "Pierścień raf na zatopionej wyspie"
       },
       {
-       "x": 322,
-       "y": 270,
-       "lx": 290,
-       "ly": 285,
+       "x": 320,
+       "y": 250,
+       "lx": 320,
+       "ly": 250,
        "n": "Pióropusz płaszcza",
        "d": "Gorąca materia z głębi płaszcza — plama stoi w miejscu"
       },
       {
-       "x": 170,
-       "y": 232,
-       "lx": 140,
-       "ly": 270,
+       "x": 320,
+       "y": 178,
+       "lx": 320,
+       "ly": 178,
        "n": "Ruch płyty",
        "d": "Płyta przesuwa się nad nieruchomą plamą"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s6620b144",
@@ -1903,50 +1913,51 @@
      "tytul": "Zrąb i rów tektoniczny",
      "opis": "Przekrój przez strukturę zrębowo-rowową.",
      "uwaga": "Przykłady: Sudety (zręby i rowy, np. Śnieżnik i Kotlina Kłodzka), rów Renu, Wielkie Rowy Afrykańskie (z jeziorami Tanganika i Malawi).",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl\" d=\"M10 90 H118 L126 165 H274 L282 90 H390 V290 H10 Z\"/><path class=\"gp\" d=\"M10 120 H120 L122 140 H10 Z M280 120 H390 V140 H278 Z M124 195 H276 L274 215 H126 Z\"/><path class=\"gc\" d=\"M10 160 H122 L124 180 H10 Z M278 160 H390 V180 H276 Z M128 235 H272 L270 255 H130 Z\"/><path class=\"s\" d=\"M114 70 L132 290 M286 70 L268 290\"/><path class=\"s\" d=\"M105.0 200.0 L105.0 175.0\"/><path class=\"d\" d=\"M105.0 175.0 L107.6 180.4 L102.4 180.4 Z\"/><path class=\"s\" d=\"M140.0 225.0 L140.0 250.0\"/><path class=\"d\" d=\"M140.0 250.0 L137.4 244.6 L142.6 244.6 Z\"/><path class=\"s\" d=\"M295.0 200.0 L295.0 175.0\"/><path class=\"d\" d=\"M295.0 175.0 L297.6 180.4 L292.4 180.4 Z\"/><path class=\"s\" d=\"M260.0 225.0 L260.0 250.0\"/><path class=\"d\" d=\"M260.0 250.0 L257.4 244.6 L262.6 244.6 Z\"/><path class=\"gw\" d=\"M150 165 H250 V172 H150 Z\"/><text class=\"tb\" x=\"60\" y=\"82\" text-anchor=\"middle\">zrąb</text><text class=\"tb\" x=\"200\" y=\"155\" text-anchor=\"middle\">rów</text><text class=\"tb\" x=\"340\" y=\"82\" text-anchor=\"middle\">zrąb</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-pom\"><path class=\"w\" d=\"M0 110 L104 110 L96 300 L0 300Z\"/></g><g class=\"k-pom\" data-z=\"0\"><path class=\"w\" d=\"M104 70 L178 70 L170 300 L96 300Z\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"w\" d=\"M178 160 L302 160 L310 300 L170 300Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M302 110 L400 110 L400 300 L310 300Z\"/></g><g class=\"k-zie\" data-z=\"3\"><path class=\"p\" style=\"stroke:none;opacity:.8\" d=\"M0 170 L101 170 L100 190 L0 190Z M103 130 L176 130 L175 150 L102 150Z M176 220 L305 220 L306 240 L175 240Z M304 170 L400 170 L400 190 L305 190Z\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M178 60 L170 300\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M104 110 L96 300 M302 110 L310 300\"/></g><g class=\"k-neu\" data-z=\"4\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M240 176 L240.0 201.0\"/><polygon class=\"p\" points=\"240.0,210.0 235.0,201.0 245.0,201.0\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 60,
-       "y": 92,
-       "lx": 60,
-       "ly": 30,
+       "x": 140,
+       "y": 90,
+       "lx": 140,
+       "ly": 90,
        "n": "Zrąb",
        "d": "Blok wyniesiony między uskokami (np. Śnieżnik)"
       },
       {
-       "x": 200,
-       "y": 168,
-       "lx": 200,
-       "ly": 115,
+       "x": 240,
+       "y": 280,
+       "lx": 240,
+       "ly": 280,
        "n": "Rów",
        "d": "Blok obniżony wzdłuż uskoków (np. Kotlina Kłodzka)"
       },
       {
-       "x": 120,
-       "y": 110,
-       "lx": 160,
-       "ly": 50,
+       "x": 174,
+       "y": 120,
+       "lx": 174,
+       "ly": 120,
        "n": "Uskok",
        "d": "Pęknięcie skorupy z przesunięciem bloków"
       },
       {
-       "x": 60,
-       "y": 130,
-       "lx": 70,
-       "ly": 225,
+       "x": 340,
+       "y": 180,
+       "lx": 340,
+       "ly": 180,
        "n": "Ta sama warstwa",
        "d": "Leży na różnej wysokości po obu stronach uskoku — dowód przesunięcia"
       },
       {
-       "x": 140,
-       "y": 238,
-       "lx": 175,
-       "ly": 275,
+       "x": 240,
+       "y": 192,
+       "lx": 240,
+       "ly": 192,
        "n": "Ruch w dół",
        "d": "Środkowy blok osiadł"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s34b2bf67",
@@ -1954,42 +1965,43 @@
      "tytul": "Uskok przesuwczy (widok z góry)",
      "opis": "Granica transformacyjna (przesuwcza) w widoku z góry — np. uskok San Andreas w Kalifornii.",
      "uwaga": "Na granicach przesuwczych skorupa nie powstaje ani nie znika; naprężenia rozładowują się w silnych, płytkich trzęsieniach ziemi (San Francisco 1906, Turcja 2023).",
-     "svg": "<rect class=\"gt\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl\" d=\"M0 0 H180 L230 300 H0 Z\" opacity=\"0.6\"/><path class=\"s\" d=\"M180 0 L230 300\" style=\"stroke-width:2.6\"/><path class=\"s2\" d=\"M0 120 H197 M209 175 H400\" style=\"stroke-width:6\"/><path class=\"f\" d=\"M0 118 H197 V122 H0 Z M209 173 H400 V177 H209 Z\" style=\"stroke:none\"/><path class=\"cold\" d=\"M20 230 C80 220 140 215 205 210\" style=\"stroke-width:3\"/><path class=\"cold\" d=\"M219 265 C280 262 340 270 400 268\" style=\"stroke-width:3\"/><path class=\"s\" d=\"M120.0 40.0 L120.0 90.0\"/><path class=\"d\" d=\"M120.0 90.0 L116.1 81.9 L123.9 81.9 Z\"/><path class=\"s\" d=\"M300.0 260.0 L300.0 210.0\"/><path class=\"d\" d=\"M300.0 210.0 L303.9 218.1 L296.1 218.1 Z\"/><path class=\"d\" d=\"M80 60 l-8 0 l8 -16 l8 16 Z\"/><path class=\"d\" d=\"M300 120 l-8 0 l8 -16 l8 16 Z\"/><text class=\"ts\" x=\"320\" y=\"120\">płyta pacyficzna</text><text class=\"ts\" x=\"20\" y=\"285\">płyta północnoamerykańska</text><path class=\"s\" d=\"M370 30 V10\" /><path class=\"d\" d=\"M370 6 l-5 8 l10 0 Z\"/><text class=\"tb\" x=\"370\" y=\"44\" text-anchor=\"middle\">N</text>",
+     "svg": "<g class=\"k-zie\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-cze\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:4\" d=\"M190 0 L210 300\"/></g><g class=\"k-neu\" data-z=\"1\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M100 220 L100.0 89.0\"/><polygon class=\"p\" points=\"100.0,80.0 105.0,89.0 95.0,89.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M300 80 L300.0 211.0\"/><polygon class=\"p\" points=\"300.0,220.0 295.0,211.0 305.0,211.0\"/></g></g><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:8\" d=\"M0 110 L196 110 M204 170 L400 170\"/></g><g class=\"k-nie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M20 260 C80 250 140 240 202 236 M206 290 C260 286 330 280 396 270\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 195,
-       "y": 90,
-       "lx": 240,
-       "ly": 60,
+       "x": 200,
+       "y": 150,
+       "lx": 200,
+       "ly": 150,
        "n": "Linia uskoku",
        "d": "Granica przesuwcza — płyty mijają się poziomo"
       },
       {
-       "x": 120,
-       "y": 65,
-       "lx": 140,
-       "ly": 100,
+       "x": 100,
+       "y": 150,
+       "lx": 100,
+       "ly": 150,
        "n": "Ruch płyty",
        "d": "Bloki przesuwają się w przeciwnych kierunkach"
       },
       {
-       "x": 203,
-       "y": 150,
-       "lx": 250,
-       "ly": 140,
+       "x": 120,
+       "y": 110,
+       "lx": 120,
+       "ly": 110,
        "n": "Przesunięta droga",
        "d": "Dowód ruchu wzdłuż uskoku"
       },
       {
-       "x": 212,
-       "y": 240,
-       "lx": 260,
-       "ly": 235,
+       "x": 120,
+       "y": 246,
+       "lx": 120,
+       "ly": 246,
        "n": "Przesunięty ciek",
        "d": "Koryto „łamie się” na uskoku"
       }
-     ]
+     ],
+     "v2": true
     }
    ]
   },
@@ -3343,7 +3355,7 @@
      "tytul": "Wietrzenie mrozowe skały",
      "opis": "Etapy wietrzenia mrozowego (zamróz) przy wielokrotnym przechodzeniu temperatury przez 0°C.",
      "uwaga": "Wietrzenie mrozowe jest najsilniejsze w klimatach, w których temperatura często przechodzi przez 0°C: w górach i strefie subpolarnej. Tworzy piargi (Tatry) i gołoborza (Góry Świętokrzyskie).",
-     "svg": "<rect class=\"gs\" x=\"15\" y=\"60\" width=\"110\" height=\"160\"/><path class=\"d\" d=\"M70 60 L65 100 L73 130\" style=\"fill:none;stroke:var(--text);stroke-width:2\"/><rect class=\"gs\" x=\"145\" y=\"60\" width=\"110\" height=\"160\"/><path class=\"d\" d=\"M200 60 L195 120 L203 155\" style=\"fill:none;stroke:var(--text);stroke-width:3\"/><path class=\"gw\" d=\"M195 62 L201 62 L200 120 Z\"/><rect class=\"gs\" x=\"275\" y=\"60\" width=\"110\" height=\"160\"/><path class=\"d\" d=\"M330 60 L325 140 L333 180\" style=\"fill:none;stroke:var(--text);stroke-width:4\"/><path class=\"gi\" d=\"M323 62 L335 62 L332 140 Z\"/><path class=\"s\" d=\"M317.0 90.0 L303.0 90.0\"/><path class=\"d\" d=\"M303.0 90.0 L308.4 87.4 L308.4 92.6 Z\"/><path class=\"s\" d=\"M341.0 90.0 L355.0 90.0\"/><path class=\"d\" d=\"M355.0 90.0 L349.6 92.6 L349.6 87.4 Z\"/><path class=\"gs2 ol\" d=\"M290 270 l8 -12 l10 4 l4 10 Z\"/><path class=\"gs2 ol\" d=\"M310 270 l8 -12 l10 4 l4 10 Z\"/><path class=\"gs2 ol\" d=\"M335 270 l8 -12 l10 4 l4 10 Z\"/><path class=\"gs2 ol\" d=\"M355 270 l8 -12 l10 4 l4 10 Z\"/><rect class=\"gt\" x=\"0\" y=\"280\" width=\"400\" height=\"20\"/><text class=\"tb\" x=\"70\" y=\"245\" text-anchor=\"middle\">1. szczelina</text><text class=\"tb\" x=\"200\" y=\"245\" text-anchor=\"middle\">2. woda (dzień)</text><text class=\"tb\" x=\"330\" y=\"245\" text-anchor=\"middle\">3. lód (noc)</text><text class=\"ts\" x=\"200\" y=\"30\" text-anchor=\"middle\">lód zajmuje o ok. 9% większą objętość niż woda</text>",
+     "svg": "<rect data-z=\"0\" class=\"gs\" x=\"15\" y=\"60\" width=\"110\" height=\"160\"/><path class=\"d\" d=\"M70 60 L65 100 L73 130\" style=\"fill:none;stroke:var(--text);stroke-width:2\"/><rect class=\"gs\" x=\"145\" y=\"60\" width=\"110\" height=\"160\"/><path class=\"d\" d=\"M200 60 L195 120 L203 155\" style=\"fill:none;stroke:var(--text);stroke-width:3\"/><path data-z=\"1\" class=\"gw\" d=\"M195 62 L201 62 L200 120 Z\"/><rect class=\"gs\" x=\"275\" y=\"60\" width=\"110\" height=\"160\"/><path class=\"d\" d=\"M330 60 L325 140 L333 180\" style=\"fill:none;stroke:var(--text);stroke-width:4\"/><path data-z=\"2\" class=\"gi\" d=\"M323 62 L335 62 L332 140 Z\"/><path class=\"s\" d=\"M317.0 90.0 L303.0 90.0\"/><path class=\"d\" d=\"M303.0 90.0 L308.4 87.4 L308.4 92.6 Z\"/><path class=\"s\" d=\"M341.0 90.0 L355.0 90.0\"/><path class=\"d\" d=\"M355.0 90.0 L349.6 92.6 L349.6 87.4 Z\"/><path class=\"gs2 ol\" d=\"M290 270 l8 -12 l10 4 l4 10 Z\"/><path data-z=\"3\" class=\"gs2 ol\" d=\"M310 270 l8 -12 l10 4 l4 10 Z\"/><path class=\"gs2 ol\" d=\"M335 270 l8 -12 l10 4 l4 10 Z\"/><path class=\"gs2 ol\" d=\"M355 270 l8 -12 l10 4 l4 10 Z\"/><rect class=\"gt\" x=\"0\" y=\"280\" width=\"400\" height=\"20\"/><text class=\"tb\" x=\"70\" y=\"245\" text-anchor=\"middle\">1. szczelina</text><text class=\"tb\" x=\"200\" y=\"245\" text-anchor=\"middle\">2. woda (dzień)</text><text class=\"tb\" x=\"330\" y=\"245\" text-anchor=\"middle\">3. lód (noc)</text><text class=\"ts\" x=\"200\" y=\"30\" text-anchor=\"middle\">lód zajmuje o ok. 9% większą objętość niż woda</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -3386,7 +3398,7 @@
      "tytul": "Oś czasu dziejów Ziemi",
      "opis": "Uproszczona oś czasu er geologicznych z orogenezami i ważnymi wydarzeniami.",
      "uwaga": "Najmłodszą erą jest kenozoik (od 66 mln lat temu). Zasada: im młodsza orogeneza, tym wyższe i bardziej strome góry (Karpaty wyższe od starszych Sudetów).",
-     "svg": "<rect class=\"gs2 ol\" x=\"20\" y=\"120\" width=\"120\" height=\"40\"/><text class=\"tb\" x=\"80.0\" y=\"145\" text-anchor=\"middle\">prekambr</text><rect class=\"gc ol\" x=\"140\" y=\"120\" width=\"100\" height=\"40\"/><text class=\"tb\" x=\"190.0\" y=\"145\" text-anchor=\"middle\">paleozoik</text><rect class=\"gp ol\" x=\"240\" y=\"120\" width=\"70\" height=\"40\"/><text class=\"tb\" x=\"275.0\" y=\"145\" text-anchor=\"middle\">mezozoik</text><rect class=\"gt ol\" x=\"310\" y=\"120\" width=\"70\" height=\"40\"/><text class=\"tb\" x=\"345.0\" y=\"145\" text-anchor=\"middle\">kenozoik</text><path class=\"s\" d=\"M20 160 V170\"/><text class=\"ts\" x=\"20\" y=\"182\" text-anchor=\"middle\">4600</text><path class=\"s\" d=\"M140 160 V170\"/><text class=\"ts\" x=\"140\" y=\"182\" text-anchor=\"middle\">541</text><path class=\"s\" d=\"M240 160 V170\"/><text class=\"ts\" x=\"240\" y=\"182\" text-anchor=\"middle\">252</text><path class=\"s\" d=\"M310 160 V170\"/><text class=\"ts\" x=\"310\" y=\"182\" text-anchor=\"middle\">66</text><path class=\"s\" d=\"M380 160 V170\"/><text class=\"ts\" x=\"380\" y=\"182\" text-anchor=\"middle\">0</text><text class=\"ts\" x=\"200\" y=\"198\" text-anchor=\"middle\">mln lat temu (osie er nie w skali — prekambr to ok. 88% dziejów Ziemi)</text><path class=\"s2\" d=\"M154 160 V165\"/><path class=\"s2\" d=\"M168 160 V165\"/><path class=\"s2\" d=\"M182 160 V165\"/><path class=\"s2\" d=\"M196 160 V165\"/><path class=\"s2\" d=\"M212 160 V165\"/><path class=\"s2\" d=\"M226 160 V165\"/><path class=\"s2\" d=\"M263 160 V165\"/><path class=\"s2\" d=\"M286 160 V165\"/><path class=\"s2\" d=\"M330 160 V165\"/><path class=\"s2\" d=\"M352 160 V165\"/><path class=\"s2\" d=\"M372 160 V165\"/><path class=\"d\" d=\"M180 115 l-7 -14 l14 0 Z\"/><path class=\"d\" d=\"M230 115 l-7 -14 l14 0 Z\"/><path class=\"d\" d=\"M350 115 l-7 -14 l14 0 Z\"/><text class=\"ts\" x=\"200\" y=\"40\" text-anchor=\"middle\">▼ orogenezy</text><path class=\"s2\" d=\"M60 205 V225\"/><text class=\"ts\" x=\"60\" y=\"238\" text-anchor=\"middle\">pierwsze organizmy</text><path class=\"s2\" d=\"M215 205 V225\"/><text class=\"ts\" x=\"215\" y=\"238\" text-anchor=\"middle\">karbon — węgiel</text><path class=\"s2\" d=\"M275 205 V225\"/><text class=\"ts\" x=\"275\" y=\"256\" text-anchor=\"middle\">dinozaury</text><path class=\"s2\" d=\"M370 205 V225\"/><text class=\"ts\" x=\"370\" y=\"274\" text-anchor=\"middle\">człowiek</text>",
+     "svg": "<rect data-z=\"0\" class=\"gs2 ol\" x=\"20\" y=\"120\" width=\"120\" height=\"40\"/><text class=\"tb\" x=\"80.0\" y=\"145\" text-anchor=\"middle\">prekambr</text><rect class=\"gc ol\" x=\"140\" y=\"120\" width=\"100\" height=\"40\"/><text class=\"tb\" x=\"190.0\" y=\"145\" text-anchor=\"middle\">paleozoik</text><rect data-z=\"3\" class=\"gp ol\" x=\"240\" y=\"120\" width=\"70\" height=\"40\"/><text class=\"tb\" x=\"275.0\" y=\"145\" text-anchor=\"middle\">mezozoik</text><rect class=\"gt ol\" x=\"310\" y=\"120\" width=\"70\" height=\"40\"/><text class=\"tb\" x=\"345.0\" y=\"145\" text-anchor=\"middle\">kenozoik</text><path class=\"s\" d=\"M20 160 V170\"/><text class=\"ts\" x=\"20\" y=\"182\" text-anchor=\"middle\">4600</text><path class=\"s\" d=\"M140 160 V170\"/><text class=\"ts\" x=\"140\" y=\"182\" text-anchor=\"middle\">541</text><path class=\"s\" d=\"M240 160 V170\"/><text class=\"ts\" x=\"240\" y=\"182\" text-anchor=\"middle\">252</text><path class=\"s\" d=\"M310 160 V170\"/><text class=\"ts\" x=\"310\" y=\"182\" text-anchor=\"middle\">66</text><path class=\"s\" d=\"M380 160 V170\"/><text class=\"ts\" x=\"380\" y=\"182\" text-anchor=\"middle\">0</text><text class=\"ts\" x=\"200\" y=\"198\" text-anchor=\"middle\">mln lat temu (osie er nie w skali — prekambr to ok. 88% dziejów Ziemi)</text><path class=\"s2\" d=\"M154 160 V165\"/><path class=\"s2\" d=\"M168 160 V165\"/><path class=\"s2\" d=\"M182 160 V165\"/><path class=\"s2\" d=\"M196 160 V165\"/><path class=\"s2\" d=\"M212 160 V165\"/><path class=\"s2\" d=\"M226 160 V165\"/><path class=\"s2\" d=\"M263 160 V165\"/><path class=\"s2\" d=\"M286 160 V165\"/><path class=\"s2\" d=\"M330 160 V165\"/><path class=\"s2\" d=\"M352 160 V165\"/><path class=\"s2\" d=\"M372 160 V165\"/><path data-z=\"1\" class=\"d\" d=\"M180 115 l-7 -14 l14 0 Z\"/><path class=\"d\" d=\"M230 115 l-7 -14 l14 0 Z\"/><path data-z=\"4\" class=\"d\" d=\"M350 115 l-7 -14 l14 0 Z\"/><text class=\"ts\" x=\"200\" y=\"40\" text-anchor=\"middle\">▼ orogenezy</text><path class=\"s2\" d=\"M60 205 V225\"/><text class=\"ts\" x=\"60\" y=\"238\" text-anchor=\"middle\">pierwsze organizmy</text><path class=\"s2\" d=\"M215 205 V225\"/><text class=\"ts\" x=\"215\" y=\"238\" text-anchor=\"middle\">karbon — węgiel</text><path class=\"s2\" d=\"M275 205 V225\"/><text class=\"ts\" x=\"275\" y=\"256\" text-anchor=\"middle\">dinozaury</text><path class=\"s2\" d=\"M370 205 V225\"/><text class=\"ts\" x=\"370\" y=\"274\" text-anchor=\"middle\">człowiek</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -3445,7 +3457,7 @@
      "tytul": "Cykl skalny (przemiany skał)",
      "opis": "Uproszczony schemat obiegu materii skalnej — rysunek autorski IndexLab.",
      "uwaga": "Przykłady przemian: granit → gnejs (metamorfizm), piaskowiec → kwarcyt, wapień → marmur, granit → piasek → piaskowiec (wietrzenie i diageneza).",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect class=\"gm2 ol\" x=\"140\" y=\"32\" width=\"120\" height=\"36\" rx=\"10\"/><text class=\"tb\" x=\"200\" y=\"55\" text-anchor=\"middle\">magma</text><rect class=\"gs ol\" x=\"270\" y=\"182\" width=\"120\" height=\"36\" rx=\"10\"/><text class=\"tb\" x=\"330\" y=\"205\" text-anchor=\"middle\">skały magmowe</text><rect class=\"gp ol\" x=\"140\" y=\"242\" width=\"120\" height=\"36\" rx=\"10\"/><text class=\"tb\" x=\"200\" y=\"265\" text-anchor=\"middle\">skały osadowe</text><rect class=\"gc ol\" x=\"10\" y=\"182\" width=\"120\" height=\"36\" rx=\"10\"/><text class=\"tb\" x=\"70\" y=\"205\" text-anchor=\"middle\">skały przeobrażone</text><path class=\"hot\" d=\"M250.0 70.0 L320.0 178.0\"/><path class=\"hot\" d=\"M314.2 174.1 L320.0 178.0 L318.8 171.1\"/><path class=\"s\" d=\"M300.0 220.0 L250.0 250.0\"/><path class=\"s\" d=\"M254.1 244.3 L250.0 250.0 L256.9 249.0\"/><path class=\"s\" d=\"M140.0 250.0 L90.0 222.0\"/><path class=\"s\" d=\"M97.0 222.8 L90.0 222.0 L94.3 227.5\"/><path class=\"hot\" d=\"M80.0 178.0 L150.0 70.0\"/><path class=\"hot\" d=\"M148.8 76.9 L150.0 70.0 L144.2 73.9\"/><path class=\"s\" d=\"M320.0 222.0 L130.0 205.0\"/><path class=\"s\" d=\"M136.7 202.9 L130.0 205.0 L136.2 208.3\"/><path class=\"hot\" d=\"M330.0 182.0 L255.0 60.0\"/><path class=\"hot\" d=\"M260.7 64.1 L255.0 60.0 L256.1 66.9\"/>",
+     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect class=\"gm2 ol\" x=\"140\" y=\"32\" width=\"120\" height=\"36\" rx=\"10\"/><text class=\"tb\" x=\"200\" y=\"55\" text-anchor=\"middle\">magma</text><rect class=\"gs ol\" x=\"270\" y=\"182\" width=\"120\" height=\"36\" rx=\"10\"/><text class=\"tb\" x=\"330\" y=\"205\" text-anchor=\"middle\">skały magmowe</text><rect class=\"gp ol\" x=\"140\" y=\"242\" width=\"120\" height=\"36\" rx=\"10\"/><text class=\"tb\" x=\"200\" y=\"265\" text-anchor=\"middle\">skały osadowe</text><rect class=\"gc ol\" x=\"10\" y=\"182\" width=\"120\" height=\"36\" rx=\"10\"/><text class=\"tb\" x=\"70\" y=\"205\" text-anchor=\"middle\">skały przeobrażone</text><path class=\"hot\" d=\"M250.0 70.0 L320.0 178.0\"/><path class=\"hot\" d=\"M314.2 174.1 L320.0 178.0 L318.8 171.1\"/><path data-z=\"1\" class=\"s\" d=\"M300.0 220.0 L250.0 250.0\"/><path class=\"s\" d=\"M254.1 244.3 L250.0 250.0 L256.9 249.0\"/><path data-z=\"2\" class=\"s\" d=\"M140.0 250.0 L90.0 222.0\"/><path class=\"s\" d=\"M97.0 222.8 L90.0 222.0 L94.3 227.5\"/><path class=\"hot\" d=\"M80.0 178.0 L150.0 70.0\"/><path class=\"hot\" d=\"M148.8 76.9 L150.0 70.0 L144.2 73.9\"/><path data-z=\"4\" class=\"s\" d=\"M320.0 222.0 L130.0 205.0\"/><path class=\"s\" d=\"M136.7 202.9 L130.0 205.0 L136.2 208.3\"/><path class=\"hot\" d=\"M330.0 182.0 L255.0 60.0\"/><path class=\"hot\" d=\"M260.7 64.1 L255.0 60.0 L256.1 66.9\"/>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -3496,7 +3508,7 @@
      "tytul": "Skala twardości Mohsa",
      "opis": "Dziesięć minerałów wzorcowych skali Mohsa (skala porządkowa, nie liniowa) — rysunek autorski IndexLab.",
      "uwaga": "Skala Mohsa jest względna: każdy minerał rysuje te o niższym numerze. Różnica twardości między korundem (9) a diamentem (10) jest wielokrotnie większa niż między talkiem a gipsem.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect class=\"gp ol\" x=\"20\" y=\"232\" width=\"30\" height=\"18\"/><text class=\"tb\" x=\"35\" y=\"227\" text-anchor=\"middle\">1</text><text class=\"ts\" x=\"35\" y=\"265\" text-anchor=\"middle\">talk</text><rect class=\"gp ol\" x=\"57\" y=\"212\" width=\"30\" height=\"38\"/><text class=\"tb\" x=\"72\" y=\"207\" text-anchor=\"middle\">2</text><text class=\"ts\" x=\"72\" y=\"279\" text-anchor=\"middle\">gips</text><rect class=\"gc ol\" x=\"94\" y=\"192\" width=\"30\" height=\"58\"/><text class=\"tb\" x=\"109\" y=\"187\" text-anchor=\"middle\">3</text><text class=\"ts\" x=\"109\" y=\"265\" text-anchor=\"middle\">kalcyt</text><rect class=\"gc ol\" x=\"131\" y=\"172\" width=\"30\" height=\"78\"/><text class=\"tb\" x=\"146\" y=\"167\" text-anchor=\"middle\">4</text><text class=\"ts\" x=\"146\" y=\"279\" text-anchor=\"middle\">fluoryt</text><rect class=\"gc ol\" x=\"168\" y=\"152\" width=\"30\" height=\"98\"/><text class=\"tb\" x=\"183\" y=\"147\" text-anchor=\"middle\">5</text><text class=\"ts\" x=\"183\" y=\"265\" text-anchor=\"middle\">apatyt</text><rect class=\"gs2 ol\" x=\"205\" y=\"132\" width=\"30\" height=\"118\"/><text class=\"tb\" x=\"220\" y=\"127\" text-anchor=\"middle\">6</text><text class=\"ts\" x=\"220\" y=\"279\" text-anchor=\"middle\">ortoklaz</text><rect class=\"gs2 ol\" x=\"242\" y=\"112\" width=\"30\" height=\"138\"/><text class=\"tb\" x=\"257\" y=\"107\" text-anchor=\"middle\">7</text><text class=\"ts\" x=\"257\" y=\"265\" text-anchor=\"middle\">kwarc</text><rect class=\"gs2 ol\" x=\"279\" y=\"92\" width=\"30\" height=\"158\"/><text class=\"tb\" x=\"294\" y=\"87\" text-anchor=\"middle\">8</text><text class=\"ts\" x=\"294\" y=\"279\" text-anchor=\"middle\">topaz</text><rect class=\"gi ol\" x=\"316\" y=\"72\" width=\"30\" height=\"178\"/><text class=\"tb\" x=\"331\" y=\"67\" text-anchor=\"middle\">9</text><text class=\"ts\" x=\"331\" y=\"265\" text-anchor=\"middle\">korund</text><rect class=\"gi ol\" x=\"353\" y=\"52\" width=\"30\" height=\"198\"/><text class=\"tb\" x=\"368\" y=\"47\" text-anchor=\"middle\">10</text><text class=\"ts\" x=\"368\" y=\"279\" text-anchor=\"middle\">diament</text><path class=\"s\" d=\"M15 250 H390\"/>",
+     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect class=\"gp ol\" x=\"20\" y=\"232\" width=\"30\" height=\"18\"/><text class=\"tb\" x=\"35\" y=\"227\" text-anchor=\"middle\">1</text><text class=\"ts\" x=\"35\" y=\"265\" text-anchor=\"middle\">talk</text><rect class=\"gp ol\" x=\"57\" y=\"212\" width=\"30\" height=\"38\"/><text class=\"tb\" x=\"72\" y=\"207\" text-anchor=\"middle\">2</text><text class=\"ts\" x=\"72\" y=\"279\" text-anchor=\"middle\">gips</text><rect class=\"gc ol\" x=\"94\" y=\"192\" width=\"30\" height=\"58\"/><text class=\"tb\" x=\"109\" y=\"187\" text-anchor=\"middle\">3</text><text class=\"ts\" x=\"109\" y=\"265\" text-anchor=\"middle\">kalcyt</text><rect class=\"gc ol\" x=\"131\" y=\"172\" width=\"30\" height=\"78\"/><text class=\"tb\" x=\"146\" y=\"167\" text-anchor=\"middle\">4</text><text class=\"ts\" x=\"146\" y=\"279\" text-anchor=\"middle\">fluoryt</text><rect class=\"gc ol\" x=\"168\" y=\"152\" width=\"30\" height=\"98\"/><text class=\"tb\" x=\"183\" y=\"147\" text-anchor=\"middle\">5</text><text class=\"ts\" x=\"183\" y=\"265\" text-anchor=\"middle\">apatyt</text><rect class=\"gs2 ol\" x=\"205\" y=\"132\" width=\"30\" height=\"118\"/><text class=\"tb\" x=\"220\" y=\"127\" text-anchor=\"middle\">6</text><text class=\"ts\" x=\"220\" y=\"279\" text-anchor=\"middle\">ortoklaz</text><rect data-z=\"2\" class=\"gs2 ol\" x=\"242\" y=\"112\" width=\"30\" height=\"138\"/><text class=\"tb\" x=\"257\" y=\"107\" text-anchor=\"middle\">7</text><text class=\"ts\" x=\"257\" y=\"265\" text-anchor=\"middle\">kwarc</text><rect class=\"gs2 ol\" x=\"279\" y=\"92\" width=\"30\" height=\"158\"/><text class=\"tb\" x=\"294\" y=\"87\" text-anchor=\"middle\">8</text><text class=\"ts\" x=\"294\" y=\"279\" text-anchor=\"middle\">topaz</text><rect class=\"gi ol\" x=\"316\" y=\"72\" width=\"30\" height=\"178\"/><text class=\"tb\" x=\"331\" y=\"67\" text-anchor=\"middle\">9</text><text class=\"ts\" x=\"331\" y=\"265\" text-anchor=\"middle\">korund</text><rect data-z=\"3\" class=\"gi ol\" x=\"353\" y=\"52\" width=\"30\" height=\"198\"/><text class=\"tb\" x=\"368\" y=\"47\" text-anchor=\"middle\">10</text><text class=\"ts\" x=\"368\" y=\"279\" text-anchor=\"middle\">diament</text><path class=\"s\" d=\"M15 250 H390\"/>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -5081,7 +5093,7 @@
      "tytul": "Osuwisko na stoku (przekrój)",
      "opis": "Budowa osuwiska — najczęstszego ruchu masowego w Karpatach fliszowych.",
      "uwaga": "Osuwiskom sprzyjają: flisz (piaskowce na łupkach), ulewy i roztopy, podcinanie stoków przez rzeki i drogi, wylesianie. Zapobiegają im drenaże, zalesianie i mury oporowe.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl\" d=\"M0 70 L120 75 L330 240 L400 245 V300 H0 Z\"/><path class=\"gc\" d=\"M0 110 L140 112 L400 275 V285 L140 122 L0 120 Z\" opacity=\"0.6\"/><path class=\"gc\" d=\"M0 150 L175 152 L400 290 V300 L175 162 L0 160 Z\" opacity=\"0.6\"/><path class=\"gl2 ol\" d=\"M150 98 C170 120 200 150 215 175 C235 200 250 225 300 236 L330 240 L300 220 C270 205 240 175 225 150 C210 125 180 108 150 98 Z\"/><path class=\"s\" d=\"M150 98 C160 150 210 210 300 236\" style=\"stroke-dasharray:6 4\"/><path class=\"s\" d=\"M150 98 L158 120\" style=\"stroke-width:2.2\"/><path class=\"s\" d=\"M205.0 140.0 L245.0 175.0\"/><path class=\"d\" d=\"M245.0 175.0 L237.3 172.9 L241.9 167.6 Z\"/><path class=\"gk\" d=\"M50 30 q-6 0 -6 -5 q0 -6 7 -5 q3 -7 10 -5 q6 -4 10 2 q7 0 7 6 q0 5 -7 5 Z\"/><path class=\"gk\" d=\"M90 20 q-6 0 -6 -5 q0 -6 7 -5 q3 -7 10 -5 q6 -4 10 2 q7 0 7 6 q0 5 -7 5 Z\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M50 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M60 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M70 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M90 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M100 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M110 38 l-3 10\"/><path class=\"f\" d=\"M335 238 v-10 l6 -6 l6 6 v10 Z\"/><text class=\"ts\" x=\"200\" y=\"290\" text-anchor=\"middle\">stok we fliszu karpackim po długotrwałych opadach</text>",
+     "svg": "<rect data-z=\"3\" class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl\" d=\"M0 70 L120 75 L330 240 L400 245 V300 H0 Z\"/><path class=\"gc\" d=\"M0 110 L140 112 L400 275 V285 L140 122 L0 120 Z\" opacity=\"0.6\"/><path class=\"gc\" d=\"M0 150 L175 152 L400 290 V300 L175 162 L0 160 Z\" opacity=\"0.6\"/><path class=\"gl2 ol\" d=\"M150 98 C170 120 200 150 215 175 C235 200 250 225 300 236 L330 240 L300 220 C270 205 240 175 225 150 C210 125 180 108 150 98 Z\"/><path class=\"s\" d=\"M150 98 C160 150 210 210 300 236\" style=\"stroke-dasharray:6 4\"/><path data-z=\"0\" class=\"s\" d=\"M150 98 L158 120\" style=\"stroke-width:2.2\"/><path class=\"s\" d=\"M205.0 140.0 L245.0 175.0\"/><path class=\"d\" d=\"M245.0 175.0 L237.3 172.9 L241.9 167.6 Z\"/><path class=\"gk\" d=\"M50 30 q-6 0 -6 -5 q0 -6 7 -5 q3 -7 10 -5 q6 -4 10 2 q7 0 7 6 q0 5 -7 5 Z\"/><path class=\"gk\" d=\"M90 20 q-6 0 -6 -5 q0 -6 7 -5 q3 -7 10 -5 q6 -4 10 2 q7 0 7 6 q0 5 -7 5 Z\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M50 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M60 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M70 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M90 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M100 38 l-3 10\"/><path class=\"cold\" style=\"stroke-width:1.2\" d=\"M110 38 l-3 10\"/><path data-z=\"4\" class=\"f\" d=\"M335 238 v-10 l6 -6 l6 6 v10 Z\"/><text class=\"ts\" x=\"200\" y=\"290\" text-anchor=\"middle\">stok we fliszu karpackim po długotrwałych opadach</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -5132,7 +5144,7 @@
      "tytul": "Wąwóz lessowy (przekrój)",
      "opis": "Przekrój przez wąwóz w pokrywie lessowej (np. Wyżyna Lubelska, Kazimierz Dolny) — rysunek autorski IndexLab.",
      "uwaga": "Wąwozy lessowe powstają szybko (nawet w kilkadziesiąt lat) przez erozję wąwozową. Ochrona: zalesianie zboczy, orka w poprzek stoku, zadarnianie. Wąwozy utrudniają rolnictwo i budowę dróg.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gp ol\" d=\"M0 80 H120 C150 80 160 210 185 225 H215 C240 210 250 80 280 80 H400 V300 H0 Z\"/><path class=\"gs ol\" d=\"M0 250 H400 V300 H0 Z\"/><path class=\"gt\" d=\"M0 74 H120 V80 H0 Z M280 74 H400 V80 H280 Z\"/><path class=\"gf ol\" d=\"M20 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M50 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M80 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M310 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M340 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M370 74 l8 -22 l8 22 Z\"/><path class=\"gw2 ol\" d=\"M188 225 H212 V231 H188 Z\"/><path class=\"cold\" d=\"M130.0 40.0 L175.0 140.0\"/><path class=\"cold\" d=\"M169.9 135.2 L175.0 140.0 L174.8 133.0\"/><path class=\"cold\" d=\"M270.0 40.0 L225.0 140.0\"/><path class=\"cold\" d=\"M225.2 133.0 L225.0 140.0 L230.1 135.2\"/><text class=\"ts\" x=\"392\" y=\"292\" text-anchor=\"end\">skała podłoża</text>",
+     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path data-z=\"3\" class=\"gp ol\" d=\"M0 80 H120 C150 80 160 210 185 225 H215 C240 210 250 80 280 80 H400 V300 H0 Z\"/><path class=\"gs ol\" d=\"M0 250 H400 V300 H0 Z\"/><path class=\"gt\" d=\"M0 74 H120 V80 H0 Z M280 74 H400 V80 H280 Z\"/><path class=\"gf ol\" d=\"M20 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M50 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M80 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M310 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M340 74 l8 -22 l8 22 Z\"/><path class=\"gf ol\" d=\"M370 74 l8 -22 l8 22 Z\"/><path data-z=\"1\" class=\"gw2 ol\" d=\"M188 225 H212 V231 H188 Z\"/><path data-z=\"2\" class=\"cold\" d=\"M130.0 40.0 L175.0 140.0\"/><path class=\"cold\" d=\"M169.9 135.2 L175.0 140.0 L174.8 133.0\"/><path class=\"cold\" d=\"M270.0 40.0 L225.0 140.0\"/><path class=\"cold\" d=\"M225.2 133.0 L225.0 140.0 L230.1 135.2\"/><text class=\"ts\" x=\"392\" y=\"292\" text-anchor=\"end\">skała podłoża</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -5183,7 +5195,7 @@
      "tytul": "Kras powierzchniowy i podziemny (przekrój)",
      "opis": "Formy krasowe w wapieniach — rysunek autorski IndexLab.",
      "uwaga": "Krasowienie: CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂. Polskie przykłady: Jura Krakowsko-Częstochowska (ostańce, jaskinie), Tatry Zachodnie, Roztocze, Polesie (jeziora krasowe). Na obszarach krasowych jest rzadka sieć rzek.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gs ol\" d=\"M0 110 H40 L60 140 L80 110 H140 C150 110 150 95 160 70 L175 70 L178 110 H220 V170 H330 V110 H400 V300 H0 Z\"/><path class=\"gs2\" d=\"M0 160 H400 M0 210 H400 M0 255 H400\" style=\"fill:none;stroke-width:1\"/><path class=\"gg\" d=\"M222 160 H328 V170 H222 Z\"/><path class=\"gw\" d=\"M100 230 C150 220 230 235 300 225 L300 240 C230 250 150 238 100 245 Z\"/><path class=\"gs2 ol\" d=\"M150 210 l4 18 l4 -18 Z M190 210 l4 14 l4 -14 Z\"/><text class=\"ts\" x=\"8\" y=\"292\">wapienie</text>",
+     "svg": "<rect data-z=\"0\" class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path data-z=\"1\" class=\"gs ol\" d=\"M0 110 H40 L60 140 L80 110 H140 C150 110 150 95 160 70 L175 70 L178 110 H220 V170 H330 V110 H400 V300 H0 Z\"/><path class=\"gs2\" d=\"M0 160 H400 M0 210 H400 M0 255 H400\" style=\"fill:none;stroke-width:1\"/><path data-z=\"2\" class=\"gg\" d=\"M222 160 H328 V170 H222 Z\"/><path data-z=\"3\" class=\"gw\" d=\"M100 230 C150 220 230 235 300 225 L300 240 C230 250 150 238 100 245 Z\"/><path data-z=\"4\" class=\"gs2 ol\" d=\"M150 210 l4 18 l4 -18 Z M190 210 l4 14 l4 -14 Z\"/><text class=\"ts\" x=\"8\" y=\"292\">wapienie</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -5234,7 +5246,7 @@
      "tytul": "Dolina rzeczna V i dolina lodowcowa U",
      "opis": "Porównanie przekrojów doliny rzecznej (V) i lodowcowej (U).",
      "uwaga": "Kształt U jest dowodem dawnego zlodowacenia gór — w Tatrach np. Dolina Pięciu Stawów Polskich, Dolina Białki.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gs2\" d=\"M10 60 L15 60 L80 228 L100 228 L165 60 L190 60 L190 290 L10 290 Z\"/><path class=\"gs\" d=\"M10 60 L15 60 L80 228 L100 228 L165 60 L190 60 L190 120 L170 120 L105 250 L75 250 L10 110 Z\" opacity=\"0.85\"/><path class=\"gw2\" d=\"M80 228 L100 228 L96 240 L84 240 Z\"/><path class=\"gf2\" d=\"M22 78 l-6 0 l6 -13 l6 13 Z\"/><path class=\"gf2\" d=\"M34 108 l-6 0 l6 -13 l6 13 Z\"/><path class=\"gf2\" d=\"M160 78 l-6 0 l6 -13 l6 13 Z\"/><path class=\"gf2\" d=\"M148 108 l-6 0 l6 -13 l6 13 Z\"/><path class=\"gs2\" d=\"M210 60 L225 60 C232 150 250 225 300 228 C350 225 368 150 375 60 L390 60 L390 290 L210 290 Z\"/><path class=\"gs\" d=\"M210 60 L225 60 C232 150 250 225 300 228 C350 225 368 150 375 60 L390 60 L390 115 L380 115 C372 190 350 248 300 250 C250 248 228 190 220 115 L210 115 Z\" opacity=\"0.85\"/><path class=\"gw2\" d=\"M272 228 C285 232 315 232 328 228 Z\" style=\"stroke:none\"/><ellipse class=\"gw\" cx=\"300\" cy=\"228\" rx=\"26\" ry=\"3\"/><path class=\"gc\" d=\"M238 200 q8 -10 16 0 Z M346 200 q8 -10 16 0 Z\"/><path class=\"gi\" style=\"stroke-dasharray:4 3;fill:none\" d=\"M222 75 C230 160 252 222 300 225 C348 222 370 160 378 75\"/><text class=\"ts\" x=\"300\" y=\"70\" text-anchor=\"middle\">dawna powierzchnia lodowca</text><text class=\"tb\" x=\"90\" y=\"282\" text-anchor=\"middle\">dolina rzeczna V</text><text class=\"tb\" x=\"300\" y=\"282\" text-anchor=\"middle\">dolina lodowcowa U (żłób)</text>",
+     "svg": "<rect data-z=\"5\" class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gs2\" d=\"M10 60 L15 60 L80 228 L100 228 L165 60 L190 60 L190 290 L10 290 Z\"/><path data-z=\"1\" class=\"gs\" d=\"M10 60 L15 60 L80 228 L100 228 L165 60 L190 60 L190 120 L170 120 L105 250 L75 250 L10 110 Z\" opacity=\"0.85\"/><path data-z=\"0\" class=\"gw2\" d=\"M80 228 L100 228 L96 240 L84 240 Z\"/><path class=\"gf2\" d=\"M22 78 l-6 0 l6 -13 l6 13 Z\"/><path class=\"gf2\" d=\"M34 108 l-6 0 l6 -13 l6 13 Z\"/><path class=\"gf2\" d=\"M160 78 l-6 0 l6 -13 l6 13 Z\"/><path class=\"gf2\" d=\"M148 108 l-6 0 l6 -13 l6 13 Z\"/><path class=\"gs2\" d=\"M210 60 L225 60 C232 150 250 225 300 228 C350 225 368 150 375 60 L390 60 L390 290 L210 290 Z\"/><path data-z=\"3\" class=\"gs\" d=\"M210 60 L225 60 C232 150 250 225 300 228 C350 225 368 150 375 60 L390 60 L390 115 L380 115 C372 190 350 248 300 250 C250 248 228 190 220 115 L210 115 Z\" opacity=\"0.85\"/><path data-z=\"2\" class=\"gw2\" d=\"M272 228 C285 232 315 232 328 228 Z\" style=\"stroke:none\"/><ellipse class=\"gw\" cx=\"300\" cy=\"228\" rx=\"26\" ry=\"3\"/><path data-z=\"4\" class=\"gc\" d=\"M238 200 q8 -10 16 0 Z M346 200 q8 -10 16 0 Z\"/><path class=\"gi\" style=\"stroke-dasharray:4 3;fill:none\" d=\"M222 75 C230 160 252 222 300 225 C348 222 370 160 378 75\"/><text class=\"ts\" x=\"300\" y=\"70\" text-anchor=\"middle\">dawna powierzchnia lodowca</text><text class=\"tb\" x=\"90\" y=\"282\" text-anchor=\"middle\">dolina rzeczna V</text><text class=\"tb\" x=\"300\" y=\"282\" text-anchor=\"middle\">dolina lodowcowa U (żłób)</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -5293,7 +5305,7 @@
      "tytul": "Wydma paraboliczna i barchan",
      "opis": "Kształt wydmy wskazuje kierunek wiatru (widok z góry).",
      "uwaga": "Paraboliczna (wybrzeża, np. Mierzeja Łebska): ramiona pod wiatr. Barchan (pustynie bez roślinności): ramiona z wiatrem.",
-     "svg": "<rect class=\"gp\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" opacity=\"0.45\"/><path class=\"s\" d=\"M200 20 V270\" style=\"stroke-dasharray:4 3\"/><path class=\"gp ol\" d=\"M40 70 C90 60 140 80 160 140 C140 200 90 220 40 210 L45 196 C85 200 120 185 135 140 C120 100 85 88 45 84 Z\"/><path class=\"gc\" d=\"M118 88 C140 100 158 120 160 140 C158 160 140 182 118 194 C135 175 145 160 146 140 C145 120 135 105 118 88 Z\" opacity=\"0.8\"/><path class=\"gt\" d=\"M48 80 l-4 0 l4 -8 l4 8 Z\"/><path class=\"gt\" d=\"M60 82 l-4 0 l4 -8 l4 8 Z\"/><path class=\"gt\" d=\"M50 206 l-4 0 l4 -8 l4 8 Z\"/><path class=\"gt\" d=\"M62 204 l-4 0 l4 -8 l4 8 Z\"/><path class=\"gp ol\" d=\"M250 140 C250 95 290 75 360 70 C320 90 300 115 300 140 C300 165 320 190 360 210 C290 205 250 185 250 140 Z\"/><path class=\"gc\" d=\"M360 70 C320 90 300 115 300 140 C300 165 320 190 360 210 C330 180 318 160 318 140 C318 120 330 100 360 70 Z\" opacity=\"0.7\"/><path class=\"s\" d=\"M20 268 H50\"/><path class=\"d\" d=\"M50 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M70 268 H100\"/><path class=\"d\" d=\"M100 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M120 268 H150\"/><path class=\"d\" d=\"M150 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M220 268 H250\"/><path class=\"d\" d=\"M250 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M270 268 H300\"/><path class=\"d\" d=\"M300 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M320 268 H350\"/><path class=\"d\" d=\"M350 268 l-7 -4 l0 8 Z\"/><text class=\"tb\" x=\"100\" y=\"245\" text-anchor=\"middle\">wydma paraboliczna</text><text class=\"tb\" x=\"300\" y=\"245\" text-anchor=\"middle\">barchan</text><text class=\"ts\" x=\"200\" y=\"290\" text-anchor=\"middle\">wiatr z zachodu na wschód — widok z góry</text>",
+     "svg": "<rect data-z=\"3\" class=\"gp\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" opacity=\"0.45\"/><path class=\"s\" d=\"M200 20 V270\" style=\"stroke-dasharray:4 3\"/><path class=\"gp ol\" d=\"M40 70 C90 60 140 80 160 140 C140 200 90 220 40 210 L45 196 C85 200 120 185 135 140 C120 100 85 88 45 84 Z\"/><path data-z=\"1\" class=\"gc\" d=\"M118 88 C140 100 158 120 160 140 C158 160 140 182 118 194 C135 175 145 160 146 140 C145 120 135 105 118 88 Z\" opacity=\"0.8\"/><path class=\"gt\" d=\"M48 80 l-4 0 l4 -8 l4 8 Z\"/><path class=\"gt\" d=\"M60 82 l-4 0 l4 -8 l4 8 Z\"/><path class=\"gt\" d=\"M50 206 l-4 0 l4 -8 l4 8 Z\"/><path class=\"gt\" d=\"M62 204 l-4 0 l4 -8 l4 8 Z\"/><path data-z=\"5\" class=\"gp ol\" d=\"M250 140 C250 95 290 75 360 70 C320 90 300 115 300 140 C300 165 320 190 360 210 C290 205 250 185 250 140 Z\"/><path data-z=\"2\" class=\"gc\" d=\"M360 70 C320 90 300 115 300 140 C300 165 320 190 360 210 C330 180 318 160 318 140 C318 120 330 100 360 70 Z\" opacity=\"0.7\"/><path class=\"s\" d=\"M20 268 H50\"/><path class=\"d\" d=\"M50 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M70 268 H100\"/><path class=\"d\" d=\"M100 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M120 268 H150\"/><path class=\"d\" d=\"M150 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M220 268 H250\"/><path class=\"d\" d=\"M250 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M270 268 H300\"/><path class=\"d\" d=\"M300 268 l-7 -4 l0 8 Z\"/><path class=\"s\" d=\"M320 268 H350\"/><path class=\"d\" d=\"M350 268 l-7 -4 l0 8 Z\"/><text class=\"tb\" x=\"100\" y=\"245\" text-anchor=\"middle\">wydma paraboliczna</text><text class=\"tb\" x=\"300\" y=\"245\" text-anchor=\"middle\">barchan</text><text class=\"ts\" x=\"200\" y=\"290\" text-anchor=\"middle\">wiatr z zachodu na wschód — widok z góry</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -5352,7 +5364,7 @@
      "tytul": "Jaskinia krasowa",
      "opis": "Formy krasu podziemnego i powierzchniowego w wapieniach (przekrój).",
      "uwaga": "Rozpuszczanie: CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂. Nacieki tworzą się w reakcji odwrotnej, gdy z kapiącej wody uchodzi CO₂.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"60\"/><path class=\"gs\" d=\"M0 60 H120 Q140 60 150 82 Q160 60 180 60 H300 L320 120 Q330 150 360 150 H400 V300 H0 Z\"/><path class=\"gt\" d=\"M0 56 H120 Q140 56 150 78 Q160 56 180 56 H300 L304 64 H182 Q160 64 150 86 Q140 64 120 64 H0 Z\"/><path class=\"gs2\" d=\"M222 56 L232 18 L248 14 L256 56 Z\"/><path class=\"gt\" d=\"M228 20 l8 -6 l12 2 l-4 6 Z\"/><path class=\"s2\" d=\"M0 95 H316\"/><path class=\"s2\" d=\"M0 130 H326\"/><path class=\"s2\" d=\"M0 170 H400\"/><path class=\"s2\" d=\"M0 215 H400\"/><path class=\"s2\" d=\"M0 260 H400\"/><path class=\"s2\" d=\"M40 95 v25\"/><path class=\"s2\" d=\"M95 130 v25\"/><path class=\"s2\" d=\"M260 95 v25\"/><path class=\"s2\" d=\"M340 170 v25\"/><path class=\"s2\" d=\"M60 215 v25\"/><path class=\"s2\" d=\"M300 215 v25\"/><path class=\"gg\" d=\"M80 160 C90 120 240 118 270 150 C285 165 280 205 250 212 C200 222 110 222 85 205 C72 195 74 175 80 160 Z\"/><path class=\"gw2\" d=\"M95 205 C150 214 210 214 250 207 C290 200 330 175 360 152 L366 158 C330 185 290 210 250 215 C200 222 140 222 95 212 Z\"/><path class=\"gc\" d=\"M116 134 L124 134 L120 152 Z\"/><path class=\"gc\" d=\"M136 130 L144 130 L140 156 Z\"/><path class=\"gc\" d=\"M161 128 L169 128 L165 142 Z\"/><path class=\"gc\" d=\"M226 131 L234 131 L230 153 Z\"/><path class=\"gc\" d=\"M120 204 l5 -16 l5 16 Z\"/><path class=\"gc\" d=\"M185 210 l5 -24 l5 24 Z\"/><path class=\"gc\" d=\"M210 208 l5 -12 l5 12 Z\"/><path class=\"gc\" d=\"M245 133 h8 v72 h-8 Z\"/><path class=\"cold\" d=\"M150 86 L152 120\" style=\"stroke-dasharray:3 3\"/><path class=\"coldf\" d=\"M152 124 l-4 -7 l8 0 Z\"/><path class=\"gw2\" d=\"M360 150 Q380 152 400 156 V162 Q380 158 362 156 Z\"/>",
+     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"60\"/><path class=\"gs\" d=\"M0 60 H120 Q140 60 150 82 Q160 60 180 60 H300 L320 120 Q330 150 360 150 H400 V300 H0 Z\"/><path data-z=\"0\" class=\"gt\" d=\"M0 56 H120 Q140 56 150 78 Q160 56 180 56 H300 L304 64 H182 Q160 64 150 86 Q140 64 120 64 H0 Z\"/><path data-z=\"1\" class=\"gs2\" d=\"M222 56 L232 18 L248 14 L256 56 Z\"/><path class=\"gt\" d=\"M228 20 l8 -6 l12 2 l-4 6 Z\"/><path class=\"s2\" d=\"M0 95 H316\"/><path class=\"s2\" d=\"M0 130 H326\"/><path data-z=\"4\" class=\"s2\" d=\"M0 170 H400\"/><path class=\"s2\" d=\"M0 215 H400\"/><path class=\"s2\" d=\"M0 260 H400\"/><path class=\"s2\" d=\"M40 95 v25\"/><path class=\"s2\" d=\"M95 130 v25\"/><path class=\"s2\" d=\"M260 95 v25\"/><path class=\"s2\" d=\"M340 170 v25\"/><path class=\"s2\" d=\"M60 215 v25\"/><path class=\"s2\" d=\"M300 215 v25\"/><path class=\"gg\" d=\"M80 160 C90 120 240 118 270 150 C285 165 280 205 250 212 C200 222 110 222 85 205 C72 195 74 175 80 160 Z\"/><path data-z=\"5\" class=\"gw2\" d=\"M95 205 C150 214 210 214 250 207 C290 200 330 175 360 152 L366 158 C330 185 290 210 250 215 C200 222 140 222 95 212 Z\"/><path class=\"gc\" d=\"M116 134 L124 134 L120 152 Z\"/><path data-z=\"2\" class=\"gc\" d=\"M136 130 L144 130 L140 156 Z\"/><path class=\"gc\" d=\"M161 128 L169 128 L165 142 Z\"/><path class=\"gc\" d=\"M226 131 L234 131 L230 153 Z\"/><path class=\"gc\" d=\"M120 204 l5 -16 l5 16 Z\"/><path data-z=\"3\" class=\"gc\" d=\"M185 210 l5 -24 l5 24 Z\"/><path class=\"gc\" d=\"M210 208 l5 -12 l5 12 Z\"/><path class=\"gc\" d=\"M245 133 h8 v72 h-8 Z\"/><path class=\"cold\" d=\"M150 86 L152 120\" style=\"stroke-dasharray:3 3\"/><path class=\"coldf\" d=\"M152 124 l-4 -7 l8 0 Z\"/><path data-z=\"6\" class=\"gw2\" d=\"M360 150 Q380 152 400 156 V162 Q380 158 362 156 Z\"/>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -5419,7 +5431,7 @@
      "tytul": "Wybrzeże klifowe",
      "opis": "Wybrzeże niszczone przez morze (np. Wolin, Orłowo, Jastrzębia Góra).",
      "uwaga": "Fale wymywają niszę u podstawy, górna część klifu obrywa się, a klif cofa się w głąb lądu. Klify chroni się opaskami i ostrogami.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gw2\" d=\"M150 170 H400 V300 H150 Z\"/><path class=\"gp\" d=\"M150 205 L400 225 V300 H150 Z\" opacity=\"0.8\"/><path class=\"gc\" d=\"M0 70 H190 L200 120 L212 160 L205 178 L222 188 L215 205 H0 Z\"/><path class=\"gp\" d=\"M0 70 H190 L194 95 H0 Z\"/><path class=\"gt\" d=\"M0 64 H192 L190 72 H0 Z\"/><path class=\"gg\" d=\"M0 150 H212 L214 160 H0 Z\" opacity=\"0.5\"/><path class=\"gs\" d=\"M205 178 L240 184 L262 196 L230 200 L215 205 Z\"/><circle class=\"gs2\" cx=\"236\" cy=\"188\" r=\"4\"/><circle class=\"gs2\" cx=\"250\" cy=\"192\" r=\"3\"/><circle class=\"gs2\" cx=\"226\" cy=\"194\" r=\"3.5\"/><path class=\"dash\" d=\"M260 64 L265 160 L262 210\"/><path class=\"cold\" d=\"M275 172 q8 -8 16 0\"/><path class=\"cold\" d=\"M305 172 q8 -8 16 0\"/><path class=\"cold\" d=\"M335 172 q8 -8 16 0\"/><path class=\"cold\" d=\"M365 172 q8 -8 16 0\"/><path class=\"cold\" d=\"M350.0 160.0 L300.0 160.0\"/><path class=\"coldf\" d=\"M300.0 160.0 L306.3 157.0 L306.3 163.0 Z\"/><path class=\"gf2\" d=\"M30 64 l-6 0 l6 -14 l6 14 Z\"/><path class=\"gf2\" d=\"M60 64 l-6 0 l6 -14 l6 14 Z\"/><path class=\"gf2\" d=\"M150 64 l-6 0 l6 -14 l6 14 Z\"/><path class=\"gf2\" d=\"M172 64 l-6 0 l6 -14 l6 14 Z\"/><text class=\"ts\" x=\"268\" y=\"58\">dawny zasięg lądu</text>",
+     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gw2\" d=\"M150 170 H400 V300 H150 Z\"/><path data-z=\"3\" class=\"gp\" d=\"M150 205 L400 225 V300 H150 Z\" opacity=\"0.8\"/><path data-z=\"0\" class=\"gc\" d=\"M0 70 H190 L200 120 L212 160 L205 178 L222 188 L215 205 H0 Z\"/><path class=\"gp\" d=\"M0 70 H190 L194 95 H0 Z\"/><path class=\"gt\" d=\"M0 64 H192 L190 72 H0 Z\"/><path class=\"gg\" d=\"M0 150 H212 L214 160 H0 Z\" opacity=\"0.5\"/><path data-z=\"1\" class=\"gs\" d=\"M205 178 L240 184 L262 196 L230 200 L215 205 Z\"/><circle class=\"gs2\" cx=\"236\" cy=\"188\" r=\"4\"/><circle class=\"gs2\" cx=\"250\" cy=\"192\" r=\"3\"/><circle class=\"gs2\" cx=\"226\" cy=\"194\" r=\"3.5\"/><path data-z=\"5\" class=\"dash\" d=\"M260 64 L265 160 L262 210\"/><path class=\"cold\" d=\"M275 172 q8 -8 16 0\"/><path class=\"cold\" d=\"M305 172 q8 -8 16 0\"/><path class=\"cold\" d=\"M335 172 q8 -8 16 0\"/><path class=\"cold\" d=\"M365 172 q8 -8 16 0\"/><path class=\"cold\" d=\"M350.0 160.0 L300.0 160.0\"/><path class=\"coldf\" d=\"M300.0 160.0 L306.3 157.0 L306.3 163.0 Z\"/><path class=\"gf2\" d=\"M30 64 l-6 0 l6 -14 l6 14 Z\"/><path class=\"gf2\" d=\"M60 64 l-6 0 l6 -14 l6 14 Z\"/><path class=\"gf2\" d=\"M150 64 l-6 0 l6 -14 l6 14 Z\"/><path class=\"gf2\" d=\"M172 64 l-6 0 l6 -14 l6 14 Z\"/><text class=\"ts\" x=\"268\" y=\"58\">dawny zasięg lądu</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -5478,7 +5490,7 @@
      "tytul": "Delta i estuarium",
      "opis": "Dwa typy ujść rzecznych (widok z góry).",
      "uwaga": "Delta powstaje, gdy rzeka niesie dużo osadów, a pływy i prądy są słabe; estuarium — w morzach o silnych pływach.",
-     "svg": "<rect class=\"gt\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gw2\" d=\"M0 210 Q100 200 195 210 V300 H0 Z\"/><path class=\"gw2\" d=\"M205 210 Q300 200 400 210 V300 H205 Z\"/><path class=\"gp ol\" d=\"M40 212 Q60 255 100 268 Q140 255 160 212 Z\"/><path class=\"cold\" d=\"M100 20 C95 80 105 140 100 190\" style=\"stroke-width:5\"/><path class=\"cold\" d=\"M100 190 L60 240 M100 190 L85 260 M100 190 L115 262 M100 190 L145 238\" style=\"stroke-width:2.2\"/><path class=\"gw2\" d=\"M296 20 C298 80 300 130 300 150 L250 212 L350 212 Z\"/><path class=\"cold\" d=\"M296 20 C298 80 300 130 300 150\" style=\"stroke-width:5\"/><path class=\"cold\" d=\"M275.0 250.0 L275.0 220.0\"/><path class=\"coldf\" d=\"M275.0 220.0 L278.0 226.3 L272.0 226.3 Z\"/><path class=\"cold\" d=\"M325.0 222.0 L325.0 252.0\"/><path class=\"coldf\" d=\"M325.0 252.0 L322.0 245.7 L328.0 245.7 Z\"/><path class=\"s\" d=\"M200 0 V300\" style=\"stroke-dasharray:4 3\"/><text class=\"tb\" x=\"100\" y=\"290\" text-anchor=\"middle\">delta</text><text class=\"tb\" x=\"300\" y=\"290\" text-anchor=\"middle\">estuarium</text><text class=\"ts\" x=\"300\" y=\"270\" text-anchor=\"middle\">przypływ ↑ odpływ ↓</text>",
+     "svg": "<rect class=\"gt\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gw2\" d=\"M0 210 Q100 200 195 210 V300 H0 Z\"/><path class=\"gw2\" d=\"M205 210 Q300 200 400 210 V300 H205 Z\"/><path data-z=\"1\" class=\"gp ol\" d=\"M40 212 Q60 255 100 268 Q140 255 160 212 Z\"/><path data-z=\"0\" class=\"cold\" d=\"M100 20 C95 80 105 140 100 190\" style=\"stroke-width:5\"/><path class=\"cold\" d=\"M100 190 L60 240 M100 190 L85 260 M100 190 L115 262 M100 190 L145 238\" style=\"stroke-width:2.2\"/><path data-z=\"2\" class=\"gw2\" d=\"M296 20 C298 80 300 130 300 150 L250 212 L350 212 Z\"/><path class=\"cold\" d=\"M296 20 C298 80 300 130 300 150\" style=\"stroke-width:5\"/><path class=\"cold\" d=\"M275.0 250.0 L275.0 220.0\"/><path class=\"coldf\" d=\"M275.0 220.0 L278.0 226.3 L272.0 226.3 Z\"/><path class=\"cold\" d=\"M325.0 222.0 L325.0 252.0\"/><path class=\"coldf\" d=\"M325.0 252.0 L322.0 245.7 L328.0 245.7 Z\"/><path class=\"s\" d=\"M200 0 V300\" style=\"stroke-dasharray:4 3\"/><text class=\"tb\" x=\"100\" y=\"290\" text-anchor=\"middle\">delta</text><text class=\"tb\" x=\"300\" y=\"290\" text-anchor=\"middle\">estuarium</text><text class=\"ts\" x=\"300\" y=\"270\" text-anchor=\"middle\">przypływ ↑ odpływ ↓</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
@@ -5597,7 +5609,7 @@
      "tytul": "Wybrzeże fiordowe i szkierowe (widok z góry)",
      "opis": "Dwa typy wybrzeży powstałych z zalania rzeźby polodowcowej.",
      "uwaga": "Fiordy — Norwegia, Chile, Nowa Zelandia; szkiery — Szwecja, Finlandia. Oba powstały po stopnieniu lądolodu i podniesieniu poziomu morza.",
-     "svg": "<rect class=\"gw2\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gs\" d=\"M0 0 H190 V300 H0 Z\"/><path class=\"gw2\" d=\"M0 150 C40 140 70 160 100 130 C120 110 140 120 160 90 C170 78 182 80 190 70 L190 82 C178 92 168 98 160 108 C140 132 125 124 105 145 C78 172 40 160 0 170 Z\"/><path class=\"gs2\" d=\"M0 0 H190 V60 C150 70 110 60 60 80 C40 90 20 110 0 115 Z\" opacity=\"0.6\"/><path class=\"gi\" d=\"M120 20 C140 10 170 15 185 30 C165 40 140 35 120 20 Z\"/><path class=\"gt\" d=\"M210 0 H400 V300 H210 Z\"/><path class=\"gw2\" d=\"M210 120 C260 140 300 200 260 300 H210 Z\"/><ellipse class=\"gs ol\" cx=\"222\" cy=\"150\" rx=\"5\" ry=\"3.0\"/><ellipse class=\"gs ol\" cx=\"238\" cy=\"170\" rx=\"7\" ry=\"4.2\"/><ellipse class=\"gs ol\" cx=\"225\" cy=\"195\" rx=\"4\" ry=\"2.4\"/><ellipse class=\"gs ol\" cx=\"250\" cy=\"205\" rx=\"6\" ry=\"3.6\"/><ellipse class=\"gs ol\" cx=\"232\" cy=\"225\" rx=\"5\" ry=\"3.0\"/><ellipse class=\"gs ol\" cx=\"255\" cy=\"240\" rx=\"4\" ry=\"2.4\"/><ellipse class=\"gs ol\" cx=\"240\" cy=\"260\" rx=\"6\" ry=\"3.6\"/><ellipse class=\"gs ol\" cx=\"225\" cy=\"280\" rx=\"4\" ry=\"2.4\"/><ellipse class=\"gs ol\" cx=\"262\" cy=\"275\" rx=\"5\" ry=\"3.0\"/><ellipse class=\"gs ol\" cx=\"248\" cy=\"185\" rx=\"3\" ry=\"1.8\"/><ellipse class=\"gs ol\" cx=\"270\" cy=\"225\" rx=\"3\" ry=\"1.8\"/><rect class=\"gn\" x=\"190\" y=\"0\" width=\"20\" height=\"300\"/><text class=\"tb\" x=\"95\" y=\"292\" text-anchor=\"middle\">fiord</text><text class=\"tb\" x=\"330\" y=\"292\" text-anchor=\"middle\">szkiery</text>",
+     "svg": "<rect class=\"gw2\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gs\" d=\"M0 0 H190 V300 H0 Z\"/><path data-z=\"0\" class=\"gw2\" d=\"M0 150 C40 140 70 160 100 130 C120 110 140 120 160 90 C170 78 182 80 190 70 L190 82 C178 92 168 98 160 108 C140 132 125 124 105 145 C78 172 40 160 0 170 Z\"/><path class=\"gs2\" d=\"M0 0 H190 V60 C150 70 110 60 60 80 C40 90 20 110 0 115 Z\" opacity=\"0.6\"/><path data-z=\"1\" class=\"gi\" d=\"M120 20 C140 10 170 15 185 30 C165 40 140 35 120 20 Z\"/><path data-z=\"3\" class=\"gt\" d=\"M210 0 H400 V300 H210 Z\"/><path class=\"gw2\" d=\"M210 120 C260 140 300 200 260 300 H210 Z\"/><ellipse class=\"gs ol\" cx=\"222\" cy=\"150\" rx=\"5\" ry=\"3.0\"/><ellipse class=\"gs ol\" cx=\"238\" cy=\"170\" rx=\"7\" ry=\"4.2\"/><ellipse class=\"gs ol\" cx=\"225\" cy=\"195\" rx=\"4\" ry=\"2.4\"/><ellipse class=\"gs ol\" cx=\"250\" cy=\"205\" rx=\"6\" ry=\"3.6\"/><ellipse class=\"gs ol\" cx=\"232\" cy=\"225\" rx=\"5\" ry=\"3.0\"/><ellipse class=\"gs ol\" cx=\"255\" cy=\"240\" rx=\"4\" ry=\"2.4\"/><ellipse class=\"gs ol\" cx=\"240\" cy=\"260\" rx=\"6\" ry=\"3.6\"/><ellipse class=\"gs ol\" cx=\"225\" cy=\"280\" rx=\"4\" ry=\"2.4\"/><ellipse class=\"gs ol\" cx=\"262\" cy=\"275\" rx=\"5\" ry=\"3.0\"/><ellipse class=\"gs ol\" cx=\"248\" cy=\"185\" rx=\"3\" ry=\"1.8\"/><ellipse class=\"gs ol\" cx=\"270\" cy=\"225\" rx=\"3\" ry=\"1.8\"/><rect class=\"gn\" x=\"190\" y=\"0\" width=\"20\" height=\"300\"/><text class=\"tb\" x=\"95\" y=\"292\" text-anchor=\"middle\">fiord</text><text class=\"tb\" x=\"330\" y=\"292\" text-anchor=\"middle\">szkiery</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
