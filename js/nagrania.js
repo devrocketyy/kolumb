@@ -1056,6 +1056,12 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-43-polityka.json",
   "pytania": "podcast/pytania/geografia-43-polityka.json"
  },
+ "geografia/d/g-rozwoj": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-44-rozwoj.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-44-rozwoj.json",
+  "pytania": "podcast/pytania/geografia-44-rozwoj.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
