@@ -1461,20 +1461,20 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
 .schem-fig .pin.on line { stroke: var(--text); stroke-width: 1.6; }
 .schem-fig .pin.ok .pin-dot { fill: var(--border); }
 /* schematy v2: kolory z tokenów, osobno dla jasnego i ciemnego motywu (narzedzia/biologia/styl_schematow.py) */
-.schem-fig {
+.schem-fig, .schem-steps {
   --sch-zie: #2F7D4F; --sch-zie-s: #DDEFE3; --sch-cze: #C0392B; --sch-cze-s: #F8DEDB;
   --sch-nie: #2C5AA8; --sch-nie-s: #DEE7F6; --sch-pom: #C26A0E; --sch-pom-s: #F9E7D3;
   --sch-fio: #7B3FB0; --sch-fio-s: #ECE2F6; --sch-zol: #A67C00; --sch-zol-s: #F7EDC6;
   --sch-neu: var(--text); --sch-neu-s: color-mix(in srgb, var(--text) 10%, var(--surface)); --sch-cyto: color-mix(in srgb, var(--text) 4%, var(--surface));
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .schem-fig {
+  :root:not([data-theme="light"]) :is(.schem-fig, .schem-steps) {
     --sch-zie: #5DBE84; --sch-zie-s: #173022; --sch-cze: #F07A6E; --sch-cze-s: #3A1C19;
     --sch-nie: #7FA6EC; --sch-nie-s: #17233A; --sch-pom: #F0A257; --sch-pom-s: #38250F;
     --sch-fio: #B98BE8; --sch-fio-s: #28193A; --sch-zol: #E3C04D; --sch-zol-s: #332B10;
   }
 }
-:root[data-theme="dark"] .schem-fig {
+:root[data-theme="dark"] :is(.schem-fig, .schem-steps) {
   --sch-zie: #5DBE84; --sch-zie-s: #173022; --sch-cze: #F07A6E; --sch-cze-s: #3A1C19;
   --sch-nie: #7FA6EC; --sch-nie-s: #17233A; --sch-pom: #F0A257; --sch-pom-s: #38250F;
   --sch-fio: #B98BE8; --sch-fio-s: #28193A; --sch-zol: #E3C04D; --sch-zol-s: #332B10;
@@ -1740,3 +1740,19 @@ body.wkrotce-on .topbar, body.wkrotce-on .tabbar { display: none; }
   .btn:active, .dzial-row:active, .subj-tile:active, .option:active:not(:disabled) { transform: translateY(0) scale(.99); transition-duration: .08s; }
 }
 
+
+/* Procesy i cykle w stylu v2: kolorowe etapy z przepływem między nimi. */
+.schem-steps li { --k: var(--sch-zie); --kk: var(--sch-zie-s); cursor: default; }
+.schem-steps li:nth-child(6n+2) { --k: var(--sch-nie); --kk: var(--sch-nie-s); }
+.schem-steps li:nth-child(6n+3) { --k: var(--sch-pom); --kk: var(--sch-pom-s); }
+.schem-steps li:nth-child(6n+4) { --k: var(--sch-fio); --kk: var(--sch-fio-s); }
+.schem-steps li:nth-child(6n+5) { --k: var(--sch-cze); --kk: var(--sch-cze-s); }
+.schem-steps li:nth-child(6n) { --k: var(--sch-zol); --kk: var(--sch-zol-s); }
+.schem-steps .st-n { background: var(--kk); border-color: var(--k); color: var(--text); }
+.schem-steps.done .st-n { background: var(--k); color: var(--surface); }
+.schem-steps li:not(:last-child)::after { width: 3px; left: 13.5px; background: repeating-linear-gradient(to bottom, var(--k) 0 6px, transparent 6px 10px); background-size: 3px 10px; animation: krokPlyw 1.2s linear infinite; opacity: .7; }
+@keyframes krokPlyw { to { background-position: 0 10px; } }
+@media (prefers-reduced-motion: reduce) { .schem-steps li::after { animation: none !important; } }
+.schem-steps li.on .st-t { background: var(--kk); border-radius: 8px; box-shadow: 0 0 0 6px var(--kk); }
+.schem-auto [data-krok] { cursor: pointer; }
+.schem-auto [data-krok].on circle { stroke-width: 4px !important; stroke: var(--text); }
