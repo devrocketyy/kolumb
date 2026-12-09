@@ -1898,46 +1898,46 @@
      "tytul": "Krzywe rozpuszczalności",
      "opis": "Rozpuszczalność substancji w wodzie w zależności od temperatury (przebieg poglądowy).",
      "uwaga": "Z krzywej odczytujesz masę substancji w 100 g wody. Masa roztworu nasyconego = 100 g + rozpuszczalność.",
-     "svg": "<path class=\"s\" d=\"M50 35 V255 H370\"/><path class=\"d\" d=\"M46 41 l4 -8 l4 8 z\"/><path class=\"d\" d=\"M364 251 l8 4 l-8 4 z\"/><text class=\"t\" x=\"310\" y=\"273\">temperatura, °C</text><text class=\"t\" x=\"6\" y=\"29\">g/100 g wody</text><path class=\"s\" d=\"M50 200 C150 185 250 120 370 40\"/><path data-z=\"1\" class=\"s\" d=\"M50 150 C150 148 250 146 370 144\"/><path class=\"s2\" d=\"M50 120 C150 170 250 205 370 225\"/><circle class=\"d\" cx=\"250\" cy=\"120\" r=\"4\"/><circle class=\"d\" cx=\"250\" cy=\"180\" r=\"3\"/><path class=\"dash\" d=\"M250 120 V255\"/>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 22 L50 262 L384 262\"/><polygon class=\"p\" points=\"50,16 46,25 54,25\"/><polygon class=\"p\" points=\"390,262 381,258 381,266\"/></g><text class=\"tx-m\" x=\"384\" y=\"284\" text-anchor=\"end\">temperatura</text><text class=\"tx-m\" x=\"58\" y=\"26\" text-anchor=\"start\">rozpuszczalność</text><g class=\"k-nie\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:3\" d=\"M60 240 C160 220 260 140 360 40\"/></g><g class=\"k-zie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3\" d=\"M60 190 L360 180\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:3\" d=\"M60 150 C140 210 240 240 360 252\"/></g><g class=\"k-neu\" data-z=\"3\"><g class=\"k-neu\"><circle class=\"p\" cx=\"270.0\" cy=\"123.5\" r=\"6\"/></g></g><g class=\"k-neu\" data-z=\"4\"><circle class=\"l\" style=\"stroke-width:2.2;fill:var(--surface)\" cx=\"300\" cy=\"150\" r=\"6\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 330,
-       "y": 70,
-       "lx": 330,
-       "ly": 30,
+       "x": 324.0,
+       "y": 75.1,
+       "lx": 324.0,
+       "ly": 75.1,
        "n": "KNO₃",
        "d": "rozpuszczalność silnie rośnie z temperaturą"
       },
       {
-       "x": 330,
-       "y": 145,
-       "lx": 340,
-       "ly": 165,
+       "x": 110,
+       "y": 188,
+       "lx": 110,
+       "ly": 188,
        "n": "NaCl",
        "d": "rozpuszczalność prawie stała"
       },
       {
-       "x": 330,
-       "y": 221,
-       "lx": 330,
-       "ly": 245,
+       "x": 137.4,
+       "y": 196.2,
+       "lx": 137.4,
+       "ly": 196.2,
        "n": "Gaz (np. CO₂)",
        "d": "rozpuszczalność gazów maleje z temperaturą"
       },
       {
-       "x": 250,
-       "y": 120,
-       "lx": 200,
-       "ly": 70,
+       "x": 270.0,
+       "y": 123.5,
+       "lx": 270.0,
+       "ly": 123.5,
        "n": "Punkt na krzywej",
        "d": "roztwór nasycony"
       },
       {
-       "x": 250,
-       "y": 180,
-       "lx": 200,
-       "ly": 200,
+       "x": 300,
+       "y": 150,
+       "lx": 300,
+       "ly": 150,
        "n": "Punkt pod krzywą",
        "d": "roztwór nienasycony"
       }

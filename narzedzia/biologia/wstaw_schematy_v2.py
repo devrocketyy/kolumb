@@ -3,7 +3,9 @@
 (zbuduj-biologie.py nadpisałby treści dopisane bezpośrednio do JSON). Użycie: python3 narzedzia/biologia/wstaw_schematy_v2.py TYTUŁ..."""
 import glob, json, os, runpy, sys
 D = os.path.dirname(os.path.abspath(__file__))
-R = os.path.join(D, '..', '..', 'przedmioty', 'biologia')
+PRZEDMIOT = os.environ.get('PRZEDMIOT', 'biologia')
+D = os.path.join(D, '..', PRZEDMIOT)
+R = os.path.join(D, '..', '..', 'przedmioty', PRZEDMIOT)
 src = {}
 for f in sorted(glob.glob(os.path.join(D, 'schematy*.py'))):
     for lst in runpy.run_path(f)['S'].values():
