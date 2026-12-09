@@ -1725,54 +1725,54 @@
      "tytul": "Budowa tRNA",
      "opis": "Struktura drugorzędowa tRNA (model liścia koniczyny).",
      "uwaga": "Każdy tRNA przenosi określony aminokwas, a dobiera go enzym — syntetaza aminoacylo-tRNA.",
-     "svg": "<path class=\"s\" d=\"M190 40 L190 110 L130 110 M210 22 L210 110 L270 110 M130 130 L190 130 L190 205 M270 130 L210 130 L210 205\"/><line class=\"s2\" x1=\"190.0\" y1=\"44.0\" x2=\"210.0\" y2=\"44.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"54.0\" x2=\"210.0\" y2=\"54.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"64.0\" x2=\"210.0\" y2=\"64.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"74.0\" x2=\"210.0\" y2=\"74.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"84.0\" x2=\"210.0\" y2=\"84.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"94.0\" x2=\"210.0\" y2=\"94.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"104.0\" x2=\"210.0\" y2=\"104.0\"/><line class=\"s2\" x1=\"136.0\" y1=\"110.0\" x2=\"136.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"148.0\" y1=\"110.0\" x2=\"148.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"160.0\" y1=\"110.0\" x2=\"160.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"172.0\" y1=\"110.0\" x2=\"172.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"184.0\" y1=\"110.0\" x2=\"184.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"216.0\" y1=\"110.0\" x2=\"216.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"228.0\" y1=\"110.0\" x2=\"228.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"240.0\" y1=\"110.0\" x2=\"240.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"252.0\" y1=\"110.0\" x2=\"252.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"264.0\" y1=\"110.0\" x2=\"264.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"140.0\" x2=\"210.0\" y2=\"140.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"152.0\" x2=\"210.0\" y2=\"152.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"164.0\" x2=\"210.0\" y2=\"164.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"176.0\" x2=\"210.0\" y2=\"176.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"188.0\" x2=\"210.0\" y2=\"188.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"200.0\" x2=\"210.0\" y2=\"200.0\"/><path class=\"s\" d=\"M130 110 A28 28 0 1 0 130 130 M270 110 A28 28 0 1 1 270 130 M190 205 A32 32 0 1 0 210 205\"/><path data-z=\"0\" class=\"s\" d=\"M210 22 L222 10\"/><text class=\"t\" x=\"224\" y=\"14\">C C A — 3′</text><text class=\"t\" x=\"168\" y=\"50\">5′</text><rect class=\"d\" x=\"186\" y=\"262\" width=\"8\" height=\"12\" rx=\"2\"/><rect class=\"d\" x=\"196\" y=\"262\" width=\"8\" height=\"12\" rx=\"2\"/><rect class=\"d\" x=\"206\" y=\"262\" width=\"8\" height=\"12\" rx=\"2\"/>",
+     "svg": "<g class=\"k-nie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3.2\" d=\"M190 26 L190 120 M210 26 L210 120\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.2\" d=\"M190 26 L190 120 L142 120 M210 26 L210 120 L258 120 M142 142 L190 142 L190 200 M258 142 L210 142 L210 200\"/></g><g class=\"k-neu\" data-z=\"5\"><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 34 L208 34\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 46 L208 46\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 58 L208 58\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 70 L208 70\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 82 L208 82\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 94 L208 94\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 106 L208 106\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M152 122 L152 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M164 122 L164 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M176 122 L176 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M224 122 L224 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M236 122 L236 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M248 122 L248 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 156 L208 156\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 170 L208 170\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 184 L208 184\"/></g><g class=\"k-zie\" data-z=\"3\"><circle class=\"l\" style=\"stroke-width:3.2;fill:none\" cx=\"116\" cy=\"131\" r=\"26\"/></g><g class=\"k-pom\" data-z=\"4\"><circle class=\"l\" style=\"stroke-width:3.2;fill:none\" cx=\"284\" cy=\"131\" r=\"26\"/></g><g class=\"k-nie\"><circle class=\"l\" style=\"stroke-width:3.2;fill:none\" cx=\"200\" cy=\"228\" r=\"28\"/></g><g class=\"k-cze\" data-z=\"2\"><rect class=\"w\" x=\"180\" y=\"250\" width=\"12\" height=\"12\" rx=\"2\"/><rect class=\"w\" x=\"194\" y=\"250\" width=\"12\" height=\"12\" rx=\"2\"/><rect class=\"w\" x=\"208\" y=\"250\" width=\"12\" height=\"12\" rx=\"2\"/></g><g class=\"k-zol\" data-z=\"0\"><circle class=\"p\" cx=\"214\" cy=\"18\" r=\"5\"/><circle class=\"p\" cx=\"222\" cy=\"10\" r=\"5\"/><circle class=\"p\" cx=\"232\" cy=\"6\" r=\"5\"/></g><text class=\"tx-m\" x=\"250\" y=\"14\" text-anchor=\"start\">3′</text><text class=\"tx-m\" x=\"178\" y=\"30\" text-anchor=\"end\">5′</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 222,
        "y": 10,
-       "lx": 320,
-       "ly": 30,
+       "lx": 222,
+       "ly": 10,
        "n": "Miejsce przyłączenia aminokwasu (koniec 3′)",
-       "d": ""
+       "d": "sekwencja CCA, tu wiąże się aminokwas"
       },
       {
-       "x": 200,
+       "x": 190,
        "y": 70,
-       "lx": 300,
+       "lx": 190,
        "ly": 70,
        "n": "Ramię akceptorowe",
-       "d": ""
+       "d": "oba końce cząsteczki połączone w trzon"
       },
       {
        "x": 200,
-       "y": 268,
-       "lx": 300,
-       "ly": 270,
+       "y": 256,
+       "lx": 200,
+       "ly": 256,
        "n": "Antykodon",
        "d": "komplementarny do kodonu w mRNA"
       },
       {
-       "x": 102,
-       "y": 120,
-       "lx": 40,
-       "ly": 60,
+       "x": 116,
+       "y": 131,
+       "lx": 116,
+       "ly": 131,
        "n": "Pętla D",
-       "d": ""
+       "d": "pętla po stronie końca 5′"
       },
       {
-       "x": 298,
-       "y": 120,
-       "lx": 360,
-       "ly": 170,
+       "x": 284,
+       "y": 131,
+       "lx": 284,
+       "ly": 131,
        "n": "Pętla T",
-       "d": ""
+       "d": "pętla po stronie końca 3′"
       },
       {
-       "x": 200,
-       "y": 160,
-       "lx": 100,
-       "ly": 200,
+       "x": 164,
+       "y": 131,
+       "lx": 164,
+       "ly": 131,
        "n": "Wiązania wodorowe między zasadami",
        "d": "utrzymują kształt „liścia koniczyny”"
       }

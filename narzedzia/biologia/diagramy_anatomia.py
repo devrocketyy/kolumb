@@ -661,3 +661,177 @@ NOWE['Aparat szparkowy'] = dict(svg=_as, znaczniki=zn(
     (158, 188, 'Chloroplast', 'fotosynteza w komórkach szparkowych'),
     (160, 150, 'Jądro komórkowe', 'steruje pracą komórki'),
     (64, 62, 'Komórka skórki', 'brak chloroplastów')))
+
+
+# =================== porcja 5: wirusy, protisty, molekuły ===================
+def hexa(cx, cy, r, rot=0):
+    return ' '.join(f'{pt(cx, cy, r, rot + 60 * i)[0]},{pt(cx, cy, r, rot + 60 * i)[1]}' for i in range(6))
+
+
+# ---------- bakteriofag ----------
+_fag = (
+    z(4, 'neu', *(f'<path class="l" style="stroke-width:2.2" d="{d}"/>' for d in ('M174 222 L132 250 L124 292', 'M186 222 L162 258 L168 296', 'M226 222 L268 250 L276 292', 'M214 222 L238 258 L232 296')))
+    + z(2, 'neu', '<rect class="w" style="fill:var(--sch-neu-s)" x="186" y="124" width="28" height="88" rx="4"/>', ''.join(f'<path class="l" style="stroke-width:1" d="M186 {y} L214 {y}"/>' for y in range(134, 212, 10)))
+    + z(3, 'pom', '<rect class="w" x="168" y="210" width="64" height="12" rx="3"/>')
+    + k('neu', '<rect class="w" x="190" y="116" width="20" height="10"/>')
+    + z(0, 'fio', f'<polygon class="w" points="{hexa(200, 66, 52, 30)}"/>', '<path class="l" style="stroke-width:1;opacity:.5" d="M155 40 L200 66 L245 40 M200 66 L200 118"/>')
+    + z(1, 'fio', '<path class="l" style="stroke-width:2.2" d="M180 60 C170 44 200 40 206 52 C214 68 180 72 184 86 C188 100 222 96 222 80 C222 66 196 70 196 82"/>')
+)
+NOWE['Budowa bakteriofaga'] = dict(svg=_fag, znaczniki=zn(
+    (234, 96, 'Główka (kapsyd)', 'białkowa osłona materiału genetycznego'),
+    (206, 52, 'DNA', 'materiał genetyczny wstrzykiwany do bakterii'),
+    (200, 170, 'Kurczliwa pochewka ogonka', 'wprowadza DNA do komórki'),
+    (222, 216, 'Płytka podstawowa', 'przylega do powierzchni bakterii'),
+    (126, 272, 'Włókienka ogonka', 'przyczepianie do receptorów bakterii')))
+
+# ---------- HIV ----------
+V = (200, 150)
+_kolce = ''.join(f'<path class="l" style="stroke-width:2.4" d="M{pt(*V, 100, a)[0]} {pt(*V, 100, a)[1]} L{pt(*V, 116, a)[0]} {pt(*V, 116, a)[1]}"/><circle class="w" cx="{pt(*V, 122, a)[0]}" cy="{pt(*V, 122, a)[1]}" r="7"/>' for a in range(-72, 288, 36))
+_hiv = (
+    z(1, 'zie', _kolce)
+    + z(0, 'zol', f'<circle class="w" style="stroke-width:2" cx="{V[0]}" cy="{V[1]}" r="100"/>', f'<circle class="l" style="stroke-width:1;fill:none" cx="{V[0]}" cy="{V[1]}" r="94"/>')
+    + z(5, 'pom', f'<circle class="l" style="stroke-width:3.5;fill:none" cx="{V[0]}" cy="{V[1]}" r="86"/>')
+    + k('neu', f'<circle class="c" cx="{V[0]}" cy="{V[1]}" r="82"/>')
+    + z(2, 'fio', '<path class="w" d="M162 96 L238 96 L218 212 L182 212 Z"/>')
+    + z(3, 'cze', '<path class="l" style="stroke-width:2.2" d="M190 112 q8 10 0 20 t0 20 t0 20 t0 20 t0 20 M206 112 q8 10 0 20 t0 20 t0 20 t0 20 t0 20"/>')
+    + z(4, 'nie', *(f'<circle class="p" cx="{x}" cy="{y}" r="5"/>' for x, y in ((220, 130), (182, 190), (224, 176))))
+)
+NOWE['Budowa wirusa z osłonką (HIV)'] = dict(svg=_hiv, znaczniki=zn(
+    (*pt(*V, 97, 0), 'Osłonka lipidowa', 'pochodzi z błony komórki gospodarza'),
+    (*pt(*V, 122, -72), 'Glikoproteiny powierzchniowe', 'wiążą się z receptorem CD4 limfocytu'),
+    (228, 104, 'Kapsyd', 'białkowa osłona RNA wirusa'),
+    (190, 152, 'RNA wirusa', 'dwie kopie jednoniciowego RNA'),
+    (224, 176, 'Odwrotna transkryptaza', 'przepisuje RNA na DNA'),
+    (*pt(*V, 86, 135), 'Macierz białkowa', 'warstwa białek pod osłonką')))
+
+# ---------- pantofelek ----------
+P0, PRX, PRY = (205, 150), 166, 74
+_rz = ''.join(f'<path class="l" style="stroke-width:1.1" d="M{P0[0] + PRX * math.cos(t):.1f} {P0[1] + PRY * math.sin(t):.1f} l{9 * math.cos(t):.1f} {9 * math.sin(t):.1f}"/>' for t in [i * 2 * math.pi / 64 for i in range(64)])
+_wt = lambda x, y: f'<circle class="w" cx="{x}" cy="{y}" r="8"/>' + ''.join(f'<path class="l" style="stroke-width:1.6" d="M{pt(x, y, 9, a)[0]} {pt(x, y, 9, a)[1]} L{pt(x, y, 22, a)[0]} {pt(x, y, 22, a)[1]}"/>' for a in range(0, 360, 60))
+_pan = (
+    z(0, 'neu', _rz)
+    + k('neu', f'<ellipse class="w" style="fill:var(--sch-cyto)" cx="{P0[0]}" cy="{P0[1]}" rx="{PRX}" ry="{PRY}"/>')
+    + z(3, 'neu', '<path class="l" style="stroke-width:2.4" d="M130 220 Q160 196 186 180 M146 222 Q172 202 192 186"/>', '<circle class="w" style="fill:var(--surface)" cx="192" cy="182" r="6"/>')
+    + z(4, 'pom', *(f'<circle class="w" cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in ((128, 120, 11), (154, 102, 9), (276, 176, 10), (300, 116, 8))))
+    + z(5, 'nie', _wt(90, 150), _wt(330, 146))
+    + z(1, 'fio', '<path class="w" d="M168 140 C168 118 214 114 236 124 C252 132 246 162 228 162 C206 162 194 150 180 158 C168 164 168 150 168 140 Z"/>')
+    + z(2, 'fio', '<circle class="p" cx="252" cy="118" r="6"/>')
+    + z(6, 'neu', '<rect x="252" y="214" width="24" height="16" style="fill:transparent"/>', '<path class="l" style="stroke-width:2.4" d="M256 222 L272 222"/>')
+)
+NOWE['Budowa pantofelka'] = dict(svg=_pan, znaczniki=zn(
+    (*[round(v, 1) for v in (P0[0] + (PRX + 5) * math.cos(math.pi * 1.1), P0[1] + (PRY + 5) * math.sin(math.pi * 1.1))], 'Rzęski', 'ruch i napędzanie pokarmu'),
+    (206, 136, 'Makronukleus', 'steruje metabolizmem'),
+    (252, 118, 'Mikronukleus', 'udział w procesie płciowym (koniugacji)'),
+    (172, 196, 'Cytostom (gardziel)', 'pobieranie pokarmu'),
+    (128, 120, 'Wodniczka pokarmowa', 'trawienie'),
+    (90, 150, 'Wodniczka tętniąca', 'usuwanie nadmiaru wody'),
+    (264, 222, 'Cytopyge', 'usuwanie niestrawionych resztek')))
+
+# ---------- klejnotka ----------
+_cial = 'M40 150 C80 108 260 98 364 150 C260 202 80 192 40 150 Z'
+_eug = (
+    z(0, 'neu', '<path class="l" style="stroke-width:2.2" d="M46 146 Q34 120 22 128 T4 88"/>')
+    + k('zie', f'<path class="w" style="fill:var(--sch-cyto);stroke:none" d="{_cial}"/>')
+    + z(6, 'neu', f'<path class="l" style="stroke-width:2.4;fill:none" d="{_cial}"/>', ''.join(f'<path class="l" style="stroke-width:.8;opacity:.4" d="M{x} {y0} L{x + 16} {y1}"/>' for x, y0, y1 in ((110, 124, 176), (170, 116, 184), (230, 114, 186), (290, 124, 176))))
+    + z(2, 'zie', *(f'<ellipse class="w" transform="rotate({r} {x} {y})" cx="{x}" cy="{y}" rx="14" ry="6"/>' for x, y, r in ((140, 130, -15), (170, 168, 10), (290, 132, 15), (310, 164, -10), (130, 164, 5), (262, 172, 0))))
+    + z(5, 'neu', *(f'<ellipse class="w" style="fill:var(--surface)" cx="{x}" cy="{y}" rx="6" ry="3.5"/>' for x, y in ((200, 128), (186, 178), (276, 150), (334, 150))))
+    + z(3, 'fio', '<circle class="w" cx="230" cy="152" r="18"/>', '<circle class="p" cx="232" cy="150" r="5"/>')
+    + z(4, 'nie', '<circle class="w" cx="80" cy="154" r="8"/>')
+    + z(1, 'cze', '<circle class="p" cx="62" cy="138" r="5"/>')
+)
+NOWE['Budowa klejnotki (eugleny)'] = dict(svg=_eug, znaczniki=zn(
+    (20, 110, 'Wić', 'ruch'),
+    (62, 138, 'Plamka oczna (stigma)', 'odbiór kierunku światła'),
+    (140, 130, 'Chloroplast', 'fotosynteza — odżywianie autotroficzne'),
+    (230, 152, 'Jądro komórkowe', 'steruje życiem komórki'),
+    (82, 158, 'Wodniczka tętniąca', 'osmoregulacja'),
+    (276, 150, 'Ziarna paramylonu', 'materiał zapasowy'),
+    (362, 150, 'Pellikula', 'elastyczna osłonka białkowa')))
+
+# ---------- fragment DNA ----------
+_rows = [(70, 'A', 'T'), (130, 'G', 'C'), (190, 'C', 'G'), (250, 'T', 'A')]
+_kol = {'A': 'zie', 'T': 'cze', 'G': 'nie', 'C': 'pom'}
+_cuk = lambda x, y: f'<polygon class="w" points="{hexa(x, y, 11, -90).rsplit(" ", 1)[0]}"/>'
+_dna = (
+    z(1, 'neu', *(_cuk(x, y) for y, *_ in _rows for x in (86, 314)))
+    + k('neu', *(f'<path class="l" style="stroke-width:1.6" d="M{x} {y - 11} L{x} {y - 22} M{x} {y + 11} L{x} {y + 22}"/>' for y, *_ in _rows for x in (86, 314)))
+    + z(0, 'zol', *(f'<circle class="w" cx="{x}" cy="{y}" r="9"/>' for y in (40, 100, 160, 220, 280) for x in (86, 314)))
+    + z(2, 'neu', *(f'<g class="k-{_kol[a]}"><rect class="w" x="98" y="{y - 10}" width="96" height="20" rx="4"/></g><g class="k-{_kol[b]}"><rect class="w" x="206" y="{y - 10}" width="96" height="20" rx="4"/></g>' for y, a, b in _rows))
+    + k('neu', *(tekst(118, y + 5, a, 'tx-b') + tekst(282, y + 5, b, 'tx-b') for y, a, b in _rows))
+    + z(3, 'neu', *(f'<path class="l" style="stroke-width:1.6;stroke-dasharray:3 2" d="M194 {y + dy} L206 {y + dy}"/>' for y in (130, 190) for dy in (-6, 0, 6)), '<rect x="192" y="118" width="16" height="84" style="fill:transparent"/>')
+    + z(4, 'neu', *(f'<path class="l" style="stroke-width:1.6;stroke-dasharray:3 2" d="M194 {y + dy} L206 {y + dy}"/>' for y in (70, 250) for dy in (-4, 4)), '<rect x="192" y="58" width="16" height="24" style="fill:transparent"/>', '<rect x="192" y="238" width="16" height="24" style="fill:transparent"/>')
+    + z(5, 'neu', '<rect x="66" y="208" width="134" height="58" rx="10" style="fill:transparent;stroke:var(--text-2);stroke-width:1.4;stroke-dasharray:5 4"/>')
+    + tekst(60, 26, '5′', 'tx-m') + tekst(60, 292, '3′', 'tx-m') + tekst(340, 26, '3′', 'tx-m') + tekst(340, 292, '5′', 'tx-m')
+)
+NOWE['Fragment cząsteczki DNA'] = dict(svg=_dna, znaczniki=zn(
+    (86, 100, 'Reszta fosforanowa', 'łączy cukry sąsiednich nukleotydów'),
+    (314, 130, 'Deoksyryboza', 'cukier pięciowęglowy'),
+    (150, 130, 'Zasada azotowa', 'A, T, G lub C — łączy się z komplementarną'),
+    (200, 130, 'Wiązania wodorowe (para G–C: 3)', 'trzy wiązania — para trwalsza'),
+    (200, 70, 'Wiązania wodorowe (para A–T: 2)', 'dwa wiązania'),
+    (180, 262, 'Nukleotyd', 'cukier + fosforan + zasada')))
+
+# ---------- tRNA ----------
+_t_stem = ('M190 26 L190 120 L142 120 M210 26 L210 120 L258 120 M142 142 L190 142 L190 200 M258 142 L210 142 L210 200')
+_szczeble = ([(f'M192 {y} L208 {y}') for y in range(34, 112, 12)] + [f'M{x} 122 L{x} 140' for x in (152, 164, 176)]
+             + [f'M{x} 122 L{x} 140' for x in (224, 236, 248)] + [f'M192 {y} L208 {y}' for y in (156, 170, 184)])
+_trna = (
+    z(1, 'nie', '<path class="l" style="stroke-width:3.2" d="M190 26 L190 120 M210 26 L210 120"/>')
+    + k('nie', f'<path class="l" style="stroke-width:3.2" d="{_t_stem}"/>')
+    + z(5, 'neu', *(f'<path class="l" style="stroke-width:1.4;opacity:.7" d="{d}"/>' for d in _szczeble))
+    + z(3, 'zie', '<circle class="l" style="stroke-width:3.2;fill:none" cx="116" cy="131" r="26"/>')
+    + z(4, 'pom', '<circle class="l" style="stroke-width:3.2;fill:none" cx="284" cy="131" r="26"/>')
+    + k('nie', '<circle class="l" style="stroke-width:3.2;fill:none" cx="200" cy="228" r="28"/>')
+    + z(2, 'cze', *(f'<rect class="w" x="{x - 6}" y="250" width="12" height="12" rx="2"/>' for x in (186, 200, 214)))
+    + z(0, 'zol', *(f'<circle class="p" cx="{x}" cy="{y}" r="5"/>' for x, y in ((214, 18), (222, 10), (232, 6))))
+    + tekst(250, 14, '3′', 'tx-m', 'start') + tekst(178, 30, '5′', 'tx-m', 'end')
+)
+NOWE['Budowa tRNA'] = dict(svg=_trna, znaczniki=zn(
+    (222, 10, 'Miejsce przyłączenia aminokwasu (koniec 3′)', 'sekwencja CCA, tu wiąże się aminokwas'),
+    (190, 70, 'Ramię akceptorowe', 'oba końce cząsteczki połączone w trzon'),
+    (200, 256, 'Antykodon', 'komplementarny do kodonu w mRNA'),
+    (116, 131, 'Pętla D', 'pętla po stronie końca 5′'),
+    (284, 131, 'Pętla T', 'pętla po stronie końca 3′'),
+    (164, 131, 'Wiązania wodorowe między zasadami', 'utrzymują kształt „liścia koniczyny”')))
+
+# ---------- chromosom metafazowy ----------
+_chL = 'M178 28 C186 70 192 96 194 110 C192 130 182 200 170 272'
+_chr = (
+    z(0, 'fio', f'<path class="l" style="stroke-width:34" d="{_chL}"/>', f'<path class="l" style="stroke-width:34" d="{lustro(_chL)}"/>',
+      f'<path class="l" style="stroke:var(--kk);stroke-width:28" d="{_chL}"/>', f'<path class="l" style="stroke:var(--kk);stroke-width:28" d="{lustro(_chL)}"/>')
+    + z(3, 'fio', *(f'<circle class="p" cx="{x}" cy="{y}" r="13"/>' for x, y in ((178, 28), (222, 28), (170, 272), (230, 272))))
+    + z(1, 'neu', '<ellipse cx="200" cy="110" rx="12" ry="12" style="fill:transparent"/>')
+    + z(2, 'pom', '<rect class="w" x="168" y="100" width="7" height="20" rx="2"/>', '<rect class="w" x="225" y="100" width="7" height="20" rx="2"/>')
+    + z(4, 'neu', '<path class="l" style="stroke-width:1.8" d="M118 16 L110 16 L110 100 L118 100"/>')
+    + z(5, 'neu', '<path class="l" style="stroke-width:1.8" d="M118 120 L110 120 L110 284 L118 284"/>')
+)
+NOWE['Chromosom metafazowy'] = dict(svg=_chr, znaczniki=zn(
+    (183, 200, 'Chromatyda', 'jedna cząsteczka DNA'),
+    (200, 110, 'Centromer (przewężenie pierwotne)', 'łączy chromatydy siostrzane'),
+    (228, 110, 'Kinetochor', 'miejsce przyczepu włókien wrzeciona'),
+    (230, 272, 'Telomer', 'chroni końce chromosomu'),
+    (110, 58, 'Ramię krótkie (p)', 'część chromosomu nad centromerem'),
+    (110, 200, 'Ramię długie (q)', 'część chromosomu pod centromerem')))
+
+# ---------- widełki replikacyjne ----------
+_wid = (
+    z(1, 'neu', '<path class="l" style="stroke-width:3" d="M392 140 L262 140 M392 160 L262 160"/>', ''.join(f'<path class="l" style="stroke-width:1;opacity:.6" d="M{x} 142 L{x} 158"/>' for x in range(276, 392, 10)))
+    + k('neu', '<path class="l" style="stroke-width:3" d="M262 140 C232 140 222 90 182 90 L10 90 M262 160 C232 160 222 210 182 210 L10 210"/>')
+    + z(2, 'zie', strzalka([(14, 102), (160, 102)], 'zie', 3))
+    + z(7, 'zie', strzalka([(98, 198), (26, 198)], 'zie', 3), strzalka([(196, 198), (174, 198)], 'zie', 3))
+    + z(3, 'zie', strzalka([(162, 198), (112, 198)], 'zie', 3))
+    + z(4, 'cze', *(f'<path class="l" style="stroke-width:5" d="M{a} 198 L{b} 198"/>' for a, b in ((86, 98), (150, 162), (186, 196))))
+    + z(5, 'nie', '<ellipse class="w" cx="174" cy="102" rx="14" ry="10"/>', '<ellipse class="w" cx="22" cy="198" rx="12" ry="9"/>')
+    + z(6, 'fio', *(f'<circle class="w" cx="{x}" cy="{y}" r="5"/>' for x, y in ((238, 174), (226, 190), (212, 202))))
+    + z(0, 'pom', '<ellipse class="w" cx="258" cy="150" rx="13" ry="22"/>')
+    + tekst(390, 132, '5′', 'tx-m', 'end') + tekst(390, 178, '3′', 'tx-m', 'end')
+)
+NOWE['Widełki replikacyjne'] = dict(svg=_wid, znaczniki=zn(
+    (258, 150, 'Helikaza', 'rozplata podwójną helisę'),
+    (330, 150, 'Nić macierzysta (podwójna helisa)', 'jeszcze nierozplecione DNA'),
+    (90, 102, 'Nić wiodąca', 'synteza ciągła'),
+    (130, 198, 'Fragment Okazakiego', 'odcinek nici opóźnionej'),
+    (156, 198, 'Starter RNA', 'synteza przez prymazę'),
+    (174, 102, 'Polimeraza DNA', 'dobudowuje nukleotydy do końca 3′'),
+    (238, 174, 'Białka SSB', 'stabilizują pojedyncze nici'),
+    (60, 198, 'Nić opóźniona', 'synteza nieciągła')))
