@@ -194,15 +194,11 @@ crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)).then(b=>{const h=[..
 </div></section>
 <!-- KALKULATOR: koniec -->
 <section class="band dark ebook" id="ebook">
-<div class="in ekar">
-  <div class="ekar-h"><div><span class="k" style="color:#a3a5a1">Biblioteka IndexLab · wszystkie za darmo</span><h2 class="ekar-tyt">Darmowe e-booki</h2><p class="sub" style="margin-top:10px">Wybierz materiał, a link do pobrania wyślemy na Twój e-mail.</p></div>
-    <div class="ekar-n"><button type="button" class="ekar-b" id="ekar-l" aria-label="Poprzednie e-booki">←</button><button type="button" class="ekar-b" id="ekar-p" aria-label="Następne e-booki">→</button></div></div>
-  <ul class="ekar-t" id="ekar" aria-label="Darmowe e-booki IndexLab" tabindex="0"></ul>
-</div>
 <div class="in eb" id="eb-szcz">
   <div class="cover">
     <div class="free-tag"><svg class="gw" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2Q55 45 98 50Q55 55 50 98Q45 55 2 50Q45 45 50 2Z" fill="currentColor"/></svg><span>ZA<br>DARMO</span></div>
     <img id="e-okl" src="img/ebook-okladka.webp" width="707" height="1000" alt="Okładka e-booka „Najlepsze olimpiady 2026/2027”, edycja 2026/2027" loading="lazy">
+    <div class="eprzel" aria-label="Przełącz e-book"><button type="button" class="ekar-b" id="eb-l" aria-label="Poprzedni e-book">←</button><span id="eb-nr" aria-live="polite">1 / 2</span><button type="button" class="ekar-b" id="eb-p" aria-label="Następny e-book">→</button></div>
   </div>
   <div>
     <span class="k" id="e-kick" style="color:#a3a5a1">Darmowy e-book · edycja 2026/2027</span>
@@ -216,7 +212,7 @@ crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)).then(b=>{const h=[..
     <form class="eform" id="eform" novalidate>
       <label class="sr" for="e-mail">Twój adres e-mail</label>
       <div class="erow"><input id="e-mail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Twój adres e-mail" required><button class="btn pri" type="submit" id="e-wyslij">Wyślij mi e-book <span class="str">→</span></button></div>
-      <label class="ewybor"><span>E-book:</span><select id="e-ebook" name="ebook"></select></label>
+      <input type="hidden" id="e-ebook" name="ebook" value="olimpiady">
       <input class="sr" type="text" name="www" id="e-www" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="ezgoda"><input type="checkbox" id="e-zgoda"><span>Chcę dostawać od IndexLab maile o nowych kursach, materiałach i olimpiadach (ok. 2 w miesiącu). Mam co najmniej 16 lat albo zgodę rodzica. Mogę wypisać się w każdej chwili.</span></label>
       <p class="einfo" id="e-info" role="status" aria-live="polite"></p>

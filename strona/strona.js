@@ -284,8 +284,7 @@ const pokazEbook = (id) => {
   $('#e-fakty').innerHTML = eb.fakty.map(([b, t]) => `<div><b${b.includes('<i>') ? ' class="ocena"' : ''}>${b}</b><span>${t}</span></div>`).join('');
   $('#e-nota').textContent = eb.nota;
   if ($('#e-ebook')) $('#e-ebook').value = eb.id;
-  document.querySelectorAll('.ek').forEach((k) => k.classList.toggle('wyb', k.dataset.id === eb.id));
-  const kw = document.querySelector('.ek.wyb'), kr = $('#ekar'); if (kw && kr) kr.scrollTo({ left: kw.offsetLeft - kr.firstElementChild.offsetLeft, behavior: 'smooth' });
+  if ($('#eb-nr')) { const g = EBOOKI.filter((e) => e.gotowy); $('#eb-nr').textContent = `${g.indexOf(eb) + 1} / ${g.length}`; }
   ebook();
 };
 $('#etabs').onclick = (e) => { const b = e.target.closest('[data-g]'); if (b) { eg = +b.dataset.g; ebook(); } };
@@ -317,24 +316,10 @@ if (ef) ef.addEventListener('submit', async (e) => {
   } finally { btn.disabled = false; }
 });
 
-// ---------- karuzela e-booków ----------
-const GW_OKL = '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2Q55 45 98 50Q55 55 50 98Q45 55 2 50Q45 45 50 2Z" fill="none" stroke="currentColor" stroke-width="1"/></svg>';
-const kar = $('#ekar'), ebWyb = $('#e-ebook');
-if (kar) {
-  kar.innerHTML = EBOOKI.map((e) => `<li class="ek${e.gotowy ? '' : ' wk-k'}" data-id="${e.id}">${e.nowy ? '<span class="nowe">Nowość</span>' : ''}<div class="okl">${e.okladka ? `<img src="${e.okladka}" width="707" height="1000" alt="Okładka e-booka „${esc(e.tytul)}”" loading="lazy">` : `${GW_OKL}<b>${e.okl}</b><i></i><small>INDEXLAB</small>`}</div><h4>${esc(e.tytul)}</h4><p>${esc(e.opis)}</p>${e.gotowy ? `<button type="button" class="btn" data-eb="${e.id}"><span class="t-wyb">Wybrany ✓</span><span class="t-pob">Pobierz za darmo <span class="str">→</span></span></button>` : '<span class="wk">Wkrótce</span>'}</li>`).join('');
-  ebWyb.innerHTML = EBOOKI.filter((e) => e.gotowy).map((e) => `<option value="${e.id}">${esc(e.tytul)}</option>`).join('');
-  kar.onclick = (ev) => { const b = ev.target.closest('[data-eb]'); if (!b) return; pokazEbook(b.dataset.eb); $('#eb-szcz').scrollIntoView({ behavior: 'smooth', block: 'start' }); setTimeout(() => $('#e-mail').focus({ preventScroll: true }), 700); };
-  ebWyb.onchange = () => pokazEbook(ebWyb.value);
-  const krok = () => kar.querySelector('.ek').offsetWidth + 16;
-  $('#ekar-l').onclick = () => kar.scrollBy({ left: -krok(), behavior: 'smooth' });
-  $('#ekar-p').onclick = () => kar.scrollBy({ left: krok(), behavior: 'smooth' });
-  // powolne automatyczne przesuwanie: co 5 s o jedną kartę, stop przy najechaniu/dotyku/fokusie i przy „ogranicz ruch”
-  let stop = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const pauza = () => { stop = true; };
-  ['pointerenter', 'touchstart', 'focusin'].forEach((t) => kar.addEventListener(t, pauza, { passive: true }));
-  kar.addEventListener('pointerleave', () => { stop = false; });
-  setInterval(() => { if (stop || document.hidden || kar.scrollWidth <= kar.clientWidth + 4) return; const k = kar.scrollLeft + kar.clientWidth >= kar.scrollWidth - 4; kar.scrollTo({ left: k ? 0 : kar.scrollLeft + krok(), behavior: 'smooth' }); }, 5000);
-}
+// ---------- przełącznik e-booków (strzałki pod okładką) ----------
+const GOTOWE = EBOOKI.filter((e) => e.gotowy);
+const przelacz = (d) => { const i = GOTOWE.indexOf(eb); pokazEbook(GOTOWE[(i + d + GOTOWE.length) % GOTOWE.length].id); };
+if ($('#eb-l')) { $('#eb-l').onclick = () => przelacz(-1); $('#eb-p').onclick = () => przelacz(1); }
 
 // ---------- start ----------
 setAcc(cur); rysujWybor(); karta(); pokazPrzedmiot('bio'); cennik(); pokazEbook('olimpiady');
