@@ -1,0 +1,39 @@
+name: Wdrożenie kursów (kursy.indexlab.pl)
+
+# Buduje aplikację kursową (_kursy/) i wrzuca ją do repo devrocketyy/indexlab-kursy (GitHub Pages).
+# Wymaga sekretu KURSY_DEPLOY_TOKEN (fine-grained token: indexlab-kursy, Contents: Read and write).
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['podcast/**', 'przedmioty/**', 'strona/**', 'docs/**', 'ebooki/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kursy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Zbuduj aplikację kursową
+        run: node narzedzia/zbuduj-aplikacje.mjs kursy
+      - name: Wyślij do devrocketyy/indexlab-kursy
+        env:
+          TOKEN: ${{ secrets.KURSY_DEPLOY_TOKEN }}
+        run: |
+          cd _kursy
+          rm -f _headers
+          git init -q -b main
+          git config user.name "IndexLab bot"
+          git config user.email "bot@indexlab.pl"
+          git add -A
+          git commit -qm "Kursy: ${GITHUB_SHA::8}"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/devrocketyy/indexlab-kursy.git" main
