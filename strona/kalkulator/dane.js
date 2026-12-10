@@ -1344,16 +1344,17 @@ window.KALK = {
     zrodlo:'https://rekrutacja.umed.pl/pliki/Uchwala_2026_57.pdf',
     akt:'Uchwała nr 57/2026 Senatu UM w Łodzi z 25.06.2026 (§ 11 i zał. 1–14)', skala:'punkty', max:400,
     uwaga:'1% podstawy = 1 pkt, 1% rozszerzenia = 2 pkt (angielski rozszerzony na farmacji i analityce = 0,5 pkt). Wynik z polskiego na lekarskim decyduje tylko przy remisie.',
+    progiZrodlo:'https://rekrutacja.umed.pl/statystyki/',
     kierunki:[
-      {n:'Kierunek lekarski', max:400, suma:'suma', rozne:true, sk:[
+      {n:'Kierunek lekarski', progi:[[2022,306,5695,520],[2023,320,5845,520],[2024,308,5973,470],[2025,314,6495,480],[2026,324,7799,480]], max:400, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['bio:0:2','chem:0:2','mat:0:2','fiz:0:2']},{w:1,t:'W',p:['bio:0:2','chem:0:2','mat:0:2','fiz:0:2']}]},
-      {n:'Kierunek lekarsko-dentystyczny', max:400, suma:'suma', rozne:true, sk:[
+      {n:'Kierunek lekarsko-dentystyczny', progi:[[2022,300,2337,120],[2023,320,2514,120],[2024,308,2640,120],[2025,306,2616,120],[2026,322,3383,120]], max:400, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['bio:0:2','chem:0:2','mat:0:2','fiz:0:2']},{w:1,t:'W',p:['bio:0:2','chem:0:2','mat:0:2','fiz:0:2']}]},
-      {n:'Farmacja', max:400, suma:'suma', rozne:true, sk:[
+      {n:'Farmacja', progi:[[2022,150,1206,180],[2023,120,767,180],[2024,110,1030,180],[2025,210,1173,180],[2026,136,886,180]], max:400, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['chem:0:2']},{w:1,t:'W',p:['bio:1:2','mat:1:2','fiz:1:2','ang:0:0.5']}]},
       {n:'Analityka medyczna', max:400, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['bio:0:2']},{w:1,t:'W',p:['chem:1:2','fiz:1:2','mat:1:2','ang:0:0.5']}]},
-      {n:'Fizjoterapia', max:400, suma:'suma', rozne:true, sk:[
+      {n:'Fizjoterapia', progi:[[2022,194,1232,180],[2023,172,912,180],[2024,186,1319,180],[2025,270,1659,180],[2026,294,1746,180]], max:400, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['bio:1:2']},{w:1,t:'W',p:['fiz:1:2','mat:1:2','chem:1:2','ang:0:2']}]},
       {n:'Ratownictwo medyczne', max:800, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['mat:1:2']},{w:1,t:'W',p:['pol:1:2']},{w:1,t:'W',p:['ang:1:2','obcy2:1:2']},{w:1,t:'W',p:['bio:1:2','fiz:1:2','chem:1:2','inf:1:2']}]}
@@ -1362,18 +1363,19 @@ window.KALK = {
     zrodlo:'https://kandydat.sum.edu.pl/wp-content/uploads/2026/06/40-2026-Zalacznik-nr-2-Uchwaly-nr-40_2026.pdf', zrodloNazwa:'zał. 2 do uchwały 40/2026 (PDF)',
     akt:'Uchwała nr 40/2026 Senatu ŚUM z 17.06.2026, zał. 2', skala:'punkty', max:200,
     uwaga:'Lekarski i lekarsko-dentystyczny: biologia R + chemia, fizyka albo matematyka R, minimum 30% z każdego. Fizjoterapia: podstawa ×1, rozszerzenie ×1,5 (od 30%).',
+    progiZrodlo:'https://kandydat.sum.edu.pl/limity/',
     kierunki:[
-      {n:'Kierunek lekarski', max:200, suma:'suma', rozne:true, wym:[['bio',30]], sk:[
+      {n:'Kierunek lekarski', progi:[[2020,150,null,720],[2021,143,null,720],[2022,145,null,728],[2023,152,null,738],[2024,143,null,741],[2025,146,null,738],[2026,154,null,731]], max:200, suma:'suma', rozne:true, wym:[['bio',30]], sk:[
         {w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1','mat:0:1']}]},
-      {n:'Kierunek lekarski (Filia w Bielsku-Białej)', max:200, suma:'suma', rozne:true, wym:[['bio',30]], sk:[
+      {n:'Kierunek lekarski (Filia w Bielsku-Białej)', progi:[[2023,148,null,54],[2024,141,null,36],[2025,145,null,51],[2026,151,null,75]], max:200, suma:'suma', rozne:true, wym:[['bio',30]], sk:[
         {w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1','mat:0:1']}]},
-      {n:'Kierunek lekarsko-dentystyczny', max:200, suma:'suma', rozne:true, wym:[['bio',30]], sk:[
+      {n:'Kierunek lekarsko-dentystyczny', progi:[[2020,150,null,130],[2021,143,null,130],[2022,145,null,130],[2023,156,null,125],[2024,150,null,125],[2025,148,null,125],[2026,154,null,120]], max:200, suma:'suma', rozne:true, wym:[['bio',30]], sk:[
         {w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1','mat:0:1']}]},
-      {n:'Farmacja', max:200, suma:'suma', rozne:true, sk:[
+      {n:'Farmacja', progi:[[2020,85,null,192],[2021,42,null,192],[2022,25,null,168],[2023,73,null,168],[2024,92,null,168],[2025,64,null,168],[2026,60,null,121]], max:200, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['bio:0:1','chem:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
-      {n:'Analityka medyczna', max:100, suma:'suma', rozne:true, sk:[
+      {n:'Analityka medyczna', progi:[[2023,30,null,96],[2024,30,null,96],[2025,30,null,158],[2026,60,null,154]], max:100, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
-      {n:'Fizjoterapia', max:150, suma:'suma', rozne:true, sk:[
+      {n:'Fizjoterapia', progi:[[2020,60,null,200],[2021,68,null,200],[2022,69,null,192],[2023,84,null,168],[2024,89,null,197],[2025,94,null,168],[2026,98,null,168]], max:150, suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['bio:1:1.5','chem:1:1.5','fiz:1:1.5','mat:1:1.5']}]}
     ]},
   { id:'pum', nazwa:'Pomorski Uniwersytet Medyczny', skrot:'PUM',
@@ -1381,22 +1383,24 @@ window.KALK = {
     zalUrl:'https://api-rekrutacja.pum.edu.pl/storage/media/2026/06/{z}/original.pdf',
     akt:'Uchwała nr 33/2026 Senatu PUM z 24.06.2026, zał. 1–16', skala:'punkty', max:200,
     uwaga:'Wynik z matury: podstawa ×0,8, rozszerzenie ×1 (zał. 16). Lekarski i lekarsko-dentystyczny: 2 z 4 przedmiotów rozszerzonych (biologia, chemia, fizyka, matematyka). Psychologia i pielęgniarstwo: liczy się lepszy z dwóch dowolnych przedmiotów.',
+    progiZrodlo:'https://rekrutacja.pum.edu.pl/wazne-informacje/progi-punktowe',
     kierunki:[
-      {n:'Kierunek lekarski', max:200, zal:'402', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
-      {n:'Kierunek lekarsko-dentystyczny', max:200, zal:'403', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
-      {n:'Farmacja', max:200, zal:'406', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0.8:1']}]},
-      {n:'Analityka medyczna', max:200, zal:'404', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']},{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']}]},
-      {n:'Biotechnologia medyczna', max:200, zal:'405', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']},{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']}]},
-      {n:'Fizjoterapia', max:100, zal:'408', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']}]},
-      {n:'Psychologia', max:100, zal:'414', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['pol:0.8:1','mat:0.8:1','ang:0.8:1','obcy2:0.8:1','bio:0.8:1','chem:0.8:1','fiz:0.8:1','inf:0.8:1','his:0.8:1','wos:0.8:1','geo:0.8:1','filoz:0.8:1','lac:0.8:1','biz:0.8:1','hsz:0.8:1','hmu:0.8:1','gre:0.8:1']}]},
-      {n:'Pielęgniarstwo', max:100, zal:'412', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['pol:0.8:1','mat:0.8:1','ang:0.8:1','obcy2:0.8:1','bio:0.8:1','chem:0.8:1','fiz:0.8:1','inf:0.8:1','his:0.8:1','wos:0.8:1','geo:0.8:1','filoz:0.8:1','lac:0.8:1','biz:0.8:1','hsz:0.8:1','hmu:0.8:1','gre:0.8:1']}]}
+      {n:'Kierunek lekarski', progi:[[2024,143],[2025,149],[2026,159]], max:200, zal:'402', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Kierunek lekarsko-dentystyczny', progi:[[2024,143],[2025,150],[2026,155]], max:200, zal:'403', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Farmacja', progi:[[2024,77],[2025,61],[2026,97]], max:200, zal:'406', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','fiz:0:1','mat:0.8:1']}]},
+      {n:'Analityka medyczna', progi:[[2024,45],[2025,79],[2026,125]], max:200, zal:'404', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']},{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']}]},
+      {n:'Biotechnologia medyczna', progi:[[2024,48],[2025,56],[2026,87]], max:200, zal:'405', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']},{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']}]},
+      {n:'Fizjoterapia', progi:[[2024,27],[2025,53],[2026,73]], max:100, zal:'408', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0.8:1','chem:0.8:1','fiz:0.8:1','mat:0.8:1']}]},
+      {n:'Psychologia', progi:[[2026,93]], max:100, zal:'414', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['pol:0.8:1','mat:0.8:1','ang:0.8:1','obcy2:0.8:1','bio:0.8:1','chem:0.8:1','fiz:0.8:1','inf:0.8:1','his:0.8:1','wos:0.8:1','geo:0.8:1','filoz:0.8:1','lac:0.8:1','biz:0.8:1','hsz:0.8:1','hmu:0.8:1','gre:0.8:1']}]},
+      {n:'Pielęgniarstwo', progi:[[2024,73],[2025,78],[2026,91]], max:100, zal:'412', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['pol:0.8:1','mat:0.8:1','ang:0.8:1','obcy2:0.8:1','bio:0.8:1','chem:0.8:1','fiz:0.8:1','inf:0.8:1','his:0.8:1','wos:0.8:1','geo:0.8:1','filoz:0.8:1','lac:0.8:1','biz:0.8:1','hsz:0.8:1','hmu:0.8:1','gre:0.8:1']}]}
     ]},
   { id:'cmumk', nazwa:'UMK — Collegium Medicum w Bydgoszczy', skrot:'CM UMK',
     zrodlo:'https://bip.umk.pl/attachments/7603/download/rekrutacja%2520na%2520Wydziale%2520Lekarskim', zrodloNazwa:'zasady Wydziału Lekarskiego 2027/28 (PDF)',
     akt:'UMK, Wydział Lekarski CM — zasady rekrutacji 2027/2028', skala:'0–100 pkt', max:100,
     uwaga:'W = 0,55 · (biologia albo matematyka) + 0,45 · (chemia, fizyka, matematyka albo biologia) — dwa różne przedmioty, tylko poziom rozszerzony.',
+    progiZrodlo:'https://rekrutacja.cm.umk.pl/kierunek-lekarski-jednolite-studia-magisterskie/',
     kierunki:[
-      {n:'Kierunek lekarski', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:0.55','mat:0:0.55']},{w:1,t:'W',p:['chem:0:0.45','fiz:0:0.45','mat:0:0.45','bio:0:0.45']}]},
+      {n:'Kierunek lekarski', progi:[[2025,74.35]], suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:0.55','mat:0:0.55']},{w:1,t:'W',p:['chem:0:0.45','fiz:0:0.45','mat:0:0.45','bio:0:0.45']}]},
       {n:'Kierunek lekarsko-dentystyczny', suma:'suma', rozne:true, sk:[{w:1,t:'W',p:['bio:0:0.55','mat:0:0.55']},{w:1,t:'W',p:['chem:0:0.45','fiz:0:0.45','mat:0:0.45','bio:0:0.45']}]}
     ]},
   { id:'wum', nazwa:'Warszawski Uniwersytet Medyczny', skrot:'WUM',
@@ -1592,6 +1596,50 @@ window.KALK = {
       {n:'Zarządzanie w biznesie', suma:'suma', rozne:true, max:400, url:'https://www.ur.edu.pl/files/ur/import/private/119/2027-2028/Za%C5%82.%201%20do%20Uchwa%C5%82y%20175%2006%202026%20-%20warunki%20rekrutacji.pdf', sk:[{w:1,t:'W',p:['mat:1:2']},{w:1,t:'W',p:['geo:1:2','his:1:2','ang:1:2','obcy2:1:2','wos:1:2','inf:1:2']}]},
       {n:'Zdrowie publiczne', suma:'suma', rozne:true, max:400, url:'https://www.ur.edu.pl/files/ur/import/private/119/2027-2028/Za%C5%82.%201%20do%20Uchwa%C5%82y%20175%2006%202026%20-%20warunki%20rekrutacji.pdf', sk:[{w:1,t:'W',p:['bio:1:2','geo:1:2','inf:1:2','mat:1:2','wos:1:2']},{w:1,t:'W',p:['chem:1:2','fiz:1:2','mat:1:2']}]},
       {n:'Zrównoważony rozwój i socjobiologia', suma:'suma', rozne:true, max:600, url:'https://www.ur.edu.pl/files/ur/import/private/119/2027-2028/Za%C5%82.%201%20do%20Uchwa%C5%82y%20175%2006%202026%20-%20warunki%20rekrutacji.pdf', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','fiz:1:2','geo:1:2','his:1:2','wos:1:2','filoz:1:2']},{w:1,t:'W',p:['mat:1:2','pol:1:2']},{w:1,t:'W',p:['ang:1:2','obcy2:1:2']}]}
+    ]},
+  { id:'umlub', nazwa:'Uniwersytet Medyczny w Lublinie', skrot:'UM Lublin',
+    zrodlo:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', zrodloNazwa:'załącznik do uchwały 58/2026 (PDF)',
+    akt:'Uchwała nr 58/2026 Senatu UM w Lublinie z 17.06.2026 (rekrutacja 2027/2028), § 25–35', skala:'jednolite: 1% = 1 pkt; I stopień: P 1 pkt, R 2 pkt za 1%', max:300,
+    uwaga:'Jednolite (lekarski, lek.-dent., psychologia: 3 przedmioty, max 300; farmacja, fizjoterapia, analityka: 2 przedmioty, max 200): 1% = 1 pkt niezależnie od poziomu; przedmioty oznaczone jako rozszerzone liczą się tylko z R. Studia I stopnia: 1% P = 1 pkt, 1% R = 2 pkt. Pominięto techniki dentystyczne (egzamin manualny). Kalkulator liczy tylko pisemną część języka obcego.',
+    kierunki:[
+      {n:'Kierunek lekarski', suma:'suma', rozne:true, max:300, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['mat:1:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1']}]},
+      {n:'Kierunek lekarsko-dentystyczny', suma:'suma', rozne:true, max:300, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['mat:1:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1']}]},
+      {n:'Analityka medyczna', suma:'suma', rozne:true, max:200, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['chem:0:1','mat:1:1']}]},
+      {n:'Farmacja', suma:'suma', rozne:true, max:200, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['chem:0:1','bio:0:1','fiz:0:1','mat:1:1']},{w:1,t:'W',p:['chem:0:1','bio:0:1','fiz:0:1','mat:1:1']}]},
+      {n:'Fizjoterapia', suma:'suma', rozne:true, max:200, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['mat:1:1','ang:1:1','obcy2:1:1']}]},
+      {n:'Psychologia', suma:'suma', rozne:true, max:300, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', zal:'język obcy może być tylko jednym z dwóch wybieranych przedmiotów', sk:[{w:1,t:'W',p:['pol:0:1']},{w:1,t:'W',p:['bio:0:1','mat:1:1','wos:0:1','ang:1:1','obcy2:1:1']},{w:1,t:'W',p:['bio:0:1','mat:1:1','wos:0:1']}]},
+      {n:'Biomedycyna', suma:'suma', rozne:true, max:600, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2']},{w:1,t:'W',p:['ang:0:2']},{w:1,t:'W',p:['chem:0:2','inf:0:2','fiz:0:2','mat:1:2']}]},
+      {n:'Dietetyka', suma:'suma', rozne:true, max:400, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','mat:1:2','ang:1:2','obcy2:1:2']},{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','mat:1:2','ang:1:2','obcy2:1:2']}]},
+      {n:'Elektroradiologia', suma:'suma', rozne:true, max:400, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2','fiz:0:2','mat:1:2']},{w:1,t:'W',p:['bio:0:2','fiz:0:2','mat:1:2']}]},
+      {n:'Higiena stomatologiczna', suma:'suma', rozne:true, max:400, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2','chem:0:2']},{w:1,t:'W',p:['mat:1:2','ang:1:2','obcy2:1:2']}]},
+      {n:'Kosmetologia', suma:'suma', rozne:true, max:200, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2','chem:0:2','geo:0:2','mat:1:2','fiz:0:2','pol:0:2','ang:0:2','obcy2:0:2']}]},
+      {n:'Ratownictwo medyczne', suma:'suma', rozne:true, max:400, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2','mat:1:2','ang:1:2','obcy2:1:2']},{w:1,t:'W',p:['bio:0:2','mat:1:2','ang:1:2','obcy2:1:2']}]},
+      {n:'Pielęgniarstwo', suma:'suma', rozne:true, max:400, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','his:0:2','geo:0:2','wos:0:2','inf:0:2','pol:1:2','mat:1:2','ang:1:2','obcy2:1:2']},{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','his:0:2','geo:0:2','wos:0:2','inf:0:2','pol:1:2','mat:1:2','ang:1:2','obcy2:1:2']}]},
+      {n:'Położnictwo', suma:'suma', rozne:true, max:400, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','his:0:2','geo:0:2','wos:0:2','inf:0:2','pol:1:2','mat:1:2','ang:1:2','obcy2:1:2']},{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','his:0:2','geo:0:2','wos:0:2','inf:0:2','pol:1:2','mat:1:2','ang:1:2','obcy2:1:2']}]},
+      {n:'Terapia zajęciowa', suma:'suma', rozne:true, max:400, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','his:0:2','geo:0:2','wos:0:2','inf:0:2','pol:1:2','mat:1:2','ang:1:2','obcy2:1:2']},{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','his:0:2','geo:0:2','wos:0:2','inf:0:2','pol:1:2','mat:1:2','ang:1:2','obcy2:1:2']}]},
+      {n:'Zarządzanie w ochronie zdrowia', suma:'suma', rozne:true, max:400, url:'https://bip.umlub.edu.pl/download/gfx/bip/pl/bipdokumenty/8727/zal_us_58_2026_warunki-i-tryb-rekrutacji-2027_2028-pl.pdf', sk:[{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','his:0:2','geo:0:2','wos:0:2','inf:0:2','pol:1:2','mat:1:2','ang:1:2','obcy2:1:2']},{w:1,t:'W',p:['bio:0:2','chem:0:2','fiz:0:2','his:0:2','geo:0:2','wos:0:2','inf:0:2','pol:1:2','mat:1:2','ang:1:2','obcy2:1:2']}]}
+    ]},
+  { id:'umb', nazwa:'Uniwersytet Medyczny w Białymstoku', skrot:'UMB',
+    zrodlo:'https://bip.umb.edu.pl/pl/attachments/download/22056', zrodloNazwa:'uchwała nr 120/2026 (PDF)',
+    akt:'Uchwała nr 120/2026 Senatu UMB z 25.06.2026 (rekrutacja 2027/2028), § 6', skala:'lekarski i lek.-dent.: 2 przedmioty R, 1% = 1 pkt (max 200); pozostałe: 1 przedmiot, P 1 pkt, R 2 pkt', max:200,
+    uwaga:'Lekarski i lekarsko-dentystyczny: dwa dowolne przedmioty z biologii, chemii, matematyki, fizyki — wyłącznie poziom rozszerzony. Pozostałe kierunki: jeden przedmiot z tej grupy (bioinformatyka i biostatystyka także informatyka), 1% P = 1 pkt, 1% R = 2 pkt. Logopedia i techniki dentystyczne pominięte (dodatkowy egzamin).',
+    kierunki:[
+      {n:'Kierunek lekarski', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1','mat:0:1','fiz:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','mat:0:1','fiz:0:1']}]},
+      {n:'Kierunek lekarsko-dentystyczny', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:0:1','chem:0:1','mat:0:1','fiz:0:1']},{w:1,t:'W',p:['bio:0:1','chem:0:1','mat:0:1','fiz:0:1']}]},
+      {n:'Bioinformatyka medyczna', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2','inf:1:2']}]},
+      {n:'Biostatystyka kliniczna', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2','inf:1:2']}]},
+      {n:'Higiena stomatologiczna', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Analityka medyczna', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Farmacja', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Kosmetologia', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Dietetyka', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Elektroradiologia', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Fizjoterapia', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Pielęgniarstwo', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Położnictwo', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Psychologia', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Ratownictwo medyczne', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]},
+      {n:'Zdrowie publiczne i epidemiologia', suma:'suma', rozne:true, max:200, url:'https://bip.umb.edu.pl/pl/attachments/download/22056', sk:[{w:1,t:'W',p:['bio:1:2','chem:1:2','mat:1:2','fiz:1:2']}]}
     ]},
   ],
   wkrotce: ['Gdański Uniwersytet Medyczny','Uniwersytet Medyczny w Poznaniu']
