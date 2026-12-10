@@ -69,3 +69,15 @@ body, .loading { background: var(--kurs-tlo); }
 .mod-ico svg { width: 20px; height: 20px; color: var(--text-2); }
 .mod-lock .mod-nr { background: var(--surface-2); color: var(--text-2); }
 .mod-lock .mod-name b { color: var(--text-2); }
+/* Ekran logowania: granatowe karty i przycisk zamiast czerni */
+.auth-card { background: linear-gradient(160deg, #24417F, #1B2F5E) !important; border-color: rgb(255 255 255 / .14) !important; box-shadow: 0 24px 50px -20px rgb(6 14 36 / .8) !important; }
+.auth-card small { color: #C9D6F2 !important; }
+.auth-card span { color: rgb(255 255 255 / .85) !important; }
+.auth-submit { background: var(--kurs-navy-2); color: #fff; }
+.auth-tabs button[aria-selected="true"], .auth-alt { color: var(--accent-text); }
+/* Logo (gwiazdka) w granatowym pasku: jasne */
+.topbar .brand-mark, .topbar .subj-btn .brand-mark { color: #fff !important; }
+/* „Czerń” aplikacji maturalnej → bardzo ciemny granat (jasny motyw); w ciemnym motywie bez zmian */
+:root { --text: #13213F; --primary: #1B2F5E; --primary-shadow: #101D3D; --ok: #1B2F5E; --ok-fill: #1B2F5E; --ok-shadow: #101D3D; --warn: #13213F; --bad: #13213F; --flame: #1B2F5E; --heart: #1B2F5E; --text-2: #55607A; }
+/* skrót kursu w pasku: mniejszy, żeby się nie ucinał */
+.topbar .subj-icon-mini .subj-letters { font-size: .6rem !important; letter-spacing: -.03em; }

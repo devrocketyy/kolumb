@@ -454,6 +454,57 @@
    ],
    "schematy": [
     {
+     "id": "sf7a4f13c",
+     "typ": "rysunek",
+     "tytul": "Budowa genu eukariotycznego",
+     "opis": "Schemat genu kodującego białko u eukariontów — rysunek autorski IndexLab.",
+     "uwaga": "U eukariontów geny są nieciągłe — sekwencje kodujące (eksony) przedzielają introny, wycinane z pre-mRNA. Geny prokariontów zwykle nie mają intronów.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M10 150 L390 150\"/></g><text class=\"tx-m\" x=\"14\" y=\"130\" text-anchor=\"start\">5′</text><text class=\"tx-m\" x=\"386\" y=\"130\" text-anchor=\"end\">3′</text><g class=\"k-zie\" data-z=\"0\"><rect class=\"w\" x=\"30\" y=\"136\" width=\"56\" height=\"28\" rx=\"3\"/></g><g class=\"k-zie\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:2.6;fill:none\" d=\"M92 136 L92 106 L120 106\"/><polygon class=\"p\" points=\"128,106 118,100 118,112\"/></g><g class=\"k-nie\" data-z=\"1\"><rect class=\"w\" x=\"92\" y=\"136\" width=\"50\" height=\"28\" rx=\"3\"/><rect class=\"w\" x=\"196\" y=\"136\" width=\"48\" height=\"28\" rx=\"3\"/><rect class=\"w\" x=\"290\" y=\"136\" width=\"46\" height=\"28\" rx=\"3\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:2.6;fill:none\" d=\"M142 150 L169 176 L196 150 M244 150 L267 176 L290 150\"/></g><g class=\"k-cze\" data-z=\"3\"><rect class=\"w\" x=\"344\" y=\"136\" width=\"32\" height=\"28\" rx=\"3\"/></g><text class=\"tx-m\" x=\"220\" y=\"220\" text-anchor=\"middle\">eksony — kodują, introny — są wycinane</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 58,
+       "y": 150,
+       "lx": 58,
+       "ly": 150,
+       "n": "Promotor",
+       "d": "Miejsce przyłączenia polimerazy RNA — nie ulega transkrypcji"
+      },
+      {
+       "x": 117,
+       "y": 150,
+       "lx": 117,
+       "ly": 150,
+       "n": "Ekson",
+       "d": "Sekwencja, która pozostaje w dojrzałym mRNA"
+      },
+      {
+       "x": 169,
+       "y": 176,
+       "lx": 169,
+       "ly": 176,
+       "n": "Intron",
+       "d": "Sekwencja niekodująca, usuwana podczas splicingu"
+      },
+      {
+       "x": 360,
+       "y": 150,
+       "lx": 360,
+       "ly": 150,
+       "n": "Terminator",
+       "d": "Sygnał końca transkrypcji"
+      },
+      {
+       "x": 110,
+       "y": 106,
+       "lx": 110,
+       "ly": 106,
+       "n": "Miejsce startu transkrypcji",
+       "d": "Od niego polimeraza zaczyna syntezę RNA"
+      }
+     ]
+    },
+    {
      "id": "se5d55323",
      "typ": "proces",
      "tytul": "Od genu do cechy",
@@ -1028,6 +1079,57 @@
     }
    ],
    "schematy": [
+    {
+     "id": "s7d7d8142",
+     "typ": "rysunek",
+     "tytul": "Obróbka pre-mRNA u eukariontów",
+     "opis": "Dojrzewanie transkryptu w jądrze komórkowym — rysunek autorski IndexLab.",
+     "uwaga": "Czapeczka i ogon poli(A) chronią mRNA przed degradacją i ułatwiają transport oraz translację. Alternatywny splicing pozwala z jednego genu uzyskać kilka różnych białek.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-m\" x=\"10\" y=\"36\" text-anchor=\"start\">pre-mRNA</text><text class=\"tx-m\" x=\"10\" y=\"196\" text-anchor=\"start\">dojrzałe mRNA</text><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M40 60 L380 60\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"50\" y=\"50\" width=\"60\" height=\"22\" rx=\"3\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"170\" y=\"50\" width=\"60\" height=\"22\" rx=\"3\"/></g><g class=\"k-nie\"><rect class=\"w\" x=\"290\" y=\"50\" width=\"60\" height=\"22\" rx=\"3\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M110 72 C120 120 160 120 170 72\"/><circle class=\"l\" style=\"fill:none;stroke-width:3\" cx=\"140\" cy=\"116\" r=\"10\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M230 72 C240 110 280 110 290 72\"/></g><g class=\"k-pom\" data-z=\"4\"><circle class=\"w\" style=\"opacity:.85\" cx=\"260\" cy=\"110\" r=\"18\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M200 130 L200.0 167.0\"/><polygon class=\"p\" points=\"200.0,176.0 195.0,167.0 205.0,167.0\"/></g></g><g class=\"k-nie\" data-z=\"3\"><rect class=\"w\" x=\"70\" y=\"210\" width=\"60\" height=\"22\" rx=\"3\"/><rect class=\"w\" x=\"130\" y=\"210\" width=\"60\" height=\"22\" rx=\"3\"/><rect class=\"w\" x=\"190\" y=\"210\" width=\"60\" height=\"22\" rx=\"3\"/></g><g class=\"k-zol\" data-z=\"0\"><circle class=\"w\" cx=\"54\" cy=\"221\" r=\"14\"/></g><g class=\"k-fio\" data-z=\"1\"><path class=\"w\" d=\"M250 214 L370 214 Q380 221 370 228 L250 228Z\"/><text class=\"tx-m\" x=\"310\" y=\"254\" text-anchor=\"middle\">AAAA…</text></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 54,
+       "y": 221,
+       "lx": 54,
+       "ly": 221,
+       "n": "Czapeczka na końcu 5′",
+       "d": "Zmodyfikowany nukleotyd guaninowy — sygnał dla rybosomu"
+      },
+      {
+       "x": 316,
+       "y": 221,
+       "lx": 316,
+       "ly": 221,
+       "n": "Ogon poli(A) na końcu 3′",
+       "d": "Kilkaset nukleotydów adeninowych"
+      },
+      {
+       "x": 140,
+       "y": 116,
+       "lx": 140,
+       "ly": 116,
+       "n": "Intron",
+       "d": "Wycinany w postaci „lassa”"
+      },
+      {
+       "x": 160,
+       "y": 221,
+       "lx": 160,
+       "ly": 221,
+       "n": "Połączone eksony",
+       "d": "Sekwencja kodująca bez przerw"
+      },
+      {
+       "x": 260,
+       "y": 110,
+       "lx": 260,
+       "ly": 110,
+       "n": "Spliceosom",
+       "d": "Kompleks snRNA i białek przeprowadzający splicing"
+      }
+     ]
+    },
     {
      "id": "sa0701145",
      "typ": "proces",
@@ -1720,59 +1822,126 @@
      ]
     },
     {
+     "id": "sa2b5a055",
+     "typ": "rysunek",
+     "tytul": "Translacja na rybosomie",
+     "opis": "Etap elongacji translacji u eukariontów (uproszczony) — rysunek autorski IndexLab.",
+     "uwaga": "Rybosom przesuwa się po mRNA w kierunku 5′→3′ o jeden kodon. Do miejsca A wchodzi aminoacylo-tRNA z antykodonem komplementarnym do kodonu, w miejscu P znajduje się tRNA z rosnącym łańcuchem, przez miejsce E tRNA opuszcza rybosom. Wiązanie peptydowe tworzy rRNA dużej podjednostki (rybozym).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-pom\" data-z=\"2\"><ellipse class=\"w\" style=\"opacity:.85\" cx=\"200\" cy=\"140\" rx=\"112\" ry=\"62\"/></g><g class=\"k-pom\" data-z=\"1\"><ellipse class=\"w\" cx=\"200\" cy=\"222\" rx=\"104\" ry=\"22\"/></g><g class=\"k-neu\"><rect class=\"l\" style=\"fill:var(--surface);stroke-width:1.2\" x=\"116\" y=\"198\" width=\"54\" height=\"14\" rx=\"3\"/><rect class=\"l\" style=\"fill:var(--surface);stroke-width:1.2\" x=\"173\" y=\"198\" width=\"54\" height=\"14\" rx=\"3\"/><rect class=\"l\" style=\"fill:var(--surface);stroke-width:1.2\" x=\"230\" y=\"198\" width=\"54\" height=\"14\" rx=\"3\"/></g><text class=\"tx-b\" x=\"143\" y=\"120\" text-anchor=\"middle\">E</text><text class=\"tx-b\" x=\"200\" y=\"120\" text-anchor=\"middle\">P</text><text class=\"tx-b\" x=\"257\" y=\"120\" text-anchor=\"middle\">A</text><g class=\"k-neu\" data-z=\"5\"><g class=\"k-neu\"><rect class=\"w\" x=\"132\" y=\"158\" width=\"22\" height=\"40\" rx=\"5\"/><rect class=\"w\" x=\"128\" y=\"194\" width=\"30\" height=\"12\" rx=\"3\"/></g></g><g class=\"k-zie\" data-z=\"4\"><g class=\"k-zie\"><rect class=\"w\" x=\"189\" y=\"150\" width=\"22\" height=\"40\" rx=\"5\"/><rect class=\"w\" x=\"185\" y=\"186\" width=\"30\" height=\"12\" rx=\"3\"/></g><g class=\"k-zol\"><circle class=\"w\" cx=\"200\" cy=\"140\" r=\"9\"/></g></g><g class=\"k-nie\" data-z=\"3\"><g class=\"k-nie\"><rect class=\"w\" x=\"246\" y=\"150\" width=\"22\" height=\"40\" rx=\"5\"/><rect class=\"w\" x=\"242\" y=\"186\" width=\"30\" height=\"12\" rx=\"3\"/></g><g class=\"k-zol\"><circle class=\"w\" cx=\"257\" cy=\"140\" r=\"9\"/></g></g><g class=\"k-zol\" data-z=\"6\"><circle class=\"w\" cx=\"186\" cy=\"124\" r=\"9\"/><circle class=\"w\" cx=\"172\" cy=\"110\" r=\"9\"/><circle class=\"w\" cx=\"164\" cy=\"92\" r=\"9\"/><circle class=\"w\" cx=\"150\" cy=\"78\" r=\"9\"/><circle class=\"w\" cx=\"136\" cy=\"66\" r=\"9\"/></g><g class=\"k-cze\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:4\" d=\"M10 236 L390 236\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M20 236 L20 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M39 236 L39 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M58 236 L58 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M77 236 L77 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M96 236 L96 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M115 236 L115 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M134 236 L134 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M153 236 L153 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M172 236 L172 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M191 236 L191 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M210 236 L210 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M229 236 L229 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M248 236 L248 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M267 236 L267 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M286 236 L286 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M305 236 L305 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M324 236 L324 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M343 236 L343 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M362 236 L362 228\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M381 236 L381 228\"/></g><text class=\"tx-m\" x=\"14\" y=\"258\" text-anchor=\"start\">5′</text><text class=\"tx-m\" x=\"386\" y=\"258\" text-anchor=\"end\">3′</text><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M320 270 L361.0 270.0\"/><polygon class=\"p\" points=\"370.0,270.0 361.0,275.0 361.0,265.0\"/></g></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 60,
+       "y": 236,
+       "lx": 60,
+       "ly": 236,
+       "n": "mRNA",
+       "d": "Odczytywane kodon po kodonie w kierunku 5′→3′"
+      },
+      {
+       "x": 330,
+       "y": 222,
+       "lx": 330,
+       "ly": 222,
+       "n": "Mała podjednostka rybosomu",
+       "d": "Wiąże mRNA"
+      },
+      {
+       "x": 300,
+       "y": 100,
+       "lx": 300,
+       "ly": 100,
+       "n": "Duża podjednostka rybosomu",
+       "d": "Zawiera miejsca E, P, A; katalizuje wiązanie peptydowe"
+      },
+      {
+       "x": 257,
+       "y": 176,
+       "lx": 257,
+       "ly": 176,
+       "n": "Miejsce A",
+       "d": "Wchodzi aminoacylo-tRNA z kolejnym aminokwasem"
+      },
+      {
+       "x": 200,
+       "y": 176,
+       "lx": 200,
+       "ly": 176,
+       "n": "Miejsce P",
+       "d": "tRNA z rosnącym łańcuchem polipeptydowym"
+      },
+      {
+       "x": 143,
+       "y": 176,
+       "lx": 143,
+       "ly": 176,
+       "n": "Miejsce E",
+       "d": "Wolne tRNA opuszcza rybosom"
+      },
+      {
+       "x": 150,
+       "y": 78,
+       "lx": 150,
+       "ly": 78,
+       "n": "Łańcuch polipeptydowy",
+       "d": "Aminokwasy połączone wiązaniami peptydowymi"
+      }
+     ]
+    },
+    {
      "id": "sd4be9401",
      "typ": "rysunek",
      "tytul": "Budowa tRNA",
      "opis": "Struktura drugorzędowa tRNA (model liścia koniczyny).",
      "uwaga": "Każdy tRNA przenosi określony aminokwas, a dobiera go enzym — syntetaza aminoacylo-tRNA.",
-     "svg": "<path class=\"s\" d=\"M190 40 L190 110 L130 110 M210 22 L210 110 L270 110 M130 130 L190 130 L190 205 M270 130 L210 130 L210 205\"/><line class=\"s2\" x1=\"190.0\" y1=\"44.0\" x2=\"210.0\" y2=\"44.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"54.0\" x2=\"210.0\" y2=\"54.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"64.0\" x2=\"210.0\" y2=\"64.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"74.0\" x2=\"210.0\" y2=\"74.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"84.0\" x2=\"210.0\" y2=\"84.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"94.0\" x2=\"210.0\" y2=\"94.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"104.0\" x2=\"210.0\" y2=\"104.0\"/><line class=\"s2\" x1=\"136.0\" y1=\"110.0\" x2=\"136.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"148.0\" y1=\"110.0\" x2=\"148.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"160.0\" y1=\"110.0\" x2=\"160.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"172.0\" y1=\"110.0\" x2=\"172.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"184.0\" y1=\"110.0\" x2=\"184.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"216.0\" y1=\"110.0\" x2=\"216.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"228.0\" y1=\"110.0\" x2=\"228.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"240.0\" y1=\"110.0\" x2=\"240.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"252.0\" y1=\"110.0\" x2=\"252.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"264.0\" y1=\"110.0\" x2=\"264.0\" y2=\"130.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"140.0\" x2=\"210.0\" y2=\"140.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"152.0\" x2=\"210.0\" y2=\"152.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"164.0\" x2=\"210.0\" y2=\"164.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"176.0\" x2=\"210.0\" y2=\"176.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"188.0\" x2=\"210.0\" y2=\"188.0\"/><line class=\"s2\" x1=\"190.0\" y1=\"200.0\" x2=\"210.0\" y2=\"200.0\"/><path class=\"s\" d=\"M130 110 A28 28 0 1 0 130 130 M270 110 A28 28 0 1 1 270 130 M190 205 A32 32 0 1 0 210 205\"/><path data-z=\"0\" class=\"s\" d=\"M210 22 L222 10\"/><text class=\"t\" x=\"224\" y=\"14\">C C A — 3′</text><text class=\"t\" x=\"168\" y=\"50\">5′</text><rect class=\"d\" x=\"186\" y=\"262\" width=\"8\" height=\"12\" rx=\"2\"/><rect class=\"d\" x=\"196\" y=\"262\" width=\"8\" height=\"12\" rx=\"2\"/><rect class=\"d\" x=\"206\" y=\"262\" width=\"8\" height=\"12\" rx=\"2\"/>",
+     "svg": "<g class=\"k-nie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3.2\" d=\"M190 26 L190 120 M210 26 L210 120\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.2\" d=\"M190 26 L190 120 L142 120 M210 26 L210 120 L258 120 M142 142 L190 142 L190 200 M258 142 L210 142 L210 200\"/></g><g class=\"k-neu\" data-z=\"5\"><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 34 L208 34\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 46 L208 46\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 58 L208 58\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 70 L208 70\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 82 L208 82\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 94 L208 94\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 106 L208 106\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M152 122 L152 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M164 122 L164 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M176 122 L176 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M224 122 L224 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M236 122 L236 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M248 122 L248 140\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 156 L208 156\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 170 L208 170\"/><path class=\"l\" style=\"stroke-width:1.4;opacity:.7\" d=\"M192 184 L208 184\"/></g><g class=\"k-zie\" data-z=\"3\"><circle class=\"l\" style=\"stroke-width:3.2;fill:none\" cx=\"116\" cy=\"131\" r=\"26\"/></g><g class=\"k-pom\" data-z=\"4\"><circle class=\"l\" style=\"stroke-width:3.2;fill:none\" cx=\"284\" cy=\"131\" r=\"26\"/></g><g class=\"k-nie\"><circle class=\"l\" style=\"stroke-width:3.2;fill:none\" cx=\"200\" cy=\"228\" r=\"28\"/></g><g class=\"k-cze\" data-z=\"2\"><rect class=\"w\" x=\"180\" y=\"250\" width=\"12\" height=\"12\" rx=\"2\"/><rect class=\"w\" x=\"194\" y=\"250\" width=\"12\" height=\"12\" rx=\"2\"/><rect class=\"w\" x=\"208\" y=\"250\" width=\"12\" height=\"12\" rx=\"2\"/></g><g class=\"k-zol\" data-z=\"0\"><circle class=\"p\" cx=\"214\" cy=\"18\" r=\"5\"/><circle class=\"p\" cx=\"222\" cy=\"10\" r=\"5\"/><circle class=\"p\" cx=\"232\" cy=\"6\" r=\"5\"/></g><text class=\"tx-m\" x=\"250\" y=\"14\" text-anchor=\"start\">3′</text><text class=\"tx-m\" x=\"178\" y=\"30\" text-anchor=\"end\">5′</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 222,
        "y": 10,
-       "lx": 320,
-       "ly": 30,
+       "lx": 222,
+       "ly": 10,
        "n": "Miejsce przyłączenia aminokwasu (koniec 3′)",
-       "d": ""
+       "d": "sekwencja CCA, tu wiąże się aminokwas"
       },
       {
-       "x": 200,
+       "x": 190,
        "y": 70,
-       "lx": 300,
+       "lx": 190,
        "ly": 70,
        "n": "Ramię akceptorowe",
-       "d": ""
+       "d": "oba końce cząsteczki połączone w trzon"
       },
       {
        "x": 200,
-       "y": 268,
-       "lx": 300,
-       "ly": 270,
+       "y": 256,
+       "lx": 200,
+       "ly": 256,
        "n": "Antykodon",
        "d": "komplementarny do kodonu w mRNA"
       },
       {
-       "x": 102,
-       "y": 120,
-       "lx": 40,
-       "ly": 60,
+       "x": 116,
+       "y": 131,
+       "lx": 116,
+       "ly": 131,
        "n": "Pętla D",
-       "d": ""
+       "d": "pętla po stronie końca 5′"
       },
       {
-       "x": 298,
-       "y": 120,
-       "lx": 360,
-       "ly": 170,
+       "x": 284,
+       "y": 131,
+       "lx": 284,
+       "ly": 131,
        "n": "Pętla T",
-       "d": ""
+       "d": "pętla po stronie końca 3′"
       },
       {
-       "x": 200,
-       "y": 160,
-       "lx": 100,
-       "ly": 200,
+       "x": 164,
+       "y": 131,
+       "lx": 164,
+       "ly": 131,
        "n": "Wiązania wodorowe między zasadami",
        "d": "utrzymują kształt „liścia koniczyny”"
       }
@@ -2243,6 +2412,65 @@
     }
    ],
    "schematy": [
+    {
+     "id": "sa7ab0528",
+     "typ": "rysunek",
+     "tytul": "Operon laktozowy (lac) — regulacja negatywna",
+     "opis": "Operon lac bakterii E. coli w obecności i pod nieobecność laktozy — rysunek autorski IndexLab.",
+     "uwaga": "Bez laktozy represor blokuje operator i polimeraza RNA nie przepisuje genów. Allolaktoza (induktor) wiąże represor, zmienia jego kształt i odłącza go od DNA — geny lacZ, lacY, lacA ulegają transkrypcji.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M8 173 L392 173\"/></g><g class=\"k-fio\" data-z=\"0\"><g class=\"k-fio\"><rect class=\"w\" x=\"16\" y=\"160\" width=\"54\" height=\"26\" rx=\"3\"/></g></g><g class=\"k-zie\" data-z=\"3\"><g class=\"k-zie\"><rect class=\"w\" x=\"106\" y=\"160\" width=\"44\" height=\"26\" rx=\"3\"/></g></g><g class=\"k-cze\" data-z=\"2\"><g class=\"k-cze\"><rect class=\"w\" x=\"150\" y=\"160\" width=\"30\" height=\"26\" rx=\"3\"/></g></g><g class=\"k-nie\" data-z=\"4\"><rect class=\"w\" x=\"186\" y=\"160\" width=\"64\" height=\"26\" rx=\"3\"/><text class=\"tx-b\" x=\"218.0\" y=\"178\" text-anchor=\"middle\">Z</text><rect class=\"w\" x=\"254\" y=\"160\" width=\"56\" height=\"26\" rx=\"3\"/><text class=\"tx-b\" x=\"282.0\" y=\"178\" text-anchor=\"middle\">Y</text><rect class=\"w\" x=\"314\" y=\"160\" width=\"56\" height=\"26\" rx=\"3\"/><text class=\"tx-b\" x=\"342.0\" y=\"178\" text-anchor=\"middle\">A</text></g><g class=\"k-neu\"><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:2\" d=\"M43 156 L43 126 L123.1 138.6\"/><polygon class=\"p\" points=\"132.0,140.0 122.3,143.5 123.9,133.7\"/></g></g><g class=\"k-fio\" data-z=\"1\"><path class=\"w\" d=\"M138 150 C130 130 150 116 166 122 C186 112 200 134 190 152 C180 160 150 160 138 150Z\"/></g><g class=\"k-neu\"><ellipse class=\"w\" style=\"opacity:.6\" cx=\"122\" cy=\"132\" rx=\"20\" ry=\"14\"/></g><text class=\"tx-m\" x=\"122\" y=\"112\" text-anchor=\"middle\">polimeraza</text><g class=\"k-zol\" data-z=\"5\"><polygon class=\"w\" points=\"149.0,76.0 144.5,83.8 135.5,83.8 131.0,76.0 135.5,68.2 144.5,68.2\"/><polygon class=\"w\" points=\"175.0,64.0 170.5,71.8 161.5,71.8 157.0,64.0 161.5,56.2 170.5,56.2\"/><polygon class=\"w\" points=\"199.0,84.0 194.5,91.8 185.5,91.8 181.0,84.0 185.5,76.2 194.5,76.2\"/></g><text class=\"tx-m\" x=\"260\" y=\"230\" text-anchor=\"middle\">geny struktury</text><text class=\"tx-m\" x=\"166\" y=\"44\" text-anchor=\"middle\">laktoza</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 43,
+       "y": 173,
+       "lx": 43,
+       "ly": 173,
+       "n": "Gen regulatorowy",
+       "d": "Koduje białko represora — ulega ekspresji stale"
+      },
+      {
+       "x": 164,
+       "y": 138,
+       "lx": 164,
+       "ly": 138,
+       "n": "Represor",
+       "d": "Białko wiążące operator — blokuje transkrypcję"
+      },
+      {
+       "x": 165,
+       "y": 186,
+       "lx": 165,
+       "ly": 186,
+       "n": "Operator",
+       "d": "Odcinek DNA, do którego przyłącza się represor"
+      },
+      {
+       "x": 128,
+       "y": 186,
+       "lx": 128,
+       "ly": 186,
+       "n": "Promotor",
+       "d": "Miejsce przyłączenia polimerazy RNA"
+      },
+      {
+       "x": 278,
+       "y": 173,
+       "lx": 278,
+       "ly": 173,
+       "n": "Geny struktury",
+       "d": "lacZ, lacY, lacA — enzymy rozkładu i transportu laktozy"
+      },
+      {
+       "x": 166,
+       "y": 74,
+       "lx": 166,
+       "ly": 74,
+       "n": "Laktoza (induktor)",
+       "d": "Allolaktoza odłącza represor od operatora"
+      }
+     ]
+    },
     {
      "id": "s25fe0937",
      "typ": "proces",

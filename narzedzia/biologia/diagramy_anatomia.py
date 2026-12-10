@@ -661,3 +661,368 @@ NOWE['Aparat szparkowy'] = dict(svg=_as, znaczniki=zn(
     (158, 188, 'Chloroplast', 'fotosynteza w komórkach szparkowych'),
     (160, 150, 'Jądro komórkowe', 'steruje pracą komórki'),
     (64, 62, 'Komórka skórki', 'brak chloroplastów')))
+
+
+# =================== porcja 5: wirusy, protisty, molekuły ===================
+def hexa(cx, cy, r, rot=0):
+    return ' '.join(f'{pt(cx, cy, r, rot + 60 * i)[0]},{pt(cx, cy, r, rot + 60 * i)[1]}' for i in range(6))
+
+
+# ---------- bakteriofag ----------
+_fag = (
+    z(4, 'neu', *(f'<path class="l" style="stroke-width:2.2" d="{d}"/>' for d in ('M174 222 L132 250 L124 292', 'M186 222 L162 258 L168 296', 'M226 222 L268 250 L276 292', 'M214 222 L238 258 L232 296')))
+    + z(2, 'neu', '<rect class="w" style="fill:var(--sch-neu-s)" x="186" y="124" width="28" height="88" rx="4"/>', ''.join(f'<path class="l" style="stroke-width:1" d="M186 {y} L214 {y}"/>' for y in range(134, 212, 10)))
+    + z(3, 'pom', '<rect class="w" x="168" y="210" width="64" height="12" rx="3"/>')
+    + k('neu', '<rect class="w" x="190" y="116" width="20" height="10"/>')
+    + z(0, 'fio', f'<polygon class="w" points="{hexa(200, 66, 52, 30)}"/>', '<path class="l" style="stroke-width:1;opacity:.5" d="M155 40 L200 66 L245 40 M200 66 L200 118"/>')
+    + z(1, 'fio', '<path class="l" style="stroke-width:2.2" d="M180 60 C170 44 200 40 206 52 C214 68 180 72 184 86 C188 100 222 96 222 80 C222 66 196 70 196 82"/>')
+)
+NOWE['Budowa bakteriofaga'] = dict(svg=_fag, znaczniki=zn(
+    (234, 96, 'Główka (kapsyd)', 'białkowa osłona materiału genetycznego'),
+    (206, 52, 'DNA', 'materiał genetyczny wstrzykiwany do bakterii'),
+    (200, 170, 'Kurczliwa pochewka ogonka', 'wprowadza DNA do komórki'),
+    (222, 216, 'Płytka podstawowa', 'przylega do powierzchni bakterii'),
+    (126, 272, 'Włókienka ogonka', 'przyczepianie do receptorów bakterii')))
+
+# ---------- HIV ----------
+V = (200, 150)
+_kolce = ''.join(f'<path class="l" style="stroke-width:2.4" d="M{pt(*V, 100, a)[0]} {pt(*V, 100, a)[1]} L{pt(*V, 116, a)[0]} {pt(*V, 116, a)[1]}"/><circle class="w" cx="{pt(*V, 122, a)[0]}" cy="{pt(*V, 122, a)[1]}" r="7"/>' for a in range(-72, 288, 36))
+_hiv = (
+    z(1, 'zie', _kolce)
+    + z(0, 'zol', f'<circle class="w" style="stroke-width:2" cx="{V[0]}" cy="{V[1]}" r="100"/>', f'<circle class="l" style="stroke-width:1;fill:none" cx="{V[0]}" cy="{V[1]}" r="94"/>')
+    + z(5, 'pom', f'<circle class="l" style="stroke-width:3.5;fill:none" cx="{V[0]}" cy="{V[1]}" r="86"/>')
+    + k('neu', f'<circle class="c" cx="{V[0]}" cy="{V[1]}" r="82"/>')
+    + z(2, 'fio', '<path class="w" d="M162 96 L238 96 L218 212 L182 212 Z"/>')
+    + z(3, 'cze', '<path class="l" style="stroke-width:2.2" d="M190 112 q8 10 0 20 t0 20 t0 20 t0 20 t0 20 M206 112 q8 10 0 20 t0 20 t0 20 t0 20 t0 20"/>')
+    + z(4, 'nie', *(f'<circle class="p" cx="{x}" cy="{y}" r="5"/>' for x, y in ((220, 130), (182, 190), (224, 176))))
+)
+NOWE['Budowa wirusa z osłonką (HIV)'] = dict(svg=_hiv, znaczniki=zn(
+    (*pt(*V, 97, 0), 'Osłonka lipidowa', 'pochodzi z błony komórki gospodarza'),
+    (*pt(*V, 122, -72), 'Glikoproteiny powierzchniowe', 'wiążą się z receptorem CD4 limfocytu'),
+    (228, 104, 'Kapsyd', 'białkowa osłona RNA wirusa'),
+    (190, 152, 'RNA wirusa', 'dwie kopie jednoniciowego RNA'),
+    (224, 176, 'Odwrotna transkryptaza', 'przepisuje RNA na DNA'),
+    (*pt(*V, 86, 135), 'Macierz białkowa', 'warstwa białek pod osłonką')))
+
+# ---------- pantofelek ----------
+P0, PRX, PRY = (205, 150), 166, 74
+_rz = ''.join(f'<path class="l" style="stroke-width:1.1" d="M{P0[0] + PRX * math.cos(t):.1f} {P0[1] + PRY * math.sin(t):.1f} l{9 * math.cos(t):.1f} {9 * math.sin(t):.1f}"/>' for t in [i * 2 * math.pi / 64 for i in range(64)])
+_wt = lambda x, y: f'<circle class="w" cx="{x}" cy="{y}" r="8"/>' + ''.join(f'<path class="l" style="stroke-width:1.6" d="M{pt(x, y, 9, a)[0]} {pt(x, y, 9, a)[1]} L{pt(x, y, 22, a)[0]} {pt(x, y, 22, a)[1]}"/>' for a in range(0, 360, 60))
+_pan = (
+    z(0, 'neu', _rz)
+    + k('neu', f'<ellipse class="w" style="fill:var(--sch-cyto)" cx="{P0[0]}" cy="{P0[1]}" rx="{PRX}" ry="{PRY}"/>')
+    + z(3, 'neu', '<path class="l" style="stroke-width:2.4" d="M130 220 Q160 196 186 180 M146 222 Q172 202 192 186"/>', '<circle class="w" style="fill:var(--surface)" cx="192" cy="182" r="6"/>')
+    + z(4, 'pom', *(f'<circle class="w" cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in ((128, 120, 11), (154, 102, 9), (276, 176, 10), (300, 116, 8))))
+    + z(5, 'nie', _wt(90, 150), _wt(330, 146))
+    + z(1, 'fio', '<path class="w" d="M168 140 C168 118 214 114 236 124 C252 132 246 162 228 162 C206 162 194 150 180 158 C168 164 168 150 168 140 Z"/>')
+    + z(2, 'fio', '<circle class="p" cx="252" cy="118" r="6"/>')
+    + z(6, 'neu', '<rect x="252" y="214" width="24" height="16" style="fill:transparent"/>', '<path class="l" style="stroke-width:2.4" d="M256 222 L272 222"/>')
+)
+NOWE['Budowa pantofelka'] = dict(svg=_pan, znaczniki=zn(
+    (*[round(v, 1) for v in (P0[0] + (PRX + 5) * math.cos(math.pi * 1.1), P0[1] + (PRY + 5) * math.sin(math.pi * 1.1))], 'Rzęski', 'ruch i napędzanie pokarmu'),
+    (206, 136, 'Makronukleus', 'steruje metabolizmem'),
+    (252, 118, 'Mikronukleus', 'udział w procesie płciowym (koniugacji)'),
+    (172, 196, 'Cytostom (gardziel)', 'pobieranie pokarmu'),
+    (128, 120, 'Wodniczka pokarmowa', 'trawienie'),
+    (90, 150, 'Wodniczka tętniąca', 'usuwanie nadmiaru wody'),
+    (264, 222, 'Cytopyge', 'usuwanie niestrawionych resztek')))
+
+# ---------- klejnotka ----------
+_cial = 'M40 150 C80 108 260 98 364 150 C260 202 80 192 40 150 Z'
+_eug = (
+    z(0, 'neu', '<path class="l" style="stroke-width:2.2" d="M46 146 Q34 120 22 128 T4 88"/>')
+    + k('zie', f'<path class="w" style="fill:var(--sch-cyto);stroke:none" d="{_cial}"/>')
+    + z(6, 'neu', f'<path class="l" style="stroke-width:2.4;fill:none" d="{_cial}"/>', ''.join(f'<path class="l" style="stroke-width:.8;opacity:.4" d="M{x} {y0} L{x + 16} {y1}"/>' for x, y0, y1 in ((110, 124, 176), (170, 116, 184), (230, 114, 186), (290, 124, 176))))
+    + z(2, 'zie', *(f'<ellipse class="w" transform="rotate({r} {x} {y})" cx="{x}" cy="{y}" rx="14" ry="6"/>' for x, y, r in ((140, 130, -15), (170, 168, 10), (290, 132, 15), (310, 164, -10), (130, 164, 5), (262, 172, 0))))
+    + z(5, 'neu', *(f'<ellipse class="w" style="fill:var(--surface)" cx="{x}" cy="{y}" rx="6" ry="3.5"/>' for x, y in ((200, 128), (186, 178), (276, 150), (334, 150))))
+    + z(3, 'fio', '<circle class="w" cx="230" cy="152" r="18"/>', '<circle class="p" cx="232" cy="150" r="5"/>')
+    + z(4, 'nie', '<circle class="w" cx="80" cy="154" r="8"/>')
+    + z(1, 'cze', '<circle class="p" cx="62" cy="138" r="5"/>')
+)
+NOWE['Budowa klejnotki (eugleny)'] = dict(svg=_eug, znaczniki=zn(
+    (20, 110, 'Wić', 'ruch'),
+    (62, 138, 'Plamka oczna (stigma)', 'odbiór kierunku światła'),
+    (140, 130, 'Chloroplast', 'fotosynteza — odżywianie autotroficzne'),
+    (230, 152, 'Jądro komórkowe', 'steruje życiem komórki'),
+    (82, 158, 'Wodniczka tętniąca', 'osmoregulacja'),
+    (276, 150, 'Ziarna paramylonu', 'materiał zapasowy'),
+    (362, 150, 'Pellikula', 'elastyczna osłonka białkowa')))
+
+# ---------- fragment DNA ----------
+_rows = [(70, 'A', 'T'), (130, 'G', 'C'), (190, 'C', 'G'), (250, 'T', 'A')]
+_kol = {'A': 'zie', 'T': 'cze', 'G': 'nie', 'C': 'pom'}
+_cuk = lambda x, y: f'<polygon class="w" points="{hexa(x, y, 11, -90).rsplit(" ", 1)[0]}"/>'
+_dna = (
+    z(1, 'neu', *(_cuk(x, y) for y, *_ in _rows for x in (86, 314)))
+    + k('neu', *(f'<path class="l" style="stroke-width:1.6" d="M{x} {y - 11} L{x} {y - 22} M{x} {y + 11} L{x} {y + 22}"/>' for y, *_ in _rows for x in (86, 314)))
+    + z(0, 'zol', *(f'<circle class="w" cx="{x}" cy="{y}" r="9"/>' for y in (40, 100, 160, 220, 280) for x in (86, 314)))
+    + z(2, 'neu', *(f'<g class="k-{_kol[a]}"><rect class="w" x="98" y="{y - 10}" width="96" height="20" rx="4"/></g><g class="k-{_kol[b]}"><rect class="w" x="206" y="{y - 10}" width="96" height="20" rx="4"/></g>' for y, a, b in _rows))
+    + k('neu', *(tekst(118, y + 5, a, 'tx-b') + tekst(282, y + 5, b, 'tx-b') for y, a, b in _rows))
+    + z(3, 'neu', *(f'<path class="l" style="stroke-width:1.6;stroke-dasharray:3 2" d="M194 {y + dy} L206 {y + dy}"/>' for y in (130, 190) for dy in (-6, 0, 6)), '<rect x="192" y="118" width="16" height="84" style="fill:transparent"/>')
+    + z(4, 'neu', *(f'<path class="l" style="stroke-width:1.6;stroke-dasharray:3 2" d="M194 {y + dy} L206 {y + dy}"/>' for y in (70, 250) for dy in (-4, 4)), '<rect x="192" y="58" width="16" height="24" style="fill:transparent"/>', '<rect x="192" y="238" width="16" height="24" style="fill:transparent"/>')
+    + z(5, 'neu', '<rect x="66" y="208" width="134" height="58" rx="10" style="fill:transparent;stroke:var(--text-2);stroke-width:1.4;stroke-dasharray:5 4"/>')
+    + tekst(60, 26, '5′', 'tx-m') + tekst(60, 292, '3′', 'tx-m') + tekst(340, 26, '3′', 'tx-m') + tekst(340, 292, '5′', 'tx-m')
+)
+NOWE['Fragment cząsteczki DNA'] = dict(svg=_dna, znaczniki=zn(
+    (86, 100, 'Reszta fosforanowa', 'łączy cukry sąsiednich nukleotydów'),
+    (314, 130, 'Deoksyryboza', 'cukier pięciowęglowy'),
+    (150, 130, 'Zasada azotowa', 'A, T, G lub C — łączy się z komplementarną'),
+    (200, 130, 'Wiązania wodorowe (para G–C: 3)', 'trzy wiązania — para trwalsza'),
+    (200, 70, 'Wiązania wodorowe (para A–T: 2)', 'dwa wiązania'),
+    (180, 262, 'Nukleotyd', 'cukier + fosforan + zasada')))
+
+# ---------- tRNA ----------
+_t_stem = ('M190 26 L190 120 L142 120 M210 26 L210 120 L258 120 M142 142 L190 142 L190 200 M258 142 L210 142 L210 200')
+_szczeble = ([(f'M192 {y} L208 {y}') for y in range(34, 112, 12)] + [f'M{x} 122 L{x} 140' for x in (152, 164, 176)]
+             + [f'M{x} 122 L{x} 140' for x in (224, 236, 248)] + [f'M192 {y} L208 {y}' for y in (156, 170, 184)])
+_trna = (
+    z(1, 'nie', '<path class="l" style="stroke-width:3.2" d="M190 26 L190 120 M210 26 L210 120"/>')
+    + k('nie', f'<path class="l" style="stroke-width:3.2" d="{_t_stem}"/>')
+    + z(5, 'neu', *(f'<path class="l" style="stroke-width:1.4;opacity:.7" d="{d}"/>' for d in _szczeble))
+    + z(3, 'zie', '<circle class="l" style="stroke-width:3.2;fill:none" cx="116" cy="131" r="26"/>')
+    + z(4, 'pom', '<circle class="l" style="stroke-width:3.2;fill:none" cx="284" cy="131" r="26"/>')
+    + k('nie', '<circle class="l" style="stroke-width:3.2;fill:none" cx="200" cy="228" r="28"/>')
+    + z(2, 'cze', *(f'<rect class="w" x="{x - 6}" y="250" width="12" height="12" rx="2"/>' for x in (186, 200, 214)))
+    + z(0, 'zol', *(f'<circle class="p" cx="{x}" cy="{y}" r="5"/>' for x, y in ((214, 18), (222, 10), (232, 6))))
+    + tekst(250, 14, '3′', 'tx-m', 'start') + tekst(178, 30, '5′', 'tx-m', 'end')
+)
+NOWE['Budowa tRNA'] = dict(svg=_trna, znaczniki=zn(
+    (222, 10, 'Miejsce przyłączenia aminokwasu (koniec 3′)', 'sekwencja CCA, tu wiąże się aminokwas'),
+    (190, 70, 'Ramię akceptorowe', 'oba końce cząsteczki połączone w trzon'),
+    (200, 256, 'Antykodon', 'komplementarny do kodonu w mRNA'),
+    (116, 131, 'Pętla D', 'pętla po stronie końca 5′'),
+    (284, 131, 'Pętla T', 'pętla po stronie końca 3′'),
+    (164, 131, 'Wiązania wodorowe między zasadami', 'utrzymują kształt „liścia koniczyny”')))
+
+# ---------- chromosom metafazowy ----------
+_chL = 'M178 28 C186 70 192 96 194 110 C192 130 182 200 170 272'
+_chr = (
+    z(0, 'fio', f'<path class="l" style="stroke-width:34" d="{_chL}"/>', f'<path class="l" style="stroke-width:34" d="{lustro(_chL)}"/>',
+      f'<path class="l" style="stroke:var(--kk);stroke-width:28" d="{_chL}"/>', f'<path class="l" style="stroke:var(--kk);stroke-width:28" d="{lustro(_chL)}"/>')
+    + z(3, 'fio', *(f'<circle class="p" cx="{x}" cy="{y}" r="13"/>' for x, y in ((178, 28), (222, 28), (170, 272), (230, 272))))
+    + z(1, 'neu', '<ellipse cx="200" cy="110" rx="12" ry="12" style="fill:transparent"/>')
+    + z(2, 'pom', '<rect class="w" x="168" y="100" width="7" height="20" rx="2"/>', '<rect class="w" x="225" y="100" width="7" height="20" rx="2"/>')
+    + z(4, 'neu', '<path class="l" style="stroke-width:1.8" d="M118 16 L110 16 L110 100 L118 100"/>')
+    + z(5, 'neu', '<path class="l" style="stroke-width:1.8" d="M118 120 L110 120 L110 284 L118 284"/>')
+)
+NOWE['Chromosom metafazowy'] = dict(svg=_chr, znaczniki=zn(
+    (183, 200, 'Chromatyda', 'jedna cząsteczka DNA'),
+    (200, 110, 'Centromer (przewężenie pierwotne)', 'łączy chromatydy siostrzane'),
+    (228, 110, 'Kinetochor', 'miejsce przyczepu włókien wrzeciona'),
+    (230, 272, 'Telomer', 'chroni końce chromosomu'),
+    (110, 58, 'Ramię krótkie (p)', 'część chromosomu nad centromerem'),
+    (110, 200, 'Ramię długie (q)', 'część chromosomu pod centromerem')))
+
+# ---------- widełki replikacyjne ----------
+_wid = (
+    z(1, 'neu', '<path class="l" style="stroke-width:3" d="M392 140 L262 140 M392 160 L262 160"/>', ''.join(f'<path class="l" style="stroke-width:1;opacity:.6" d="M{x} 142 L{x} 158"/>' for x in range(276, 392, 10)))
+    + k('neu', '<path class="l" style="stroke-width:3" d="M262 140 C232 140 222 90 182 90 L10 90 M262 160 C232 160 222 210 182 210 L10 210"/>')
+    + z(2, 'zie', strzalka([(14, 102), (160, 102)], 'zie', 3))
+    + z(7, 'zie', strzalka([(98, 198), (26, 198)], 'zie', 3), strzalka([(196, 198), (174, 198)], 'zie', 3))
+    + z(3, 'zie', strzalka([(162, 198), (112, 198)], 'zie', 3))
+    + z(4, 'cze', *(f'<path class="l" style="stroke-width:5" d="M{a} 198 L{b} 198"/>' for a, b in ((86, 98), (150, 162), (186, 196))))
+    + z(5, 'nie', '<ellipse class="w" cx="174" cy="102" rx="14" ry="10"/>', '<ellipse class="w" cx="22" cy="198" rx="12" ry="9"/>')
+    + z(6, 'fio', *(f'<circle class="w" cx="{x}" cy="{y}" r="5"/>' for x, y in ((238, 174), (226, 190), (212, 202))))
+    + z(0, 'pom', '<ellipse class="w" cx="258" cy="150" rx="13" ry="22"/>')
+    + tekst(390, 132, '5′', 'tx-m', 'end') + tekst(390, 178, '3′', 'tx-m', 'end')
+)
+NOWE['Widełki replikacyjne'] = dict(svg=_wid, znaczniki=zn(
+    (258, 150, 'Helikaza', 'rozplata podwójną helisę'),
+    (330, 150, 'Nić macierzysta (podwójna helisa)', 'jeszcze nierozplecione DNA'),
+    (90, 102, 'Nić wiodąca', 'synteza ciągła'),
+    (130, 198, 'Fragment Okazakiego', 'odcinek nici opóźnionej'),
+    (156, 198, 'Starter RNA', 'synteza przez prymazę'),
+    (174, 102, 'Polimeraza DNA', 'dobudowuje nukleotydy do końca 3′'),
+    (238, 174, 'Białka SSB', 'stabilizują pojedyncze nici'),
+    (60, 198, 'Nić opóźniona', 'synteza nieciągła')))
+
+
+# =================== porcja 6: wykresy i biochemia ===================
+def bez(p0, p1, p2, p3, t):
+    return tuple(round((1 - t) ** 3 * a + 3 * (1 - t) ** 2 * t * b + 3 * (1 - t) * t ** 2 * c + t ** 3 * d, 1) for a, b, c, d in zip(p0, p1, p2, p3))
+
+
+def osie(xl='czas', yl='liczebność', x0=50, y0=262, x1=384, y1=22):
+    return (k('neu', f'<path class="l" style="stroke-width:1.6" d="M{x0} {y1} L{x0} {y0} L{x1} {y0}"/>', f'<polygon class="p" points="{x0},{y1 - 6} {x0 - 4},{y1 + 3} {x0 + 4},{y1 + 3}"/>', f'<polygon class="p" points="{x1 + 6},{y0} {x1 - 3},{y0 - 4} {x1 - 3},{y0 + 4}"/>')
+            + tekst(x1, y0 + 22, xl, 'tx-m', 'end') + tekst(x0 + 8, y1 + 4, yl, 'tx-m', 'start'))
+
+
+# ---------- krzywe wzrostu ----------
+_J = ((50, 256), (200, 254), (290, 200), (330, 34))
+_S = ((50, 256), (150, 252), (160, 88), (260, 84))
+_kw2 = (
+    osie()
+    + z(3, 'nie', '<rect class="w" style="stroke:none;opacity:.55" x="122" y="40" width="64" height="222"/>')
+    + z(2, 'neu', '<path class="l" style="stroke-width:1.6;stroke-dasharray:6 4" d="M50 82 L384 82"/>')
+    + z(0, 'cze', f'<path class="l" style="stroke-width:3" d="M{_J[0][0]} {_J[0][1]} C{_J[1][0]} {_J[1][1]} {_J[2][0]} {_J[2][1]} {_J[3][0]} {_J[3][1]}"/>')
+    + z(1, 'nie', f'<path class="l" style="stroke-width:3" d="M{_S[0][0]} {_S[0][1]} C{_S[1][0]} {_S[1][1]} {_S[2][0]} {_S[2][1]} {_S[3][0]} {_S[3][1]} L384 83"/>')
+)
+NOWE['Krzywe wzrostu populacji'] = dict(svg=_kw2, znaczniki=zn(
+    (*bez(*_J, .82), 'Wzrost wykładniczy (krzywa J)', 'nieograniczone zasoby'),
+    (330, 84, 'Wzrost logistyczny (krzywa S)', 'opór środowiska'),
+    (370, 82, 'Pojemność środowiska (K)', 'maksymalna liczebność możliwa do utrzymania'),
+    (154, 240, 'Faza szybkiego wzrostu', 'największy przyrost liczebności w krótkim czasie')))
+
+# ---------- krzywe przeżywania ----------
+_t1 = ((50, 40), (250, 44), (330, 60), (350, 258))
+_t3 = ((50, 40), (64, 200), (100, 246), (350, 252))
+_kp = (
+    osie('wiek', 'liczba osobników (log)')
+    + z(0, 'cze', f'<path class="l" style="stroke-width:3" d="M{_t1[0][0]} {_t1[0][1]} C{_t1[1][0]} {_t1[1][1]} {_t1[2][0]} {_t1[2][1]} {_t1[3][0]} {_t1[3][1]}"/>')
+    + z(1, 'nie', '<path class="l" style="stroke-width:3" d="M50 40 L350 256"/>')
+    + z(2, 'zie', f'<path class="l" style="stroke-width:3" d="M{_t3[0][0]} {_t3[0][1]} C{_t3[1][0]} {_t3[1][1]} {_t3[2][0]} {_t3[2][1]} {_t3[3][0]} {_t3[3][1]}"/>')
+)
+NOWE['Krzywe przeżywania'] = dict(svg=_kp, znaczniki=zn(
+    (*bez(*_t1, .55), 'Typ I', 'wysoka przeżywalność do starości — np. człowiek, słoń'),
+    (230, 170, 'Typ II', 'stałe ryzyko śmierci — np. wiele ptaków'),
+    (*bez(*_t3, .45), 'Typ III', 'ogromna śmiertelność młodych — np. ryby, ostrygi')))
+
+
+# ---------- typy doboru ----------
+def dzwon(x0, x1, mus, s, h, base=228):
+    pts = []
+    for i in range(61):
+        x = x0 + (x1 - x0) * i / 60
+        y = base - sum(hh * math.exp(-((x - m) / s) ** 2 / 2) for m, hh in zip(mus, h if isinstance(h, list) else [h] * len(mus)))
+        pts.append(f'{x:.1f} {y:.1f}')
+    return 'M' + ' L'.join(pts)
+
+
+_pan = [(14, 128), (142, 256), (270, 386)]
+_przed = ''.join(f'<path class="l" style="stroke-width:1.8;stroke-dasharray:5 4" d="{dzwon(a, b, [(a + b) / 2], 20, 90)}"/>' for a, b in _pan)
+_do = (
+    k('neu', *(f'<path class="l" style="stroke-width:1.4" d="M{a} 228 L{b} 228"/>' for a, b in _pan))
+    + z(3, 'neu', _przed)
+    + z(0, 'zie', f'<path class="l" style="stroke-width:3" d="{dzwon(14, 128, [71], 11, 150)}"/>')
+    + z(1, 'nie', f'<path class="l" style="stroke-width:3" d="{dzwon(142, 256, [222], 18, 96)}"/>')
+    + z(2, 'pom', f'<path class="l" style="stroke-width:3" d="{dzwon(270, 386, [298, 358], 11, 82)}"/>')
+    + tekst(71, 254, 'A', 'tx-b') + tekst(199, 254, 'B', 'tx-b') + tekst(328, 254, 'C', 'tx-b')
+)
+NOWE['Typy doboru naturalnego'] = dict(svg=_do, znaczniki=zn(
+    (71, 78, 'Dobór stabilizujący', 'eliminuje skrajne fenotypy'),
+    (222, 132, 'Dobór kierunkowy', 'przesuwa średnią wartość cechy'),
+    (298, 146, 'Dobór rozrywający', 'faworyzuje oba skrajne fenotypy'),
+    (176, 186, 'Rozkład cechy przed doborem', 'linia przerywana')))
+
+# ---------- piramida ekologiczna ----------
+_poz = [('zie', 360, 216), ('zol', 264, 166), ('pom', 168, 116), ('cze', 80, 66)]
+_pir = ''.join(z(i, kol, f'<rect class="w" x="{200 - w / 2}" y="{y}" width="{w}" height="42" rx="6"/>') for i, (kol, w, y) in enumerate(_poz))
+_pir += z(4, 'neu', strzalka([(372, 214), (372, 187), (338, 187)], 'neu', 2.2), strzalka([(324, 164), (324, 137), (290, 137)], 'neu', 2.2), strzalka([(276, 114), (276, 87), (246, 87)], 'neu', 2.2))
+NOWE['Piramida ekologiczna'] = dict(viewBox='0 50 400 220', svg=_pir, znaczniki=zn(
+    (200, 237, 'Producenci', 'rośliny, glony, sinice'),
+    (200, 187, 'Konsumenci I rzędu', 'roślinożercy'),
+    (200, 137, 'Konsumenci II rzędu', 'drapieżniki'),
+    (200, 87, 'Konsumenci III rzędu', 'drapieżniki szczytowe'),
+    (372, 200, 'Przekazanie energii na wyższy poziom', 'ok. 10%, reszta to ciepło z oddychania')))
+
+
+# ---------- woda ----------
+def czasteczka(ox, oy, a):
+    """Cząsteczka H2O: tlen w (ox, oy), wodory pod kątem a ± 52°, wiązanie 40."""
+    hs = [pt(ox, oy, 40, a - 52), pt(ox, oy, 40, a + 52)]
+    return hs
+
+
+_mol = [(200, 146, 90), (284, 226, 40), (116, 226, 140), (200, 50, 60)]
+_H = [czasteczka(*m) for m in _mol]
+
+
+def _do_o(h, j):
+    o = _mol[j][:2]
+    d = math.dist(h, o)
+    return (h, (round(o[0] + (h[0] - o[0]) * 21 / d, 1), round(o[1] + (h[1] - o[1]) * 21 / d, 1)))
+
+
+_hb = [_do_o(_H[0][0], 1), _do_o(_H[0][1], 2), _do_o(_H[3][1], 0)]
+_wod = (
+    z(2, 'nie', *(f'<path class="l" style="stroke-width:2;stroke-dasharray:4 4" d="M{a[0]} {a[1]} L{b[0]} {b[1]}"/>' for a, b in _hb))
+    + z(3, 'neu', *(f'<path class="l" style="stroke-width:4" d="M{ox} {oy} L{h[0]} {h[1]}"/>' for (ox, oy, _), hs in zip(_mol, _H) for h in hs))
+    + z(0, 'cze', *(f'<circle class="w" cx="{ox}" cy="{oy}" r="18"/>' for ox, oy, _ in _mol))
+    + z(1, 'neu', *(f'<circle class="w" style="fill:var(--surface)" cx="{h[0]}" cy="{h[1]}" r="10"/>' for hs in _H for h in hs))
+    + k('neu', *(tekst(ox, oy + 5, 'O', 'tx-b') for ox, oy, _ in _mol), *(tekst(h[0], h[1] + 5, 'H', 'tx-b') for hs in _H for h in hs))
+)
+_cov = pt(_mol[3][0], _mol[3][1], 24, _mol[3][2] - 52)
+NOWE['Wiązania wodorowe między cząsteczkami wody'] = dict(viewBox='0 0 400 280', svg=_wod, znaczniki=zn(
+    (284, 226, 'Atom tlenu', 'częściowy ładunek ujemny (δ−)'),
+    (*_H[2][1], 'Atom wodoru', 'częściowy ładunek dodatni (δ+)'),
+    (round((_hb[0][0][0] + _hb[0][1][0]) / 2, 1), round((_hb[0][0][1] + _hb[0][1][1]) / 2, 1), 'Wiązanie wodorowe', 'słabe, ale liczne — kohezja, wysokie ciepło właściwe'),
+    (*_cov, 'Wiązanie kowalencyjne spolaryzowane', 'łączy O i H w cząsteczce')))
+
+# ---------- poziomy struktury białka ----------
+_I = ''.join(f'<circle class="w" cx="{30 + 22 * i}" cy="{70 + (8 if i % 2 else -8)}" r="9"/>' for i in range(8))
+_II = '<path class="l" style="stroke-width:4" d="M224 110 ' + ' '.join(f'C{240 + 22 * i} 30 {250 + 22 * i} 30 {252 + 22 * i} 70 S{262 + 22 * i} 110 {268 + 22 * i} 110' for i in range(6)) + '"/>'
+_II = '<path class="l" style="stroke-width:4" d="M224 70 ' + ''.join(f' c6 -40 16 -40 16 0 s10 40 16 0' for i in range(5)) + '"/>' + ''.join(f'<path class="l" style="stroke-width:1.2;stroke-dasharray:2 2;opacity:.7" d="M{232 + 32 * i} 52 L{232 + 32 * i} 88"/>' for i in range(5))
+_III = '<path class="l" style="stroke-width:4" d="M40 168 C20 200 60 240 100 222 C140 204 90 180 120 164 C150 148 170 200 150 230 C130 260 70 260 54 236 M120 164 C110 140 70 140 64 170"/>'
+_pod = lambda x, y, r: f'<path class="w" d="M{x - 30} {y} C{x - 34} {y - 30} {x + 4} {y - 34} {x + 18} {y - 22} C{x + 34} {y - 8} {x + 28} {y + 24} {x + 6} {y + 26} C{x - 14} {y + 28} {x - 28} {y + 18} {x - 30} {y} Z" transform="rotate({r} {x} {y})"/>'
+_bia = (
+    z(0, 'nie', _I) + z(1, 'zie', _II) + z(2, 'pom', _III)
+    + z(3, 'neu', f'<g class="k-pom">{_pod(266, 172, 0)}{_pod(330, 230, 180)}</g><g class="k-fio">{_pod(330, 172, 90)}{_pod(266, 230, -90)}</g>')
+    + z(4, 'cze', *(f'<rect class="p" x="{x - 5}" y="{y - 5}" width="10" height="10" rx="2"/>' for x, y in ((266, 172), (330, 172), (266, 230), (330, 230))))
+    + k('neu', '<path class="l" style="stroke-width:1;opacity:.35" d="M200 20 L200 262 M10 134 L390 134"/>')
+)
+NOWE['Poziomy struktury białka'] = dict(viewBox='0 0 400 270', svg=_bia, znaczniki=zn(
+    (96, 62, 'Struktura I-rzędowa', 'sekwencja aminokwasów'),
+    (296, 70, 'Struktura II-rzędowa (α-helisa)', 'wiązania wodorowe w szkielecie łańcucha'),
+    (100, 222, 'Struktura III-rzędowa', 'przestrzenne pofałdowanie łańcucha'),
+    (298, 200, 'Struktura IV-rzędowa', 'kilka łańcuchów, np. hemoglobina'),
+    (330, 230, 'Grupa prostetyczna (hem)', 'niebiałkowa część białka złożonego')))
+
+
+# ---------- tłuszcz i fosfolipid ----------
+def zyg(x0, y, n, kink=None, dx=12, a=6):
+    pts, x, yy, kier = [], x0, y, 0
+    for i in range(n + 1):
+        if kink is not None and i == kink:
+            kier = 1
+        pts.append((x, yy + (a if i % 2 else -a)))
+        x += dx
+        yy += kier * 7
+    return 'M' + ' L'.join(f'{p[0]} {p[1]}' for p in pts)
+
+
+def zygv(x, y0, n, kink=None, dy=12, a=6):
+    pts, y, xx, kier = [], y0, x, 0
+    for i in range(n + 1):
+        if kink is not None and i == kink:
+            kier = 1
+        pts.append((xx + (a if i % 2 else -a), y))
+        y += dy
+        xx += kier * 7
+    return 'M' + ' L'.join(f'{p[0]} {p[1]}' for p in pts)
+
+
+_lip = (
+    z(0, 'zol', '<rect class="w" x="30" y="48" width="26" height="160" rx="8"/>')
+    + z(2, 'nie', f'<path class="l" style="stroke-width:2.6" d="{zyg(76, 70, 12)}"/>', f'<path class="l" style="stroke-width:2.6" d="{zyg(76, 128, 12)}"/>')
+    + z(3, 'pom', f'<path class="l" style="stroke-width:2.6" d="{zyg(76, 186, 12, kink=6)}"/>', '<circle class="p" cx="148" cy="192" r="4"/>')
+    + z(1, 'cze', *(f'<circle class="w" cx="66" cy="{y}" r="7"/>' for y in (70, 128, 186)))
+    + z(4, 'fio', '<circle class="w" cx="300" cy="60" r="28"/>', '<rect class="w" x="290" y="86" width="20" height="18" rx="4"/>')
+    + z(5, 'zol', f'<path class="l" style="stroke-width:2.6" d="{zygv(286, 110, 10)}"/>', f'<path class="l" style="stroke-width:2.6" d="{zygv(314, 110, 10, kink=5)}"/>')
+    + tekst(110, 240, 'tłuszcz właściwy', 'tx-m') + tekst(300, 240, 'fosfolipid', 'tx-m')
+)
+NOWE['Tłuszcz właściwy i fosfolipid'] = dict(viewBox='0 0 400 250', svg=_lip, znaczniki=zn(
+    (43, 100, 'Glicerol', 'trójwęglowy alkohol — szkielet cząsteczki'),
+    (66, 128, 'Wiązanie estrowe', 'łączy glicerol z kwasem tłuszczowym'),
+    (130, 70, 'Kwas tłuszczowy nasycony', 'proste łańcuchy'),
+    (148, 192, 'Kwas tłuszczowy nienasycony', 'wiązanie podwójne — zagięcie łańcucha'),
+    (300, 60, 'Hydrofilowa główka', 'reszta fosforanowa z grupą polarną'),
+    (286, 170, 'Hydrofobowe ogony', 'dwa kwasy tłuszczowe')))
+
+# ---------- hamowanie enzymów ----------
+_enz = 'M30 180 L30 112 Q30 92 50 92 L80 92 L90 114 L110 114 L120 92 L150 92 Q170 92 170 112 L170 180 Z'
+_enz2 = 'M230 180 L230 112 Q230 92 250 92 L278 92 L296 108 L304 100 L322 92 L350 92 Q370 92 370 112 L370 128 L360 140 L370 152 L370 180 Z'
+_sub = lambda dx, dy: f'<polygon class="w" points="{82 + dx},{32 + dy} {118 + dx},{32 + dy} {108 + dx},{54 + dy} {92 + dx},{54 + dy}"/>'
+_ham = (
+    z(0, 'nie', f'<path class="w" d="{_enz}"/>', f'<path class="w" d="{_enz2}"/>')
+    + z(1, 'cze', '<path class="w" d="M80 74 Q100 62 120 74 L118 92 L108 112 L92 112 L82 92 Z"/>')
+    + z(2, 'zie', _sub(0, 0), _sub(200, 0))
+    + z(3, 'pom', '<circle class="w" cx="370" cy="140" r="12"/>')
+    + z(4, 'neu', '<rect x="274" y="86" width="52" height="26" style="fill:transparent;stroke:var(--text-2);stroke-width:1.2;stroke-dasharray:3 3"/>')
+    + tekst(100, 206, 'kompetycyjne', 'tx-m') + tekst(300, 206, 'niekompetycyjne', 'tx-m')
+)
+NOWE['Hamowanie kompetycyjne i niekompetycyjne'] = dict(viewBox='0 10 400 210', svg=_ham, znaczniki=zn(
+    (100, 150, 'Enzym', 'białko katalizujące reakcję'),
+    (100, 92, 'Inhibitor kompetycyjny w centrum aktywnym', 'podobny do substratu'),
+    (100, 42, 'Substrat', 'nie może wejść do centrum aktywnego'),
+    (370, 140, 'Inhibitor niekompetycyjny', 'wiąże się poza centrum aktywnym'),
+    (300, 99, 'Zmienione centrum aktywne', 'substrat do niego nie pasuje')))

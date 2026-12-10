@@ -2037,7 +2037,7 @@ function viewDiagnoza() {
     ${pageHead('Test diagnostyczny', '#/', s.nazwa)}
     <section class="card diag-intro">
       <div class="plan-tiles"><div class="plan-tile"><b>${DIAG_SIZE}</b><span>pytań</span></div><div class="plan-tile"><b>~5</b><span>minut</span></div><div class="plan-tile"><b>${s.dzialy.length}</b><span>działów</span></div></div>
-      <p>Pytania z każdego działu — tym więcej, im więcej punktów dział daje na maturze. Bez podpowiedzi w trakcie — jeśli nie wiesz, wybierz „Nie wiem” zamiast zgadywać. Na końcu: punkt startowy, prognoza i dział, od którego warto zacząć.</p>
+      <p>Pytania z każdego działu — tym więcej, ${APL.tryb === 'kurs' ? 'im ważniejszy dział na olimpiadzie' : 'im więcej punktów dział daje na maturze'}. Bez podpowiedzi w trakcie — jeśli nie wiesz, wybierz „Nie wiem” zamiast zgadywać. Na końcu: punkt startowy${APL.prognoza === false ? '' : ', prognoza'} i dział, od którego warto zacząć.</p>
       ${byl ? `<p class="muted small">Ostatni test: ${fmtDay(byl.at)}. Nowy wynik zastąpi poprzedni.</p>` : ''}
     </section>
     <a class="btn btn-primary btn-lg" href="#/test/${enc(s.id)}/x/start">Zaczynam</a>
@@ -3329,7 +3329,7 @@ function viewPrzedmiot() {
   app.innerHTML = `<section class="gate">
     <div class="gate-who">${avatar(store.activeProfile())}<span>${esc(store.activeProfile().name)}</span></div>
     <h1 class="gate-title">Twoje kursy</h1>
-    <p class="muted gate-sub">Wybierz przedmiot — możesz go zmienić w każdej chwili.</p>
+    <p class="muted gate-sub">Wybierz ${APL.tryb === 'kurs' ? 'kurs' : 'przedmiot'} — możesz go zmienić w każdej chwili.</p>
     <div class="subj-grid">${subjects.map((s) => {
       const dni = s.egzamin ? Math.ceil((new Date(s.egzamin + 'T09:00') - Date.now()) / DAY) : null;
       const sm = !s.szkielet && s.dzialy.length ? summary(s.id, allUnits(s), 0) : null;
@@ -4102,6 +4102,29 @@ function schemTraf(ok) {
   if (ok) { sx.combo = (sx.combo || 0) + 1; sx.maxCombo = Math.max(sx.maxCombo || 0, sx.combo); } else sx.combo = 0;
 }
 
+// Schemat cyklu generowany z kroków (styl v2): pierścień etapów z przepływem; numer = etap na liście.
+const KOL_V2 = ['zie', 'nie', 'pom', 'fio', 'cze', 'zol'];
+function schematCyklSvg(x) {
+  const n = x.kroki.length, R = n > 6 ? 108 : 96, cx = 200, cy = 150, r = 19;
+  const p = (i, d = 0) => { const a = (-90 + (360 * i) / n) * Math.PI / 180 + d; return [cx + R * Math.cos(a), cy + R * Math.sin(a)]; };
+  const kat = Math.asin((r + 7) / R);
+  let o = `<circle cx="${cx}" cy="${cy}" r="${R}" style="fill:var(--sch-cyto);stroke:none"/>`;
+  for (let i = 0; i < n; i++) {
+    const [x0, y0] = p(i, kat), [x1, y1] = p(i + 1, -kat - 0.06), kol = KOL_V2[i % 6];
+    const a = Math.atan2(y1 - cy, x1 - cx) + Math.PI / 2, ah = (dx, dy) => `${(x1 + dx).toFixed(1)} ${(y1 + dy).toFixed(1)}`;
+    const c = Math.cos(a), sn = Math.sin(a);
+    o += `<g class="k-${kol}"><path class="l" style="stroke-width:3;fill:none" d="M${x0.toFixed(1)} ${y0.toFixed(1)} A${R} ${R} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}"/>`
+      + `<path class="flow thin" d="M${x0.toFixed(1)} ${y0.toFixed(1)} A${R} ${R} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}"/>`
+      + `<path class="p" style="stroke:none;fill:var(--k)" d="M${ah(c * 8, sn * 8)} L${ah(-sn * 6 - c * 3, c * 6 - sn * 3)} L${ah(sn * 6 - c * 3, -c * 6 - sn * 3)}Z"/></g>`;
+  }
+  x.kroki.forEach((_, i) => {
+    const [px, py] = p(i);
+    o += `<g class="k-${KOL_V2[i % 6]}" data-krok="${i}"><circle class="w" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${r}" style="stroke-width:2.4"/><text class="tx-b" x="${px.toFixed(1)}" y="${(py + 5).toFixed(1)}" text-anchor="middle">${i + 1}</text></g>`;
+  });
+  o += `<g class="k-neu"><text class="tx-m" x="${cx}" y="${cy + 4}" text-anchor="middle">${n} etap${n < 5 ? 'y' : 'ów'}</text></g>`;
+  return `<figure class="schem-fig schem-auto"><svg viewBox="0 0 400 300" role="img" aria-label="${esc(x.tytul)}">${o}</svg></figure>`;
+}
+
 function schematKroki(x) {
   const cyc = x.typ === 'cykl';
   return `<ol class="schem-steps ${cyc ? 'cyc' : ''}">${x.kroki.map((k, i) => `<li><span class="st-n">${i + 1}</span><span class="st-t"><b>${esc(k.t)}</b>${k.d ? `<small>${esc(k.d)}</small>` : ''}</span></li>`).join('')}</ol>
@@ -4128,12 +4151,21 @@ function viewSchemat(sid, uid, xid, tryb) {
       : schematKroki(x);
     app.innerHTML = `${head}
       ${x.opis ? `<p class="lead">${esc(x.opis)}</p>` : ''}
-      ${x.typ === 'rysunek' || x.svg ? schematSvg(x, { labels: false, explore: x.typ === 'rysunek' }) : ''}
+      ${x.typ === 'rysunek' || x.svg ? schematSvg(x, { labels: false, explore: x.typ === 'rysunek' }) : x.typ === 'cykl' ? schematCyklSvg(x) : ''}
       ${x.typ === 'rysunek' ? '<div class="card schem-info" aria-live="polite"><p class="muted">Dotknij numeru na rysunku albo nazwy na liście, żeby zobaczyć, czym jest dany element.</p></div>' : ''}
       ${legenda}
       ${x.uwaga ? `<div class="card schem-tip"><strong>Na maturze</strong><p>${esc(x.uwaga)}</p></div>` : ''}
       <div class="actions"><a class="btn btn-primary btn-xl" href="${base}/cwicz">${ICONS.play}<span>${x.typ === 'rysunek' ? 'Podpisz elementy' : 'Ułóż etapy'}<small>${r ? `najlepszy wynik ${pct(r.best)}%` : 'sprawdź, czy pamiętasz'}</small></span></a></div>
       <div class="review-foot">${sourceTag(x.zrodlo || 'Opracowanie IndexLab') || '<span></span>'}${reportBtn(reportHref(s, u, 'schemat', { id: x.id, przod: x.tytul }))}</div>`;
+    if (x.typ !== 'rysunek') {
+      const lis = [...app.querySelectorAll('.schem-steps li')];
+      const zaznacz = (i) => {
+        lis.forEach((l, j) => l.classList.toggle('on', j === i));
+        app.querySelectorAll('.schem-auto [data-krok]').forEach((g) => g.classList.toggle('on', +g.dataset.krok === i));
+      };
+      app.querySelectorAll('.schem-auto [data-krok]').forEach((g) => g.addEventListener('click', () => { zaznacz(+g.dataset.krok); lis[+g.dataset.krok]?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }));
+      lis.forEach((l, i) => l.addEventListener('click', () => zaznacz(i)));
+    }
     if (x.typ === 'rysunek') {
       const info = app.querySelector('.schem-info');
       const fig = app.querySelector('.schem-fig');
@@ -4610,6 +4642,8 @@ async function startTresci() {
     await Promise.race([dostep.odswiez(), new Promise((r) => setTimeout(r, 10000))]).catch(() => null);
     zrodlo = await dostep.pobierzTresci();
   }
+  // aplikacja kursowa nie ma plików przedmioty/ — bez treści z bazy nie próbuj ich pobierać (dawny błąd „index.json 404”)
+  if (!zrodlo && APL.tryb === 'kurs') throw new Error('Brak połączenia z serwerem kursów.');
   const wpisy = await loadIndex(zrodlo);
   subjects = wpisy.map((w) => w.stub).sort((a, b) => a.nazwa.localeCompare(b.nazwa, 'pl'));
   loadErrors = takeErrors();

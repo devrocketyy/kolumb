@@ -540,56 +540,56 @@
      "tytul": "Chromosom metafazowy",
      "opis": "Chromosom zbudowany z dwóch chromatyd siostrzanych.",
      "uwaga": "Chromosom metafazowy ma dwie chromatydy, bo DNA zostało powielone w fazie S. Po anafazie każda chromatyda staje się osobnym chromosomem.",
-     "svg": "<path data-z=\"0\" class=\"f\" d=\"M182 30 Q170 30 170 45 L174 135 Q177 146 174 157 L169 266 Q169 282 182 282 Q195 282 195 266 L190 157 Q187 146 190 135 L194 45 Q194 30 182 30 Z\"/><path class=\"f\" d=\"M218 30 Q206 30 206 45 L210 135 Q213 146 210 157 L205 266 Q205 282 218 282 Q231 282 231 266 L226 157 Q223 146 226 135 L230 45 Q230 30 218 30 Z\"/><ellipse data-z=\"1\" class=\"f2\" cx=\"200\" cy=\"146\" rx=\"20\" ry=\"9\"/><rect class=\"d\" x=\"166\" y=\"139\" width=\"6\" height=\"14\" rx=\"1\"/><rect class=\"d\" x=\"228\" y=\"139\" width=\"6\" height=\"14\" rx=\"1\"/><rect class=\"d\" x=\"174\" y=\"30\" width=\"16\" height=\"5\" rx=\"2\"/><rect class=\"d\" x=\"210\" y=\"30\" width=\"16\" height=\"5\" rx=\"2\"/><rect class=\"d\" x=\"171\" y=\"277\" width=\"22\" height=\"5\" rx=\"2\"/><rect class=\"d\" x=\"207\" y=\"277\" width=\"22\" height=\"5\" rx=\"2\"/><path class=\"s2\" d=\"M250 34 l8 0 l0 100 l-8 0 M250 160 l8 0 l0 118 l-8 0\"/>",
+     "svg": "<g class=\"k-fio\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:34\" d=\"M178 28 C186 70 192 96 194 110 C192 130 182 200 170 272\"/><path class=\"l\" style=\"stroke-width:34\" d=\"M 222 28 C 214 70 208 96 206 110 C 208 130 218 200 230 272\"/><path class=\"l\" style=\"stroke:var(--kk);stroke-width:28\" d=\"M178 28 C186 70 192 96 194 110 C192 130 182 200 170 272\"/><path class=\"l\" style=\"stroke:var(--kk);stroke-width:28\" d=\"M 222 28 C 214 70 208 96 206 110 C 208 130 218 200 230 272\"/></g><g class=\"k-fio\" data-z=\"3\"><circle class=\"p\" cx=\"178\" cy=\"28\" r=\"13\"/><circle class=\"p\" cx=\"222\" cy=\"28\" r=\"13\"/><circle class=\"p\" cx=\"170\" cy=\"272\" r=\"13\"/><circle class=\"p\" cx=\"230\" cy=\"272\" r=\"13\"/></g><g class=\"k-neu\" data-z=\"1\"><ellipse cx=\"200\" cy=\"110\" rx=\"12\" ry=\"12\" style=\"fill:transparent\"/></g><g class=\"k-pom\" data-z=\"2\"><rect class=\"w\" x=\"168\" y=\"100\" width=\"7\" height=\"20\" rx=\"2\"/><rect class=\"w\" x=\"225\" y=\"100\" width=\"7\" height=\"20\" rx=\"2\"/></g><g class=\"k-neu\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:1.8\" d=\"M118 16 L110 16 L110 100 L118 100\"/></g><g class=\"k-neu\" data-z=\"5\"><path class=\"l\" style=\"stroke-width:1.8\" d=\"M118 120 L110 120 L110 284 L118 284\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 182,
-       "y": 220,
-       "lx": 100,
-       "ly": 220,
+       "x": 183,
+       "y": 200,
+       "lx": 183,
+       "ly": 200,
        "n": "Chromatyda",
        "d": "jedna cząsteczka DNA"
       },
       {
        "x": 200,
-       "y": 146,
-       "lx": 100,
-       "ly": 146,
+       "y": 110,
+       "lx": 200,
+       "ly": 110,
        "n": "Centromer (przewężenie pierwotne)",
        "d": "łączy chromatydy siostrzane"
       },
       {
-       "x": 231,
-       "y": 146,
-       "lx": 320,
-       "ly": 200,
+       "x": 228,
+       "y": 110,
+       "lx": 228,
+       "ly": 110,
        "n": "Kinetochor",
        "d": "miejsce przyczepu włókien wrzeciona"
       },
       {
-       "x": 182,
-       "y": 32,
-       "lx": 100,
-       "ly": 30,
+       "x": 230,
+       "y": 272,
+       "lx": 230,
+       "ly": 272,
        "n": "Telomer",
        "d": "chroni końce chromosomu"
       },
       {
-       "x": 258,
-       "y": 84,
-       "lx": 330,
-       "ly": 84,
+       "x": 110,
+       "y": 58,
+       "lx": 110,
+       "ly": 58,
        "n": "Ramię krótkie (p)",
-       "d": ""
+       "d": "część chromosomu nad centromerem"
       },
       {
-       "x": 258,
-       "y": 220,
-       "lx": 330,
-       "ly": 260,
+       "x": 110,
+       "y": 200,
+       "lx": 110,
+       "ly": 200,
        "n": "Ramię długie (q)",
-       "d": ""
+       "d": "część chromosomu pod centromerem"
       }
      ]
     }
@@ -1039,70 +1039,70 @@
      "tytul": "Widełki replikacyjne",
      "opis": "Replikacja DNA w obrębie widełek.",
      "uwaga": "Fragmenty Okazakiego powstają, bo polimeraza syntetyzuje tylko w kierunku 5′→3′, a nić opóźniona biegnie przeciwnie do ruchu widełek.",
-     "svg": "<line class=\"s\" x1=\"20\" y1=\"140\" x2=\"150\" y2=\"140\"/><line class=\"s\" x1=\"20\" y1=\"160\" x2=\"150\" y2=\"160\"/><line class=\"s2\" x1=\"28\" y1=\"140\" x2=\"28\" y2=\"160\"/><line class=\"s2\" x1=\"40\" y1=\"140\" x2=\"40\" y2=\"160\"/><line class=\"s2\" x1=\"52\" y1=\"140\" x2=\"52\" y2=\"160\"/><line class=\"s2\" x1=\"64\" y1=\"140\" x2=\"64\" y2=\"160\"/><line class=\"s2\" x1=\"76\" y1=\"140\" x2=\"76\" y2=\"160\"/><line class=\"s2\" x1=\"88\" y1=\"140\" x2=\"88\" y2=\"160\"/><line class=\"s2\" x1=\"100\" y1=\"140\" x2=\"100\" y2=\"160\"/><line class=\"s2\" x1=\"112\" y1=\"140\" x2=\"112\" y2=\"160\"/><line class=\"s2\" x1=\"124\" y1=\"140\" x2=\"124\" y2=\"160\"/><line class=\"s2\" x1=\"136\" y1=\"140\" x2=\"136\" y2=\"160\"/><line class=\"s2\" x1=\"148\" y1=\"140\" x2=\"148\" y2=\"160\"/><line class=\"s\" x1=\"150\" y1=\"140\" x2=\"380\" y2=\"50\"/><line class=\"s\" x1=\"150\" y1=\"160\" x2=\"380\" y2=\"250\"/><line data-z=\"2\" x1=\"190\" y1=\"163.7\" x2=\"380\" y2=\"238.0\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"185\" y1=\"138.3\" x2=\"235\" y2=\"118.7\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"185\" y1=\"138.3\" x2=\"195\" y2=\"134.4\" stroke=\"var(--text-2)\" stroke-width=\"6\"/><line data-z=\"3\" x1=\"250\" y1=\"112.9\" x2=\"300\" y2=\"93.3\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"250\" y1=\"112.9\" x2=\"260\" y2=\"109.0\" stroke=\"var(--text-2)\" stroke-width=\"6\"/><line data-z=\"7\" x1=\"315\" y1=\"87.4\" x2=\"365\" y2=\"67.9\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"315\" y1=\"87.4\" x2=\"325\" y2=\"83.5\" stroke=\"var(--text-2)\" stroke-width=\"6\"/><path data-z=\"0\" class=\"f2\" d=\"M138 150 L166 132 L166 168 Z\"/><ellipse data-z=\"5\" class=\"f\" cx=\"200\" cy=\"167.6\" rx=\"14\" ry=\"9\"/><circle class=\"d\" cx=\"176\" cy=\"123.82608695652175\" r=\"3.5\"/><circle class=\"d\" cx=\"186\" cy=\"119.91304347826087\" r=\"3.5\"/><circle class=\"d\" cx=\"178\" cy=\"176.95652173913044\" r=\"3.5\"/><text class=\"t\" x=\"20\" y=\"128\">kierunek ruchu widełek ←</text>",
+     "svg": "<g class=\"k-neu\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3\" d=\"M392 140 L262 140 M392 160 L262 160\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M276 142 L276 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M286 142 L286 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M296 142 L296 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M306 142 L306 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M316 142 L316 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M326 142 L326 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M336 142 L336 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M346 142 L346 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M356 142 L356 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M366 142 L366 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M376 142 L376 158\"/><path class=\"l\" style=\"stroke-width:1;opacity:.6\" d=\"M386 142 L386 158\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M262 140 C232 140 222 90 182 90 L10 90 M262 160 C232 160 222 210 182 210 L10 210\"/></g><g class=\"k-zie\" data-z=\"2\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M14 102 L151.0 102.0\"/><polygon class=\"p\" points=\"160.0,102.0 151.0,107.0 151.0,97.0\"/></g></g><g class=\"k-zie\" data-z=\"7\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M98 198 L35.0 198.0\"/><polygon class=\"p\" points=\"26.0,198.0 35.0,193.0 35.0,203.0\"/></g><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M196 198 L183.0 198.0\"/><polygon class=\"p\" points=\"174.0,198.0 183.0,193.0 183.0,203.0\"/></g></g><g class=\"k-zie\" data-z=\"3\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M162 198 L121.0 198.0\"/><polygon class=\"p\" points=\"112.0,198.0 121.0,193.0 121.0,203.0\"/></g></g><g class=\"k-cze\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:5\" d=\"M86 198 L98 198\"/><path class=\"l\" style=\"stroke-width:5\" d=\"M150 198 L162 198\"/><path class=\"l\" style=\"stroke-width:5\" d=\"M186 198 L196 198\"/></g><g class=\"k-nie\" data-z=\"5\"><ellipse class=\"w\" cx=\"174\" cy=\"102\" rx=\"14\" ry=\"10\"/><ellipse class=\"w\" cx=\"22\" cy=\"198\" rx=\"12\" ry=\"9\"/></g><g class=\"k-fio\" data-z=\"6\"><circle class=\"w\" cx=\"238\" cy=\"174\" r=\"5\"/><circle class=\"w\" cx=\"226\" cy=\"190\" r=\"5\"/><circle class=\"w\" cx=\"212\" cy=\"202\" r=\"5\"/></g><g class=\"k-pom\" data-z=\"0\"><ellipse class=\"w\" cx=\"258\" cy=\"150\" rx=\"13\" ry=\"22\"/></g><text class=\"tx-m\" x=\"390\" y=\"132\" text-anchor=\"end\">5′</text><text class=\"tx-m\" x=\"390\" y=\"178\" text-anchor=\"end\">3′</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 152,
+       "x": 258,
        "y": 150,
-       "lx": 90,
-       "ly": 220,
+       "lx": 258,
+       "ly": 150,
        "n": "Helikaza",
        "d": "rozplata podwójną helisę"
       },
       {
-       "x": 80,
+       "x": 330,
        "y": 150,
-       "lx": 40,
-       "ly": 270,
+       "lx": 330,
+       "ly": 150,
        "n": "Nić macierzysta (podwójna helisa)",
-       "d": ""
+       "d": "jeszcze nierozplecione DNA"
       },
       {
-       "x": 300,
-       "y": 207,
-       "lx": 300,
-       "ly": 285,
+       "x": 90,
+       "y": 102,
+       "lx": 90,
+       "ly": 102,
        "n": "Nić wiodąca",
        "d": "synteza ciągła"
       },
       {
-       "x": 275,
-       "y": 103.08695652173913,
-       "lx": 320,
-       "ly": 20,
+       "x": 130,
+       "y": 198,
+       "lx": 130,
+       "ly": 198,
        "n": "Fragment Okazakiego",
        "d": "odcinek nici opóźnionej"
       },
       {
-       "x": 189,
-       "y": 136.73913043478262,
-       "lx": 210,
-       "ly": 30,
+       "x": 156,
+       "y": 198,
+       "lx": 156,
+       "ly": 198,
        "n": "Starter RNA",
        "d": "synteza przez prymazę"
       },
       {
-       "x": 200,
-       "y": 167.56521739130434,
-       "lx": 120,
-       "ly": 285,
+       "x": 174,
+       "y": 102,
+       "lx": 174,
+       "ly": 102,
        "n": "Polimeraza DNA",
        "d": "dobudowuje nukleotydy do końca 3′"
       },
       {
-       "x": 181,
-       "y": 121.86956521739131,
-       "lx": 100,
-       "ly": 60,
+       "x": 238,
+       "y": 174,
+       "lx": 238,
+       "ly": 174,
        "n": "Białka SSB",
        "d": "stabilizują pojedyncze nici"
       },
       {
-       "x": 355,
-       "y": 72,
-       "lx": 385,
-       "ly": 120,
+       "x": 60,
+       "y": 198,
+       "lx": 60,
+       "ly": 198,
        "n": "Nić opóźniona",
        "d": "synteza nieciągła"
       }
@@ -1689,6 +1689,57 @@
     }
    ],
    "schematy": [
+    {
+     "id": "sbf454209",
+     "typ": "rysunek",
+     "tytul": "Zmiana ilości DNA w cyklu komórkowym",
+     "opis": "Ilość DNA w jądrze komórki diploidalnej w kolejnych fazach cyklu — wykres autorski IndexLab.",
+     "uwaga": "Po fazie S chromosomy mają po dwie chromatydy (4c), ale liczba chromosomów się nie zmienia (2n). Komórki trwale niedzielące się wychodzą z cyklu do fazy G0.",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 22 L50 262 L384 262\"/><polygon class=\"p\" points=\"50,16 46,25 54,25\"/><polygon class=\"p\" points=\"390,262 381,258 381,266\"/></g><text class=\"tx-m\" x=\"384\" y=\"284\" text-anchor=\"end\">czas</text><text class=\"tx-m\" x=\"58\" y=\"26\" text-anchor=\"start\">ilość DNA</text><text class=\"tx-b\" x=\"44\" y=\"205\" text-anchor=\"end\">2c</text><text class=\"tx-b\" x=\"44\" y=\"105\" text-anchor=\"end\">4c</text><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;stroke-dasharray:4 4;opacity:.6\" d=\"M50 200 L384 200 M50 100 L384 100\"/></g><g class=\"k-fio\" data-z=\"3\"><rect class=\"w\" style=\"stroke:none;opacity:.8\" x=\"290\" y=\"30\" width=\"44\" height=\"232\"/></g><g class=\"k-zie\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:4\" d=\"M56 200 L140 200\"/></g><g class=\"k-nie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4\" d=\"M140 200 L220 100\"/></g><g class=\"k-pom\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4\" d=\"M220 100 L290 100\"/></g><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:4\" d=\"M290 100 L330 100\"/></g><g class=\"k-cze\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:4\" d=\"M330 100 L330 200 L380 200\"/></g><text class=\"tx-m\" x=\"98\" y=\"280\" text-anchor=\"middle\">G1</text><text class=\"tx-m\" x=\"180\" y=\"280\" text-anchor=\"middle\">S</text><text class=\"tx-m\" x=\"255\" y=\"280\" text-anchor=\"middle\">G2</text><text class=\"tx-m\" x=\"312\" y=\"280\" text-anchor=\"middle\">M</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 98,
+       "y": 200,
+       "lx": 98,
+       "ly": 200,
+       "n": "Faza G1",
+       "d": "Wzrost komórki, synteza białek — DNA 2c"
+      },
+      {
+       "x": 180,
+       "y": 150,
+       "lx": 180,
+       "ly": 150,
+       "n": "Faza S",
+       "d": "Replikacja DNA — ilość rośnie z 2c do 4c"
+      },
+      {
+       "x": 255,
+       "y": 100,
+       "lx": 255,
+       "ly": 100,
+       "n": "Faza G2",
+       "d": "Przygotowanie do podziału — DNA 4c"
+      },
+      {
+       "x": 312,
+       "y": 60,
+       "lx": 312,
+       "ly": 60,
+       "n": "Mitoza",
+       "d": "Rozdział chromatyd siostrzanych do jąder potomnych"
+      },
+      {
+       "x": 330,
+       "y": 160,
+       "lx": 330,
+       "ly": 160,
+       "n": "Cytokineza",
+       "d": "Podział cytoplazmy — każda komórka ma znów 2c"
+      }
+     ]
+    },
     {
      "id": "s9e2034f8",
      "typ": "cykl",
@@ -2607,6 +2658,57 @@
    ],
    "schematy": [
     {
+     "id": "s3ebfe19a",
+     "typ": "rysunek",
+     "tytul": "Metafaza mitozy a metafaza I mejozy",
+     "opis": "Ułożenie chromosomów w płaszczyźnie równikowej komórki (2n = 4) — rysunek autorski IndexLab.",
+     "uwaga": "W metafazie mitozy w płaszczyźnie równikowej ustawiają się pojedyncze chromosomy, w metafazie I mejozy — pary chromosomów homologicznych (biwalenty). Dlatego mejoza I redukuje liczbę chromosomów o połowę.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-b\" x=\"100\" y=\"28\" text-anchor=\"middle\">mitoza</text><text class=\"tx-b\" x=\"300\" y=\"28\" text-anchor=\"middle\">mejoza I</text><g class=\"k-neu\"><ellipse class=\"l\" style=\"fill:none;stroke-width:2\" cx=\"100\" cy=\"150\" rx=\"92\" ry=\"104\"/><ellipse class=\"l\" style=\"fill:none;stroke-width:2\" cx=\"300\" cy=\"150\" rx=\"92\" ry=\"104\"/></g><g class=\"k-neu\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:1;opacity:.7;fill:none\" d=\"M20 150 Q70 60 100 60 Q130 60 180 150\"/><path class=\"l\" style=\"stroke-width:1;opacity:.7;fill:none\" d=\"M20 150 Q70 110 100 110 Q130 110 180 150\"/><path class=\"l\" style=\"stroke-width:1;opacity:.7;fill:none\" d=\"M20 150 Q70 190 100 190 Q130 190 180 150\"/><path class=\"l\" style=\"stroke-width:1;opacity:.7;fill:none\" d=\"M20 150 Q70 240 100 240 Q130 240 180 150\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.7;fill:none\" d=\"M220 150 Q270 60 300 60 Q330 60 380 150\"/><path class=\"l\" style=\"stroke-width:1;opacity:.7;fill:none\" d=\"M220 150 Q270 110 300 110 Q330 110 380 150\"/><path class=\"l\" style=\"stroke-width:1;opacity:.7;fill:none\" d=\"M220 150 Q270 190 300 190 Q330 190 380 150\"/><path class=\"l\" style=\"stroke-width:1;opacity:.7;fill:none\" d=\"M220 150 Q270 240 300 240 Q330 240 380 150\"/></g><g class=\"k-pom\" data-z=\"1\"><rect class=\"p\" x=\"16\" y=\"146\" width=\"10\" height=\"8\"/><rect class=\"p\" x=\"174\" y=\"146\" width=\"10\" height=\"8\"/></g><g class=\"k-pom\"><rect class=\"p\" x=\"216\" y=\"146\" width=\"10\" height=\"8\"/><rect class=\"p\" x=\"374\" y=\"146\" width=\"10\" height=\"8\"/></g><g class=\"k-fio\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:1.6;stroke-dasharray:5 4\" d=\"M100 46 L100 254\"/></g><g class=\"k-cze\" data-z=\"3\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:6.0;stroke-linecap:round\" d=\"M94.0 70.0 L106.0 98.0 M106.0 70.0 L94.0 98.0\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:6.0;stroke-linecap:round\" d=\"M94.0 200.0 L106.0 228.0 M106.0 200.0 L94.0 228.0\"/></g></g><g class=\"k-neu\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:4.199999999999999;stroke-linecap:round\" d=\"M95.8 118.2 L104.2 137.8 M104.2 118.2 L95.8 137.8\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:4.199999999999999;stroke-linecap:round\" d=\"M95.8 162.2 L104.2 181.8 M104.2 162.2 L95.8 181.8\"/></g></g><g class=\"k-cze\" data-z=\"4\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:6.0;stroke-linecap:round\" d=\"M282.0 78.0 L294.0 106.0 M294.0 78.0 L282.0 106.0\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:6.0;stroke-linecap:round\" d=\"M306.0 78.0 L318.0 106.0 M318.0 78.0 L306.0 106.0\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:4.199999999999999;stroke-linecap:round\" d=\"M283.8 186.2 L292.2 205.8 M292.2 186.2 L283.8 205.8\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:4.199999999999999;stroke-linecap:round\" d=\"M307.8 186.2 L316.2 205.8 M316.2 186.2 L307.8 205.8\"/></g></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 100,
+       "y": 150,
+       "lx": 100,
+       "ly": 150,
+       "n": "Wrzeciono podziałowe",
+       "d": "Mikrotubule łączą kinetochory z biegunami"
+      },
+      {
+       "x": 21,
+       "y": 150,
+       "lx": 21,
+       "ly": 150,
+       "n": "Centriole",
+       "d": "Na biegunach komórki zwierzęcej"
+      },
+      {
+       "x": 100,
+       "y": 260,
+       "lx": 100,
+       "ly": 260,
+       "n": "Płytka metafazowa",
+       "d": "Płaszczyzna równikowa komórki"
+      },
+      {
+       "x": 100,
+       "y": 84,
+       "lx": 100,
+       "ly": 84,
+       "n": "Chromosom z dwiema chromatydami",
+       "d": "W mitozie ustawia się pojedynczo"
+      },
+      {
+       "x": 300,
+       "y": 92,
+       "lx": 300,
+       "ly": 92,
+       "n": "Biwalent",
+       "d": "Para chromosomów homologicznych — tylko w mejozie I"
+      }
+     ]
+    },
+    {
      "id": "saf1eb42d",
      "typ": "proces",
      "tytul": "Fazy mitozy",
@@ -3225,6 +3327,57 @@
     }
    ],
    "schematy": [
+    {
+     "id": "s7dafca01",
+     "typ": "rysunek",
+     "tytul": "Apoptoza a nekroza",
+     "opis": "Porównanie zaprogramowanej śmierci komórki i martwicy — rysunek autorski IndexLab.",
+     "uwaga": "Apoptoza to uporządkowany proces (kaspazy) — nie wywołuje stanu zapalnego, usuwa np. błony między palcami zarodka i komórki z uszkodzonym DNA. Nekroza jest niekontrolowana i powoduje zapalenie.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-b\" x=\"10\" y=\"24\" text-anchor=\"start\">apoptoza</text><text class=\"tx-b\" x=\"10\" y=\"184\" text-anchor=\"start\">nekroza</text><g class=\"k-neu\"><circle class=\"w\" cx=\"50\" cy=\"90\" r=\"30\"/><g class=\"k-nie\"><circle class=\"w\" cx=\"50\" cy=\"90\" r=\"11.4\"/></g></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M86 90 L101.0 90.0\"/><polygon class=\"p\" points=\"110.0,90.0 101.0,95.0 101.0,85.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M186 90 L201.0 90.0\"/><polygon class=\"p\" points=\"210.0,90.0 201.0,95.0 201.0,85.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M86 240 L117.0 240.0\"/><polygon class=\"p\" points=\"126.0,240.0 117.0,245.0 117.0,235.0\"/></g></g><g class=\"k-zie\" data-z=\"0\"><g class=\"k-zie\"><circle class=\"w\" cx=\"148\" cy=\"90\" r=\"22\"/><g class=\"k-nie\"><circle class=\"w\" cx=\"148\" cy=\"90\" r=\"8.4\"/></g></g><circle class=\"w\" cx=\"170.6\" cy=\"98.2\" r=\"6\"/><circle class=\"w\" cx=\"143.8\" cy=\"113.6\" r=\"6\"/><circle class=\"w\" cx=\"125.4\" cy=\"81.8\" r=\"6\"/><circle class=\"w\" cx=\"156.2\" cy=\"67.4\" r=\"6\"/></g><g class=\"k-zie\" data-z=\"1\"><g class=\"k-zie\"><circle class=\"w\" cx=\"226\" cy=\"74\" r=\"9\"/></g><g class=\"k-zie\"><circle class=\"w\" cx=\"244\" cy=\"94\" r=\"9\"/></g><g class=\"k-zie\"><circle class=\"w\" cx=\"224\" cy=\"110\" r=\"9\"/></g></g><g class=\"k-fio\" data-z=\"2\"><path class=\"w\" d=\"M300 70 C330 40 390 60 384 100 C380 140 320 140 306 116 C326 112 330 80 300 70Z\"/><g class=\"k-zie\"><circle class=\"w\" cx=\"334\" cy=\"96\" r=\"8\"/></g></g><g class=\"k-neu\"><circle class=\"w\" cx=\"50\" cy=\"240\" r=\"30\"/><g class=\"k-nie\"><circle class=\"w\" cx=\"50\" cy=\"240\" r=\"11.4\"/></g></g><g class=\"k-cze\" data-z=\"3\"><g class=\"k-cze\"><circle class=\"w\" cx=\"176\" cy=\"240\" r=\"44\"/><g class=\"k-nie\"><circle class=\"w\" cx=\"176\" cy=\"240\" r=\"16.7\"/></g></g></g><g class=\"k-cze\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:2.4;stroke-dasharray:6 5;fill:none\" d=\"M270 240 m-36 0 a36 36 0 1 0 72 0 a36 36 0 1 0 -72 0\"/><circle class=\"p\" cx=\"320\" cy=\"210\" r=\"3\"/><circle class=\"p\" cx=\"330\" cy=\"250\" r=\"3\"/><circle class=\"p\" cx=\"316\" cy=\"280\" r=\"3\"/><circle class=\"p\" cx=\"346\" cy=\"230\" r=\"3\"/><circle class=\"p\" cx=\"230\" cy=\"290\" r=\"3\"/></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2\" d=\"M222 240 L223.0 240.0\"/><polygon class=\"p\" points=\"232.0,240.0 223.0,245.0 223.0,235.0\"/></g></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 148,
+       "y": 90,
+       "lx": 148,
+       "ly": 90,
+       "n": "Obkurczanie i pęcherzykowanie",
+       "d": "Komórka maleje, błona tworzy uwypuklenia"
+      },
+      {
+       "x": 234,
+       "y": 92,
+       "lx": 234,
+       "ly": 92,
+       "n": "Ciałka apoptotyczne",
+       "d": "Fragmenty komórki otoczone błoną"
+      },
+      {
+       "x": 360,
+       "y": 90,
+       "lx": 360,
+       "ly": 90,
+       "n": "Fagocytoza",
+       "d": "Makrofag pochłania ciałka — bez stanu zapalnego"
+      },
+      {
+       "x": 176,
+       "y": 240,
+       "lx": 176,
+       "ly": 240,
+       "n": "Pęcznienie komórki",
+       "d": "Napływ wody, uszkodzenie organelli"
+      },
+      {
+       "x": 320,
+       "y": 250,
+       "lx": 320,
+       "ly": 250,
+       "n": "Wylanie zawartości",
+       "d": "Pęknięcie błony — reakcja zapalna"
+      }
+     ]
+    },
     {
      "id": "sdf43e036",
      "typ": "proces",

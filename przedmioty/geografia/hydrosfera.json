@@ -1423,50 +1423,51 @@
      "tytul": "Profil dna oceanu: szelf, stok, rów",
      "opis": "Schematyczny przekrój przez brzeg kontynentu i dno oceanu (pionowo przesadzony) — rysunek autorski IndexLab.",
      "uwaga": "Szelf to podwodne przedłużenie kontynentu — najbardziej produktywna biologicznie i gospodarczo część oceanu (np. Morze Północne, Zatoka Perska). Rowy oceaniczne występują głównie wokół Pacyfiku.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"60\"/><rect class=\"gw\" x=\"0\" y=\"60\" width=\"400\" height=\"240\"/><path class=\"gl ol\" d=\"M0 40 H60 L66 75 H120 L150 85 L200 220 L240 240 H290 L305 290 L315 290 L330 200 L360 150 L400 130 V300 H0 Z\"/><path class=\"dash\" d=\"M0 60 H400\"/><text class=\"ts\" x=\"392\" y=\"56\" text-anchor=\"end\">poziom morza</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"60\"/><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"60\" width=\"400\" height=\"240\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.4;stroke-dasharray:6 4\" d=\"M0 60 L400 60\"/></g><text class=\"tx-m\" x=\"392\" y=\"54\" text-anchor=\"end\">poziom morza</text><g class=\"k-pom\"><path class=\"w\" d=\"M0 300 L0 40 L60 40 L66 75 L120 75 L150 85 L200 220 L240 240 L290 240 L305 290 L315 290 L330 200 L360 150 L400 130 L400 300Z\"/></g><g class=\"k-zie\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:4\" d=\"M66 75 L150 85\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4\" d=\"M150 85 L200 220\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4\" d=\"M240 240 L290 240\"/></g><g class=\"k-nie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4\" d=\"M290 240 L305 290 L315 290 L330 200\"/></g><g class=\"k-cze\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:4\" d=\"M330 200 L360 150 L400 130\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M0 40 L60 40 L66 75 L0 75Z\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 100,
-       "y": 75,
-       "lx": 140,
-       "ly": 110,
+       "x": 104,
+       "y": 80,
+       "lx": 104,
+       "ly": 80,
        "n": "Szelf",
        "d": "Płytka część dna do ok. 200 m — łowiska, ropa i gaz"
       },
       {
        "x": 175,
-       "y": 140,
-       "lx": 200,
-       "ly": 160,
+       "y": 152,
+       "lx": 175,
+       "ly": 152,
        "n": "Stok kontynentalny",
        "d": "Stromy spadek do głębi oceanicznej"
       },
       {
        "x": 265,
        "y": 240,
-       "lx": 150,
-       "ly": 260,
+       "lx": 265,
+       "ly": 240,
        "n": "Równina abisalna",
        "d": "Płaskie dno na głębokości 4–6 km"
       },
       {
        "x": 310,
-       "y": 288,
-       "lx": 285,
-       "ly": 280,
+       "y": 272,
+       "lx": 310,
+       "ly": 272,
        "n": "Rów oceaniczny",
        "d": "Najgłębsze miejsca nad strefą subdukcji (do ok. 11 km)"
       },
       {
        "x": 360,
        "y": 150,
-       "lx": 340,
-       "ly": 100,
+       "lx": 360,
+       "ly": 150,
        "n": "Łuk wysp / góry",
        "d": "Wypiętrzenie po drugiej stronie rowu"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sa0638aab",
@@ -1474,50 +1475,51 @@
      "tytul": "Wiry prądów oceanicznych (model oceanu)",
      "opis": "Model krążenia wód powierzchniowych w oceanie między dwoma kontynentami — rysunek autorski IndexLab.",
      "uwaga": "Wiry oceaniczne napędzają pasaty i wiatry zachodnie, a siła Coriolisa skręca ruch wody. Efekt: zachodnie wybrzeża kontynentów w strefie zwrotnikowej są chłodne i suche (pustynie nadbrzeżne), wschodnie — ciepłe i wilgotne.",
-     "svg": "<rect class=\"gw\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"dash\" d=\"M0 150 H400\"/><text class=\"ts\" x=\"4\" y=\"146\">równik</text><path class=\"gl ol\" d=\"M0 20 H40 C50 80 45 220 35 280 H0 Z\"/><path class=\"gl ol\" d=\"M400 20 H360 C350 80 355 220 365 280 H400 Z\"/><path data-z=\"0\" class=\"hot\" fill=\"none\" d=\"M80 135 C75 100 85 70 110 58\" style=\"stroke-width:2.4\"/><path class=\"hot\" d=\"M84.0 90.0 L92.0 74.0\"/><path class=\"hot\" d=\"M91.6 81.0 L92.0 74.0 L86.7 78.5\"/><path data-z=\"4\" class=\"s\" fill=\"none\" d=\"M110 58 C170 45 240 45 290 58\" style=\"stroke-width:2.4\"/><path class=\"s\" d=\"M190.0 49.0 L215.0 49.0\"/><path class=\"s\" d=\"M208.6 51.7 L215.0 49.0 L208.6 46.3\"/><path data-z=\"1\" class=\"cold\" fill=\"none\" d=\"M290 58 C315 70 325 100 320 135\" style=\"stroke-width:2.4\"/><path class=\"cold\" d=\"M320.0 105.0 L321.0 122.0\"/><path class=\"cold\" d=\"M317.9 115.7 L321.0 122.0 L323.3 115.4\"/><path class=\"hot\" fill=\"none\" d=\"M320 135 C250 142 150 142 80 135\" style=\"stroke-width:2.4\"/><path class=\"hot\" d=\"M220.0 141.0 L190.0 141.0\"/><path class=\"hot\" d=\"M196.4 138.3 L190.0 141.0 L196.4 143.7\"/><path class=\"hot\" fill=\"none\" d=\"M80 165 C75 200 85 230 110 242\" style=\"stroke-width:2.4\"/><path class=\"hot\" d=\"M84.0 210.0 L92.0 226.0\"/><path class=\"hot\" d=\"M86.7 221.5 L92.0 226.0 L91.6 219.0\"/><path data-z=\"3\" class=\"s\" fill=\"none\" d=\"M110 242 C170 255 240 255 290 242\" style=\"stroke-width:2.4\"/><path class=\"s\" d=\"M190.0 251.0 L215.0 251.0\"/><path class=\"s\" d=\"M208.6 253.7 L215.0 251.0 L208.6 248.3\"/><path class=\"cold\" fill=\"none\" d=\"M290 242 C315 230 325 200 320 165\" style=\"stroke-width:2.4\"/><path class=\"cold\" d=\"M321.0 195.0 L320.0 178.0\"/><path class=\"cold\" d=\"M323.1 184.3 L320.0 178.0 L317.7 184.6\"/><path class=\"hot\" fill=\"none\" d=\"M320 165 C250 158 150 158 80 165\" style=\"stroke-width:2.4\"/><path class=\"hot\" d=\"M220.0 159.0 L190.0 159.0\"/><path class=\"hot\" d=\"M196.4 156.3 L190.0 159.0 L196.4 161.7\"/><text class=\"tb\" x=\"20\" y=\"14\">kontynent W</text><text class=\"tb\" x=\"380\" y=\"14\" text-anchor=\"end\">kontynent E</text>",
+     "svg": "<g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none;opacity:.8\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M0 0 L56 0 L56 300 L0 300Z\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M344 0 L400 0 L400 300 L344 300Z\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;stroke-dasharray:4 4;opacity:.6\" d=\"M56 150 L344 150\"/></g><g class=\"k-cze\" data-z=\"0\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M84 126 L84.0 49.0\"/><polygon class=\"p\" points=\"84.0,40.0 89.0,49.0 79.0,49.0\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M84 174 L84.0 251.0\"/><polygon class=\"p\" points=\"84.0,260.0 79.0,251.0 89.0,251.0\"/></g></g><g class=\"k-neu\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.6\" d=\"M100 28 L291.0 28.0\"/><polygon class=\"p\" points=\"300.0,28.0 291.0,33.0 291.0,23.0\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.6\" d=\"M100 272 L291.0 272.0\"/><polygon class=\"p\" points=\"300.0,272.0 291.0,277.0 291.0,267.0\"/></g></g><g class=\"k-nie\" data-z=\"1\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M316 40 L316.0 117.0\"/><polygon class=\"p\" points=\"316.0,126.0 311.0,117.0 321.0,117.0\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M316 260 L316.0 183.0\"/><polygon class=\"p\" points=\"316.0,174.0 321.0,183.0 311.0,183.0\"/></g></g><g class=\"k-zie\" data-z=\"2\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M300 136 L109.0 136.0\"/><polygon class=\"p\" points=\"100.0,136.0 109.0,131.0 109.0,141.0\"/></g><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M300 164 L109.0 164.0\"/><polygon class=\"p\" points=\"100.0,164.0 109.0,159.0 109.0,169.0\"/></g></g><g class=\"k-neu\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:2;fill:none;stroke-dasharray:3 5\" d=\"M240 82 A40 26 0 1 1 236 72\"/><polygon class=\"p\" points=\"236,72 228,64 226,78\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:2;fill:none;stroke-dasharray:3 5\" d=\"M240 218 A40 26 0 1 0 236 228\"/><polygon class=\"p\" points=\"236,228 228,236 226,222\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 82,
-       "y": 100,
-       "lx": 100,
-       "ly": 95,
+       "x": 84,
+       "y": 84,
+       "lx": 84,
+       "ly": 84,
        "n": "Prąd ciepły przy E brzegu",
        "d": "Wschodnie wybrzeża kontynentów: ciepłe prądy (Golfsztrom, Brazylijski)"
       },
       {
-       "x": 321,
-       "y": 100,
-       "lx": 300,
-       "ly": 75,
+       "x": 316,
+       "y": 84,
+       "lx": 316,
+       "ly": 84,
        "n": "Prąd zimny przy W brzegu",
        "d": "Zachodnie wybrzeża: zimne prądy (Kanaryjski, Kalifornijski)"
       },
       {
        "x": 200,
-       "y": 141,
-       "lx": 120,
-       "ly": 125,
+       "y": 136,
+       "lx": 200,
+       "ly": 136,
        "n": "Prądy równikowe",
        "d": "Pasaty pchają wodę ze wschodu na zachód"
       },
       {
-       "x": 250,
-       "y": 250,
+       "x": 200,
+       "y": 218,
        "lx": 200,
-       "ly": 280,
+       "ly": 218,
        "n": "Wir półkuli S",
        "d": "Krąży przeciwnie do ruchu wskazówek zegara"
       },
       {
-       "x": 250,
-       "y": 50,
-       "lx": 260,
-       "ly": 25,
+       "x": 200,
+       "y": 82,
+       "lx": 200,
+       "ly": 82,
        "n": "Wir półkuli N",
        "d": "Krąży zgodnie z ruchem wskazówek zegara"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sdabb902f",
@@ -1525,42 +1527,43 @@
      "tytul": "Powstawanie atolu (teoria Darwina)",
      "opis": "Etapy przekształcania wyspy wulkanicznej w atol — rysunek autorski IndexLab.",
      "uwaga": "Koralowce żyją tylko w ciepłej, płytkiej i przejrzystej wodzie, dlatego rosną ku górze, gdy dno osiada. Atole są typowe dla Pacyfiku i Oceanu Indyjskiego (Malediwy).",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect data-z=\"2\" class=\"gw\" x=\"0\" y=\"140\" width=\"400\" height=\"160\"/><path data-z=\"0\" class=\"gs ol\" d=\"M15 290 L58 40 L82 40 L125 290 Z\"/><path class=\"gc ol\" d=\"M30 140 h14 v10 h-14 Z M96 140 h14 v10 h-14 Z\"/><path data-z=\"1\" class=\"gs ol\" d=\"M145 290 L188 85 L212 85 L255 290 Z\"/><path class=\"gc ol\" d=\"M160 140 h14 v10 h-14 Z M226 140 h14 v10 h-14 Z\"/><path class=\"gs ol\" d=\"M275 290 L318 170 L342 170 L385 290 Z\"/><path class=\"gc ol\" d=\"M290 140 h14 v10 h-14 Z M356 140 h14 v10 h-14 Z\"/><path data-z=\"3\" class=\"gc ol\" d=\"M288 130 h18 v12 h-18 Z M354 130 h18 v12 h-18 Z\"/><text class=\"ts\" x=\"70\" y=\"292\" text-anchor=\"middle\">1</text><text class=\"ts\" x=\"200\" y=\"292\" text-anchor=\"middle\">2</text><text class=\"ts\" x=\"330\" y=\"292\" text-anchor=\"middle\">3</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"150\"/><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"150\" width=\"400\" height=\"150\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.4\" d=\"M133 20 L133 280 M266 20 L266 280\"/></g><text class=\"tx-b\" x=\"66\" y=\"30\" text-anchor=\"middle\">1</text><text class=\"tx-b\" x=\"200\" y=\"30\" text-anchor=\"middle\">2</text><text class=\"tx-b\" x=\"333\" y=\"30\" text-anchor=\"middle\">3</text><g class=\"k-zie\" data-z=\"0\"><path class=\"w\" d=\"M10 150 L49.2 70 L82.8 70 L122 150Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M8 150 L16 142 L26 150Z M106 150 L116 142 L124 150Z\"/></g><g class=\"k-neu\"><path class=\"w\" style=\"opacity:.5\" d=\"M140 260 L180 120 L220 120 L260 260Z\"/></g><g class=\"k-zie\" data-z=\"1\"><path class=\"w\" d=\"M178 150 L192 124 L208 124 L222 150Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M146 150 L152 134 L160 134 L166 150Z M234 150 L240 134 L248 134 L254 150Z\"/></g><g class=\"k-neu\"><path class=\"w\" style=\"opacity:.5\" d=\"M276 270 L312 170 L354 170 L390 270Z\"/></g><g class=\"k-nie\" data-z=\"2\"><rect class=\"w\" style=\"fill:var(--sch-cyto)\" x=\"296\" y=\"140\" width=\"74\" height=\"10\"/></g><g class=\"k-pom\" data-z=\"3\"><path class=\"w\" d=\"M276 152 L284 134 L296 134 L298 152Z M370 152 L372 134 L384 134 L392 152Z\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 70,
-       "y": 60,
-       "lx": 120,
-       "ly": 30,
+       "x": 66,
+       "y": 100,
+       "lx": 66,
+       "ly": 100,
        "n": "Wyspa wulkaniczna",
        "d": "Rafa obrzeżająca rośnie przy brzegu"
       },
       {
        "x": 200,
-       "y": 110,
-       "lx": 240,
-       "ly": 70,
+       "y": 130,
+       "lx": 200,
+       "ly": 130,
        "n": "Wulkan osiada",
        "d": "Wyspa się zanurza, rafa rośnie ku górze — rafa barierowa"
       },
       {
-       "x": 330,
-       "y": 150,
-       "lx": 280,
-       "ly": 230,
+       "x": 333,
+       "y": 145,
+       "lx": 333,
+       "ly": 145,
        "n": "Laguna",
        "d": "Wulkan pod wodą — w środku płytka laguna"
       },
       {
-       "x": 300,
-       "y": 135,
-       "lx": 350,
-       "ly": 95,
+       "x": 384,
+       "y": 130,
+       "lx": 384,
+       "ly": 130,
        "n": "Atol",
        "d": "Pierścień raf wystający nad poziom morza"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s7b248a3e",
@@ -1568,42 +1571,43 @@
      "tytul": "Pływy syzygijne i kwadraturowe",
      "opis": "Uproszczony układ Słońce–Ziemia–Księżyc (bez skali) i kształt „garbu” pływowego — rysunek autorski IndexLab.",
      "uwaga": "Pływy syzygijne występują dwa razy w miesiącu (nów i pełnia), kwadraturowe — w pierwszej i ostatniej kwadrze. W Bałtyku pływy są bardzo małe (kilka cm).",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><circle data-z=\"3\" class=\"hotf\" cx=\"30\" cy=\"80\" r=\"22\"/><circle class=\"hotf\" cx=\"30\" cy=\"225\" r=\"22\"/><ellipse class=\"gw ol\" cx=\"190\" cy=\"80\" rx=\"48\" ry=\"36\"/><circle class=\"gl ol\" cx=\"190\" cy=\"80\" r=\"26\"/><circle data-z=\"0\" class=\"gs2 ol\" cx=\"300\" cy=\"80\" r=\"10\"/><ellipse class=\"gw ol\" cx=\"190\" cy=\"225\" rx=\"36\" ry=\"46\"/><circle class=\"gl ol\" cx=\"190\" cy=\"225\" r=\"26\"/><circle data-z=\"1\" class=\"gs2 ol\" cx=\"190\" cy=\"160\" r=\"10\"/><path data-z=\"2\" class=\"dash\" d=\"M52 80 H290\"/><path class=\"dash\" d=\"M52 225 H160 M190 199 V170\"/><text class=\"tb\" x=\"390\" y=\"18\" text-anchor=\"end\">pływy syzygijne (nów, pełnia)</text><text class=\"tb\" x=\"390\" y=\"270\" text-anchor=\"end\">pływy kwadraturowe (kwadry)</text>",
+     "svg": "<g class=\"k-zol\" data-z=\"3\"><circle class=\"w\" cx=\"-10\" cy=\"150\" r=\"56\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;stroke-dasharray:4 6;opacity:.6\" d=\"M46 80 L360 80\"/></g><g class=\"k-nie\" data-z=\"2\"><ellipse class=\"w\" style=\"opacity:.9\" cx=\"200\" cy=\"80\" rx=\"46\" ry=\"30\"/></g><g class=\"k-zie\"><circle class=\"w\" cx=\"200\" cy=\"80\" r=\"26\"/></g><g class=\"k-neu\" data-z=\"0\"><circle class=\"w\" cx=\"340\" cy=\"80\" r=\"12\"/></g><g class=\"k-nie\"><ellipse class=\"w\" style=\"opacity:.9\" cx=\"200\" cy=\"216\" rx=\"38\" ry=\"32\"/></g><g class=\"k-zie\"><circle class=\"w\" cx=\"200\" cy=\"216\" r=\"26\"/></g><g class=\"k-neu\" data-z=\"1\"><circle class=\"w\" cx=\"200\" cy=\"284\" r=\"12\"/></g><text class=\"tx-m\" x=\"390\" y=\"30\" text-anchor=\"end\">syzygia</text><text class=\"tx-m\" x=\"390\" y=\"210\" text-anchor=\"end\">kwadratura</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 300,
+       "x": 340,
        "y": 80,
-       "lx": 275,
-       "ly": 120,
+       "lx": 340,
+       "ly": 80,
        "n": "Księżyc w linii",
        "d": "Przyciąganie Księżyca i Słońca sumuje się — największe pływy"
       },
       {
-       "x": 190,
-       "y": 160,
-       "lx": 165,
-       "ly": 170,
+       "x": 200,
+       "y": 284,
+       "lx": 200,
+       "ly": 284,
        "n": "Księżyc pod kątem 90°",
        "d": "Siły częściowo się znoszą — najmniejsze pływy"
       },
       {
-       "x": 238,
+       "x": 252,
        "y": 80,
-       "lx": 270,
-       "ly": 45,
+       "lx": 252,
+       "ly": 80,
        "n": "Wybrzuszenie wody",
        "d": "Ocean wydłużony wzdłuż linii przyciągania"
       },
       {
-       "x": 30,
-       "y": 80,
-       "lx": 60,
-       "ly": 30,
+       "x": 36,
+       "y": 150,
+       "lx": 36,
+       "ly": 150,
        "n": "Słońce",
        "d": "Wpływ ok. 2 razy słabszy niż Księżyca"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sdab9ba9d",
@@ -1611,50 +1615,51 @@
      "tytul": "Bałtyk w przekroju — haloklina i wlewy",
      "opis": "Uproszczony przekrój Bałtyku od Cieśnin Duńskich do Głębi Gotlandzkiej (głębokości przesadzone) — rysunek autorski IndexLab.",
      "uwaga": "Bałtyk jest morzem śródlądowym o słabej wymianie wód. Duże wlewy zdarzają się rzadko (co kilka–kilkanaście lat), dlatego w głębiach rozwijają się strefy beztlenowe, nasilane eutrofizacją.",
-     "svg": "<rect class=\"gk\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path data-z=\"0\" class=\"gw ol\" d=\"M0 60 H400 V150 C330 200 300 230 250 240 C200 250 150 200 100 180 C60 170 30 150 0 140 Z\"/><path data-z=\"2\" class=\"gw2\" d=\"M0 128 C60 150 100 168 140 190 C180 215 230 238 260 236 C300 220 340 190 400 152 V150 C380 140 300 135 260 140 C200 142 120 125 0 115 Z\"/><path data-z=\"1\" class=\"dash\" d=\"M0 118 C120 128 200 142 260 140 C300 136 380 140 400 150\"/><path class=\"gs ol\" d=\"M0 140 C30 150 60 170 100 180 C150 200 200 250 250 240 C300 230 330 200 400 150 V300 H0 Z\"/><path data-z=\"3\" class=\"hot\" d=\"M20.0 135.0 L120.0 170.0\"/><path class=\"hot\" d=\"M113.0 170.4 L120.0 170.0 L114.8 165.3\"/><path data-z=\"4\" class=\"cold\" d=\"M300.0 80.0 L60.0 80.0\"/><path class=\"cold\" d=\"M66.4 77.3 L60.0 80.0 L66.4 82.7\"/><text class=\"ts\" x=\"8\" y=\"52\">Cieśniny Duńskie</text><text class=\"ts\" x=\"300\" y=\"52\">Głębia Gotlandzka</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"60\"/><g class=\"k-nie\" data-z=\"0\"><rect class=\"w\" style=\"stroke:none;opacity:.8\" x=\"0\" y=\"60\" width=\"400\" height=\"90\"/></g><g class=\"k-fio\" data-z=\"2\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"150\" width=\"400\" height=\"150\"/></g><g class=\"k-fio\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:2.4;stroke-dasharray:7 4\" d=\"M120 150 L400 150\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 300 L0 120 L60 128 L90 112 L130 150 L200 200 L260 262 L320 272 L360 232 L400 205 L400 300Z\"/></g><g class=\"k-zie\" data-z=\"3\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M6 104 L88 104 L130 150 L202.9 206.5\"/><polygon class=\"p\" points=\"210.0,212.0 199.8,210.4 205.9,202.5\"/></g></g><g class=\"k-nie\" data-z=\"4\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M330 76 L49.0 76.0\"/><polygon class=\"p\" points=\"40.0,76.0 49.0,71.0 49.0,81.0\"/></g></g><text class=\"tx-m\" x=\"6\" y=\"50\" text-anchor=\"start\">Cieśniny Duńskie</text><text class=\"tx-m\" x=\"392\" y=\"50\" text-anchor=\"end\">Głębia Gotlandzka</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 200,
-       "y": 90,
-       "lx": 230,
-       "ly": 105,
+       "x": 250,
+       "y": 110,
+       "lx": 250,
+       "ly": 110,
        "n": "Wody powierzchniowe",
        "d": "Wysłodzone (ok. 7‰) — dopływ rzek, mały ubytek przez parowanie"
       },
       {
-       "x": 230,
-       "y": 140,
-       "lx": 160,
-       "ly": 115,
+       "x": 300,
+       "y": 150,
+       "lx": 300,
+       "ly": 150,
        "n": "Haloklina",
        "d": "Ok. 60–80 m — skok zasolenia, utrudnia mieszanie wód"
       },
       {
-       "x": 250,
-       "y": 215,
-       "lx": 225,
-       "ly": 260,
+       "x": 300,
+       "y": 220,
+       "lx": 300,
+       "ly": 220,
        "n": "Wody przydenne",
        "d": "Słone, często beztlenowe (siarkowodór) — martwe strefy"
       },
       {
-       "x": 70,
-       "y": 155,
-       "lx": 95,
-       "ly": 210,
+       "x": 120,
+       "y": 136,
+       "lx": 120,
+       "ly": 136,
        "n": "Wlew słonych wód",
        "d": "Z Morza Północnego przy silnych wiatrach zachodnich — dotlenia głębie"
       },
       {
-       "x": 180,
-       "y": 80,
-       "lx": 205,
-       "ly": 22,
+       "x": 186,
+       "y": 76,
+       "lx": 186,
+       "ly": 76,
        "n": "Odpływ wód wysłodzonych",
        "d": "Powierzchnią przez cieśniny do Morza Północnego"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s95082623",
@@ -1662,42 +1667,43 @@
      "tytul": "Upwelling u wybrzeży Peru (przekrój)",
      "opis": "Uproszczony przekrój przez strefę upwellingu przy zachodnim wybrzeżu Ameryki Pd. — rysunek autorski IndexLab.",
      "uwaga": "Zimne wody ochładzają powietrze nad wybrzeżem — brak konwekcji i opadów, stąd pustynia Atakama. Podczas El Niño upwelling słabnie, a połowy gwałtownie spadają.",
-     "svg": "<rect class=\"gk\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gw ol\" d=\"M0 100 H300 V300 H0 Z\"/><path data-z=\"3\" class=\"coldf\" d=\"M180 100 H300 V200 C260 190 220 150 180 100 Z\" style=\"opacity:.7\"/><path class=\"gl ol\" d=\"M300 100 L300 80 H400 V300 H300 L280 280 C260 260 290 200 300 100 Z\"/><path class=\"s\" d=\"M380.0 70.0 L320.0 70.0\"/><path class=\"s\" d=\"M326.4 67.3 L320.0 70.0 L326.4 72.7\"/><path data-z=\"1\" class=\"s\" d=\"M250.0 110.0 L120.0 110.0\"/><path class=\"s\" d=\"M126.4 107.3 L120.0 110.0 L126.4 112.7\"/><path data-z=\"2\" class=\"cold\" d=\"M200.0 260.0 L260.0 200.0\"/><path class=\"cold\" d=\"M257.4 206.5 L260.0 200.0 L253.5 202.6\"/><path class=\"cold\" d=\"M265.0 190.0 L270.0 125.0\"/><path class=\"cold\" d=\"M272.2 131.6 L270.0 125.0 L266.8 131.2\"/><text class=\"ts\" x=\"310\" y=\"95\">pustynia Atakama</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"90\"/><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"90\" width=\"400\" height=\"210\"/></g><g class=\"k-cze\"><path class=\"w\" style=\"stroke:none;opacity:.9\" d=\"M0 90 L300 90 L250 120 L0 130Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M250 300 C280 260 296 200 300 90 L330 70 L360 30 L380 50 L400 40 L400 300Z\"/></g><g class=\"k-neu\" data-z=\"0\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M330 40 L159.0 40.0\"/><polygon class=\"p\" points=\"150.0,40.0 159.0,35.0 159.0,45.0\"/></g></g><g class=\"k-cze\" data-z=\"1\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M240 108 L69.0 108.0\"/><polygon class=\"p\" points=\"60.0,108.0 69.0,103.0 69.0,113.0\"/></g></g><g class=\"k-nie\" data-z=\"2\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M120 270 L230 240 L276.0 148.0\"/><polygon class=\"p\" points=\"280.0,140.0 280.4,150.3 271.5,145.8\"/></g></g><g class=\"k-zie\" data-z=\"3\"><path class=\"w\" d=\"M236 150 q10 -7 20 0 q-10 7 -20 0Z M256 150 l6 -5 l0 10Z\"/><path class=\"w\" d=\"M250 168 q10 -7 20 0 q-10 7 -20 0Z M270 168 l6 -5 l0 10Z\"/><path class=\"w\" d=\"M220 176 q10 -7 20 0 q-10 7 -20 0Z M240 176 l6 -5 l0 10Z\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 350,
-       "y": 70,
-       "lx": 340,
-       "ly": 18,
+       "x": 230,
+       "y": 40,
+       "lx": 230,
+       "ly": 40,
        "n": "Wiatr od lądu",
        "d": "Pasat odpycha wody powierzchniowe od brzegu"
       },
       {
-       "x": 185,
-       "y": 110,
-       "lx": 210,
-       "ly": 50,
+       "x": 130,
+       "y": 108,
+       "lx": 130,
+       "ly": 108,
        "n": "Odpływ wód powierzchniowych",
        "d": "Ciepła woda przemieszcza się w głąb oceanu"
       },
       {
-       "x": 230,
-       "y": 230,
-       "lx": 150,
-       "ly": 270,
+       "x": 196,
+       "y": 246,
+       "lx": 196,
+       "ly": 246,
        "n": "Wypływ zimnych wód",
        "d": "Z głębin, bogatych w składniki pokarmowe"
       },
       {
-       "x": 240,
-       "y": 150,
-       "lx": 120,
-       "ly": 180,
+       "x": 246,
+       "y": 164,
+       "lx": 246,
+       "ly": 164,
        "n": "Bogate łowiska",
        "d": "Plankton → ławice sardeli"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s68b5883f",
@@ -1705,50 +1711,51 @@
      "tytul": "Prądy morskie Atlantyku Północnego",
      "opis": "Uproszczony układ głównych prądów Atlantyku Północnego (czerwone — ciepłe, niebieskie — zimne).",
      "uwaga": "Prądy w strefie zwrotnikowej tworzą wir krążący zgodnie z ruchem wskazówek zegara (półkula N). Zimne prądy wzdłuż zachodnich wybrzeży kontynentów sprzyjają pustyniom nadbrzeżnym.",
-     "svg": "<rect class=\"gw\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl ol\" d=\"M0 0 H118 L140 38 L114 78 L130 118 L96 158 L72 196 L40 226 L0 236 Z\"/><ellipse class=\"gi\" cx=\"160\" cy=\"22\" rx=\"30\" ry=\"18\"/><path class=\"gl ol\" d=\"M262 0 H400 V128 L334 120 L302 110 L282 80 L302 60 L282 30 Z\"/><path class=\"gl ol\" d=\"M300 132 L400 132 V300 L332 300 L302 258 L272 220 L266 182 Z\"/><path class=\"gl ol\" d=\"M92 262 L150 250 L176 300 H84 Z\"/><path class=\"dash\" d=\"M0 252 H400\"/><text class=\"ts\" x=\"395\" y=\"248\" text-anchor=\"end\">równik</text><path class=\"dash\" d=\"M0 175 H400\" style=\"opacity:.6\"/><text class=\"ts\" x=\"395\" y=\"171\" text-anchor=\"end\">23°27′N</text><path class=\"hot\" d=\"M95 192 C120 175 135 150 150 128 C180 100 230 80 270 62 C290 52 300 42 305 30\" style=\"stroke-width:3.2\"/><path class=\"hotf\" d=\"M305 30 l-9 2 l5 -9 Z\"/><path data-z=\"4\" class=\"hot\" d=\"M262 218 C220 222 170 215 110 200\" style=\"stroke-width:2.6\"/><path class=\"hotf\" d=\"M110 200 l9 -4 l-2 8 Z\"/><path data-z=\"2\" class=\"cold\" d=\"M300 118 C292 140 280 160 276 196\" style=\"stroke-width:3\"/><path class=\"coldf\" d=\"M276 200 l-4 -9 l9 1 Z\"/><path data-z=\"3\" class=\"cold\" d=\"M175 40 C160 55 145 70 132 96\" style=\"stroke-width:3\"/><path class=\"coldf\" d=\"M130 100 l0 -10 l8 4 Z\"/><rect class=\"hotf\" x=\"8\" y=\"270\" width=\"12\" height=\"4\"/><text class=\"ts\" x=\"24\" y=\"275\">ciepły</text><rect class=\"coldf\" x=\"8\" y=\"284\" width=\"12\" height=\"4\"/><text class=\"ts\" x=\"24\" y=\"289\">zimny</text>",
+     "svg": "<g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none;opacity:.8\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M0 0 L140 0 L130 40 L110 90 L86 140 L80 200 L46 260 L0 260Z\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M150 0 L222 0 L204 30 L170 42Z\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M400 0 L330 0 L300 50 L320 100 L300 130 L290 170 L320 220 L350 300 L400 300Z\"/></g><g class=\"k-cze\" data-z=\"0\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M96 220 L120 140 L148.9 117.5\"/><polygon class=\"p\" points=\"156.0,112.0 152.0,121.5 145.8,113.6\"/></g></g><g class=\"k-cze\" data-z=\"1\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M170 104 L240 80 L292.5 45.0\"/><polygon class=\"p\" points=\"300.0,40.0 295.3,49.2 289.7,40.8\"/></g></g><g class=\"k-nie\" data-z=\"2\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M296 140 L278.5 201.3\"/><polygon class=\"p\" points=\"276.0,210.0 273.7,200.0 283.3,202.7\"/></g></g><g class=\"k-nie\" data-z=\"3\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M156 46 L124.7 96.4\"/><polygon class=\"p\" points=\"120.0,104.0 120.5,93.7 129.0,99.0\"/></g></g><g class=\"k-cze\" data-z=\"4\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.6\" d=\"M280 240 L119.0 236.2\"/><polygon class=\"p\" points=\"110.0,236.0 119.1,231.2 118.9,241.2\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 140,
-       "y": 140,
-       "lx": 160,
-       "ly": 175,
+       "x": 110,
+       "y": 170,
+       "lx": 110,
+       "ly": 170,
        "n": "Golfsztrom",
        "d": "Ciepły — z Zatoki Meksykańskiej wzdłuż wybrzeży USA"
       },
       {
-       "x": 240,
-       "y": 75,
-       "lx": 200,
-       "ly": 110,
+       "x": 234,
+       "y": 82,
+       "lx": 234,
+       "ly": 82,
        "n": "Północnoatlantycki",
        "d": "Ciepły — ogrzewa Europę Zachodnią i Norwegię (porty niezamarzające)"
       },
       {
-       "x": 285,
-       "y": 160,
-       "lx": 225,
-       "ly": 150,
+       "x": 286,
+       "y": 176,
+       "lx": 286,
+       "ly": 176,
        "n": "Kanaryjski",
        "d": "Zimny — wzdłuż Afryki; pustynia nadbrzeżna Sahara Zachodnia"
       },
       {
-       "x": 150,
-       "y": 70,
-       "lx": 190,
-       "ly": 80,
+       "x": 138,
+       "y": 74,
+       "lx": 138,
+       "ly": 74,
        "n": "Labradorski",
        "d": "Zimny — z Arktyki, niesie góry lodowe"
       },
       {
-       "x": 190,
-       "y": 214,
-       "lx": 170,
-       "ly": 235,
+       "x": 196,
+       "y": 238,
+       "lx": 196,
+       "ly": 238,
        "n": "Pasatowy Północny",
        "d": "Ciepły — pędzony przez pasaty na zachód"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "se4537375",
@@ -1756,50 +1763,51 @@
      "tytul": "Warunki normalne i El Niño na Pacyfiku",
      "opis": "Przekrój przez równikowy Pacyfik w warunkach normalnych i w czasie El Niño.",
      "uwaga": "El Niño występuje co 2–7 lat. Zanika upwelling przy Peru — spadają połowy sardeli; w Australii i Indonezji susze i pożary, w Peru i Ekwadorze ulewy i powodzie.",
-     "svg": "<rect class=\"gn\" x=\"5\" y=\"20\" width=\"190\" height=\"80\"/><rect class=\"gw2\" x=\"5\" y=\"100\" width=\"190\" height=\"140\"/><path class=\"gl ol\" d=\"M5 100 L27 100 L23 240 L5 240 Z\"/><path class=\"gl ol\" d=\"M195 100 L173 100 L179 240 L195 240 Z\"/><path data-z=\"1\" class=\"gm2\" d=\"M27 100 L173 100 L173 108 Q95 125 25 165 Z\" opacity=\"0.85\"/><path class=\"dash\" d=\"M25 168 Q95 128 173 110\"/><path class=\"s\" d=\"M115.0 70.0 L75.0 70.0\"/><path class=\"d\" d=\"M75.0 70.0 L81.3 67.0 L81.3 73.0 Z\"/><path class=\"s\" d=\"M170.0 70.0 L130.0 70.0\"/><path class=\"d\" d=\"M130.0 70.0 L136.3 67.0 L136.3 73.0 Z\"/><path class=\"gk\" d=\"M35 60 q-8 0 -8 -7 q0 -7 9 -7 q3 -8 13 -6 q8 -5 13 2 q8 0 8 7 q0 7 -8 7 Z\"/><path class=\"cold\" d=\"M155.0 140.0 L155.0 112.0\"/><path class=\"coldf\" d=\"M155.0 112.0 L157.6 117.4 L152.4 117.4 Z\"/><text class=\"tb\" x=\"100\" y=\"258\" text-anchor=\"middle\">warunki normalne</text><text class=\"ts\" x=\"9\" y=\"275\">Australia</text><text class=\"ts\" x=\"191\" y=\"275\" text-anchor=\"end\">Peru</text><rect class=\"gn\" x=\"205\" y=\"20\" width=\"190\" height=\"80\"/><rect class=\"gw2\" x=\"205\" y=\"100\" width=\"190\" height=\"140\"/><path class=\"gl ol\" d=\"M205 100 L227 100 L223 240 L205 240 Z\"/><path class=\"gl ol\" d=\"M395 100 L373 100 L379 240 L395 240 Z\"/><path class=\"gm2\" d=\"M227 100 L373 100 L373 132 Q295 138 225 140 Z\" opacity=\"0.85\"/><path class=\"dash\" d=\"M225 143 Q295 141 373 135\"/><path class=\"s\" d=\"M265.0 70.0 L305.0 70.0\"/><path class=\"d\" d=\"M305.0 70.0 L298.7 73.0 L298.7 67.0 Z\"/><path data-z=\"4\" class=\"gk\" d=\"M345 60 q-8 0 -8 -7 q0 -7 9 -7 q3 -8 13 -6 q8 -5 13 2 q8 0 8 7 q0 7 -8 7 Z\"/><text class=\"tb\" x=\"300\" y=\"258\" text-anchor=\"middle\">El Niño</text><text class=\"ts\" x=\"209\" y=\"275\">Australia</text><text class=\"ts\" x=\"391\" y=\"275\" text-anchor=\"end\">Peru</text><text class=\"ts\" x=\"200\" y=\"292\" text-anchor=\"middle\">przekrój wzdłuż równika; linia przerywana — termoklina</text>",
+     "svg": "<g class=\"k-neu\"><rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"86\" width=\"400\" height=\"60\"/></g><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"236\" width=\"400\" height=\"60\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"w\" style=\"stroke:none\" d=\"M30 86 L270 86 C200 100 110 116 30 130Z\"/></g><g class=\"k-cze\"><path class=\"w\" style=\"stroke:none\" d=\"M30 236 L370 236 L370 254 C260 262 120 262 30 256Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 70 L30 70 L30 130 L0 130Z M370 70 L400 70 L400 130 L370 130Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 220 L30 220 L30 280 L0 280Z M370 220 L400 220 L400 280 L370 280Z\"/></g><text class=\"tx-b\" x=\"12\" y=\"22\" text-anchor=\"start\">warunki normalne</text><text class=\"tx-b\" x=\"12\" y=\"172\" text-anchor=\"start\">El Niño</text><g class=\"k-neu\" data-z=\"0\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M330 56 L99.0 56.0\"/><polygon class=\"p\" points=\"90.0,56.0 99.0,51.0 99.0,61.0\"/></g></g><g class=\"k-nie\" data-z=\"2\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M310 140 L344.1 100.8\"/><polygon class=\"p\" points=\"350.0,94.0 347.9,104.1 340.3,97.5\"/></g></g><g class=\"k-cze\" data-z=\"3\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M110 222 L291.0 222.0\"/><polygon class=\"p\" points=\"300.0,222.0 291.0,227.0 291.0,217.0\"/></g></g><g class=\"k-nie\" data-z=\"4\"><g class=\"k-neu\"><path class=\"l\" style=\"fill:var(--surface);stroke-width:2;stroke-linejoin:round\" d=\"M323.0 200.4 a9.9 9.9 0 0 1 1.8 -18.9 a14.4 14.4 0 0 1 26.1 -8.1 a10.8 10.8 0 0 1 20.7 10.8 a8.1 8.1 0 0 1 5.4 16.2Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M334 206 L329 220\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M344 206 L339 220\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M354 206 L349 220\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M364 206 L359 220\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 80,
-       "y": 70,
-       "lx": 60,
-       "ly": 30,
+       "x": 210,
+       "y": 56,
+       "lx": 210,
+       "ly": 56,
        "n": "Pasaty",
        "d": "Silne — spychają ciepłą wodę na zachód"
       },
       {
-       "x": 60,
-       "y": 120,
-       "lx": 70,
-       "ly": 200,
+       "x": 100,
+       "y": 100,
+       "lx": 100,
+       "ly": 100,
        "n": "Ciepła woda",
        "d": "Gromadzi się przy Indonezji — opady"
       },
       {
-       "x": 155,
-       "y": 126,
-       "lx": 120,
-       "ly": 160,
+       "x": 330,
+       "y": 117,
+       "lx": 330,
+       "ly": 117,
        "n": "Upwelling",
        "d": "Zimne wody wypływają przy Peru — bogate łowiska"
       },
       {
-       "x": 285,
-       "y": 70,
-       "lx": 270,
-       "ly": 30,
+       "x": 205,
+       "y": 222,
+       "lx": 205,
+       "ly": 222,
        "n": "Osłabienie pasatów",
        "d": "Ciepła woda przesuwa się na wschód"
       },
       {
-       "x": 360,
-       "y": 60,
-       "lx": 345,
-       "ly": 160,
+       "x": 350,
+       "y": 182,
+       "lx": 350,
+       "ly": 182,
        "n": "Ulewy w Peru",
        "d": "Powodzie w Ameryce Płd., susze w Australii i Indonezji"
       }
-     ]
+     ],
+     "v2": true
     }
    ]
   },
@@ -3600,50 +3608,51 @@
      "tytul": "Profil podłużny rzeki",
      "opis": "Wklęsły profil podłużny rzeki od źródła do ujścia (dane umowne).",
      "uwaga": "Spadek rzeki maleje od źródła do ujścia, dlatego w biegu górnym przeważa erozja, a w dolnym — akumulacja. Profil wyrównany ma kształt krzywej wklęsłej.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><polygon class=\"gl\" points=\"40,250 40,46 52,97 71,148 96,185 127,208 164,221 207,231 257,240 313,246 362,249 387,250 387,250\"/><polyline class=\"cold\" fill=\"none\" style=\"stroke-width:3\" points=\"40,46 52,97 71,148 96,185 127,208 164,221 207,231 257,240 313,246 362,249 387,250\"/><rect data-z=\"4\" class=\"gw2\" x=\"387\" y=\"245\" width=\"13\" height=\"10\"/><path class=\"dash\" d=\"M96 30 V250\"/><path class=\"dash\" d=\"M257 30 V250\"/><text class=\"tb\" x=\"68\" y=\"45\" text-anchor=\"middle\">bieg górny</text><text class=\"tb\" x=\"175\" y=\"45\" text-anchor=\"middle\">bieg środkowy</text><text class=\"tb\" x=\"320\" y=\"45\" text-anchor=\"middle\">bieg dolny</text><path class=\"s\" d=\"M40 30 V250 H390\"/><path class=\"s\" d=\"M36 250 H40\"/><text class=\"ts\" x=\"33\" y=\"253\" text-anchor=\"end\">0</text><path class=\"s\" d=\"M36 182 H40\"/><text class=\"ts\" x=\"33\" y=\"185\" text-anchor=\"end\">400</text><path class=\"s\" d=\"M36 114 H40\"/><text class=\"ts\" x=\"33\" y=\"117\" text-anchor=\"end\">800</text><path class=\"s\" d=\"M36 46 H40\"/><text class=\"ts\" x=\"33\" y=\"49\" text-anchor=\"end\">1200</text><text class=\"ts\" x=\"40\" y=\"264\" text-anchor=\"middle\">0</text><text class=\"ts\" x=\"164\" y=\"264\" text-anchor=\"middle\">200</text><text class=\"ts\" x=\"288\" y=\"264\" text-anchor=\"middle\">400</text><text class=\"ts\" x=\"5\" y=\"22\">m n.p.m.</text><text class=\"ts\" x=\"390\" y=\"278\" text-anchor=\"end\">odległość od źródła [km]</text><text class=\"ts\" x=\"200\" y=\"294\" text-anchor=\"middle\">profil podłużny przybliżony — przewyższenie ok. ×200</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 22 L50 262 L384 262\"/><polygon class=\"p\" points=\"50,16 46,25 54,25\"/><polygon class=\"p\" points=\"390,262 381,258 381,266\"/></g><text class=\"tx-m\" x=\"384\" y=\"284\" text-anchor=\"end\">odległość od źródła</text><text class=\"tx-m\" x=\"58\" y=\"26\" text-anchor=\"start\">wysokość</text><g class=\"k-nie\"><rect class=\"w\" x=\"340\" y=\"240\" width=\"44\" height=\"22\"/></g><g class=\"k-zie\"><path class=\"w\" style=\"stroke:none;opacity:.7\" d=\"M51 40 L60.0 40.0 L67.7 58.2 L75.8 75.4 L84.4 91.6 L93.4 106.8 L102.8 121.0 L112.7 134.2 L123.0 146.6 L133.7 158.1 L144.9 168.7 L156.6 178.4 L168.7 187.4 L181.2 195.5 L194.3 202.9 L207.8 209.5 L221.8 215.4 L236.3 220.6 L251.3 225.1 L266.7 229.0 L282.7 232.3 L299.1 234.9 L316.1 237.0 L333.5 238.5 L351.5 239.5 L370.0 240.0 L370 261 L51 261Z\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M60.0 40.0 L62.3 45.6 L64.6 51.1 L66.9 56.4 L69.3 61.7 L71.7 66.9 L74.2 72.1 L76.7 77.1 L79.2 82.0 L81.8 86.8 L84.4 91.6 L87.0 96.2 L89.7 100.8 L92.5 105.3 L95.2 109.7 L98.0 114.0 L100.9 118.2 L103.8 122.3 L106.7 126.4 L109.7 130.4 L112.7 134.2 L115.7 138.1 L118.8 141.8 L121.9 145.4 L125.1 149.0\"/></g><g class=\"k-pom\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M125.1 149.0 L128.5 152.7 L132.0 156.3 L135.5 159.8 L139.0 163.3 L142.6 166.6 L146.3 169.9 L150.0 173.1 L153.7 176.2 L157.5 179.2 L161.3 182.1 L165.2 184.9 L169.2 187.7 L173.1 190.4 L177.2 193.0 L181.2 195.5 L185.4 197.9 L189.5 200.3 L193.8 202.6 L198.0 204.8 L202.4 206.9 L206.7 209.0 L211.1 211.0 L215.6 212.9 L220.1 214.7\"/></g><g class=\"k-nie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M220.1 214.7 L225.5 216.8 L231.0 218.8 L236.6 220.7 L242.2 222.5 L247.9 224.2 L253.7 225.8 L259.5 227.3 L265.5 228.7 L271.5 230.0 L277.5 231.3 L283.6 232.4 L289.8 233.5 L296.1 234.5 L302.5 235.4 L308.9 236.2 L315.4 236.9 L322.0 237.6 L328.6 238.1 L335.3 238.6 L342.1 239.1 L349.0 239.4 L355.9 239.7 L362.9 239.9 L370.0 240.0\"/></g><g class=\"k-zie\" data-z=\"0\"><circle class=\"p\" cx=\"60\" cy=\"40\" r=\"7\"/></g><g class=\"k-nie\" data-z=\"4\"><circle class=\"p\" cx=\"370\" cy=\"240\" r=\"7\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 46.2,
-       "y": 71.5,
-       "lx": 70,
-       "ly": 80,
+       "x": 60,
+       "y": 40,
+       "lx": 60,
+       "ly": 40,
        "n": "Źródło",
        "d": "W górach — duży spadek"
       },
       {
-       "x": 71,
-       "y": 148,
-       "lx": 110,
-       "ly": 150,
+       "x": 88,
+       "y": 97,
+       "lx": 88,
+       "ly": 97,
        "n": "Erozja wgłębna",
        "d": "Bieg górny: dolina V, progi, wodospady"
       },
       {
-       "x": 164,
-       "y": 221.1,
-       "lx": 220,
-       "ly": 120,
+       "x": 169,
+       "y": 188,
+       "lx": 169,
+       "ly": 188,
        "n": "Transport",
        "d": "Bieg środkowy: erozja boczna, meandry"
       },
       {
-       "x": 312.8,
-       "y": 245.75,
-       "lx": 320,
-       "ly": 190,
+       "x": 286,
+       "y": 233,
+       "lx": 286,
+       "ly": 233,
        "n": "Akumulacja",
        "d": "Bieg dolny: mały spadek, osady, delta"
       },
       {
-       "x": 390,
-       "y": 250,
-       "lx": 360,
-       "ly": 225,
+       "x": 370,
+       "y": 240,
+       "lx": 370,
+       "ly": 240,
        "n": "Ujście",
        "d": "Baza erozyjna — poziom morza"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s8ea628a7",
@@ -3651,58 +3660,59 @@
      "tytul": "Meander i starorzecze",
      "opis": "Rzeka meandrująca w dnie doliny nizinnej (widok z góry).",
      "uwaga": "Na brzegu wklęsłym przeważa erozja, na wypukłym — akumulacja. Gdy rzeka przetnie szyję meandra, zakole zostaje odcięte i powstaje starorzecze.",
-     "svg": "<rect data-z=\"0\" class=\"gt\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path data-z=\"1\" class=\"gp ol\" d=\"M82 105 C100 84 140 84 158 105 C140 96 100 96 82 105 Z\"/><path data-z=\"2\" class=\"gp ol\" d=\"M238 192 C256 212 294 212 312 192 C294 203 256 203 238 192 Z\" transform=\"rotate(180 275 200)\"/><path d=\"M-10 190 C40 190 60 70 120 70 C180 70 210 225 275 225 C335 225 360 120 410 120\" style=\"fill:none;stroke:var(--g-woda2);stroke-width:16;stroke-linecap:round\"/><path d=\"M-10 190 C40 190 60 70 120 70 C180 70 210 225 275 225 C335 225 360 120 410 120\" style=\"fill:none;stroke:var(--g-woda);stroke-width:10;stroke-linecap:round\"/><path data-z=\"3\" class=\"s\" d=\"M95 52 l-2 -7 M110 50 l0 -7 M125 50 l1 -7 M140 53 l3 -7 M258 243 l-2 7 M273 245 l0 7 M288 244 l2 7\"/><path data-z=\"4\" class=\"gw ol\" d=\"M30 250 C10 240 20 215 50 220 C75 224 95 240 120 236 C100 255 60 262 30 250 Z\"/><path class=\"dash\" d=\"M18 238 C40 200 90 215 130 232\"/><path class=\"gf2\" d=\"M200 50 l-5 0 l5 -11 l5 11 Z\"/><path class=\"gf2\" d=\"M215 40 l-5 0 l5 -11 l5 11 Z\"/><path class=\"gf2\" d=\"M350 270 l-5 0 l5 -11 l5 11 Z\"/><path class=\"gf2\" d=\"M370 262 l-5 0 l5 -11 l5 11 Z\"/><path class=\"gf2\" d=\"M30 120 l-5 0 l5 -11 l5 11 Z\"/><path class=\"gf2\" d=\"M45 110 l-5 0 l5 -11 l5 11 Z\"/><path class=\"gf2\" d=\"M330 60 l-5 0 l5 -11 l5 11 Z\"/><path data-z=\"5\" class=\"cold\" d=\"M355 118 q10 -6 22 -6\"/><path class=\"coldf\" d=\"M380 112 l-8 -4 l0 8 Z\"/>",
+     "svg": "<g class=\"k-zie\"><rect class=\"w\" style=\"stroke:none;opacity:.7\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-nie\" data-z=\"4\"><path class=\"w\" d=\"M290 40 C330 20 380 40 380 80 C380 110 350 120 340 110 C356 92 350 60 320 58 C300 56 290 64 284 58Z\"/></g><g class=\"k-zol\" data-z=\"1\"><path class=\"w\" d=\"M108 116 C120 96 160 96 172 116 C150 110 130 110 108 116Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:16;fill:none;stroke-linecap:round\" d=\"M0 150 C60 150 80 80 140 80 C200 80 200 220 260 220 C320 220 330 150 400 150\"/></g><g class=\"k-cze\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M96 66 C120 56 160 56 184 66\"/></g><g class=\"k-cze\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:2\" d=\"M226 236 L230 244\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M234 236 L238 244\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M242 236 L246 244\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M250 236 L254 244\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M258 236 L262 244\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M266 236 L270 244\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M274 236 L278 244\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M282 236 L286 244\"/><path class=\"l\" style=\"stroke-width:2\" d=\"M290 236 L294 244\"/></g><g class=\"k-zie\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M226 202 C246 192 274 192 294 202\"/></g><g class=\"k-neu\" data-z=\"5\"><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M8 150 L43.2 142.0\"/><polygon class=\"p\" points=\"52.0,140.0 44.3,146.9 42.1,137.1\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 118,
-       "y": 52,
-       "lx": 160,
-       "ly": 25,
+       "x": 140,
+       "y": 56,
+       "lx": 140,
+       "ly": 56,
        "n": "Brzeg wklęsły",
        "d": "Erozja boczna — nurt podcina brzeg, powstaje skarpa"
       },
       {
-       "x": 120,
-       "y": 96,
-       "lx": 170,
-       "ly": 125,
+       "x": 140,
+       "y": 108,
+       "lx": 140,
+       "ly": 108,
        "n": "Łacha",
        "d": "Brzeg wypukły — akumulacja piasku przy wolnym nurcie"
       },
       {
-       "x": 275,
-       "y": 200,
-       "lx": 230,
-       "ly": 160,
+       "x": 260,
+       "y": 194,
+       "lx": 260,
+       "ly": 194,
        "n": "Brzeg wypukły",
        "d": "Wewnątrz zakola — łacha meandrowa"
       },
       {
-       "x": 273,
+       "x": 260,
        "y": 246,
-       "lx": 320,
-       "ly": 280,
+       "lx": 260,
+       "ly": 246,
        "n": "Skarpa",
        "d": "Brzeg wklęsły — erozja boczna"
       },
       {
-       "x": 60,
-       "y": 238,
-       "lx": 90,
-       "ly": 280,
+       "x": 350,
+       "y": 84,
+       "lx": 350,
+       "ly": 84,
        "n": "Starorzecze",
        "d": "Odcięty dawny meander — jezioro w dnie doliny"
       },
       {
-       "x": 365,
-       "y": 116,
-       "lx": 340,
-       "ly": 85,
+       "x": 32,
+       "y": 146,
+       "lx": 32,
+       "ly": 146,
        "n": "Nurt",
        "d": "Rzeka płynie z zachodu na wschód"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s7b086a5b",
@@ -3710,42 +3720,43 @@
      "tytul": "Ustrój monsunowy rzeki (hydrogram)",
      "opis": "Schematyczny hydrogram rzeki o ustroju monsunowym (wartości względne) — rysunek autorski IndexLab.",
      "uwaga": "Rzeki monsunowe (Ganges, Brahmaputra, Mekong, Jangcy) mają ogromne letnie wezbrania i powodzie; zimą przepływy są wielokrotnie mniejsze. Porównaj z ustrojem śnieżnym rzek Polski (wezbranie wiosenne).",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gw2\" d=\"M59 250 L59,229 L86,233 L114,233 L141,225 L169,208 L196,134 L224,50 L251,40 L279,82 L306,166 L334,208 L361,225 L361 250 Z\" style=\"opacity:.5\"/><polyline class=\"cold\" fill=\"none\" points=\"59,229 86,233 114,233 141,225 169,208 196,134 224,50 251,40 279,82 306,166 334,208 361,225\" style=\"stroke-width:2.4\"/><path class=\"s\" d=\"M45 40 V250 H375\"/><text class=\"ts\" x=\"59\" y=\"264\" text-anchor=\"middle\">I</text><text class=\"ts\" x=\"86\" y=\"264\" text-anchor=\"middle\">F</text><text class=\"ts\" x=\"114\" y=\"264\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"141\" y=\"264\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"169\" y=\"264\" text-anchor=\"middle\">M</text><text class=\"ts\" x=\"196\" y=\"264\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"224\" y=\"264\" text-anchor=\"middle\">J</text><text class=\"ts\" x=\"251\" y=\"264\" text-anchor=\"middle\">A</text><text class=\"ts\" x=\"279\" y=\"264\" text-anchor=\"middle\">S</text><text class=\"ts\" x=\"306\" y=\"264\" text-anchor=\"middle\">O</text><text class=\"ts\" x=\"334\" y=\"264\" text-anchor=\"middle\">N</text><text class=\"ts\" x=\"361\" y=\"264\" text-anchor=\"middle\">D</text><text class=\"ts\" x=\"39\" y=\"44\" text-anchor=\"end\">max</text><text class=\"ts\" x=\"39\" y=\"250\" text-anchor=\"end\">min</text><text class=\"tb\" x=\"210\" y=\"285\" text-anchor=\"middle\">przepływ rzeki w ciągu roku (np. Ganges)</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 22 L50 262 L384 262\"/><polygon class=\"p\" points=\"50,16 46,25 54,25\"/><polygon class=\"p\" points=\"390,262 381,258 381,266\"/></g><text class=\"tx-m\" x=\"384\" y=\"284\" text-anchor=\"end\"></text><text class=\"tx-m\" x=\"58\" y=\"26\" text-anchor=\"start\">przepływ</text><g class=\"k-nie\"><path class=\"w\" style=\"stroke:none;opacity:.8\" d=\"M62 262 L62.0 251.0 L89.0 253.2 L116.0 253.2 L143.0 251.0 L170.0 246.6 L197.0 218.0 L224.0 97.0 L251.0 53.0 L278.0 86.0 L305.0 174.0 L332.0 229.0 L359.0 246.6 L359 262Z\"/><path class=\"l\" style=\"stroke-width:2;fill:none\" d=\"M62.0 251.0 L89.0 253.2 L116.0 253.2 L143.0 251.0 L170.0 246.6 L197.0 218.0 L224.0 97.0 L251.0 53.0 L278.0 86.0 L305.0 174.0 L332.0 229.0 L359.0 246.6\"/></g><text class=\"tx-m\" x=\"62\" y=\"278\" text-anchor=\"middle\">I</text><text class=\"tx-m\" x=\"89\" y=\"278\" text-anchor=\"middle\">F</text><text class=\"tx-m\" x=\"116\" y=\"278\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"143\" y=\"278\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"170\" y=\"278\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"197\" y=\"278\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"224\" y=\"278\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"251\" y=\"278\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"278\" y=\"278\" text-anchor=\"middle\">S</text><text class=\"tx-m\" x=\"305\" y=\"278\" text-anchor=\"middle\">O</text><text class=\"tx-m\" x=\"332\" y=\"278\" text-anchor=\"middle\">N</text><text class=\"tx-m\" x=\"359\" y=\"278\" text-anchor=\"middle\">D</text><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4.5;fill:none\" d=\"M62.0 251.0 L89.0 253.2 L116.0 253.2 L143.0 251.0\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4.5;fill:none\" d=\"M170.0 246.6 L197.0 218.0 L224.0 97.0\"/></g><g class=\"k-fio\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4.5;fill:none\" d=\"M278.0 86.0 L305.0 174.0 L332.0 229.0\"/></g><g class=\"k-nie\" data-z=\"0\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:2\" cx=\"251\" cy=\"53.0\" r=\"7\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 237,
-       "y": 50,
-       "lx": 212,
-       "ly": 30,
+       "x": 251,
+       "y": 53,
+       "lx": 251,
+       "ly": 53,
        "n": "Wezbranie letnie",
        "d": "VII–IX — ulewy monsunu letniego (i topnienie w Himalajach)"
       },
       {
-       "x": 100,
-       "y": 230,
-       "lx": 120,
-       "ly": 180,
+       "x": 102,
+       "y": 253,
+       "lx": 102,
+       "ly": 253,
        "n": "Niżówka zimowa",
        "d": "Monsun zimowy — sucha pora, niski przepływ"
       },
       {
-       "x": 183,
-       "y": 175,
-       "lx": 208,
-       "ly": 120,
+       "x": 197,
+       "y": 218,
+       "lx": 197,
+       "ly": 218,
        "n": "Gwałtowny wzrost",
        "d": "Czerwiec — nadejście monsunu letniego"
       },
       {
-       "x": 320,
-       "y": 200,
-       "lx": 295,
-       "ly": 160,
+       "x": 305,
+       "y": 174,
+       "lx": 305,
+       "ly": 174,
        "n": "Opadanie",
        "d": "Jesień — koniec pory deszczowej"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s6d35cb4f",
@@ -3753,42 +3764,43 @@
      "tytul": "Wodospad i erozja wsteczna (przekrój)",
      "opis": "Przekrój przez wodospad na granicy skał odpornych i nieodpornych — rysunek autorski IndexLab.",
      "uwaga": "Erozja wsteczna przesuwa wodospad w górę doliny. Niagara cofa się nawet o ok. 1 m rocznie (dziś mniej dzięki regulacji przepływu). W Polsce progi skalne tworzą m.in. szumy na Roztoczu i wodospady w Tatrach.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gs ol\" d=\"M0 110 H210 V300 H0 Z\"/><path class=\"gc ol\" d=\"M0 140 H195 C190 170 200 210 230 230 H400 V300 H0 Z\"/><path data-z=\"0\" class=\"gs ol\" d=\"M0 110 H210 V140 H0 Z\"/><path class=\"cold\" d=\"M0 105 H210 C220 140 225 200 230 225 H400\" style=\"fill:none;stroke-width:4\"/><ellipse data-z=\"2\" class=\"gw ol\" cx=\"245\" cy=\"230\" rx=\"25\" ry=\"8\"/><path class=\"hot\" d=\"M260.0 70.0 L200.0 70.0\"/><path class=\"hot\" d=\"M206.4 67.3 L200.0 70.0 L206.4 72.7\"/><text class=\"ts\" x=\"270\" y=\"74\">cofanie się progu</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"86\" width=\"212\" height=\"14\"/><rect class=\"w\" style=\"stroke:none\" x=\"270\" y=\"238\" width=\"130\" height=\"12\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"w\" d=\"M0 300 L0 140 L170 140 L176 175 L200 190 L200 250 L220 266 L262 266 L280 250 L400 250 L400 300Z\"/></g><g class=\"k-neu\" data-z=\"0\"><path class=\"w\" d=\"M0 100 L212 100 L212 140 L0 140Z\"/><path class=\"l\" style=\"stroke-width:1;opacity:.5\" d=\"M20 104 L20 136\"/><path class=\"l\" style=\"stroke-width:1;opacity:.5\" d=\"M44 104 L44 136\"/><path class=\"l\" style=\"stroke-width:1;opacity:.5\" d=\"M68 104 L68 136\"/><path class=\"l\" style=\"stroke-width:1;opacity:.5\" d=\"M92 104 L92 136\"/><path class=\"l\" style=\"stroke-width:1;opacity:.5\" d=\"M116 104 L116 136\"/><path class=\"l\" style=\"stroke-width:1;opacity:.5\" d=\"M140 104 L140 136\"/><path class=\"l\" style=\"stroke-width:1;opacity:.5\" d=\"M164 104 L164 136\"/><path class=\"l\" style=\"stroke-width:1;opacity:.5\" d=\"M188 104 L188 136\"/></g><g class=\"k-nie\" data-z=\"2\"><path class=\"w\" d=\"M200 250 Q241 284 282 250Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:7;fill:none;opacity:.85\" d=\"M210 94 C228 100 236 160 240 252\"/></g><g class=\"k-cze\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:2.6;stroke-dasharray:5 3;fill:none\" d=\"M212 140 L170 140 L176 175 L200 190\"/></g><g class=\"k-neu\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.2\" d=\"M150 60 L99.0 60.0\"/><polygon class=\"p\" points=\"90.0,60.0 99.0,55.0 99.0,65.0\"/></g></g><text class=\"tx-m\" x=\"120\" y=\"50\" text-anchor=\"middle\">cofanie się progu</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 100,
-       "y": 125,
-       "lx": 125,
-       "ly": 60,
+       "y": 120,
+       "lx": 100,
+       "ly": 120,
        "n": "Twarda skała",
        "d": "Odporna warstwa tworzy krawędź progu"
       },
       {
        "x": 100,
-       "y": 200,
-       "lx": 125,
-       "ly": 250,
+       "y": 220,
+       "lx": 100,
+       "ly": 220,
        "n": "Miękka skała",
        "d": "Łatwo wymywana pod twardą warstwą"
       },
       {
-       "x": 245,
-       "y": 230,
-       "lx": 220,
-       "ly": 285,
+       "x": 241,
+       "y": 262,
+       "lx": 241,
+       "ly": 262,
        "n": "Kocioł eworsyjny",
        "d": "Zagłębienie wybite przez spadającą wodę i okruchy"
       },
       {
-       "x": 205,
-       "y": 170,
-       "lx": 180,
-       "ly": 150,
+       "x": 186,
+       "y": 160,
+       "lx": 186,
+       "ly": 160,
        "n": "Podcięcie progu",
        "d": "Woda wymywa miękką skałę — nawis twardej warstwy się obrywa"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s9ba94f01",
@@ -3796,42 +3808,43 @@
      "tytul": "Hydrogram: zlewnia zurbanizowana a leśna",
      "opis": "Porównanie reakcji dwóch zlewni na ten sam opad — wykres autorski IndexLab (wartości względne).",
      "uwaga": "Uszczelnianie powierzchni (asfalt, dachy) skraca czas opóźnienia i podnosi kulminację — rośnie ryzyko powodzi błyskawicznych. Zieleń, retencja i ogrody deszczowe działają odwrotnie.",
-     "svg": "<rect data-z=\"3\" class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><rect class=\"gw2 ol\" x=\"60\" y=\"40\" width=\"12\" height=\"0\"/><rect class=\"gw2 ol\" x=\"74\" y=\"40\" width=\"12\" height=\"24\"/><rect class=\"gw2 ol\" x=\"88\" y=\"40\" width=\"12\" height=\"56\"/><rect class=\"gw2 ol\" x=\"102\" y=\"40\" width=\"12\" height=\"40\"/><rect class=\"gw2 ol\" x=\"116\" y=\"40\" width=\"12\" height=\"16\"/><rect class=\"gw2 ol\" x=\"130\" y=\"40\" width=\"12\" height=\"0\"/><text class=\"ts\" x=\"60\" y=\"32\">opad</text><path class=\"s\" d=\"M50 260 H380 M50 110 V260\"/><path class=\"hot\" fill=\"none\" d=\"M50 245 C100 245 120 120 150 120 C180 120 190 230 260 240 C300 245 340 245 380 245\" style=\"stroke-width:2.6\"/><path class=\"cold\" fill=\"none\" d=\"M50 245 C120 245 150 200 200 190 C250 185 290 225 380 238\" style=\"stroke-width:2.6\"/><path data-z=\"2\" class=\"dash\" d=\"M95 80 V260\"/><path data-z=\"0\" class=\"dash\" d=\"M150 120 V260\"/><path class=\"dash\" d=\"M200 190 V260\"/><text class=\"ts\" x=\"215\" y=\"278\" text-anchor=\"middle\">czas →</text><text class=\"ts\" x=\"44\" y=\"120\" text-anchor=\"end\">Q</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 22 L50 262 L384 262\"/><polygon class=\"p\" points=\"50,16 46,25 54,25\"/><polygon class=\"p\" points=\"390,262 381,258 381,266\"/></g><text class=\"tx-m\" x=\"384\" y=\"284\" text-anchor=\"end\">czas</text><text class=\"tx-m\" x=\"58\" y=\"26\" text-anchor=\"start\"></text><text class=\"tx-b\" x=\"36\" y=\"150\" text-anchor=\"middle\">Q</text><g class=\"k-nie\"><rect class=\"w\" x=\"62\" y=\"22\" width=\"12\" height=\"18\"/><rect class=\"w\" x=\"76\" y=\"22\" width=\"12\" height=\"34\"/><rect class=\"w\" x=\"90\" y=\"22\" width=\"12\" height=\"46\"/><rect class=\"w\" x=\"104\" y=\"22\" width=\"12\" height=\"24\"/><rect class=\"w\" x=\"118\" y=\"22\" width=\"12\" height=\"10\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:1.6;stroke-dasharray:5 4\" d=\"M96 68 L96 262\"/></g><g class=\"k-zie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:3.4;fill:none\" d=\"M52 246 C140 246 180 170 236 170 C290 170 320 230 384 240\"/></g><g class=\"k-cze\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:3.4;fill:none\" d=\"M52 246 C100 246 116 80 150 80 C180 80 196 236 300 244 L384 246\"/></g><g class=\"k-fio\" data-z=\"3\"><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:2.2\" d=\"M122 104 L105.0 104.0\"/><polygon class=\"p\" points=\"96.0,104.0 105.0,99.0 105.0,109.0\"/></g><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:2.2\" d=\"M122 104 L139.0 104.0\"/><polygon class=\"p\" points=\"148.0,104.0 139.0,109.0 139.0,99.0\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 150,
-       "y": 120,
-       "lx": 230,
-       "ly": 100,
+       "y": 80,
+       "lx": 150,
+       "ly": 80,
        "n": "Zlewnia miejska",
        "d": "Wysoka, szybka kulminacja — beton i kanalizacja odprowadzają wodę natychmiast"
       },
       {
-       "x": 200,
-       "y": 190,
-       "lx": 290,
+       "x": 236,
+       "y": 170,
+       "lx": 236,
        "ly": 170,
        "n": "Zlewnia leśna",
        "d": "Niska, późna kulminacja — las i gleba zatrzymują wodę"
       },
       {
-       "x": 95,
-       "y": 80,
-       "lx": 120,
-       "ly": 70,
+       "x": 96,
+       "y": 200,
+       "lx": 96,
+       "ly": 200,
        "n": "Maksimum opadu",
        "d": "Punkt odniesienia do liczenia czasu opóźnienia"
       },
       {
        "x": 122,
-       "y": 255,
-       "lx": 147,
-       "ly": 285,
+       "y": 104,
+       "lx": 122,
+       "ly": 104,
        "n": "Krótki czas opóźnienia",
        "d": "W mieście kulminacja następuje niedługo po deszczu"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sd3cd5ad1",
@@ -3839,50 +3852,51 @@
      "tytul": "Bilans wodny zlewni",
      "opis": "Składniki bilansu wodnego zlewni — rysunek autorski IndexLab.",
      "uwaga": "Równanie bilansu: P = H + E ± ΔR (opad = odpływ + parowanie ± zmiana retencji). W Polsce ok. 70% opadu wyparowuje, a tylko ok. 30% odpływa rzekami.",
-     "svg": "<rect data-z=\"0\" class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gt ol\" d=\"M0 170 C80 140 140 140 200 200 C260 140 320 140 400 170 V300 H0 Z\"/><path class=\"gw2\" d=\"M0 250 H400 V300 H0 Z\" style=\"opacity:.6\"/><path class=\"cold\" d=\"M200 205 V300\" style=\"stroke-width:5\"/><path class=\"gk ol\" d=\"M120 30 C130 10 170 10 180 30 C200 30 200 55 180 55 H120 C100 55 100 30 120 30 Z\"/><path class=\"cold\" d=\"M130 60 l-6 22\"/><path class=\"cold\" d=\"M150 60 l-6 22\"/><path class=\"cold\" d=\"M170 60 l-6 22\"/><path class=\"hot\" d=\"M300.0 150.0 L300.0 90.0\"/><path class=\"hot\" d=\"M302.7 96.4 L300.0 90.0 L297.3 96.4\"/><path data-z=\"2\" class=\"cold\" d=\"M80.0 160.0 L140.0 185.0\"/><path class=\"cold\" d=\"M133.0 185.0 L140.0 185.0 L135.1 180.0\"/><path class=\"cold\" d=\"M60.0 175.0 L60.0 240.0\"/><path class=\"cold\" d=\"M57.3 233.6 L60.0 240.0 L62.7 233.6\"/>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-zie\"><path class=\"w\" d=\"M0 130 C120 150 240 200 400 222 L400 300 L0 300Z\"/></g><g class=\"k-pom\"><path class=\"w\" style=\"stroke:none;opacity:.8\" d=\"M0 210 C120 226 240 250 400 262 L400 300 L0 300Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:1.6;stroke-dasharray:6 4;fill:none\" d=\"M0 210 C120 226 240 250 400 262\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M330 214 C350 220 380 222 400 222 L400 236 L330 230Z\"/></g><g class=\"k-nie\" data-z=\"0\"><g class=\"k-neu\"><path class=\"l\" style=\"fill:var(--surface);stroke-width:2;stroke-linejoin:round\" d=\"M57.0 65.6 a12.1 12.1 0 0 1 2.2 -23.1 a17.6 17.6 0 0 1 31.9 -9.9 a13.2 13.2 0 0 1 25.3 13.2 a9.9 9.9 0 0 1 6.6 19.8Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M70 70 L65 104\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M80 70 L75 104\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M90 70 L85 104\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M100 70 L95 104\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M110 70 L105 104\"/></g></g><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M200 160 q-6 -12 0 -24 q6 -12 0 -24 M220 160 q-6 -12 0 -24 q6 -12 0 -24\"/><polygon class=\"p\" points=\"200,104 195,114 205,114\"/><polygon class=\"p\" points=\"220,104 215,114 225,114\"/></g><g class=\"k-zie\"><path class=\"w\" d=\"M180 160 l-10 18 l20 0Z\"/><path class=\"l\" d=\"M180 178 l0 6\"/><path class=\"w\" d=\"M240 168 l-10 18 l20 0Z\"/><path class=\"l\" d=\"M240 186 l0 6\"/></g><g class=\"k-nie\" data-z=\"2\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3\" d=\"M70 132 L180 154 L291.5 191.2\"/><polygon class=\"p\" points=\"300.0,194.0 289.9,195.9 293.0,186.4\"/></g></g><g class=\"k-fio\" data-z=\"3\"><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:2.6\" d=\"M110 156 L110.0 201.0\"/><polygon class=\"p\" points=\"110.0,210.0 105.0,201.0 115.0,201.0\"/></g><g class=\"k-fio\"><path class=\"l\" style=\"stroke-width:2.6\" d=\"M140 162 L140.0 205.0\"/><polygon class=\"p\" points=\"140.0,214.0 135.0,205.0 145.0,205.0\"/></g></g><g class=\"k-nie\" data-z=\"4\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M334 226 L387.0 229.4\"/><polygon class=\"p\" points=\"396.0,230.0 386.7,234.4 387.3,224.4\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 150,
-       "y": 70,
-       "lx": 240,
-       "ly": 40,
+       "x": 90,
+       "y": 48,
+       "lx": 90,
+       "ly": 48,
        "n": "Opad (P)",
        "d": "Woda dopływająca do zlewni"
       },
       {
-       "x": 300,
-       "y": 110,
-       "lx": 275,
-       "ly": 70,
+       "x": 210,
+       "y": 126,
+       "lx": 210,
+       "ly": 126,
        "n": "Parowanie (E)",
        "d": "Ewapotranspiracja z gleby i roślin"
       },
       {
-       "x": 110,
-       "y": 172,
-       "lx": 135,
-       "ly": 120,
+       "x": 240,
+       "y": 178,
+       "lx": 240,
+       "ly": 178,
        "n": "Spływ powierzchniowy",
        "d": "Szybko trafia do rzeki"
       },
       {
-       "x": 60,
-       "y": 215,
-       "lx": 100,
-       "ly": 270,
+       "x": 125,
+       "y": 186,
+       "lx": 125,
+       "ly": 186,
        "n": "Infiltracja",
        "d": "Zasila wody podziemne, potem rzekę"
       },
       {
-       "x": 200,
-       "y": 270,
-       "lx": 270,
-       "ly": 280,
+       "x": 364,
+       "y": 226,
+       "lx": 364,
+       "ly": 226,
        "n": "Odpływ (H)",
        "d": "Rzeką wypływa ze zlewni"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "sf46e3cfb",
@@ -3890,42 +3904,43 @@
      "tytul": "Kaptaż rzeczny (przechwycenie rzeki)",
      "opis": "Schemat kaptażu — rzeka erodująca wstecz przechwytuje górny bieg sąsiedniej rzeki — rysunek autorski IndexLab.",
      "uwaga": "Kaptaże zmieniają przebieg działów wodnych. W Polsce przykłady opisywano m.in. w Sudetach i Karpatach; dawne pradoliny też były wykorzystywane przez rzeki zmieniające bieg.",
-     "svg": "<rect class=\"gt\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl2 ol\" d=\"M190 0 C200 60 180 120 200 150 C215 175 205 220 210 300 H260 C255 220 265 175 250 150 C240 120 250 60 240 0 Z\" style=\"opacity:.7\"/><path data-z=\"2\" class=\"cold\" d=\"M40 40 C100 70 160 110 215 150\" style=\"stroke-width:4\"/><path class=\"cold\" d=\"M215 150 C230 200 225 250 235 300\" style=\"stroke-width:5\"/><path data-z=\"3\" class=\"cold\" d=\"M215 150 C260 170 320 200 390 240\" style=\"stroke-width:1.5\"/><path class=\"dash\" d=\"M260 168 C300 190 350 215 390 236\"/><path data-z=\"1\" class=\"cold\" d=\"M225 0 C228 40 220 100 215 150\" style=\"stroke-width:3\"/><path data-z=\"0\" class=\"hot\" d=\"M228.0 40.0 L220.0 100.0\"/><path class=\"hot\" d=\"M218.2 93.2 L220.0 100.0 L223.6 94.0\"/>",
+     "svg": "<g class=\"k-zie\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3;stroke-dasharray:6 5;fill:none\" d=\"M160 130 C150 180 160 230 140 290\"/></g><g class=\"k-nie\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:5;fill:none\" d=\"M90 10 C110 50 130 90 160 122\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:6;fill:none\" d=\"M160 122 C200 120 240 150 290 160 C330 170 360 200 396 260\"/></g><g class=\"k-neu\" data-z=\"1\"><circle class=\"l\" style=\"fill:none;stroke-width:2.4\" cx=\"160\" cy=\"124\" r=\"12\"/></g><g class=\"k-cze\" data-z=\"0\"><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.6\" d=\"M270 140 L206.2 111.7\"/><polygon class=\"p\" points=\"198.0,108.0 208.3,107.1 204.2,116.2\"/></g></g><text class=\"tx-m\" x=\"150\" y=\"276\" text-anchor=\"end\">dawne koryto</text><text class=\"tx-m\" x=\"380\" y=\"240\" text-anchor=\"end\">rzeka kaptująca</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 225,
-       "y": 60,
-       "lx": 200,
-       "ly": 55,
+       "x": 236,
+       "y": 124,
+       "lx": 236,
+       "ly": 124,
        "n": "Erozja wsteczna",
        "d": "Rzeka o większym spadku cofa źródła i wcina się w dział wód"
       },
       {
-       "x": 215,
-       "y": 150,
-       "lx": 150,
-       "ly": 160,
+       "x": 160,
+       "y": 124,
+       "lx": 160,
+       "ly": 124,
        "n": "Kolano kaptażowe",
        "d": "Miejsce przechwycenia — ostre załamanie biegu rzeki"
       },
       {
-       "x": 60,
-       "y": 51,
-       "lx": 85,
-       "ly": 20,
+       "x": 116,
+       "y": 60,
+       "lx": 116,
+       "ly": 60,
        "n": "Rzeka przechwycona",
        "d": "Jej górny bieg płynie teraz do rzeki kaptującej"
       },
       {
-       "x": 360,
-       "y": 224,
-       "lx": 330,
-       "ly": 285,
+       "x": 156,
+       "y": 210,
+       "lx": 156,
+       "ly": 210,
        "n": "Dolina martwa",
        "d": "Rzeka pozbawiona źródeł — dolina zbyt szeroka jak na mały ciek (dolina martwa)"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s7f021056",
@@ -3933,34 +3948,35 @@
      "tytul": "Ustrój rzeki nizinnej (śnieżny)",
      "opis": "Średnie miesięczne przepływy rzeki o ustroju śnieżnym (dane autorskie).",
      "uwaga": "Ustrój śnieżny: jedno wyraźne maksimum wiosną. Śnieżno-deszczowy: dodatkowe wezbranie letnie. Górski (np. Dunajec): wezbrania wiosną i latem.",
-     "svg": "<path class=\"dash\" d=\"M50 200 H385\"/><path class=\"s\" d=\"M46 200 H50\"/><text class=\"ts\" x=\"44\" y=\"203\" text-anchor=\"end\">50</text><path class=\"dash\" d=\"M50 150 H385\"/><path class=\"s\" d=\"M46 150 H50\"/><text class=\"ts\" x=\"44\" y=\"153\" text-anchor=\"end\">100</text><path class=\"dash\" d=\"M50 100 H385\"/><path class=\"s\" d=\"M46 100 H50\"/><text class=\"ts\" x=\"44\" y=\"103\" text-anchor=\"end\">150</text><path data-z=\"0\" class=\"dash\" d=\"M50 50 H385\"/><path class=\"s\" d=\"M46 50 H50\"/><text class=\"ts\" x=\"44\" y=\"53\" text-anchor=\"end\">200</text><rect class=\"gw2\" x=\"55.0\" y=\"160\" width=\"21\" height=\"90\"/><rect class=\"gw2\" x=\"82.5\" y=\"140\" width=\"21\" height=\"110\"/><rect class=\"gw2\" x=\"110.0\" y=\"80\" width=\"21\" height=\"170\"/><rect class=\"gw2\" x=\"137.5\" y=\"50\" width=\"21\" height=\"200\"/><rect class=\"gw2\" x=\"165.0\" y=\"120\" width=\"21\" height=\"130\"/><rect data-z=\"2\" class=\"gw2\" x=\"192.5\" y=\"150\" width=\"21\" height=\"100\"/><rect class=\"gw2\" x=\"220.0\" y=\"155\" width=\"21\" height=\"95\"/><rect class=\"gw2\" x=\"247.5\" y=\"165\" width=\"21\" height=\"85\"/><rect data-z=\"1\" class=\"gw2\" x=\"275.0\" y=\"180\" width=\"21\" height=\"70\"/><rect class=\"gw2\" x=\"302.5\" y=\"175\" width=\"21\" height=\"75\"/><rect class=\"gw2\" x=\"330.0\" y=\"165\" width=\"21\" height=\"85\"/><rect class=\"gw2\" x=\"357.5\" y=\"155\" width=\"21\" height=\"95\"/><path class=\"hot\" d=\"M50 141.2 H385\" style=\"stroke-dasharray:6 4\"/><text class=\"ts\" x=\"383\" y=\"136\" text-anchor=\"end\">średni przepływ ok. 109 m³/s</text><path class=\"s\" d=\"M50 30 V250 H385\"/><text class=\"ts\" x=\"65.5\" y=\"264\" text-anchor=\"middle\">I</text><text class=\"ts\" x=\"93.0\" y=\"264\" text-anchor=\"middle\">II</text><text class=\"ts\" x=\"120.5\" y=\"264\" text-anchor=\"middle\">III</text><text class=\"ts\" x=\"148.0\" y=\"264\" text-anchor=\"middle\">IV</text><text class=\"ts\" x=\"175.5\" y=\"264\" text-anchor=\"middle\">V</text><text class=\"ts\" x=\"203.0\" y=\"264\" text-anchor=\"middle\">VI</text><text class=\"ts\" x=\"230.5\" y=\"264\" text-anchor=\"middle\">VII</text><text class=\"ts\" x=\"258.0\" y=\"264\" text-anchor=\"middle\">VIII</text><text class=\"ts\" x=\"285.5\" y=\"264\" text-anchor=\"middle\">IX</text><text class=\"ts\" x=\"313.0\" y=\"264\" text-anchor=\"middle\">X</text><text class=\"ts\" x=\"340.5\" y=\"264\" text-anchor=\"middle\">XI</text><text class=\"ts\" x=\"368.0\" y=\"264\" text-anchor=\"middle\">XII</text><text class=\"ts\" x=\"8\" y=\"22\">Q [m³/s]</text>",
+     "svg": "<g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M50 22 L50 262 L384 262\"/><polygon class=\"p\" points=\"50,16 46,25 54,25\"/><polygon class=\"p\" points=\"390,262 381,258 381,266\"/></g><text class=\"tx-m\" x=\"384\" y=\"284\" text-anchor=\"end\"></text><text class=\"tx-m\" x=\"58\" y=\"26\" text-anchor=\"start\">przepływ</text><g class=\"k-nie\"><path class=\"w\" style=\"stroke:none;opacity:.8\" d=\"M62 262 L62.0 193.2 L89.0 179.5 L116.0 97.0 L143.0 69.5 L170.0 152.0 L197.0 186.4 L224.0 179.5 L251.0 200.1 L278.0 213.9 L305.0 207.0 L332.0 193.2 L359.0 186.4 L359 262Z\"/><path class=\"l\" style=\"stroke-width:2;fill:none\" d=\"M62.0 193.2 L89.0 179.5 L116.0 97.0 L143.0 69.5 L170.0 152.0 L197.0 186.4 L224.0 179.5 L251.0 200.1 L278.0 213.9 L305.0 207.0 L332.0 193.2 L359.0 186.4\"/></g><text class=\"tx-m\" x=\"62\" y=\"278\" text-anchor=\"middle\">I</text><text class=\"tx-m\" x=\"89\" y=\"278\" text-anchor=\"middle\">F</text><text class=\"tx-m\" x=\"116\" y=\"278\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"143\" y=\"278\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"170\" y=\"278\" text-anchor=\"middle\">M</text><text class=\"tx-m\" x=\"197\" y=\"278\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"224\" y=\"278\" text-anchor=\"middle\">J</text><text class=\"tx-m\" x=\"251\" y=\"278\" text-anchor=\"middle\">A</text><text class=\"tx-m\" x=\"278\" y=\"278\" text-anchor=\"middle\">S</text><text class=\"tx-m\" x=\"305\" y=\"278\" text-anchor=\"middle\">O</text><text class=\"tx-m\" x=\"332\" y=\"278\" text-anchor=\"middle\">N</text><text class=\"tx-m\" x=\"359\" y=\"278\" text-anchor=\"middle\">D</text><g class=\"k-nie\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:4.5;fill:none\" d=\"M116.0 97.0 L143.0 69.5\"/></g><g class=\"k-zie\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4.5;fill:none\" d=\"M197.0 186.4 L224.0 179.5 L251.0 200.1\"/></g><g class=\"k-pom\" data-z=\"1\"><circle class=\"p\" style=\"stroke:var(--surface);stroke-width:2\" cx=\"278\" cy=\"213.875\" r=\"7\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 148,
-       "y": 50,
-       "lx": 190,
-       "ly": 40,
+       "x": 130,
+       "y": 83,
+       "lx": 130,
+       "ly": 83,
        "n": "Wezbranie roztopowe",
        "d": "Marzec–kwiecień: topnienie śniegu, gleba jeszcze zamarznięta"
       },
       {
-       "x": 286,
-       "y": 180,
-       "lx": 300,
-       "ly": 120,
+       "x": 278,
+       "y": 214,
+       "lx": 278,
+       "ly": 214,
        "n": "Niżówka",
        "d": "Wrzesień: duże parowanie i transpiracja"
       },
       {
-       "x": 215,
-       "y": 155,
-       "lx": 240,
-       "ly": 175,
+       "x": 224,
+       "y": 180,
+       "lx": 224,
+       "ly": 180,
        "n": "Lato",
        "d": "Opady nawalne dają tylko krótkie, małe wezbrania"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s9597b538",
@@ -3968,50 +3984,51 @@
      "tytul": "Wody podziemne i źródło artezyjskie",
      "opis": "Niecka artezyjska — wody podziemne pod ciśnieniem hydrostatycznym (przekrój).",
      "uwaga": "Wody artezyjskie występują np. w niecce warszawskiej (Mazowsze) i w Wielkim Basenie Artezyjskim w Australii.",
-     "svg": "<rect data-z=\"0\" class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path data-z=\"2\" class=\"gl\" d=\"M0 60 Q200 140 400 60 V300 H0 Z\"/><path data-z=\"1\" class=\"gw ol\" d=\"M0 60 Q200 200 400 60 L400 90 Q200 235 0 90 Z\"/><path class=\"gs2\" d=\"M0 90 Q200 235 400 90 V300 H0 Z\"/><circle class=\"d\" cx=\"60\" cy=\"92\" r=\"1\"/><circle class=\"d\" cx=\"110\" cy=\"112\" r=\"1\"/><circle class=\"d\" cx=\"160\" cy=\"126\" r=\"1\"/><circle class=\"d\" cx=\"240\" cy=\"126\" r=\"1\"/><circle class=\"d\" cx=\"290\" cy=\"112\" r=\"1\"/><circle class=\"d\" cx=\"340\" cy=\"92\" r=\"1\"/><circle class=\"d\" cx=\"200\" cy=\"130\" r=\"1\"/><path class=\"s\" d=\"M196 132 V92 M204 132 V92\"/><path class=\"cold\" d=\"M200.0 95.0 L200.0 68.0\"/><path class=\"coldf\" d=\"M200.0 68.0 L203.5 75.2 L196.5 75.2 Z\"/><path class=\"cold\" d=\"M200 68 q-10 6 -18 18 M200 68 q10 6 18 18\" style=\"stroke-width:1.5\"/><path data-z=\"4\" class=\"dash\" d=\"M0 58 H400\"/><path class=\"cold\" d=\"M10.0 28.0 L16.0 48.0\"/><path class=\"coldf\" d=\"M16.0 48.0 L12.6 44.3 L16.8 43.1 Z\"/><path class=\"cold\" d=\"M30.0 28.0 L36.0 48.0\"/><path class=\"coldf\" d=\"M36.0 48.0 L32.6 44.3 L36.8 43.1 Z\"/><path class=\"cold\" d=\"M360.0 28.0 L366.0 48.0\"/><path class=\"coldf\" d=\"M366.0 48.0 L362.6 44.3 L366.8 43.1 Z\"/><path class=\"cold\" d=\"M380.0 28.0 L386.0 48.0\"/><path class=\"coldf\" d=\"M386.0 48.0 L382.6 44.3 L386.8 43.1 Z\"/><text class=\"ts\" x=\"200\" y=\"290\" text-anchor=\"middle\">skały nieprzepuszczalne (iły)</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-neu\"><path class=\"w\" style=\"opacity:.8\" d=\"M0 300 L0 110 C100 110 120 260 200 260 C280 260 300 110 400 110 L400 300Z\"/></g><g class=\"k-nie\" data-z=\"1\"><path class=\"w\" d=\"M0 110 C100 110 120 260 200 260 C280 260 300 110 400 110 L400 80 C300 80 280 230 200 230 C120 230 100 80 0 80Z\"/></g><g class=\"k-pom\" data-z=\"2\"><path class=\"w\" d=\"M40 82 C110 100 140 230 200 230 C260 230 290 100 360 82 C290 100 260 180 200 180 C140 180 110 100 40 82Z\"/></g><g class=\"k-nie\" data-z=\"0\"><g class=\"k-neu\"><path class=\"l\" style=\"fill:var(--surface);stroke-width:2;stroke-linejoin:round\" d=\"M0.0 42.8 a8.8 8.8 0 0 1 1.6 -16.8 a12.8 12.8 0 0 1 23.2 -7.2 a9.6 9.6 0 0 1 18.4 9.6 a7.2 7.2 0 0 1 4.8 14.4Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:1.6\" d=\"M10 46 L5 70\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M20 46 L15 70\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M30 46 L25 70\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M40 46 L35 70\"/></g></g><g class=\"k-nie\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:1.6;stroke-dasharray:6 4\" d=\"M20 76 L380 96\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3\" d=\"M200 160 L200 236\"/><path class=\"l\" style=\"stroke:var(--sch-nie);stroke-width:2.4;fill:none\" d=\"M200 160 C190 140 180 140 176 158 M200 160 C210 140 220 140 224 158\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 20,
-       "y": 64,
-       "lx": 60,
-       "ly": 25,
+       "y": 60,
+       "lx": 20,
+       "ly": 60,
        "n": "Obszar zasilania",
        "d": "Opady wsiąkają w odsłoniętą warstwę wodonośną"
       },
       {
-       "x": 110,
-       "y": 140,
-       "lx": 120,
-       "ly": 200,
+       "x": 300,
+       "y": 180,
+       "lx": 300,
+       "ly": 180,
        "n": "Warstwa wodonośna",
        "d": "Piaski lub piaskowce między skałami nieprzepuszczalnymi"
       },
       {
-       "x": 280,
-       "y": 110,
-       "lx": 300,
-       "ly": 150,
+       "x": 250,
+       "y": 200,
+       "lx": 250,
+       "ly": 200,
        "n": "Nadkład",
        "d": "Nieprzepuszczalny — utrzymuje wodę pod ciśnieniem"
       },
       {
        "x": 200,
-       "y": 80,
-       "lx": 230,
-       "ly": 30,
+       "y": 166,
+       "lx": 200,
+       "ly": 166,
        "n": "Studnia artezyjska",
        "d": "Woda pod ciśnieniem sama wypływa na powierzchnię"
       },
       {
-       "x": 370,
-       "y": 58,
-       "lx": 340,
-       "ly": 80,
+       "x": 300,
+       "y": 92,
+       "lx": 300,
+       "ly": 92,
        "n": "Poziom zasilania",
        "d": "Woda wypływa, gdy wylot leży niżej niż ten poziom"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s2c948008",
@@ -4019,58 +4036,59 @@
      "tytul": "Terasy rzeczne w przekroju doliny",
      "opis": "Przekrój doliny z terasami (wysokości umowne).",
      "uwaga": "Terasy powstają, gdy rzeka na przemian akumuluje osady i wcina się w nie (np. po obniżeniu poziomu morza lub wypiętrzeniu terenu). Im wyżej terasa, tym jest starsza.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gl\" d=\"M0 60 L40 62 L60 100 L110 102 L125 150 L165 152 L175 200 L225 200 L235 152 L275 150 L290 102 L340 100 L360 62 L400 60 V300 H0 Z\"/><path class=\"gp\" d=\"M60 100 L110 102 L112 112 L62 110 Z M290 102 L340 100 L338 110 L288 112 Z M125 150 L165 152 L166 162 L126 160 Z M235 152 L275 150 L274 160 L234 162 Z M175 200 L225 200 L225 212 L175 212 Z\"/><path data-z=\"0\" class=\"gw2\" d=\"M188 200 H212 L208 210 H192 Z\"/><path data-z=\"4\" class=\"s\" d=\"M0 60 L40 62 L60 100 L110 102 L125 150 L165 152 L175 200 L225 200 L235 152 L275 150 L290 102 L340 100 L360 62 L400 60\"/><path class=\"gs2\" d=\"M0 240 H400 V300 H0 Z\" opacity=\"0.6\"/><path class=\"s\" d=\"M385 200 V60\"/><path class=\"s\" d=\"M381 200 H385\"/><text class=\"ts\" x=\"378\" y=\"203\" text-anchor=\"end\">0</text><path class=\"s\" d=\"M381 152 H385\"/><text class=\"ts\" x=\"378\" y=\"155\" text-anchor=\"end\">5</text><path class=\"s\" d=\"M381 101 H385\"/><text class=\"ts\" x=\"378\" y=\"104\" text-anchor=\"end\">15</text><path class=\"s\" d=\"M381 61 H385\"/><text class=\"ts\" x=\"378\" y=\"64\" text-anchor=\"end\">30</text><text class=\"ts\" x=\"395\" y=\"50\" text-anchor=\"end\">m nad rzeką</text><path class=\"dash\" d=\"M150 185 H250\"/><text class=\"ts\" x=\"200\" y=\"182\" text-anchor=\"middle\">zasięg wezbrań</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-pom\"><path class=\"w\" d=\"M0 60 L60 60 L80 110 L120 110 L135 160 L170 160 L180 200 L192 212 L208 212 L220 200 L230 160 L265 160 L280 110 L320 110 L340 60 L400 60 L400 300 L0 300Z\"/></g><clipPath id=\"g-ter\"><path d=\"M0 60 L60 60 L80 110 L120 110 L135 160 L170 160 L180 200 L192 212 L208 212 L220 200 L230 160 L265 160 L280 110 L320 110 L340 60 L400 60 L400 300 L0 300Z\"/></clipPath><g class=\"k-zol\" data-z=\"5\"><path class=\"w\" clip-path=\"url(#g-ter)\" d=\"M70 100 L330 100 L300 250 L100 250Z\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2;fill:none\" d=\"M0 60 L60 60 L80 110 L120 110 L135 160 L170 160 L180 200 L192 212 L208 212 L220 200 L230 160 L265 160 L280 110 L320 110 L340 60 L400 60\"/></g><g class=\"k-nie\" data-z=\"0\"><path class=\"w\" d=\"M184 204 L216 204 L208 212 L192 212Z\"/></g><g class=\"k-zie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4\" d=\"M170 160 L180 200 M220 200 L230 160\"/></g><g class=\"k-zie\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4\" d=\"M135 160 L170 160 M230 160 L265 160\"/></g><g class=\"k-zie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4\" d=\"M80 110 L120 110 M280 110 L320 110\"/></g><g class=\"k-neu\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:4\" d=\"M60 60 L80 110 M320 110 L340 60\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 200,
-       "y": 205,
-       "lx": 230,
-       "ly": 240,
+       "y": 208,
+       "lx": 200,
+       "ly": 208,
        "n": "Koryto",
        "d": "Rzeka w dnie doliny"
       },
       {
-       "x": 215,
-       "y": 200,
-       "lx": 270,
-       "ly": 185,
+       "x": 176,
+       "y": 182,
+       "lx": 176,
+       "ly": 182,
        "n": "Terasa zalewowa",
        "d": "Zalewana w czasie wezbrań"
       },
       {
-       "x": 145,
-       "y": 151,
-       "lx": 90,
-       "ly": 140,
+       "x": 152,
+       "y": 160,
+       "lx": 152,
+       "ly": 160,
        "n": "Terasa I",
        "d": "Nadzalewowa — dawne dno doliny"
       },
       {
-       "x": 85,
-       "y": 101,
+       "x": 100,
+       "y": 110,
        "lx": 100,
-       "ly": 75,
+       "ly": 110,
        "n": "Terasa II",
        "d": "Starsza i wyżej położona"
       },
       {
-       "x": 50,
-       "y": 82,
-       "lx": 60,
-       "ly": 30,
+       "x": 70,
+       "y": 86,
+       "lx": 70,
+       "ly": 86,
        "n": "Zbocze doliny",
        "d": "Krawędź wysoczyzny"
       },
       {
-       "x": 90,
-       "y": 108,
-       "lx": 140,
-       "ly": 125,
+       "x": 200,
+       "y": 236,
+       "lx": 200,
+       "ly": 236,
        "n": "Aluwia",
        "d": "Osady rzeczne budujące terasy"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s130ba74c",
@@ -4078,58 +4096,59 @@
      "tytul": "Dorzecze i dział wodny (widok z góry)",
      "opis": "Schemat dorzecza z siecią rzeczną.",
      "uwaga": "Dorzecze — obszar zasilania jednej rzeki; zlewisko — obszar odwadniany do jednego morza lub oceanu. Prawy i lewy dopływ określa się, patrząc z biegiem rzeki.",
-     "svg": "<rect class=\"gt\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gw2\" d=\"M0 250 Q120 240 240 255 Q320 262 400 250 V300 H0 Z\"/><path class=\"gl\" d=\"M30 30 C80 10 160 20 200 40 C240 60 260 110 250 160 C240 200 200 230 160 250 C110 255 60 240 40 200 C20 150 10 80 30 30 Z\" opacity=\"0.55\"/><path class=\"dash\" d=\"M30 30 C80 10 160 20 200 40 C240 60 260 110 250 160 C240 200 200 230 160 250 C110 255 60 240 40 200 C20 150 10 80 30 30 Z\" style=\"stroke-width:2\"/><path class=\"cold\" d=\"M140 248 C135 200 140 150 120 110 C105 80 90 60 70 40\" style=\"stroke-width:3.4\"/><path data-z=\"2\" class=\"cold\" d=\"M134 190 C170 180 200 160 225 130 M124 120 C100 125 70 120 45 140 M140 160 C110 170 80 180 55 205 M115 90 C140 75 170 65 195 55\" style=\"stroke-width:1.8\"/><path data-z=\"5\" class=\"cold\" d=\"M330 250 C325 200 310 150 300 90 M318 170 C340 160 360 140 380 120\" style=\"stroke-width:2.4\"/>",
+     "svg": "<g class=\"k-nie\"><rect class=\"w\" style=\"stroke:none\" x=\"0\" y=\"262\" width=\"400\" height=\"38\"/></g><g class=\"k-zie\" data-z=\"4\"><path class=\"w\" style=\"stroke:none\" d=\"M40 70 C60 20 200 10 260 40 C300 70 290 160 260 262 L80 262 C60 200 30 120 40 70Z\"/></g><g class=\"k-fio\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:2.4;stroke-dasharray:7 5;fill:none\" d=\"M80 262 C60 200 30 120 40 70 C60 20 200 10 260 40 C300 70 290 160 260 262\"/></g><g class=\"k-nie\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:5;fill:none\" d=\"M90 60 C120 110 110 160 150 200 C170 220 170 250 170 264\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:2;fill:none\" d=\"M60 140 C90 150 110 160 120 168 M200 60 C190 100 170 120 132 150\"/></g><g class=\"k-nie\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:3.4;fill:none\" d=\"M250 100 C230 150 200 170 158 206\"/></g><g class=\"k-nie\" data-z=\"5\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M330 30 C320 100 350 180 340 264\"/></g><g class=\"k-zie\" data-z=\"0\"><circle class=\"p\" cx=\"90\" cy=\"60\" r=\"7\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 72,
-       "y": 42,
-       "lx": 60,
-       "ly": 15,
+       "x": 90,
+       "y": 60,
+       "lx": 90,
+       "ly": 60,
        "n": "Źródło",
        "d": "Początek rzeki głównej"
       },
       {
-       "x": 135,
-       "y": 175,
-       "lx": 180,
-       "ly": 200,
+       "x": 130,
+       "y": 180,
+       "lx": 130,
+       "ly": 180,
        "n": "Rzeka główna",
        "d": "Uchodzi do morza"
       },
       {
-       "x": 210,
-       "y": 145,
-       "lx": 270,
-       "ly": 70,
+       "x": 220,
+       "y": 150,
+       "lx": 220,
+       "ly": 150,
        "n": "Dopływ",
        "d": "Prawy dopływ rzeki głównej"
       },
       {
-       "x": 245,
-       "y": 120,
-       "lx": 290,
-       "ly": 30,
+       "x": 286,
+       "y": 110,
+       "lx": 286,
+       "ly": 110,
        "n": "Dział wodny",
        "d": "Granica dorzecza — linia grzbietowa"
       },
       {
-       "x": 100,
-       "y": 200,
-       "lx": 110,
-       "ly": 280,
+       "x": 190,
+       "y": 90,
+       "lx": 190,
+       "ly": 90,
        "n": "Dorzecze",
        "d": "Obszar, z którego wody spływają do jednej rzeki"
       },
       {
-       "x": 330,
-       "y": 230,
-       "lx": 300,
-       "ly": 280,
+       "x": 338,
+       "y": 160,
+       "lx": 338,
+       "ly": 160,
        "n": "Inne dorzecze",
        "d": "Inna rzeka — po drugiej stronie działu"
       }
-     ]
+     ],
+     "v2": true
     }
    ]
   },
@@ -5456,58 +5475,59 @@
      "tytul": "Strefy krajobrazu polodowcowego (widok z góry)",
      "opis": "Układ form polodowcowych przed czołem lądolodu (widok z góry, północ u góry) — rysunek autorski IndexLab.",
      "uwaga": "Kolejność od północy: wysoczyzna morenowa → morena czołowa → sandr → pradolina. W Polsce: Pojezierze Pomorskie, Równina Tucholska (sandr), pradolina Toruńsko-Eberswaldzka.",
-     "svg": "<rect class=\"gt\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path data-z=\"0\" class=\"gi ol\" d=\"M0 0 H400 V40 C300 55 100 55 0 40 Z\"/><path data-z=\"1\" class=\"gc ol\" d=\"M0 70 C100 95 300 95 400 70 V90 C300 112 100 112 0 90 Z\"/><path data-z=\"3\" class=\"gp ol\" d=\"M0 110 C100 135 300 135 400 110 V230 H0 Z\"/><path data-z=\"4\" class=\"gw ol\" d=\"M0 245 C120 262 280 262 400 245 V275 C280 290 120 290 0 275 Z\"/><path data-z=\"2\" class=\"gw ol\" d=\"M170 40 C165 60 175 80 165 95 L178 95 C188 80 180 60 186 40 Z\"/><ellipse data-z=\"5\" class=\"gw ol\" cx=\"90\" cy=\"60\" rx=\"10\" ry=\"6\"/><ellipse class=\"gw ol\" cx=\"300\" cy=\"58\" rx=\"8\" ry=\"5\"/><path class=\"cold\" d=\"M60.0 135.0 L50.0 215.0\"/><path class=\"cold\" d=\"M48.1 208.3 L50.0 215.0 L53.5 208.9\"/><path class=\"cold\" d=\"M140.0 135.0 L130.0 215.0\"/><path class=\"cold\" d=\"M128.1 208.3 L130.0 215.0 L133.5 208.9\"/><path class=\"cold\" d=\"M230.0 135.0 L220.0 215.0\"/><path class=\"cold\" d=\"M218.1 208.3 L220.0 215.0 L223.5 208.9\"/><path class=\"cold\" d=\"M320.0 135.0 L310.0 215.0\"/><path class=\"cold\" d=\"M308.1 208.3 L310.0 215.0 L313.5 208.9\"/>",
+     "svg": "<g class=\"k-zie\"><rect class=\"w\" style=\"stroke:none;opacity:.7\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><g class=\"k-zol\" data-z=\"3\"><path class=\"w\" style=\"stroke:none\" d=\"M0 92 L400 92 L400 206 L0 206Z\"/></g><g class=\"k-nie\" data-z=\"4\"><path class=\"w\" style=\"stroke:none\" d=\"M0 214 L400 214 L400 262 L0 262Z\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M0 240 C100 230 300 250 400 236\"/></g><g class=\"k-nie\" data-z=\"0\"><path class=\"w\" style=\"fill:var(--surface)\" d=\"M0 0 L400 0 L400 56 C340 70 280 50 220 64 C160 76 100 54 0 66Z\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:9;fill:none;stroke-linecap:round\" d=\"M0 80 C100 68 160 90 220 78 C280 66 340 84 400 72\"/></g><g class=\"k-nie\" data-z=\"2\"><path class=\"w\" d=\"M116 66 C126 100 134 150 128 180 C120 150 112 100 108 66Z\"/></g><g class=\"k-nie\" data-z=\"5\"><circle class=\"w\" cx=\"300\" cy=\"140\" r=\"9\"/></g><g class=\"k-nie\"><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:1.8\" d=\"M240 96 L248.6 151.1\"/><polygon class=\"p\" points=\"250.0,160.0 243.7,151.9 253.6,150.3\"/></g><g class=\"k-nie\"><path class=\"l\" style=\"stroke-width:1.8\" d=\"M320 96 L337.3 151.4\"/><polygon class=\"p\" points=\"340.0,160.0 332.5,152.9 342.1,149.9\"/></g></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 200,
-       "y": 20,
-       "lx": 260,
-       "ly": 20,
+       "y": 30,
+       "lx": 200,
+       "ly": 30,
        "n": "Lądolód",
        "d": "Czoło lądolodu w czasie postoju"
       },
       {
-       "x": 300,
-       "y": 88,
-       "lx": 275,
-       "ly": 60,
+       "x": 60,
+       "y": 74,
+       "lx": 60,
+       "ly": 74,
        "n": "Morena czołowa",
        "d": "Wał usypany przed czołem lądolodu"
       },
       {
-       "x": 176,
-       "y": 60,
-       "lx": 110,
-       "ly": 30,
+       "x": 124,
+       "y": 140,
+       "lx": 124,
+       "ly": 140,
        "n": "Rynna",
        "d": "Wyżłobiona przez wody pod lodem — dziś jeziora rynnowe"
       },
       {
        "x": 200,
-       "y": 180,
-       "lx": 260,
-       "ly": 160,
+       "y": 150,
+       "lx": 200,
+       "ly": 150,
        "n": "Sandr",
        "d": "Płaska równina piasków i żwirów wód roztopowych"
       },
       {
        "x": 200,
-       "y": 265,
-       "lx": 250,
-       "ly": 230,
+       "y": 222,
+       "lx": 200,
+       "ly": 222,
        "n": "Pradolina",
        "d": "Szeroka dolina odprowadzająca wody wzdłuż czoła ku zachodowi"
       },
       {
-       "x": 90,
-       "y": 60,
-       "lx": 115,
-       "ly": 110,
+       "x": 300,
+       "y": 140,
+       "lx": 300,
+       "ly": 140,
        "n": "Oczko wytopiskowe",
        "d": "Jeziorko po stopieniu bryły martwego lodu"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s568e0803",
@@ -5515,50 +5535,51 @@
      "tytul": "Arktyka i Antarktyka — porównanie (widok znad biegunów)",
      "opis": "Uproszczone mapy obszarów okołobiegunowych — rysunek autorski IndexLab.",
      "uwaga": "Antarktyka jest zimniejsza od Arktyki: wysoki kontynent pokryty lodem i izolowany przez prąd okołobiegunowy. W Arktyce ocean łagodzi zimę (−30 do −40°C), na Antarktydzie notowano −89°C.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><circle data-z=\"4\" class=\"gw ol\" cx=\"100\" cy=\"150\" r=\"90\"/><path class=\"gl ol\" d=\"M10 150 C20 100 40 70 70 62 L60 90 C45 110 40 130 42 150 Z M190 150 C185 110 165 80 140 66 L150 95 C165 115 168 135 168 150 Z M60 235 C80 245 120 245 140 236 L130 215 C110 222 90 222 70 214 Z\"/><path data-z=\"1\" class=\"gi ol\" d=\"M90 75 C120 70 135 90 128 105 C115 112 100 108 90 98 Z\"/><circle class=\"gi\" cx=\"100\" cy=\"150\" r=\"38\" style=\"opacity:.85\"/><circle data-z=\"3\" class=\"gw ol\" cx=\"300\" cy=\"150\" r=\"90\"/><path data-z=\"2\" class=\"gi ol\" d=\"M240 150 C240 100 280 85 310 92 C350 100 365 130 358 160 C350 200 310 215 280 205 C255 197 240 180 240 150 Z\"/><circle class=\"d\" cx=\"100\" cy=\"150\" r=\"3\"/><circle class=\"d\" cx=\"300\" cy=\"150\" r=\"3\"/><text class=\"tb\" x=\"100\" y=\"20\" text-anchor=\"middle\">ARKTYKA</text><text class=\"tb\" x=\"300\" y=\"20\" text-anchor=\"middle\">ANTARKTYKA</text><text class=\"ts\" x=\"100\" y=\"290\" text-anchor=\"middle\">ocean otoczony lądami</text><text class=\"ts\" x=\"300\" y=\"290\" text-anchor=\"middle\">kontynent otoczony oceanem</text>",
+     "svg": "<g class=\"k-nie\"><circle class=\"w\" cx=\"100\" cy=\"150\" r=\"92\"/></g><g class=\"k-zie\" data-z=\"4\"><path class=\"w\" d=\"M20 104 C40 70 70 60 90 58 L76 92 C60 100 40 120 34 140Z\"/><path class=\"w\" d=\"M30 196 C40 230 80 246 110 242 L100 214 C80 212 60 200 44 182Z\"/><path class=\"w\" d=\"M176 200 C190 180 194 160 190 140 L170 150 C170 170 166 186 158 196Z\"/></g><g class=\"k-neu\" data-z=\"0\"><path class=\"w\" style=\"fill:var(--surface);stroke-dasharray:4 3\" d=\"M70 130 C80 100 130 96 140 120 C150 150 130 190 100 186 C76 182 64 160 70 130Z\"/></g><g class=\"k-neu\" data-z=\"1\"><path class=\"w\" style=\"fill:var(--surface)\" d=\"M120 62 C140 54 170 70 162 100 C156 118 140 116 132 104 C124 90 112 74 120 62Z\"/></g><g class=\"k-nie\" data-z=\"3\"><circle class=\"w\" cx=\"300\" cy=\"150\" r=\"92\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"w\" style=\"fill:var(--surface)\" d=\"M246 140 C250 100 300 86 336 100 C368 116 364 170 340 196 C310 220 262 206 250 180 C240 166 244 152 246 140Z\"/></g><text class=\"tx-b\" x=\"100\" y=\"270\" text-anchor=\"middle\">Arktyka</text><text class=\"tx-b\" x=\"300\" y=\"270\" text-anchor=\"middle\">Antarktyka</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 100,
+       "x": 104,
        "y": 150,
-       "lx": 125,
-       "ly": 200,
+       "lx": 104,
+       "ly": 150,
        "n": "Lód morski",
        "d": "Kra i pak lodowy grubości kilku m — kurczy się latem"
       },
       {
-       "x": 110,
-       "y": 88,
-       "lx": 160,
-       "ly": 40,
+       "x": 142,
+       "y": 86,
+       "lx": 142,
+       "ly": 86,
        "n": "Grenlandia",
        "d": "Lądolód na wyspie — jedyny lądolód półkuli N"
       },
       {
        "x": 300,
-       "y": 140,
-       "lx": 275,
-       "ly": 120,
+       "y": 150,
+       "lx": 300,
+       "ly": 150,
        "n": "Lądolód antarktyczny",
        "d": "Średnio ok. 2 km lodu na kontynencie"
       },
       {
        "x": 300,
        "y": 230,
-       "lx": 275,
-       "ly": 255,
+       "lx": 300,
+       "ly": 230,
        "n": "Ocean Południowy",
        "d": "Silny Dryf Wiatrów Zachodnich wokół kontynentu"
       },
       {
-       "x": 40,
-       "y": 120,
-       "lx": 65,
-       "ly": 70,
+       "x": 50,
+       "y": 100,
+       "lx": 50,
+       "ly": 100,
        "n": "Wybrzeża Eurazji i Ameryki",
        "d": "Tundra i wieloletnia zmarzlina"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s81bf2421",
@@ -5566,42 +5587,43 @@
      "tytul": "Izostazja polodowcowa (przekrój)",
      "opis": "Schemat równowagi izostatycznej skorupy przed i po zlodowaceniu — rysunek autorski IndexLab.",
      "uwaga": "Izostazja to dążenie skorupy do równowagi „pływania” na płaszczu. Skandynawia i Kanada wciąż się podnoszą po zlodowaceniu; kraje bałtyckie zyskują nowy ląd.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gm\" d=\"M0 210 H400 V300 H0 Z\"/><path data-z=\"1\" class=\"gl ol\" d=\"M10 140 H190 V230 C150 240 50 240 10 230 Z\"/><path class=\"gi ol\" d=\"M25 140 C40 60 160 60 175 140 Z\"/><path class=\"s\" d=\"M100.0 50.0 L100.0 120.0\"/><path class=\"s\" d=\"M97.3 113.6 L100.0 120.0 L102.7 113.6\"/><path class=\"gl ol\" d=\"M210 120 H390 V205 H210 Z\"/><path class=\"gw\" d=\"M210 125 H230 V120 H210 Z\"/><path class=\"hot\" d=\"M300.0 190.0 L300.0 135.0\"/><path class=\"hot\" d=\"M302.7 141.4 L300.0 135.0 L297.3 141.4\"/><text class=\"tb\" x=\"100\" y=\"290\" text-anchor=\"middle\">obciążenie lodem</text><text class=\"tb\" x=\"300\" y=\"290\" text-anchor=\"middle\">po ustąpieniu lodu</text>",
+     "svg": "<g class=\"k-cze\"><rect class=\"w\" style=\"stroke:none;opacity:.6\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/></g><rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"120\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.4\" d=\"M200 10 L200 290\"/></g><text class=\"tx-b\" x=\"100\" y=\"24\" text-anchor=\"middle\">zlodowacenie</text><text class=\"tx-b\" x=\"300\" y=\"24\" text-anchor=\"middle\">po stopieniu lodu</text><g class=\"k-pom\"><path class=\"w\" d=\"M0 150 Q100 200 195 150 L195 200 Q100 250 0 200Z\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M0 200 Q100 250 195 200\"/></g><g class=\"k-nie\" data-z=\"0\"><path class=\"w\" style=\"fill:var(--surface)\" d=\"M10 154 Q100 50 185 154 Q100 200 10 154Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M205 140 Q300 150 400 140 L400 190 Q300 200 205 190Z\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M360 141 L400 140 L400 152 L372 152Z\"/></g><g class=\"k-zie\" data-z=\"2\"><g class=\"k-zie\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M300 270 L300.0 215.0\"/><polygon class=\"p\" points=\"300.0,206.0 305.0,215.0 295.0,215.0\"/></g></g><g class=\"k-zol\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M320 128 L334 128 L338 120 L352 120 L356 112 L372 112\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
        "x": 100,
-       "y": 100,
-       "lx": 125,
-       "ly": 40,
+       "y": 110,
+       "lx": 100,
+       "ly": 110,
        "n": "Lądolód",
        "d": "Masa lodu (do 3 km) wgniata skorupę"
       },
       {
        "x": 100,
-       "y": 233,
-       "lx": 125,
-       "ly": 265,
+       "y": 225,
+       "lx": 100,
+       "ly": 225,
        "n": "Ugięcie skorupy",
        "d": "Skorupa zanurza się głębiej w plastycznym płaszczu"
       },
       {
        "x": 300,
-       "y": 160,
-       "lx": 275,
-       "ly": 100,
+       "y": 238,
+       "lx": 300,
+       "ly": 238,
        "n": "Wynurzanie",
        "d": "Po stopieniu lodu ląd powoli się podnosi (Zatoka Botnicka do ok. 1 cm/rok)"
       },
       {
-       "x": 220,
-       "y": 122,
-       "lx": 240,
-       "ly": 60,
+       "x": 346,
+       "y": 120,
+       "lx": 346,
+       "ly": 120,
        "n": "Dawne plaże",
        "d": "Wyniesione terasy brzegowe świadczą o podnoszeniu lądu"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s3bc9fe2d",
@@ -5609,42 +5631,43 @@
      "tytul": "Powstawanie ozów i kemów (przekrój)",
      "opis": "Schemat powstawania form glacifluwialnych przy zanikającym lądolodzie — rysunek autorski IndexLab.",
      "uwaga": "Ozy i kemy zbudowane są z warstwowanych piasków i żwirów (osady wodnolodowcowe), w przeciwieństwie do moren z nieposortowanej gliny. Przykłady: Pojezierze Mazurskie, Pomorze.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path class=\"gi ol\" d=\"M0 60 H400 V150 H0 Z\"/><path data-z=\"0\" class=\"gw ol\" d=\"M80 150 C90 120 110 120 120 150 Z\"/><path data-z=\"2\" class=\"gw ol\" d=\"M270 60 H300 V150 H270 Z\" style=\"opacity:.7\"/><path class=\"gc ol\" d=\"M0 230 H400 V300 H0 Z\"/><path data-z=\"1\" class=\"gp ol\" d=\"M60 230 C80 180 120 180 140 230 Z\"/><path data-z=\"3\" class=\"gp ol\" d=\"M250 230 C260 195 310 195 320 230 Z\"/><path class=\"dash\" d=\"M0 190 H400\"/><text class=\"ts\" x=\"392\" y=\"186\" text-anchor=\"end\">po stopieniu lodu ↓</text><text class=\"tb\" x=\"8\" y=\"52\">lądolód (martwy lód)</text>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:1;opacity:.4\" d=\"M0 150 L400 150\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 130 L400 130 L400 146 L0 146Z\"/></g><g class=\"k-nie\"><path class=\"w\" style=\"fill:var(--surface)\" d=\"M20 130 L40 40 L360 40 L380 130Z\"/></g><g class=\"k-zol\" data-z=\"0\"><path class=\"w\" d=\"M96 130 L96 112 Q120 88 144 112 L144 130Z\"/></g><g class=\"k-zol\" data-z=\"2\"><path class=\"w\" d=\"M270 40 L290 40 L284 106 L276 106Z\"/></g><g class=\"k-pom\"><path class=\"w\" d=\"M0 280 L400 280 L400 300 L0 300Z\"/></g><g class=\"k-zol\" data-z=\"1\"><path class=\"w\" d=\"M90 280 Q120 236 150 280Z\"/></g><g class=\"k-zol\" data-z=\"3\"><path class=\"w\" d=\"M230 280 C246 240 314 240 330 280Z\"/></g><text class=\"tx-m\" x=\"390\" y=\"60\" text-anchor=\"end\">lądolód</text><text class=\"tx-m\" x=\"390\" y=\"176\" text-anchor=\"end\">po stopieniu</text>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 100,
-       "y": 140,
-       "lx": 160,
-       "ly": 85,
+       "x": 120,
+       "y": 114,
+       "lx": 120,
+       "ly": 114,
        "n": "Tunel podlodowcowy",
        "d": "Rzeka płynie pod lodem i osadza piasek i żwir"
       },
       {
-       "x": 100,
-       "y": 205,
-       "lx": 170,
-       "ly": 270,
+       "x": 120,
+       "y": 262,
+       "lx": 120,
+       "ly": 262,
        "n": "Oz",
        "d": "Wąski, długi wał po rzece podlodowcowej"
       },
       {
-       "x": 285,
-       "y": 100,
-       "lx": 260,
-       "ly": 130,
+       "x": 280,
+       "y": 70,
+       "lx": 280,
+       "ly": 70,
        "n": "Szczelina w lodzie",
        "d": "Wypełniana osadami wód roztopowych"
       },
       {
-       "x": 285,
-       "y": 210,
-       "lx": 340,
-       "ly": 265,
+       "x": 280,
+       "y": 256,
+       "lx": 280,
+       "ly": 256,
        "n": "Kem",
        "d": "Pagórek z warstwowanych piasków po stopieniu lodu"
       }
-     ]
+     ],
+     "v2": true
     },
     {
      "id": "s319fb043",
@@ -5652,58 +5675,59 @@
      "tytul": "Lodowiec górski",
      "opis": "Budowa lodowca górskiego (dolinnego) — przekrój wzdłuż doliny.",
      "uwaga": "Powyżej granicy wiecznego śniegu przeważa zasilanie, poniżej — ablacja (topnienie). Po zaniku lodowca zostaje cyrk (kar) z jeziorem i dolina U.",
-     "svg": "<rect class=\"gn\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><path data-z=\"5\" class=\"gs2\" d=\"M0 300 V70 L40 30 L80 50 L110 20 L150 60 L220 120 L300 180 L400 210 V300 Z\"/><path class=\"gi\" d=\"M45 70 Q70 40 110 45 Q140 60 150 80 L220 140 L290 196 Q300 206 290 214 L270 214 Q240 190 200 162 L120 110 Q70 100 45 70 Z\"/><path class=\"s2\" d=\"M160 112 l10 -8\"/><path class=\"s2\" d=\"M180 128 l10 -8\"/><path class=\"s2\" d=\"M200 142 l10 -8\"/><path class=\"s2\" d=\"M220 158 l10 -8\"/><path class=\"s2\" d=\"M240 172 l10 -8\"/><path data-z=\"4\" class=\"gc\" d=\"M262 214 Q280 196 300 210 Q290 226 262 222 Z\"/><path data-z=\"3\" class=\"gc\" d=\"M160 92 l60 48 l-4 4 l-60 -47 Z\" opacity=\"0.9\"/><path class=\"cold\" d=\"M285 222 C310 240 340 250 400 252\" style=\"stroke-width:3\"/><path class=\"dash\" d=\"M0 112 H400\"/><text class=\"ts\" x=\"395\" y=\"106\" text-anchor=\"end\">granica wiecznego śniegu</text><path class=\"gw\" d=\"M300 268 q20 -8 40 0 q-20 8 -40 0 Z\"/>",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\"/><g class=\"k-neu\"><path class=\"w\" style=\"fill:color-mix(in srgb,var(--text) 18%,var(--surface))\" d=\"M0 300 L0 30 L40 20 L70 50 L80 90 L140 130 L240 190 L320 238 L400 262 L400 300Z\"/></g><g class=\"k-nie\" data-z=\"1\"><path class=\"w\" d=\"M40 40 C100 40 150 70 190 100 L290 176 L322 238 L240 190 L140 130 L80 90 L70 50Z\"/></g><g class=\"k-nie\" data-z=\"0\"><path class=\"w\" style=\"fill:var(--surface)\" d=\"M40 40 C100 40 130 60 150 76 L124 124 L80 90 L70 50Z\"/></g><g class=\"k-pom\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3;stroke-dasharray:2 4;fill:none\" d=\"M170 108 L280 190\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:2.2\" d=\"M208 120 l10 16\"/><path class=\"l\" style=\"stroke-width:2.2\" d=\"M224 132 l10 16\"/><path class=\"l\" style=\"stroke-width:2.2\" d=\"M240 144 l10 16\"/></g><g class=\"k-pom\" data-z=\"4\"><path class=\"w\" d=\"M316 240 Q330 220 344 244Z\"/></g><g class=\"k-nie\" data-z=\"5\"><path class=\"l\" style=\"stroke-width:3.4;fill:none\" d=\"M322 246 C350 252 380 258 400 262\"/></g>",
      "viewBox": "0 0 400 300",
      "znaczniki": [
       {
-       "x": 85,
+       "x": 96,
        "y": 70,
-       "lx": 120,
-       "ly": 20,
+       "lx": 96,
+       "ly": 70,
        "n": "Pole firnowe",
        "d": "Obszar zasilania w cyrku — śnieg zmienia się w lód"
       },
       {
-       "x": 190,
-       "y": 150,
-       "lx": 120,
-       "ly": 190,
+       "x": 250,
+       "y": 178,
+       "lx": 250,
+       "ly": 178,
        "n": "Jęzor lodowcowy",
        "d": "Spływa doliną poniżej granicy wiecznego śniegu"
       },
       {
-       "x": 210,
-       "y": 150,
-       "lx": 260,
-       "ly": 130,
+       "x": 226,
+       "y": 136,
+       "lx": 226,
+       "ly": 136,
        "n": "Szczeliny",
        "d": "Lód pęka na załomach podłoża"
       },
       {
-       "x": 188,
+       "x": 180,
        "y": 116,
-       "lx": 250,
-       "ly": 70,
+       "lx": 180,
+       "ly": 116,
        "n": "Morena boczna",
        "d": "Materiał zebrany ze stoków"
       },
       {
-       "x": 282,
-       "y": 210,
-       "lx": 270,
-       "ly": 240,
+       "x": 330,
+       "y": 236,
+       "lx": 330,
+       "ly": 236,
        "n": "Morena czołowa",
        "d": "Wał osadów przed czołem lodowca"
       },
       {
-       "x": 340,
-       "y": 250,
-       "lx": 350,
-       "ly": 285,
+       "x": 376,
+       "y": 256,
+       "lx": 376,
+       "ly": 256,
        "n": "Potok",
        "d": "Wody roztopowe wypływają spod lodowca"
       }
-     ]
+     ],
+     "v2": true
     }
    ]
   }

@@ -101,3 +101,16 @@ Do `prawne/prywatnosc.html`:
 - **§ 5 Jak długo przechowujemy**, nowe punkty:
   - „Adres zapisany tylko po e-book — do 12 miesięcy od zapisu.”
   - „Adres na liście newslettera — do wypisania. Po wypisaniu przechowujemy informację o zgodzie i jej wycofaniu przez okres przedawnienia roszczeń (jako dowód), ale nie wysyłamy już żadnych wiadomości.”
+
+## Kilka e-booków (od 9.12.2026)
+Formularz ma listę wyboru, a funkcja `ebook` wysyła plik według pola `ebook` (lista `EBOOKI` w `supabase/functions/ebook/index.ts`).
+
+| Id | Plik w Storage `ebook` | Stan |
+|---|---|---|
+| `olimpiady` | `ebook.pdf` | działa |
+| `motywy` | `motywy.pdf` | plik do wgrania ręcznie (źródło: `ebooki/motywy-literackie/motywy-literackie-IndexLab.pdf`) |
+
+- Migracja `015_ebooki.sql` (kolumna `ebook` w `ebook_zapisy`) — uruchomiona 9.12.2026.
+- Funkcja `ebook` w wersji z katalogiem e-booków — wdrożona 9.12.2026 (wersja 11). Brak pola `ebook` = „olimpiady”, więc stary formularz działa bez zmian.
+- Limit „1 mail na dobę” liczy się osobno dla każdego e-booka.
+- Nowy e-book: dodaj wpis w `EBOOKI` (funkcja) i w `EBOOKI` w `strona/strona.js`, wgraj PDF do Storage, okładkę do `strona/img/`.

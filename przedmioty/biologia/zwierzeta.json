@@ -616,6 +616,57 @@
    ],
    "schematy": [
     {
+     "id": "s699aad63",
+     "typ": "rysunek",
+     "tytul": "Kladogram strunowców",
+     "opis": "Uproszczone drzewo pokrewieństwa z zaznaczonymi cechami wspólnymi (synapomorfiami) — rysunek autorski IndexLab.",
+     "uwaga": "Klad (grupa monofiletyczna) obejmuje wspólnego przodka i wszystkich jego potomków. Grupy siostrzane to dwie linie wychodzące z tego samego węzła. Kladogram pokazuje kolejność rozgałęzień, nie upływ czasu.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-m\" x=\"40\" y=\"30\" text-anchor=\"middle\">lancetnik</text><text class=\"tx-m\" x=\"104\" y=\"30\" text-anchor=\"middle\">minóg</text><text class=\"tx-m\" x=\"168\" y=\"30\" text-anchor=\"middle\">okoń</text><text class=\"tx-m\" x=\"232\" y=\"30\" text-anchor=\"middle\">żaba</text><text class=\"tx-m\" x=\"296\" y=\"30\" text-anchor=\"middle\">jaszczurka</text><text class=\"tx-m\" x=\"360\" y=\"30\" text-anchor=\"middle\">mysz</text><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M60 280 L296 80 M104 242 L104 44 M168 188 L168 44 M232 134 L232 44 M296 80 L296 44\"/></g><g class=\"k-neu\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:3.4\" d=\"M60 280 L40 44\"/></g><g class=\"k-zie\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:8;fill:none;opacity:.45;stroke-linejoin:round\" d=\"M264 107 L296 80 L296 44 M296 80 L360 44\"/></g><g class=\"k-fio\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3\" d=\"M296 80 L296 44 M296 80 L360 44\"/></g><g class=\"k-neu\" data-z=\"1\"><circle class=\"p\" cx=\"60\" cy=\"280\" r=\"7\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:4\" d=\"M77 253 L91 267\"/><path class=\"l\" style=\"stroke-width:4\" d=\"M129 209 L143 223\"/><path class=\"l\" style=\"stroke-width:4\" d=\"M193 155 L207 169\"/><path class=\"l\" style=\"stroke-width:4\" d=\"M257 101 L271 115\"/></g><text class=\"tx-m\" x=\"96\" y=\"278\" text-anchor=\"start\">czaszka</text><text class=\"tx-m\" x=\"148\" y=\"234\" text-anchor=\"start\">szczęki</text><text class=\"tx-m\" x=\"212\" y=\"180\" text-anchor=\"start\">kończyny</text><text class=\"tx-m\" x=\"276\" y=\"126\" text-anchor=\"start\">owodnia</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 40,
+       "y": 160,
+       "lx": 40,
+       "ly": 160,
+       "n": "Grupa zewnętrzna",
+       "d": "Najdalej spokrewniona — punkt odniesienia"
+      },
+      {
+       "x": 60,
+       "y": 280,
+       "lx": 60,
+       "ly": 280,
+       "n": "Węzeł — wspólny przodek",
+       "d": "Rozgałęzienie linii ewolucyjnych"
+      },
+      {
+       "x": 200,
+       "y": 162,
+       "lx": 200,
+       "ly": 162,
+       "n": "Synapomorfia",
+       "d": "Nowa cecha wspólna gałęziom powyżej (tu kończyny)"
+      },
+      {
+       "x": 328,
+       "y": 62,
+       "lx": 328,
+       "ly": 62,
+       "n": "Grupy siostrzane",
+       "d": "Jaszczurka i mysz — najbliżej spokrewnione na drzewie"
+      },
+      {
+       "x": 280,
+       "y": 76,
+       "lx": 280,
+       "ly": 76,
+       "n": "Klad owodniowców",
+       "d": "Przodek z owodnią i wszyscy jego potomkowie"
+      }
+     ]
+    },
+    {
      "id": "s6f9237de",
      "typ": "proces",
      "tytul": "Rangi taksonomiczne — od najwyższej",
@@ -1639,6 +1690,277 @@
    ],
    "schematy": [
     {
+     "id": "s6c4aff58",
+     "typ": "rysunek",
+     "tytul": "Plan budowy owada",
+     "opis": "Owad w widoku z góry (np. pszczoła) — rysunek autorski IndexLab.",
+     "uwaga": "Owady mają ciało podzielone na głowę, tułów i odwłok, trzy pary odnóży i zwykle dwie pary skrzydeł na tułowiu. Pajęczaki — głowotułów, odwłok i cztery pary odnóży, bez czułków.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-nie\" data-z=\"5\"><path class=\"w\" style=\"opacity:.6\" d=\"M206 120 C260 70 340 70 350 100 C352 130 290 140 210 136Z\"/><path class=\"w\" style=\"opacity:.6\" d=\"M194 120 C140 70 60 70 50 100 C48 130 110 140 190 136Z\"/></g><g class=\"k-neu\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M186 130 L140 120 L120 150\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M214 130 L260 120 L280 150\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M186 144 L140 154 L120 184\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M214 144 L260 154 L280 184\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M186 156 L140 186 L120 216\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M214 156 L260 186 L280 216\"/></g><g class=\"k-pom\" data-z=\"2\"><ellipse class=\"w\" cx=\"200\" cy=\"142\" rx=\"22\" ry=\"26\"/></g><g class=\"k-zol\" data-z=\"3\"><ellipse class=\"w\" cx=\"200\" cy=\"220\" rx=\"26\" ry=\"52\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M181 196 L219 196\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M177 214 L223 214\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M178 232 L222 232\"/><path class=\"l\" style=\"stroke-width:1.6\" d=\"M182 250 L218 250\"/></g><g class=\"k-neu\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:2.6;fill:none\" d=\"M192 92 C176 70 170 52 160 40 M208 92 C224 70 230 52 240 40\"/></g><g class=\"k-pom\"><circle class=\"w\" cx=\"200\" cy=\"102\" r=\"16\"/></g><g class=\"k-neu\" data-z=\"1\"><ellipse class=\"p\" cx=\"188\" cy=\"100\" rx=\"6\" ry=\"9\"/><ellipse class=\"p\" cx=\"212\" cy=\"100\" rx=\"6\" ry=\"9\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 170,
+       "y": 54,
+       "lx": 170,
+       "ly": 54,
+       "n": "Czułki",
+       "d": "Narząd węchu i dotyku"
+      },
+      {
+       "x": 188,
+       "y": 100,
+       "lx": 188,
+       "ly": 100,
+       "n": "Oko złożone",
+       "d": "Zbudowane z wielu omatidiów"
+      },
+      {
+       "x": 200,
+       "y": 142,
+       "lx": 200,
+       "ly": 142,
+       "n": "Tułów",
+       "d": "Trzy segmenty — z nich wyrastają odnóża i skrzydła"
+      },
+      {
+       "x": 200,
+       "y": 226,
+       "lx": 200,
+       "ly": 226,
+       "n": "Odwłok",
+       "d": "Segmentowany, bez odnóży krocznych"
+      },
+      {
+       "x": 274,
+       "y": 186,
+       "lx": 274,
+       "ly": 186,
+       "n": "Odnóża (3 pary)",
+       "d": "Członowane, przyczepione do tułowia"
+      },
+      {
+       "x": 300,
+       "y": 96,
+       "lx": 300,
+       "ly": 96,
+       "n": "Skrzydła",
+       "d": "Zwykle dwie pary — wytwór oskórka"
+      }
+     ]
+    },
+    {
+     "id": "sd03058d0",
+     "typ": "rysunek",
+     "tytul": "Budowa tasiemca uzbrojonego",
+     "opis": "Skoleks, szyjka i proglotydy tasiemca (proporcje skrócone) — rysunek autorski IndexLab.",
+     "uwaga": "Tasiemiec (płaziniec) jest pasożytem jelita człowieka (żywiciel ostateczny); żywicielem pośrednim jest świnia (wągier w mięśniach). Nie ma układu pokarmowego — pokarm wchłania całą powierzchnią ciała. Ciało to łańcuch członów (proglotydów); dojrzałe, wypełnione jajami, odrywają się z kałem. Jest obojnakiem.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-pom\" data-z=\"0\"><circle class=\"w\" cx=\"40\" cy=\"150\" r=\"14\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.6\" cx=\"36\" cy=\"142\" r=\"4\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.6\" cx=\"36\" cy=\"158\" r=\"4\"/><path class=\"l\" style=\"stroke-width:1.4\" d=\"M26 144 l-6 -2 M26 150 l-7 0 M26 156 l-6 2\"/></g><g class=\"k-pom\" data-z=\"1\"><rect class=\"w\" x=\"54\" y=\"146\" width=\"30\" height=\"8\"/></g><g class=\"k-zol\" data-z=\"2\"><rect class=\"w\" x=\"84\" y=\"146.0\" width=\"16\" height=\"8.0\"/><rect class=\"w\" x=\"100\" y=\"144.8\" width=\"16\" height=\"10.4\"/><rect class=\"w\" x=\"116\" y=\"143.6\" width=\"16\" height=\"12.8\"/><rect class=\"w\" x=\"132\" y=\"142.4\" width=\"16\" height=\"15.2\"/><rect class=\"w\" x=\"148\" y=\"141.2\" width=\"16\" height=\"17.6\"/><rect class=\"w\" x=\"164\" y=\"140.0\" width=\"16\" height=\"20.0\"/><rect class=\"w\" x=\"180\" y=\"138.8\" width=\"16\" height=\"22.4\"/><rect class=\"w\" x=\"196\" y=\"137.6\" width=\"16\" height=\"24.8\"/></g><g class=\"k-fio\" data-z=\"3\"><rect class=\"w\" x=\"212\" y=\"134\" width=\"26\" height=\"32\" rx=\"2\"/><rect class=\"w\" x=\"240\" y=\"132\" width=\"26\" height=\"36\" rx=\"2\"/><rect class=\"w\" x=\"268\" y=\"130\" width=\"26\" height=\"40\" rx=\"2\"/><rect class=\"w\" x=\"296\" y=\"128\" width=\"26\" height=\"44\" rx=\"2\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.4\" cx=\"225\" cy=\"150\" r=\"5\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.4\" cx=\"253\" cy=\"150\" r=\"5\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.4\" cx=\"281\" cy=\"150\" r=\"5\"/><circle class=\"l\" style=\"fill:none;stroke-width:1.4\" cx=\"309\" cy=\"150\" r=\"5\"/></g><g class=\"k-cze\" data-z=\"4\"><rect class=\"w\" x=\"330\" y=\"120\" width=\"40\" height=\"64\" rx=\"3\"/><circle class=\"p\" cx=\"338\" cy=\"134\" r=\"2.4\"/><circle class=\"p\" cx=\"338\" cy=\"146\" r=\"2.4\"/><circle class=\"p\" cx=\"338\" cy=\"158\" r=\"2.4\"/><circle class=\"p\" cx=\"338\" cy=\"170\" r=\"2.4\"/><circle class=\"p\" cx=\"346\" cy=\"134\" r=\"2.4\"/><circle class=\"p\" cx=\"346\" cy=\"146\" r=\"2.4\"/><circle class=\"p\" cx=\"346\" cy=\"158\" r=\"2.4\"/><circle class=\"p\" cx=\"346\" cy=\"170\" r=\"2.4\"/><circle class=\"p\" cx=\"354\" cy=\"134\" r=\"2.4\"/><circle class=\"p\" cx=\"354\" cy=\"146\" r=\"2.4\"/><circle class=\"p\" cx=\"354\" cy=\"158\" r=\"2.4\"/><circle class=\"p\" cx=\"354\" cy=\"170\" r=\"2.4\"/><circle class=\"p\" cx=\"362\" cy=\"134\" r=\"2.4\"/><circle class=\"p\" cx=\"362\" cy=\"146\" r=\"2.4\"/><circle class=\"p\" cx=\"362\" cy=\"158\" r=\"2.4\"/><circle class=\"p\" cx=\"362\" cy=\"170\" r=\"2.4\"/></g><text class=\"tx-m\" x=\"40\" y=\"186\" text-anchor=\"middle\">skoleks</text><text class=\"tx-m\" x=\"350\" y=\"206\" text-anchor=\"middle\">człon dojrzały</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 40,
+       "y": 150,
+       "lx": 40,
+       "ly": 150,
+       "n": "Skoleks (główka)",
+       "d": "Przyssawki i haczyki — przyczepianie do ściany jelita"
+      },
+      {
+       "x": 68,
+       "y": 150,
+       "lx": 68,
+       "ly": 150,
+       "n": "Szyjka",
+       "d": "Strefa wzrostu — powstają nowe człony"
+      },
+      {
+       "x": 150,
+       "y": 130,
+       "lx": 150,
+       "ly": 130,
+       "n": "Młode proglotydy",
+       "d": "Rozwijają się narządy rozrodcze"
+      },
+      {
+       "x": 254,
+       "y": 150,
+       "lx": 254,
+       "ly": 150,
+       "n": "Człony obojnacze",
+       "d": "Zawierają jądra i jajniki"
+      },
+      {
+       "x": 350,
+       "y": 152,
+       "lx": 350,
+       "ly": 152,
+       "n": "Człon dojrzały",
+       "d": "Macica wypełniona jajami; odrywa się i wydostaje z kałem"
+      }
+     ]
+    },
+    {
+     "id": "sb3b7a09c",
+     "typ": "rysunek",
+     "tytul": "Budowa zewnętrzna pająka",
+     "opis": "Pająk w widoku od strony grzbietowej (uproszczony) — rysunek autorski IndexLab.",
+     "uwaga": "Pajęczaki mają ciało podzielone na głowotułów i odwłok, 4 pary odnóży krocznych, nie mają czułków. Przed odnóżami leżą szczękoczułki (z gruczołem jadowym) i nogogłaszczki. Oddychają płucotchawkami i/lub tchawkami; na odwłoku znajdują się kądziołki przędne.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M182 110 L130 80 L100 110\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M218 110 L270 80 L300 110\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M182 122 L124 102 L90 150\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M218 122 L276 102 L310 150\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M182 134 L118 124 L80 190\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M218 134 L282 124 L320 190\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M182 146 L112 146 L70 230\"/><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M218 146 L288 146 L330 230\"/></g><g class=\"k-pom\" data-z=\"0\"><ellipse class=\"w\" cx=\"200\" cy=\"124\" rx=\"30\" ry=\"34\"/><circle class=\"p\" cx=\"192\" cy=\"102\" r=\"2.4\"/><circle class=\"p\" cx=\"200\" cy=\"102\" r=\"2.4\"/><circle class=\"p\" cx=\"208\" cy=\"102\" r=\"2.4\"/></g><g class=\"k-fio\" data-z=\"1\"><ellipse class=\"w\" cx=\"200\" cy=\"210\" rx=\"42\" ry=\"52\"/></g><g class=\"k-cze\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:4;fill:none\" d=\"M192 92 L188 76 M208 92 L212 76\"/></g><g class=\"k-zol\" data-z=\"4\"><path class=\"l\" style=\"stroke-width:3;fill:none\" d=\"M184 98 C170 80 172 68 176 62 M216 98 C230 80 228 68 224 62\"/></g><g class=\"k-neu\" data-z=\"5\"><circle class=\"w\" cx=\"200\" cy=\"266\" r=\"5\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 136,
+       "lx": 200,
+       "ly": 136,
+       "n": "Głowotułów",
+       "d": "Oczy proste, odnóża; zrośnięte głowa i tułów"
+      },
+      {
+       "x": 200,
+       "y": 210,
+       "lx": 200,
+       "ly": 210,
+       "n": "Odwłok",
+       "d": "Płucotchawki, gruczoły przędne, narządy rozrodcze"
+      },
+      {
+       "x": 90,
+       "y": 210,
+       "lx": 90,
+       "ly": 210,
+       "n": "Odnóża kroczne",
+       "d": "Cztery pary — cecha pajęczaków"
+      },
+      {
+       "x": 188,
+       "y": 76,
+       "lx": 188,
+       "ly": 76,
+       "n": "Szczękoczułki",
+       "d": "Z gruczołem jadowym — chwytanie i uśmiercanie ofiary"
+      },
+      {
+       "x": 226,
+       "y": 66,
+       "lx": 226,
+       "ly": 66,
+       "n": "Nogogłaszczki",
+       "d": "Narządy dotyku; u samców narząd kopulacyjny"
+      },
+      {
+       "x": 200,
+       "y": 278,
+       "lx": 200,
+       "ly": 278,
+       "n": "Kądziołki przędne",
+       "d": "Wytwarzają nić pajęczą"
+      }
+     ]
+    },
+    {
+     "id": "sdf9fba0a",
+     "typ": "rysunek",
+     "tytul": "Budowa ślimaka winniczka",
+     "opis": "Winniczek w widoku z boku — rysunek autorski IndexLab.",
+     "uwaga": "Ciało mięczaka dzieli się na głowę, nogę i worek trzewiowy okryty płaszczem, który wytwarza muszlę. Winniczek oddycha płucem (jama płaszczowa), ma tarkę (radulę) do zeskrobywania pokarmu, jest obojnakiem. Oczy na końcach dłuższej pary czułków.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-pom\" data-z=\"2\"><path class=\"w\" d=\"M60 230 C60 206 100 200 160 204 L330 210 C350 212 350 232 330 234 L80 240 C66 240 60 236 60 230Z\"/></g><g class=\"k-zol\" data-z=\"0\"><circle class=\"w\" cx=\"220\" cy=\"140\" r=\"70\"/><path class=\"l\" style=\"stroke-width:2;fill:none\" d=\"M220 140 m0 -50 a50 50 0 1 1 -1 0 M220 140 m0 -30 a30 30 0 1 1 -1 0 M220 140 m0 -12 a12 12 0 1 1 -1 0\"/></g><g class=\"k-pom\" data-z=\"1\"><path class=\"w\" d=\"M64 210 C60 190 80 180 100 188 L110 206Z\"/></g><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:3\" d=\"M78 188 L56 132 M88 190 L84 150\"/><circle class=\"p\" cx=\"56\" cy=\"130\" r=\"4\"/></g><g class=\"k-cze\" data-z=\"4\"><circle class=\"w\" cx=\"160\" cy=\"196\" r=\"6\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 220,
+       "y": 120,
+       "lx": 220,
+       "ly": 120,
+       "n": "Muszla",
+       "d": "Wytwarzana przez płaszcz; skręcona"
+      },
+      {
+       "x": 84,
+       "y": 198,
+       "lx": 84,
+       "ly": 198,
+       "n": "Głowa",
+       "d": "Z otworem gębowym i tarką (radulą)"
+      },
+      {
+       "x": 220,
+       "y": 222,
+       "lx": 220,
+       "ly": 222,
+       "n": "Noga",
+       "d": "Umięśniona — pełzanie na warstwie śluzu"
+      },
+      {
+       "x": 56,
+       "y": 130,
+       "lx": 56,
+       "ly": 130,
+       "n": "Czułki z oczami",
+       "d": "Dłuższa para ma oczy na końcach"
+      },
+      {
+       "x": 160,
+       "y": 196,
+       "lx": 160,
+       "ly": 196,
+       "n": "Otwór oddechowy",
+       "d": "Prowadzi do jamy płaszczowej pełniącej funkcję płuca"
+      }
+     ]
+    },
+    {
+     "id": "sd0052c7d",
+     "typ": "rysunek",
+     "tytul": "Budowa zewnętrzna raka rzecznego",
+     "opis": "Skorupiak w widoku grzbietowym (uproszczony) — rysunek autorski IndexLab.",
+     "uwaga": "Ciało skorupiaka: głowotułów okryty pancerzem (karapaksem) i odwłok zakończony wachlarzem ogonowym. Dwie pary czułków, 5 par odnóży krocznych (pierwsza z dużymi szczypcami). Oddycha skrzelami ukrytymi pod pancerzem; pancerz wysycony węglanem wapnia, okresowo zrzucany (linienie).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:1.6;fill:none\" d=\"M180 66 C160 30 120 20 90 26 M220 66 C240 30 280 20 310 26 M190 66 L176 44 M210 66 L224 44\"/></g><g class=\"k-cze\" data-z=\"2\"><path class=\"w\" d=\"M184 84 C150 70 120 60 110 40 C104 30 128 26 132 38 C140 50 160 62 186 74Z\"/><path class=\"w\" d=\"M216 84 C250 70 280 60 290 40 C296 30 272 26 268 38 C260 50 240 62 214 74Z\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M176 100 L140 104\"/><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M224 100 L260 104\"/><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M176 116 L140 122\"/><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M224 116 L260 122\"/><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M176 132 L140 140\"/><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M224 132 L260 140\"/><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M176 148 L140 158\"/><path class=\"l\" style=\"stroke-width:2.4;fill:none\" d=\"M224 148 L260 158\"/></g><g class=\"k-cze\" data-z=\"0\"><path class=\"w\" d=\"M176 70 L224 70 C232 110 230 150 218 168 L182 168 C170 150 168 110 176 70Z\"/></g><g class=\"k-pom\" data-z=\"1\"><rect class=\"w\" x=\"184\" y=\"170\" width=\"32\" height=\"16\" rx=\"4\"/><rect class=\"w\" x=\"185\" y=\"188\" width=\"30\" height=\"16\" rx=\"4\"/><rect class=\"w\" x=\"186\" y=\"206\" width=\"28\" height=\"16\" rx=\"4\"/><rect class=\"w\" x=\"187\" y=\"224\" width=\"26\" height=\"16\" rx=\"4\"/><rect class=\"w\" x=\"188\" y=\"242\" width=\"24\" height=\"16\" rx=\"4\"/></g><g class=\"k-pom\" data-z=\"4\"><path class=\"w\" d=\"M190 260 L176 290 L224 290 L210 260Z\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 120,
+       "lx": 200,
+       "ly": 120,
+       "n": "Głowotułów",
+       "d": "Okryty pancerzem; pod nim skrzela"
+      },
+      {
+       "x": 200,
+       "y": 214,
+       "lx": 200,
+       "ly": 214,
+       "n": "Odwłok",
+       "d": "Człony z odnóżami pływnymi"
+      },
+      {
+       "x": 120,
+       "y": 40,
+       "lx": 120,
+       "ly": 40,
+       "n": "Szczypce",
+       "d": "Pierwsza para odnóży krocznych — chwytanie, obrona"
+      },
+      {
+       "x": 100,
+       "y": 26,
+       "lx": 100,
+       "ly": 26,
+       "n": "Czułki",
+       "d": "Dwie pary — narządy zmysłów"
+      },
+      {
+       "x": 200,
+       "y": 278,
+       "lx": 200,
+       "ly": 278,
+       "n": "Wachlarz ogonowy",
+       "d": "Szybka ucieczka do tyłu"
+      }
+     ]
+    },
+    {
      "id": "sb3728fa1",
      "typ": "cykl",
      "tytul": "Cykl rozwojowy tasiemca uzbrojonego",
@@ -2635,6 +2957,151 @@
     }
    ],
    "schematy": [
+    {
+     "id": "sb48f320e",
+     "typ": "rysunek",
+     "tytul": "Budowa zewnętrzna i pęcherz pławny ryby kostnoszkieletowej",
+     "opis": "Ryba kostnoszkieletowa w widoku z boku — rysunek autorski IndexLab.",
+     "uwaga": "Linia boczna wyczuwa ruchy i drgania wody. Pęcherz pławny regulują gęstość ciała — ryba nie musi stale płynąć, by utrzymać się na danej głębokości (ryby chrzęstnoszkieletowe go nie mają).",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-nie\" data-z=\"1\"><path class=\"w\" d=\"M320 150 L380 96 L370 150 L380 204Z\"/></g><g class=\"k-nie\" data-z=\"0\"><path class=\"w\" d=\"M150 92 C170 50 220 50 250 92Z\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M30 150 C60 90 160 80 250 96 C290 104 316 130 324 150 C316 170 290 196 250 204 C160 220 60 210 30 150Z\"/></g><g class=\"k-fio\" data-z=\"4\"><ellipse class=\"w\" style=\"stroke-dasharray:5 3\" cx=\"190\" cy=\"146\" rx=\"62\" ry=\"16\"/></g><g class=\"k-neu\" data-z=\"2\"><path class=\"l\" style=\"stroke-width:2.6;fill:none\" d=\"M100 100 C116 130 116 170 100 204\"/></g><g class=\"k-zie\" data-z=\"3\"><path class=\"l\" style=\"stroke-width:2.4;stroke-dasharray:3 5;fill:none\" d=\"M104 136 C180 120 260 124 320 148\"/></g><g class=\"k-nie\" data-z=\"5\"><path class=\"w\" d=\"M120 176 C140 180 160 196 150 214 C134 206 122 196 120 176Z\"/></g><g class=\"k-neu\"><circle class=\"w\" style=\"fill:var(--surface)\" cx=\"62\" cy=\"136\" r=\"8\"/><circle class=\"p\" cx=\"64\" cy=\"136\" r=\"3\"/></g>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 200,
+       "y": 74,
+       "lx": 200,
+       "ly": 74,
+       "n": "Płetwa grzbietowa",
+       "d": "Stabilizuje ciało"
+      },
+      {
+       "x": 360,
+       "y": 150,
+       "lx": 360,
+       "ly": 150,
+       "n": "Płetwa ogonowa",
+       "d": "Główny napęd"
+      },
+      {
+       "x": 110,
+       "y": 160,
+       "lx": 110,
+       "ly": 160,
+       "n": "Pokrywa skrzelowa",
+       "d": "Osłania skrzela, pompuje wodę"
+      },
+      {
+       "x": 260,
+       "y": 128,
+       "lx": 260,
+       "ly": 128,
+       "n": "Linia boczna",
+       "d": "Narząd zmysłu wyczuwający ruch wody"
+      },
+      {
+       "x": 190,
+       "y": 154,
+       "lx": 190,
+       "ly": 154,
+       "n": "Pęcherz pławny",
+       "d": "Wypełniony gazem — regulacja zanurzenia"
+      },
+      {
+       "x": 138,
+       "y": 194,
+       "lx": 138,
+       "ly": 194,
+       "n": "Płetwa piersiowa",
+       "d": "Parzysta — sterowanie i hamowanie"
+      }
+     ]
+    },
+    {
+     "id": "s55f5b737",
+     "typ": "rysunek",
+     "tytul": "Serca kręgowców — porównanie",
+     "opis": "Schemat budowy serca w kolejnych gromadach kręgowców (niebieski — krew odtlenowana, czerwony — utlenowana, fioletowy — mieszana) — rysunek autorski IndexLab.",
+     "uwaga": "Ryby mają jeden obieg krwi, pozostałe kręgowce — dwa. U płazów i większości gadów krew w komorze częściowo się miesza; całkowity rozdział krwi (dwie komory) mają ptaki i ssaki — to warunek stałocieplności. U krokodyli przegroda jest pełna.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><text class=\"tx-b\" x=\"52\" y=\"40\" text-anchor=\"middle\">ryba</text><text class=\"tx-b\" x=\"150\" y=\"40\" text-anchor=\"middle\">płaz</text><text class=\"tx-b\" x=\"248\" y=\"40\" text-anchor=\"middle\">gad</text><text class=\"tx-b\" x=\"346\" y=\"40\" text-anchor=\"middle\">ptak, ssak</text><g class=\"k-nie\" data-z=\"0\"><g class=\"k-nie\"><rect class=\"w\" x=\"22.0\" y=\"70\" width=\"60.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M18 132 L86 132 L78 196 Q52 236 26 196Z\"/></g></g><g class=\"k-fio\" data-z=\"1\"><g class=\"k-nie\"><rect class=\"w\" x=\"120.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"152.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-fio\"><path class=\"w\" d=\"M116 132 L184 132 L176 196 Q150 236 124 196Z\"/></g></g><g class=\"k-fio\" data-z=\"2\"><g class=\"k-nie\"><rect class=\"w\" x=\"218.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"250.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-fio\"><path class=\"w\" d=\"M214 132 L282 132 L274 196 Q248 236 222 196Z\"/></g><g class=\"k-neu\"><path class=\"l\" style=\"stroke-width:3\" d=\"M248 200 L248 156\"/></g></g><g class=\"k-cze\" data-z=\"3\"><g class=\"k-nie\"><rect class=\"w\" x=\"316.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-cze\"><rect class=\"w\" x=\"348.0\" y=\"70\" width=\"28.0\" height=\"56\" rx=\"10\"/></g><g class=\"k-nie\"><path class=\"w\" d=\"M312 132 L344 132 L344 220 Q326 210 320 196Z\"/></g><g class=\"k-cze\"><path class=\"w\" d=\"M348 132 L380 132 L372 196 Q366 210 348 220Z\"/></g></g><text class=\"tx-m\" x=\"52\" y=\"262\" text-anchor=\"middle\">1P + 1K</text><text class=\"tx-m\" x=\"150\" y=\"262\" text-anchor=\"middle\">2P + 1K</text><text class=\"tx-m\" x=\"248\" y=\"262\" text-anchor=\"middle\">2P + 1K*</text><text class=\"tx-m\" x=\"346\" y=\"262\" text-anchor=\"middle\">2P + 2K</text><text class=\"tx-m\" x=\"248\" y=\"282\" text-anchor=\"middle\">* niepełna przegroda</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 52,
+       "y": 160,
+       "lx": 52,
+       "ly": 160,
+       "n": "Serce ryby",
+       "d": "Jeden przedsionek i jedna komora; płynie przez nie tylko krew odtlenowana"
+      },
+      {
+       "x": 150,
+       "y": 166,
+       "lx": 150,
+       "ly": 166,
+       "n": "Serce płaza",
+       "d": "Dwa przedsionki, jedna komora — krew częściowo się miesza"
+      },
+      {
+       "x": 248,
+       "y": 166,
+       "lx": 248,
+       "ly": 166,
+       "n": "Serce gada",
+       "d": "W komorze niepełna przegroda — mieszanie ograniczone"
+      },
+      {
+       "x": 346,
+       "y": 166,
+       "lx": 346,
+       "ly": 166,
+       "n": "Serce ptaka i ssaka",
+       "d": "Dwie komory — pełny rozdział krwi utlenowanej i odtlenowanej"
+      }
+     ]
+    },
+    {
+     "id": "sf86d6561",
+     "typ": "rysunek",
+     "tytul": "Płuca i worki powietrzne ptaka",
+     "opis": "Układ oddechowy ptaka: płuca i worki powietrzne (uproszczone, widok z boku) — rysunek autorski IndexLab.",
+     "uwaga": "Ptaki mają małe, nierozciągliwe płuca i worki powietrzne. Dzięki nim powietrze przepływa przez płuca jednokierunkowo zarówno przy wdechu, jak i przy wydechu (podwójne oddychanie) — wymiana gazów jest bardzo wydajna, co wspiera lot. Worki zmniejszają też gęstość ciała i odprowadzają ciepło.",
+     "svg": "<rect style=\"fill:var(--sch-cyto)\" x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"0\"/><g class=\"k-neu\" data-z=\"0\"><path class=\"l\" style=\"stroke-width:5;fill:none\" d=\"M60 60 C100 60 140 80 170 110\"/></g><g class=\"k-cze\" data-z=\"1\"><path class=\"w\" d=\"M160 96 C200 84 250 90 260 110 C250 130 200 136 160 124Z\"/></g><g class=\"k-nie\" data-z=\"2\"><ellipse class=\"w\" style=\"opacity:.8\" cx=\"250\" cy=\"190\" rx=\"70\" ry=\"44\"/><ellipse class=\"w\" style=\"opacity:.8\" cx=\"310\" cy=\"130\" rx=\"36\" ry=\"30\"/></g><g class=\"k-zie\" data-z=\"3\"><ellipse class=\"w\" style=\"opacity:.8\" cx=\"140\" cy=\"170\" rx=\"44\" ry=\"36\"/><ellipse class=\"w\" style=\"opacity:.8\" cx=\"120\" cy=\"100\" rx=\"22\" ry=\"16\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M270 100 L321.0 100.0\"/><polygon class=\"p\" points=\"330.0,100.0 321.0,105.0 321.0,95.0\"/></g><g class=\"k-cze\"><path class=\"l\" style=\"stroke-width:2.4\" d=\"M170 140 L184.2 122.9\"/><polygon class=\"p\" points=\"190.0,116.0 188.1,126.1 180.4,119.7\"/></g><text class=\"tx-m\" x=\"200\" y=\"270\" text-anchor=\"middle\">powietrze płynie przez płuca w jednym kierunku</text>",
+     "viewBox": "0 0 400 300",
+     "znaczniki": [
+      {
+       "x": 90,
+       "y": 62,
+       "lx": 90,
+       "ly": 62,
+       "n": "Tchawica",
+       "d": "Doprowadza powietrze do płuc i worków"
+      },
+      {
+       "x": 210,
+       "y": 110,
+       "lx": 210,
+       "ly": 110,
+       "n": "Płuca",
+       "d": "Sztywne, z kapilarami powietrznymi — przepływ jednokierunkowy"
+      },
+      {
+       "x": 250,
+       "y": 190,
+       "lx": 250,
+       "ly": 190,
+       "n": "Worki tylne",
+       "d": "Przy wdechu napełniają się świeżym powietrzem"
+      },
+      {
+       "x": 140,
+       "y": 170,
+       "lx": 140,
+       "ly": 170,
+       "n": "Worki przednie",
+       "d": "Gromadzą powietrze zużyte, które opuszcza je przy wydechu"
+      }
+     ]
+    },
     {
      "id": "s98a98a54",
      "typ": "proces",

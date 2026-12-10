@@ -894,6 +894,210 @@ export const NAGRANIA_AUTO = {
   "czasy": "podcast/mp3/geografia-16-oceany.json",
   "pytania": "podcast/pytania/geografia-16-oceany.json"
  },
+ "geografia/d/g-rzeki": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-17-rzeki.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-17-rzeki.json",
+  "pytania": "podcast/pytania/geografia-17-rzeki.json"
+ },
+ "geografia/d/g-lodowce": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-18-lodowce.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-18-lodowce.json",
+  "pytania": "podcast/pytania/geografia-18-lodowce.json"
+ },
+ "geografia/d/hydrosfera": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-19-powtorka-hydrosfera.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-19-powtorka-hydrosfera.json",
+  "pytania": "podcast/pytania/geografia-19-powtorka-hydrosfera.json"
+ },
+ "geografia/d/g-tektonika": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-20-tektonika.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-20-tektonika.json",
+  "pytania": "podcast/pytania/geografia-20-tektonika.json"
+ },
+ "geografia/d/g-skaly": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-21-skaly.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-21-skaly.json",
+  "pytania": "podcast/pytania/geografia-21-skaly.json"
+ },
+ "geografia/d/g-rzezba": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-22-rzezba.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-22-rzezba.json",
+  "pytania": "podcast/pytania/geografia-22-rzezba.json"
+ },
+ "geografia/d/litosfera": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-23-powtorka-litosfera.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-23-powtorka-litosfera.json",
+  "pytania": "podcast/pytania/geografia-23-powtorka-litosfera.json"
+ },
+ "geografia/d/g-gleby": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-24-gleby.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-24-gleby.json",
+  "pytania": "podcast/pytania/geografia-24-gleby.json"
+ },
+ "geografia/d/g-biomy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-25-biomy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-25-biomy.json",
+  "pytania": "podcast/pytania/geografia-25-biomy.json"
+ },
+ "geografia/d/pedosfera": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-26-powtorka-pedosfera.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-26-powtorka-pedosfera.json",
+  "pytania": "podcast/pytania/geografia-26-powtorka-pedosfera.json"
+ },
+ "geografia/d/g-pl-geologia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-27-pl-geologia.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-27-pl-geologia.json",
+  "pytania": "podcast/pytania/geografia-27-pl-geologia.json"
+ },
+ "geografia/d/g-pl-klimat": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-28-pl-klimat.mp3",
+  "min": 11,
+  "czasy": "podcast/mp3/geografia-28-pl-klimat.json",
+  "pytania": "podcast/pytania/geografia-28-pl-klimat.json"
+ },
+ "geografia/d/g-pl-wody": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-29-pl-wody.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-29-pl-wody.json",
+  "pytania": "podcast/pytania/geografia-29-pl-wody.json"
+ },
+ "geografia/d/g-pl-krajobrazy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-30-pl-krajobrazy.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-30-pl-krajobrazy.json",
+  "pytania": "podcast/pytania/geografia-30-pl-krajobrazy.json"
+ },
+ "geografia/d/polska-przyroda": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-31-powtorka-polska-przyroda.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-31-powtorka-polska-przyroda.json",
+  "pytania": "podcast/pytania/geografia-31-powtorka-polska-przyroda.json"
+ },
+ "geografia/d/g-demografia": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-32-demografia.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-32-demografia.json",
+  "pytania": "podcast/pytania/geografia-32-demografia.json"
+ },
+ "geografia/d/g-struktura": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-33-struktura.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-33-struktura.json",
+  "pytania": "podcast/pytania/geografia-33-struktura.json"
+ },
+ "geografia/d/g-urbanizacja": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-34-urbanizacja.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-34-urbanizacja.json",
+  "pytania": "podcast/pytania/geografia-34-urbanizacja.json"
+ },
+ "geografia/d/ludnosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-35-powtorka-ludnosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-35-powtorka-ludnosc.json",
+  "pytania": "podcast/pytania/geografia-35-powtorka-ludnosc.json"
+ },
+ "geografia/d/g-rolnictwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-36-rolnictwo.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-36-rolnictwo.json",
+  "pytania": "podcast/pytania/geografia-36-rolnictwo.json"
+ },
+ "geografia/d/g-uprawy": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-37-uprawy.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-37-uprawy.json",
+  "pytania": "podcast/pytania/geografia-37-uprawy.json"
+ },
+ "geografia/d/rolnictwo": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-38-powtorka-rolnictwo.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-38-powtorka-rolnictwo.json",
+  "pytania": "podcast/pytania/geografia-38-powtorka-rolnictwo.json"
+ },
+ "geografia/d/g-energetyka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-39-energetyka.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-39-energetyka.json",
+  "pytania": "podcast/pytania/geografia-39-energetyka.json"
+ },
+ "geografia/d/g-przemysl": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-40-przemysl.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-40-przemysl.json",
+  "pytania": "podcast/pytania/geografia-40-przemysl.json"
+ },
+ "geografia/d/g-uslugi": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-41-uslugi.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-41-uslugi.json",
+  "pytania": "podcast/pytania/geografia-41-uslugi.json"
+ },
+ "geografia/d/przemysl": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-42-powtorka-przemysl.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-42-powtorka-przemysl.json",
+  "pytania": "podcast/pytania/geografia-42-powtorka-przemysl.json"
+ },
+ "geografia/d/g-polityka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-43-polityka.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-43-polityka.json",
+  "pytania": "podcast/pytania/geografia-43-polityka.json"
+ },
+ "geografia/d/g-rozwoj": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-44-rozwoj.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-44-rozwoj.json",
+  "pytania": "podcast/pytania/geografia-44-rozwoj.json"
+ },
+ "geografia/d/swiat": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-45-powtorka-swiat.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-45-powtorka-swiat.json",
+  "pytania": "podcast/pytania/geografia-45-powtorka-swiat.json"
+ },
+ "geografia/d/g-pl-ludnosc": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-46-pl-ludnosc.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-46-pl-ludnosc.json",
+  "pytania": "podcast/pytania/geografia-46-pl-ludnosc.json"
+ },
+ "geografia/d/g-pl-gospodarka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-47-pl-gospodarka.mp3",
+  "min": 6,
+  "czasy": "podcast/mp3/geografia-47-pl-gospodarka.json",
+  "pytania": "podcast/pytania/geografia-47-pl-gospodarka.json"
+ },
+ "geografia/d/polska-gospodarka": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-48-powtorka-polska-gospodarka.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-48-powtorka-polska-gospodarka.json",
+  "pytania": "podcast/pytania/geografia-48-powtorka-polska-gospodarka.json"
+ },
+ "geografia/d/g-srodowisko": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-49-srodowisko.mp3",
+  "min": 7,
+  "czasy": "podcast/mp3/geografia-49-srodowisko.json",
+  "pytania": "podcast/pytania/geografia-49-srodowisko.json"
+ },
+ "geografia/d/czlowiek": {
+  "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/geografia-50-powtorka-czlowiek.mp3",
+  "min": 5,
+  "czasy": "podcast/mp3/geografia-50-powtorka-czlowiek.json",
+  "pytania": "podcast/pytania/geografia-50-powtorka-czlowiek.json"
+ },
  "historia/p/h-wschod": {
   "plik": "https://pub-dde94c1301eb4135a9aa86dcc30b2b8a.r2.dev/mp3/historia-06-wschod.mp3",
   "min": 8,
