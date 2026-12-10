@@ -1728,6 +1728,14 @@ window.KALK = {
       {n:'Pielęgniarstwo', suma:'procent', rozne:true, max:200, url:'https://bip.ujk.edu.pl/f/xhu', prog:30, sk:[{w:10,t:'W',p:['pol:1:2']},{w:80,t:'W',p:['bio:1:2','chem:1:2']},{w:10,t:'W',p:['mat:1:2','ang:1:2','obcy2:1:2','fiz:1:2','inf:1:2','his:1:2','wos:1:2','geo:1:2','filoz:1:2','lac:1:2','biz:1:2','hsz:1:2','hmu:1:2','gre:1:2']}]},
       {n:'Położnictwo', suma:'procent', rozne:true, max:200, url:'https://bip.ujk.edu.pl/f/xhu', prog:30, sk:[{w:10,t:'W',p:['pol:1:2']},{w:20,t:'W',p:['bio:1:2','chem:1:2']},{w:70,t:'W',p:['mat:1:2','ang:1:2','obcy2:1:2','fiz:1:2','inf:1:2','his:1:2','wos:1:2','geo:1:2','filoz:1:2','lac:1:2','biz:1:2','hsz:1:2','hmu:1:2','gre:1:2']}]}
     ]},
+  { id:'ump', nazwa:'Uniwersytet Medyczny im. Karola Marcinkowskiego w Poznaniu', skrot:'UMP',
+    zrodlo:'https://www.ump.edu.pl/rekrutacja/lekarski', zrodloNazwa:'zasady rekrutacji 2027/2028 (strona UMP)',
+    akt:'Zasady rekrutacji na rok akademicki 2027/2028 opublikowane przez UMP na stronach kierunków', skala:'0–200 pkt (2 przedmioty rozszerzone)', max:200,
+    uwaga:'Suma wyników z dwóch przedmiotów na poziomie rozszerzonym: biologia obowiązkowo + chemia, fizyka lub matematyka (na lekarsko-dentystycznym: chemia lub fizyka). Na lekarski trzeba uzyskać co najmniej 60% maksimum (120 pkt).',
+    kierunki:[
+      {n:'Kierunek lekarski', suma:'suma', rozne:true, prog:120, url:'https://www.ump.edu.pl/rekrutacja/lekarski', sk:[{w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1','mat:0:1']}]},
+      {n:'Kierunek lekarsko-dentystyczny', suma:'suma', rozne:true, url:'https://www.ump.edu.pl/rekrutacja/lekarsko-dentystyczny', sk:[{w:1,t:'W',p:['bio:0:1']},{w:1,t:'W',p:['chem:0:1','fiz:0:1']}]}
+    ]},
   ],
-  wkrotce: ['Gdański Uniwersytet Medyczny','Uniwersytet Medyczny w Poznaniu']
+  wkrotce: ['Gdański Uniwersytet Medyczny']
 };
