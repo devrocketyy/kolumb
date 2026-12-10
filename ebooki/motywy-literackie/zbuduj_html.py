@@ -2,7 +2,7 @@
 # Uruchom: python3 zbuduj_html.py && node zbuduj.js
 import re
 H='<section class="s"><div class="hd">Motywy literackie w pigułce<b>IndexLab</b></div>\n'
-GW='<svg class="gw" viewBox="0 0 100 100"><path d="M50 2Q55 45 98 50Q55 55 50 98Q45 55 2 50Q45 45 50 2Z" fill="none" stroke="#f2f2f1" stroke-width=".35"/></svg>'
+GW='<svg class="gw" viewBox="0 0 100 100"><path d="M50 2C50 40 60 50 98 50C60 50 50 60 50 98C50 60 40 50 2 50C40 50 50 40 50 2Z" fill="none" stroke="#f2f2f1" stroke-width=".35"/></svg>'
 START=8  # pierwsza strona motywu 01
 
 # Status lektury wg Informatora CKE (od roku szk. 2024/2025)
@@ -42,8 +42,8 @@ KON=START+40  # pierwsza strona po motywach
 okl=f'''<section class="s okl">
 {GW}
 <div class="t">Motywy<br>literackie<br>w pigułce</div>
-<svg class="el" viewBox="0 0 100 70" fill="none" stroke="#f2f2f1" stroke-width=".35"><ellipse cx="50" cy="10" rx="48" ry="8"/><ellipse cx="50" cy="22" rx="48" ry="8"/><ellipse cx="50" cy="34" rx="48" ry="8"/><ellipse cx="50" cy="46" rx="48" ry="8"/><ellipse cx="50" cy="58" rx="48" ry="8"/></svg>
-<div class="cyt">„Granice mojego języka oznaczają granice mojego świata.”<br>— Ludwig Wittgenstein</div>
+<svg class="el" viewBox="0 0 100 70" fill="none" stroke="#f2f2f1" stroke-width=".55"><ellipse cx="50" cy="10" rx="48" ry="8"/><ellipse cx="50" cy="22" rx="48" ry="8"/><ellipse cx="50" cy="34" rx="48" ry="8"/><ellipse cx="50" cy="46" rx="48" ry="8"/><ellipse cx="50" cy="58" rx="48" ry="8"/></svg>
+<div class="cyt">„Granice mojego języka oznaczają<br>granice mojego świata.”<br>— Ludwig Wittgenstein</div>
 <div class="m">INDEXLAB</div>
 </section>
 '''

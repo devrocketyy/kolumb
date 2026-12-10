@@ -31,12 +31,13 @@ ul.p{margin:0 0 2mm;padding-left:5mm}ul.p li{margin-bottom:1.2mm}
 .spis em{font-style:normal;color:#2f5bea;font-weight:700;width:6mm}
 .spis span{flex:1}.spis i{font-style:normal;color:#8a8f99}
 /* okładka */
-.okl{background:#0c0c0c;color:#f2f2f1;padding:0}
-.okl .gw{position:absolute;left:-34mm;top:-6mm;width:110mm}
-.okl .t{position:absolute;left:17mm;top:118mm;font:400 44pt/1.04 Inter;letter-spacing:-.055em}
-.okl .el{position:absolute;right:-22mm;bottom:58mm;width:80mm}
-.okl .cyt{position:absolute;left:8mm;bottom:40mm;font-size:8.5pt;line-height:1.5;letter-spacing:.04em}
-.okl .m{position:absolute;bottom:14mm;left:0;right:0;text-align:center;font-size:9pt;letter-spacing:.04em}
+.okl{background:#000;color:#f2f2f1;padding:0}
+.okl .gw{position:absolute;left:-69mm;top:-20mm;width:156mm}
+.okl .gw path{stroke-width:.75}
+.okl .t{position:absolute;left:17mm;top:100mm;font:400 70pt/1.04 Inter;letter-spacing:-.07em}
+.okl .el{position:absolute;right:-49mm;bottom:22mm;width:128mm}
+.okl .cyt{position:absolute;left:8mm;bottom:40mm;font-size:11pt;line-height:1.55;letter-spacing:.06em}
+.okl .m{position:absolute;bottom:12mm;left:0;right:0;text-align:center;font-size:11pt;letter-spacing:.04em}
 .st{display:inline-block;margin-top:1.2mm;font-size:6.4pt;font-weight:700;letter-spacing:.02em;padding:.5mm 1.8mm;border-radius:99px;line-height:1.5}
 .st.c{background:#2f5bea;color:#fff}.st.f{background:#dbe4ff;color:#1d3fae}.st.sp{background:#e7e9ee;color:#3d424d}
 .st.o{background:#ffe7c2;color:#8a4b00}.st.p{background:#efe3ff;color:#5b2aa6}
