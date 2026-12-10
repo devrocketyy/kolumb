@@ -1148,28 +1148,29 @@ window.KALK = {
     ]},
   { id:'sgh', nazwa:'Szkoła Główna Handlowa', skrot:'SGH',
     zrodlo:'https://www.otouczelnie.pl/uczelnia_dzial/11467/Zasady-rekrutacji-na-SGH-20272028', zrodloNazwa:'tekst uchwały (otouczelnie.pl)',
-    akt:'Uchwała nr 223 Senatu SGH (rekrutacja 2027/2028), § 26–27 i zał. 3 — tekst za otouczelnie.pl i przelicznik SGH', skala:'0–333 pkt z matury', max:333,
-    uwaga:'Matematyka R + jeden z: biznes i zarządzanie, fizyka, informatyka, geografia, historia, WOS (R) + język obcy R + drugi język (P lub R) × 1/3. Liczy się tylko poziom rozszerzony (poza drugim językiem). Na studia stacjonarne dochodzi test SGH (do 100 pkt) — kalkulator go nie liczy. Bez dodatków za matury dwujęzyczne.',
+    akt:'Uchwała nr 223 Senatu SGH (rekrutacja 2027/2028), § 26–27 i zał. 3 — tekst za otouczelnie.pl i przelicznik SGH', skala:'0–333 pkt z matury + do 100 pkt z testu SGH', max:433,
+    progiZrodlo:'https://www.sgh.waw.pl/archiwalne-progi-punktowe-na-studia-licencjackie',
+    uwaga:'Matematyka R + jeden z: biznes i zarządzanie, fizyka, informatyka, geografia, historia, WOS (R) + język obcy R + drugi język (P lub R) × 1/3. Liczy się tylko poziom rozszerzony (poza drugim językiem). Na studia stacjonarne dochodzi test SGH (do 100 pkt) — kalkulator go nie liczy, a progi SGH (jeden wspólny ranking, ostatnia osoba przyjęta) obejmują matura + test, więc do progu brakujące punkty możesz nadrobić testem. Bez dodatków za matury dwujęzyczne.',
     kierunki:[
-      {n:'Ekonomia stosowana', suma:'suma', rozne:true, sk:[
+      {n:'Ekonomia stosowana', progi:[[2022,319],[2023,306],[2024,296],[2025,316],[2026,336]], suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
         {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
-      {n:'Finanse i rachunkowość', suma:'suma', rozne:true, sk:[
+      {n:'Finanse i rachunkowość', progi:[[2022,319],[2023,306],[2024,296],[2025,316],[2026,336]], suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
         {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
-      {n:'Globalny biznes, finanse i zarządzanie', suma:'suma', rozne:true, sk:[
+      {n:'Globalny biznes, finanse i zarządzanie', progi:[[2022,319],[2023,306],[2024,296],[2025,316],[2026,336]], suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
         {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
-      {n:'Logistyka', suma:'suma', rozne:true, sk:[
+      {n:'Logistyka', progi:[[2022,319],[2023,306],[2024,296],[2025,316],[2026,336]], suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
         {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
-      {n:'Metody ilościowe w ekonomii i systemy informacyjne', suma:'suma', rozne:true, sk:[
+      {n:'Metody ilościowe w ekonomii i systemy informacyjne', progi:[[2022,319],[2023,306],[2024,296],[2025,316],[2026,336]], suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
         {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
-      {n:'Zarządzanie', suma:'suma', rozne:true, sk:[
+      {n:'Zarządzanie', progi:[[2022,319],[2023,306],[2024,296],[2025,316],[2026,336]], suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
         {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]},
-      {n:'Zrównoważony biznes i finanse', suma:'suma', rozne:true, sk:[
+      {n:'Zrównoważony biznes i finanse', progi:[[2022,319],[2023,306],[2024,296],[2025,316],[2026,336]], suma:'suma', rozne:true, sk:[
         {w:1,t:'W',p:['mat:0:1']},{w:1,t:'W',p:['biz:0:1','fiz:0:1','inf:0:1','geo:0:1','his:0:1','wos:0:1']},
         {w:1,t:'W',p:['ang:0:1','obcy2:0:1']},{w:1,t:'W',opc:true,p:['ang:0.3333:0.3333','obcy2:0.3333:0.3333']}]}
     ]},

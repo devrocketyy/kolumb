@@ -7,7 +7,7 @@
 | Wspólny kod | `index.html`, `js/`, `css/` | ten sam silnik co aplikacja maturalna |
 | Ustawienia aplikacji | `js/aplikacja.js` (matura, domyślnie) i `narzedzia/aplikacje/kursy.js` (kursy) | nazwa, teksty, tabela treści, lista kursów i cena do wyświetlenia |
 | Budowa kursów | `node narzedzia/zbuduj-aplikacje.mjs kursy` → `_kursy/` | podmienia ustawienia, ikony (granat), manifest, zakładki: Dziś · Nauka · **Moduły** · Profil. **Nie kopiuje `przedmioty/`** |
-| Hosting kursów | Netlify (build z repo) | aplikację maturalną dalej publikuje GitHub Pages (`pages.yml` bez zmian) |
+| Hosting kursów | GitHub Pages, repo `devrocketyy/indexlab-kursy` (od 10.12.2026) | workflow `.github/workflows/kursy.yml` buduje `_kursy/` po każdym pushu na `main` i wysyła do tego repo (sekret `KURSY_DEPLOY_TOKEN`, token ważny do 10.12.2027 — odnowić). DNS: CNAME `kursy` → `devrocketyy.github.io`. Aplikację maturalną dalej publikuje `pages.yml` |
 | Treści kursu | Supabase: tabela `kurs_tresci` (RLS: demo albo wykupiony kurs) | **nie ma ich w repozytorium** (repo jest publiczne) |
 | Prezentacje i arkusze PDF | Supabase Storage, prywatny kubeł `kursy` (`owopc/moduly/00.pdf`…) | link ważny 10 min, tylko z dostępem; darmowe: Moduł 0 i arkusz szkolny 1 |
 | Dostęp | tabela `dostep_kurs` (migracja `014_kursy.sql`) | dostęp maturalny NIE otwiera kursu i odwrotnie |
@@ -36,7 +36,7 @@ Bez `APP_URLS` funkcje działają dokładnie jak dotąd (tylko `APP_URL`).
 - Migracja 014, treści OWoPC (21 plików, 2 553 fiszki), funkcje checkout / portal / stripe-webhook i sekrety: wgrane.
 - Storage `kursy/owopc`: Moduł 0, moduły 01–19 (oryginały 11–26 MB), 8 arkuszy i 2 pliki odpowiedzi.
 - Stripe: cena kursu tylko w trybie testowym. Przed premierą trzeba dodać cenę live i podmienić `STRIPE_PRICE_KURS_OWOPC`.
-- Netlify: projekt `indexlab-kursy`, domena kursy.indexlab.pl. Przed premierą: „Make public” i `PRYWATNE.wlaczone = false`.
+- Hosting: GitHub Pages (`indexlab-kursy`). Netlify `indexlab-kursy` jest już nieużywany — można go usunąć. Przed premierą: `KURSY_UKRYTE = false` w `narzedzia/zbuduj-aplikacje.mjs` (zdejmuje klucz, noindex i blokadę w robots.txt).
 
 ## Do zrobienia później
 - PDF-y modułów: kompresja (cel 3–5 MB na moduł). Wgrane są oryginały 11–26 MB, więc limit transferu na darmowym planie Supabase może się szybko skończyć. Skrypt: `pip install pikepdf pillow`, potem `python3 -I narzedzia/kursy/kompresuj-pdf.py <PDF-y> <wynik>` (obrazy do 1600 px, JPEG 72; test: 13,6 → 2,2 MB), a następnie wgraj folder wynikowy przez `wgraj-kurs.mjs`.
