@@ -66,5 +66,11 @@ edytuj('sw.js', (s) => s.replace("'indexlab-__BUILD__'", `'indexlab-kursy-${(wer
 // Netlify: nagłówki (bez indeksowania do premiery, świeży service worker).
 writeFileSync(join(OUT, '_headers'), `/*\n  X-Robots-Tag: noindex, nofollow\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n/sw.js\n  Cache-Control: no-cache\n`);
 
+// GitHub Pages (repo devrocketyy/indexlab-kursy): domena i — do premiery — noindex w samej stronie (Pages nie obsługuje nagłówków).
+writeFileSync(join(OUT, 'CNAME'), 'kursy.indexlab.pl\n');
+writeFileSync(join(OUT, '.nojekyll'), '');
+if (KURSY_UKRYTE) edytuj('index.html', (h) => h.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  <meta name="robots" content="noindex, nofollow">'));
+writeFileSync(join(OUT, 'robots.txt'), KURSY_UKRYTE ? 'User-agent: *\nDisallow: /\n' : 'User-agent: *\nAllow: /\n');
+
 if (existsSync(join(OUT, 'przedmioty'))) throw new Error('Błąd: treści przedmiotów nie mogą trafić do aplikacji kursowej.');
 console.log('Gotowe: _kursy/ (IndexLab Kursy)');
