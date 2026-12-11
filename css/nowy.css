@@ -163,3 +163,9 @@
   .wyglad-nowy .today-main, .wyglad-nowy .today-side { display: flex; flex-direction: column; min-width: 0; }
   .wyglad-nowy .today-side { position: sticky; top: 88px; }
 }
+
+/* Przyciski niebezpiecznych działań (zerowanie postępów, usunięcie konta): czerwone, żeby nie kliknąć ich przypadkiem. */
+.wyglad-nowy .btn-danger { --b: #FDECEC; --bs: #F4B8B3; --bc: #B42318; border: 1px solid #F4B8B3; }
+.wyglad-nowy .btn-danger:hover { --b: #FBD9D6; }
+@media (prefers-color-scheme: dark) { :root.wyglad-nowy:not([data-theme="light"]) .btn-danger { --b: #3A1513; --bs: #7A2A24; --bc: #FF9C92; border-color: #7A2A24; } }
+:root.wyglad-nowy[data-theme="dark"] .btn-danger { --b: #3A1513; --bs: #7A2A24; --bc: #FF9C92; border-color: #7A2A24; }
