@@ -81,3 +81,9 @@ body, .loading { background: var(--kurs-tlo); }
 :root { --text: #13213F; --primary: #1B2F5E; --primary-shadow: #101D3D; --ok: #1B2F5E; --ok-fill: #1B2F5E; --ok-shadow: #101D3D; --warn: #13213F; --bad: #13213F; --flame: #1B2F5E; --heart: #1B2F5E; --text-2: #55607A; }
 /* skrót kursu w pasku: mniejszy, żeby się nie ucinał */
 .topbar .subj-icon-mini .subj-letters { font-size: .6rem !important; letter-spacing: -.03em; }
+/* szeroki ekran: pasek boczny granatowy — najechanie i zakładka aktywna bez jasnego tła */
+@media (min-width: 1100px) {
+  .wyglad-nowy .tabbar a:hover { background: rgba(255, 255, 255, .10) !important; color: #fff !important; }
+  .wyglad-nowy .tabbar a.active { background: rgba(255, 255, 255, .16) !important; color: #fff !important; }
+  .wyglad-nowy .tabbar a.active::before { background: #fff !important; }
+}
