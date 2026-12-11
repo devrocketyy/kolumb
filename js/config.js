@@ -17,7 +17,7 @@ export const PREMIUM = {
   // Klucz = liczba przedmiotów w pakiecie; od 3 przedmiotów obowiązuje cena „wszystko” (próg 3).
   cennik: {
     matura: { 1: '179 zł', 2: '289 zł', 3: '369 zł', 4: '369 zł', 5: '369 zł' },
-    miesiac: { 1: '35 zł', 2: '55 zł', 3: '70 zł', 4: '70 zł', 5: '70 zł' },
+    miesiac: { 1: '35 zł', 2: '55 zł', 3: '69 zł', 4: '69 zł', 5: '69 zł' },
   },
   maturaDo: 'końca maja 2027',
   sklepKodow: '', // np. adres strony kursu na Naffy, gdzie można kupić kod dostępu
