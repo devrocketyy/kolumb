@@ -26,9 +26,9 @@ Wspólne na konto, działają tylko w przedmiotach z planu. Zadania — limit ty
 | Plan | Cena | Oceny zadań | Matury AI |
 |---|---|---|---|
 | Darmowy | 0 zł | 3 łącznie | — |
-| 1 przedmiot | 35 zł/mies. · 179 zł do matury | 12 / tydzień | 1 / miesiąc |
-| 2 przedmioty | 55 zł/mies. · 289 zł | 18 / tydzień | 2 / miesiąc |
-| Wszystkie | 70 zł/mies. · 369 zł | 20 / tydzień | 3 / miesiąc |
+| 1 przedmiot | 35 zł/mies. · 129 zł do matury | 12 / tydzień | 1 / miesiąc |
+| 2 przedmioty | 55 zł/mies. · 199 zł | 18 / tydzień | 2 / miesiąc |
+| Wszystkie | 70 zł/mies. · 249 zł | 20 / tydzień | 3 / miesiąc |
 
 Najgorszy koszt oceny: Sonnet ok. 11 gr, Haiku ok. 0,5 gr. Limity są w sekrecie `OCENA_LIMITY` (JSON, opis w nagłówku funkcji). Jeśli Haiku przejdzie test, limity można podnieść — decyzja należy do właściciela.
 

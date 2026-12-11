@@ -10,7 +10,7 @@ Zasady: bez zmyślonych opinii i liczb użytkowników; obiecujemy tylko to, co a
 3. Ocena AI odpowiedzi otwartych **na naszym kluczu** (nie „z głowy”).
 4. Arkusze CKE z omówieniem, prognoza wyniku.
 5. Podcast z pytaniami (~313 odcinków) — nauka w autobusie; tego nie ma konkurencja.
-6. Cena: od 35 zł/mies. za przedmiot lub 179 zł do matury (konkurent: 49 zł/mies.).
+6. Cena: od 35 zł/mies. za przedmiot lub 129 zł do matury (konkurent: 49 zł/mies.).
 7. Olimpiady: kurs OWoPC (249 zł) + darmowy e-book „20 najlepszych olimpiad”.
 
 ## Lejek

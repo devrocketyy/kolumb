@@ -131,7 +131,7 @@ Uruchomienie:
 2. Wgraj treści: `SUPABASE_URL=… SUPABASE_SERVICE_ROLE_KEY=… node narzedzia/wgraj-tresci.mjs` (podgląd: `--sprawdz`; listę darmowych działów zmienisz w `DEMO` na początku skryptu). Uruchamiaj po każdej zmianie treści.
 3. Supabase → *SQL Editor* → uruchom `supabase/migrations/004_dostep_przedmioty.sql` (dostęp osobno na każdy przedmiot).
    Stripe → utwórz 6 cen (każda jako osobny „Price” — może być w jednym produkcie „IndexLab”) i włącz BLIK oraz Przelewy24:
-   - jednorazowe „do matury”: 1 przedmiot (179 zł), 2 przedmioty (289 zł), 3 i więcej — „wszystko” (369 zł);
+   - jednorazowe „do matury”: 1 przedmiot (129 zł), 2 przedmioty (199 zł), 3 i więcej — „wszystko” (249 zł);
    - cykliczne miesięczne: 1 przedmiot (35 zł), 2 przedmioty (55 zł), 3 i więcej — „wszystko” (70 zł).
    Chemia i geografia: uruchom też `supabase/migrations/006_chemia.sql` i `supabase/migrations/007_geografia.sql`.
    Kwoty do wyświetlenia w aplikacji są w `js/config.js` → `PREMIUM.cennik` (muszą zgadzać się ze Stripe).
