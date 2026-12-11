@@ -43,9 +43,9 @@ Limity dziś (najgorszy przypadek, wszystko na Sonnecie od 2 pkt):
 | Plan | Cena | Oceny AI zadań | Matury AI |
 |---|---|---|---|
 | Darmowy | 0 zł | 3 łącznie | — |
-| 1 przedmiot | 35 zł/mies. · 179 zł do matury | 12 / tydzień | 1 / miesiąc |
-| 2 przedmioty | 55 zł/mies. · 289 zł | 18 / tydzień | 2 / miesiąc |
-| Wszystkie | 70 zł/mies. · 369 zł | 20 / tydzień | 3 / miesiąc |
+| 1 przedmiot | 35 zł/mies. · 129 zł do matury | 12 / tydzień | 1 / miesiąc |
+| 2 przedmioty | 55 zł/mies. · 199 zł | 18 / tydzień | 2 / miesiąc |
+| Wszystkie | 70 zł/mies. · 249 zł | 20 / tydzień | 3 / miesiąc |
 
 Cel po szkoleniu Haiku (jeśli przejdzie progi jakości): **ok. 5× wyższe limity** przy podobnym koszcie, np. 60 / 90 / 100 ocen tygodniowo. Ostateczne liczby ustala właściciel po teście; zmiana przez sekret `OCENA_LIMITY`, bez zmian w kodzie.
 
