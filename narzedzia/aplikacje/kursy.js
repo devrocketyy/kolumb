@@ -14,7 +14,7 @@ export const APL = {
   kursy: [
     {
       id: 'owopc',
-      nazwa: 'Olimpiada Wiedzy o Prawach Człowieka — XV edycja (2027/28)',
+      nazwa: 'Kurs do Olimpiady Wiedzy o Prawach Człowieka',
       cena: '249 zł',
       cenaOpis: 'cena przedsprzedaży (do 31 marca 2027)',
       dostepDo: '31 maja 2028',
