@@ -3816,7 +3816,7 @@ function viewSettings() {
 
     <section class="card">
       <h2 class="card-title">Kopia postępów</h2>
-      <p class="muted">Postępy są zapisane tylko na tym urządzeniu. Zrób kopię, aby przenieść je na inne urządzenie.</p>
+      <p class="muted">${cloud.account() ? 'Twoje postępy zapisują się automatycznie na koncie i działają na każdym urządzeniu po zalogowaniu. Kopia to dodatkowy plik zapasowy (.json) na Twoim komputerze — przydaje się rzadko.' : 'Postępy są zapisane tylko na tym urządzeniu. Pobierz kopię (plik .json), aby przenieść je na inne urządzenie, albo załóż konto, a zapiszą się automatycznie.'}</p>
       <div class="actions">
         <button type="button" class="btn btn-ghost btn-lg" data-act="export">${ICONS.download}<span>Pobierz kopię</span></button>
         <label class="btn btn-ghost btn-lg file-btn">Wczytaj kopię<input type="file" accept="application/json,.json" data-act="import"></label>
@@ -3850,7 +3850,7 @@ function viewSettings() {
         <button type="button" class="btn btn-primary btn-lg" data-act="copy-mail">Kopiuj adres e-mail</button>
       </div>
       <p class="legal-links"><a href="prawne/regulamin.html" target="_blank" rel="noopener">Regulamin</a> · <a href="prawne/prywatnosc.html" target="_blank" rel="noopener">Polityka prywatności</a></p>
-      <p class="muted small">Zadania z arkuszy CKE pochodzą z egzaminów maturalnych Centralnej Komisji Egzaminacyjnej i są oznaczone źródłem. Fiszki, lekcje, omówienia i zadania autorskie przygotowuje IndexLab. Aplikacja nie jest związana z CKE.</p>
+      ${APL.tryb === 'kurs' ? '<p class="muted small">Moduły, fiszki, pytania i arkusze próbne przygotowuje IndexLab. Kurs jest niezależny i nie jest związany z organizatorem olimpiady.</p>' : `<p class="muted small">Zadania z arkuszy CKE pochodzą z egzaminów maturalnych Centralnej Komisji Egzaminacyjnej i są oznaczone źródłem. Fiszki, lekcje, omówienia i zadania autorskie przygotowuje IndexLab. Aplikacja nie jest związana z CKE.</p>`}
     </section>`;
 
   app.querySelectorAll('.segmented').forEach((seg) => seg.addEventListener('click', (e) => {
