@@ -32,7 +32,7 @@ export const jsonDla = (req: Request, body: unknown, status = 200) =>
 
 // Aplikacja kursowa (kursy.indexlab.pl) i jej kursy. Lista musi zgadzać się z migracją 014 (check w dostep_kurs).
 export const kursUrl = (hash: string) => `${(Deno.env.get('APP_URL_KURSY') ?? 'https://kursy.indexlab.pl').replace(/\/+$/, '')}/${hash}`;
-export const KURSY = ['owopc'];
+export const KURSY = ['owopc', 'afryka'];
 
 export const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { ...cors, 'Content-Type': 'application/json' } });

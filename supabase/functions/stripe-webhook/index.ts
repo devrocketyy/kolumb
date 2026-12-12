@@ -9,7 +9,10 @@ const SECRET = Deno.env.get('STRIPE_WEBHOOK_SECRET') ?? '';
 const MATURA_DO = Deno.env.get('DOSTEP_MATURA_DO') ?? '2027-05-31'; // koniec dostępu „do matury”
 const crypto = Stripe.createSubtleCryptoProvider();
 // Koniec dostępu do kursu olimpijskiego: sekret DOSTEP_KURS_<KURS>_DO, np. DOSTEP_KURS_OWOPC_DO=2028-05-31.
-const KURS_DO: Record<string, string> = { owopc: Deno.env.get('DOSTEP_KURS_OWOPC_DO') ?? '2028-05-31' };
+const KURS_DO: Record<string, string> = {
+  owopc: Deno.env.get('DOSTEP_KURS_OWOPC_DO') ?? '2028-05-31',
+  afryka: Deno.env.get('DOSTEP_KURS_AFRYKA_DO') ?? '2027-06-30',
+};
 
 const iso = (sec?: number | null) => (sec ? new Date(sec * 1000).toISOString() : null);
 const koniecOkresu = (sub: Stripe.Subscription) =>

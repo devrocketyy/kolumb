@@ -57,7 +57,7 @@ moduly = [
 add(f'{KURS}.json', {'id': KURS, 'nazwa': 'Prawa człowieka (OWoPC)', 'skrot': 'OWoPC', 'ikona': '⚖️',
                      'opis': 'Olimpiada Wiedzy o Prawach Człowieka w Świecie Współczesnym — XV edycja 2027/28',
                      'egzamin': ETAP_SZKOLNY, 'dzialy': dzialy, 'moduly': moduly}, True)
-add('index.json', {'przedmioty': [f'{KURS}.json']}, True)
+rows.append({'plik': 'index.json', 'kurs': 'wspolne', 'demo': True, 'dane': {'przedmioty': ['owopc.json', 'afryka.json']}})  # wspólny dla kursów (jak w afryka.py)
 
 os.makedirs(out, exist_ok=True)
 json.dump(rows, open(os.path.join(out, 'kurs_tresci.json'), 'w', encoding='utf8'), ensure_ascii=False)

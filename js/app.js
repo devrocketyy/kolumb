@@ -3625,7 +3625,7 @@ function viewModuly() {
           <span class="mod-name"><b>${esc(duza(nazwa || f.nazwa))}</b>${f.opis ? `<small>${esc(f.opis)}</small>` : ''}${f.demo && !ma ? '<em class="mod-free">za darmo</em>' : ''}</span>
           <span class="mod-ico">${wolny ? ICONS.next : ICONS.lock}</span></button>`;
       }).join('')}</div></section>`).join('')}
-    ${ma ? '' : `<a class="card plan-card premium-cta" href="#/plany"><span class="quest-icon">${ICONS.lock}</span><span class="plan-text"><strong>Odblokuj wszystkie moduły i arkusze</strong><small>Pełny kurs: 20 modułów, 10 plików z arkuszami i odpowiedziami, 2 553 fiszki</small></span>${ICONS.next}</a>`}`;
+    ${ma ? '' : `<a class="card plan-card premium-cta" href="#/plany"><span class="quest-icon">${ICONS.lock}</span><span class="plan-text"><strong>Odblokuj wszystkie moduły i arkusze</strong><small>${esc((APL.kursy || []).find((k) => k.id === s?.id)?.cta || 'Pełny kurs: wszystkie moduły, fiszki i arkusze')}</small></span>${ICONS.next}</a>`}`;
   podepnijPdf('[data-plik]', 'plik');
 }
 

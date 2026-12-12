@@ -26,7 +26,7 @@ for (let i = 0; i < rows.length; i += 5) {
   });
   if (!res.ok) { console.error(`Błąd ${res.status}: ${await res.text()}`); process.exit(1); }
 }
-const kursy = [...new Set(rows.map((r) => r.kurs))];
+const kursy = [...new Set(rows.map((r) => r.kurs))].filter((k) => k !== 'wspolne'); // „wspolne” (index.json) nie jest kursem
 for (const k of kursy) { // pliki usunięte z kursu znikają z bazy
   const lista = rows.filter((r) => r.kurs === k).map((r) => `"${r.plik}"`).join(',');
   await fetch(`${URL_}/rest/v1/kurs_tresci?kurs=eq.${k}&plik=not.in.(${encodeURIComponent(lista)})`, { method: 'DELETE', headers: H });
