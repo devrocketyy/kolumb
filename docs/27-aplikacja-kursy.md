@@ -39,7 +39,7 @@ Bez `APP_URLS` funkcje działają dokładnie jak dotąd (tylko `APP_URL`).
 - Hosting: GitHub Pages (`indexlab-kursy`). Netlify `indexlab-kursy` jest już nieużywany — można go usunąć. Przed premierą: `KURSY_UKRYTE = false` w `narzedzia/zbuduj-aplikacje.mjs` (zdejmuje klucz, noindex i blokadę w robots.txt).
 
 ## Do zrobienia później
-- PDF-y modułów: kompresja (cel 3–5 MB na moduł). Wgrane są oryginały 11–26 MB, więc limit transferu na darmowym planie Supabase może się szybko skończyć. Skrypt: `pip install pikepdf pillow`, potem `python3 -I narzedzia/kursy/kompresuj-pdf.py <PDF-y> <wynik>` (obrazy do 1600 px, JPEG 72; test: 13,6 → 2,2 MB), a następnie wgraj folder wynikowy przez `wgraj-kurs.mjs`.
+- ~~PDF-y modułów: kompresja~~ — **zrobione 12.12.2026.** Moduły `owopc/moduly/00–19.pdf` w Storage skompresowane `kompresuj-pdf.py --szer 1200 --jakosc 60` (przy domyślnych 1600/72 wychodziło 5–7,4 MB): razem 182,4 → 66,5 MB, każdy moduł 2,1–4,9 MB (00: 0,3 MB bez zmian). Sprawdzono: ta sama liczba stron, tekst i obrazy na każdej stronie; slajdy czytelne. Arkusze (`owopc/arkusze/`, ok. 0,2 MB) bez zmian. Przy nowych modułach używać tych samych ustawień.
 - Mail powitalny po zakupie (Resend) i maile opieki z docs/26.
 - Filtr „tylko rdzeń ★”, bank pytań ABCD, arkusze interaktywne, arkusze centralne (docs/26).
 - Strona `indexlab.pl`: przycisk „Kup kurs” → `https://kursy.indexlab.pl/#/plany`.
